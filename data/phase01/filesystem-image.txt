@@ -1,0 +1,1 @@
+["C:\\Users\\yev\\AppData\\Local\\Arduino15\\packages\\esp32\\tools\\mklittlefs\\4.0.2-db0513a\\mklittlefs.exe", "-c", "C:\\Users\\yev\\Documents\\ESP-OS\\builds\\empty-littlefs", "-b", "4096", "-p", "256", "-s", "262144", "C:\\Users\\yev\\AppData\\Local\\Temp\\esp-os-littlefs-tws8ybr7\\littlefs.bin"]

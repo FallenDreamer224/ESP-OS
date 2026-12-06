@@ -1,0 +1,7 @@
+label,type,subtype,offset,size,encrypted
+nvs,1,2,0x9000,0x5000,False
+otadata,1,0,0xe000,0x2000,False
+app0,0,16,0x10000,0x1d0000,False
+app1,0,17,0x1e0000,0x1d0000,False
+spiffs,1,130,0x3b0000,0x40000,False
+coredump,1,3,0x3f0000,0x10000,False

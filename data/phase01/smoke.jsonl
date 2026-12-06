@@ -1,0 +1,230 @@
+{"host_time": 1796597351.854623, "direction": "tx", "id": 1, "command": "PING"}
+{"host_time": 1796597351.8630471, "direction": "rx", "raw": "{\"id\":1,\"event\":\"ping\",\"ok\":true,\"detail\":\"ESP_OS_0.1.0\"}"}
+{"host_time": 1796597351.8657217, "direction": "rx", "raw": "{\"id\":1,\"event\":\"done\"}"}
+{"host_time": 1796597351.8669205, "direction": "tx", "id": 2, "command": "INFO"}
+{"host_time": 1796597351.882815, "direction": "rx", "raw": "{\"id\":2,\"event\":\"info\",\"cpu_mhz\":240,\"cores\":2,\"revision\":301,\"flash_bytes\":4194304,\"heap_total\":248820,\"psram_bytes\":0,\"reset_reason\":1,\"sdk\":\"v6.1.1-dirty\"}"}
+{"host_time": 1796597351.8935733, "direction": "rx", "raw": "{\"id\":2,\"event\":\"partition\",\"label\":\"nvs\",\"type\":1,\"subtype\":2,\"offset\":36864,\"size\":20480,\"encrypted\":false}"}
+{"host_time": 1796597351.9021792, "direction": "rx", "raw": "{\"id\":2,\"event\":\"partition\",\"label\":\"otadata\",\"type\":1,\"subtype\":0,\"offset\":57344,\"size\":8192,\"encrypted\":false}"}
+{"host_time": 1796597351.9129653, "direction": "rx", "raw": "{\"id\":2,\"event\":\"partition\",\"label\":\"app0\",\"type\":0,\"subtype\":16,\"offset\":65536,\"size\":1900544,\"encrypted\":false}"}
+{"host_time": 1796597351.9239068, "direction": "rx", "raw": "{\"id\":2,\"event\":\"partition\",\"label\":\"app1\",\"type\":0,\"subtype\":17,\"offset\":1966080,\"size\":1900544,\"encrypted\":false}"}
+{"host_time": 1796597351.932384, "direction": "rx", "raw": "{\"id\":2,\"event\":\"partition\",\"label\":\"spiffs\",\"type\":1,\"subtype\":130,\"offset\":3866624,\"size\":262144,\"encrypted\":false}"}
+{"host_time": 1796597351.9433541, "direction": "rx", "raw": "{\"id\":2,\"event\":\"partition\",\"label\":\"coredump\",\"type\":1,\"subtype\":3,\"offset\":4128768,\"size\":65536,\"encrypted\":false}"}
+{"host_time": 1796597351.9543586, "direction": "rx", "raw": "{\"id\":2,\"event\":\"persistence\",\"nvs_ok\":true,\"fs_ok\":true,\"boots\":2,\"nvs_token\":\"\",\"fs_token\":\"\",\"fs_total\":262144,\"fs_used\":8192}"}
+{"host_time": 1796597351.9564526, "direction": "rx", "raw": "{\"id\":2,\"event\":\"done\"}"}
+{"host_time": 1796597351.9576502, "direction": "tx", "id": 3, "command": "MEM"}
+{"host_time": 1796597351.9744442, "direction": "rx", "raw": "{\"id\":3,\"event\":\"memory\",\"stage\":\"sample\",\"heap\":201612,\"minimum\":200516,\"largest\":110580,\"internal\":180904,\"uptime_ms\":11921,\"heap_integrity\":true}"}
+{"host_time": 1796597351.9767818, "direction": "rx", "raw": "{\"id\":3,\"event\":\"done\"}"}
+{"host_time": 1796597351.976838, "direction": "tx", "id": 4, "command": "CPU"}
+{"host_time": 1796597351.9936907, "direction": "rx", "raw": "{\"id\":4,\"event\":\"memory\",\"stage\":\"cpu_before\",\"heap\":201612,\"minimum\":200516,\"largest\":110580,\"internal\":180904,\"uptime_ms\":11940,\"heap_integrity\":true}"}
+{"host_time": 1796597352.1017818, "direction": "rx", "raw": "{\"id\":4,\"event\":\"core\",\"expected\":0,\"actual\":0,\"iterations\":500000,\"checksum\":3544800801,\"elapsed_us\":99545}"}
+{"host_time": 1796597352.1101143, "direction": "rx", "raw": "{\"id\":4,\"event\":\"core\",\"expected\":1,\"actual\":1,\"iterations\":500000,\"checksum\":3544800801,\"elapsed_us\":100189}"}
+{"host_time": 1796597352.1146972, "direction": "rx", "raw": "{\"id\":4,\"event\":\"cpu\",\"ok\":true,\"detail\":\"\"}"}
+{"host_time": 1796597352.1576672, "direction": "rx", "raw": "{\"id\":4,\"event\":\"memory\",\"stage\":\"cpu_after\",\"heap\":201612,\"minimum\":196244,\"largest\":110580,\"internal\":180904,\"uptime_ms\":12104,\"heap_integrity\":true}"}
+{"host_time": 1796597352.160214, "direction": "rx", "raw": "{\"id\":4,\"event\":\"done\"}"}
+{"host_time": 1796597352.1611168, "direction": "tx", "id": 5, "command": "BOGUS"}
+{"host_time": 1796597352.1726787, "direction": "rx", "raw": "{\"id\":5,\"event\":\"protocol\",\"ok\":false,\"detail\":\"unknown_command\"}"}
+{"host_time": 1796597352.1729734, "direction": "rx", "raw": "{\"id\":5,\"event\":\"done\"}"}
+{"host_time": 1796597352.173603, "direction": "tx", "id": 6, "command": "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX"}
+{"host_time": 1796597352.2001476, "direction": "rx", "raw": "{\"id\":6,\"event\":\"protocol\",\"ok\":false,\"detail\":\"invalid_or_oversized_request\"}"}
+{"host_time": 1796597352.2020323, "direction": "rx", "raw": "{\"id\":6,\"event\":\"done\"}"}
+{"host_time": 1796597352.2026968, "direction": "tx", "id": 7, "command": "PING"}
+{"host_time": 1796597352.21015, "direction": "rx", "raw": "{\"id\":7,\"event\":\"ping\",\"ok\":true,\"detail\":\"ESP_OS_0.1.0\"}"}
+{"host_time": 1796597352.212955, "direction": "rx", "raw": "{\"id\":7,\"event\":\"done\"}"}
+{"host_time": 1796597354.514385, "direction": "tx", "id": 8, "command": "PING"}
+{"host_time": 1796597354.5226843, "direction": "rx", "raw": "{\"id\":8,\"event\":\"ping\",\"ok\":true,\"detail\":\"ESP_OS_0.1.0\"}"}
+{"host_time": 1796597354.5254161, "direction": "rx", "raw": "{\"id\":8,\"event\":\"done\"}"}
+{"host_time": 1796597354.5286484, "direction": "tx", "id": 9, "command": "STORE invalid-token"}
+{"host_time": 1796597354.538204, "direction": "rx", "raw": "{\"id\":9,\"event\":\"storage\",\"ok\":false,\"detail\":\"invalid_token\"}"}
+{"host_time": 1796597354.5409083, "direction": "rx", "raw": "{\"id\":9,\"event\":\"done\"}"}
+{"host_time": 1796597354.5418234, "direction": "tx", "id": 10, "command": "WIFI"}
+{"host_time": 1796597354.5592084, "direction": "rx", "raw": "{\"id\":10,\"event\":\"memory\",\"stage\":\"radio_before\",\"heap\":201612,\"minimum\":196244,\"largest\":110580,\"internal\":180904,\"uptime_ms\":14505,\"heap_integrity\":true}"}
+{"host_time": 1796597354.6758063, "direction": "rx", "raw": "{\"id\":10,\"event\":\"memory\",\"stage\":\"wifi_init_after\",\"heap\":147152,\"minimum\":146952,\"largest\":110580,\"internal\":126444,\"uptime_ms\":14620,\"heap_integrity\":true}"}
+{"host_time": 1796597355.043466, "direction": "rx", "raw": "{\"id\":10,\"event\":\"memory\",\"stage\":\"wifi_ap_after\",\"heap\":142592,\"minimum\":142152,\"largest\":110580,\"internal\":121884,\"uptime_ms\":14989,\"heap_integrity\":true}"}
+{"host_time": 1796597358.3036807, "direction": "rx", "raw": "{\"id\":10,\"event\":\"wifi\",\"ok\":true,\"scan_count\":6,\"strongest_rssi\":-58,\"ap_ok\":true,\"ap_ip\":\"192.168.4.1\",\"ap_clients\":0}"}
+{"host_time": 1796597358.317453, "direction": "rx", "raw": "{\"id\":10,\"event\":\"memory\",\"stage\":\"wifi_scan_after\",\"heap\":142592,\"minimum\":139740,\"largest\":110580,\"internal\":121884,\"uptime_ms\":18253,\"heap_integrity\":true}"}
+{"host_time": 1796597358.3199437, "direction": "rx", "raw": "{\"id\":10,\"event\":\"done\"}"}
+{"host_time": 1796597358.3212717, "direction": "tx", "id": 11, "command": "BLE"}
+{"host_time": 1796597358.338706, "direction": "rx", "raw": "{\"id\":11,\"event\":\"memory\",\"stage\":\"radio_before\",\"heap\":142592,\"minimum\":139740,\"largest\":110580,\"internal\":121884,\"uptime_ms\":18285,\"heap_integrity\":true}"}
+{"host_time": 1796597358.352579, "direction": "rx", "raw": "{\"id\":11,\"event\":\"memory\",\"stage\":\"bt_controller_before\",\"heap\":142592,\"minimum\":139740,\"largest\":110580,\"internal\":121884,\"uptime_ms\":18297,\"heap_integrity\":true}"}
+{"host_time": 1796597358.3718545, "direction": "rx", "raw": "{\"id\":11,\"event\":\"memory\",\"stage\":\"bt_controller_after\",\"heap\":118780,\"minimum\":118580,\"largest\":94196,\"internal\":98072,\"uptime_ms\":18317,\"heap_integrity\":true}"}
+{"host_time": 1796597358.7850573, "direction": "rx", "raw": "{\"id\":11,\"event\":\"memory\",\"stage\":\"bt_host_after\",\"heap\":53424,\"minimum\":52652,\"largest\":31732,\"internal\":33016,\"uptime_ms\":18730,\"heap_integrity\":true}"}
+{"host_time": 1796597358.83102, "direction": "rx", "raw": "{\"id\":11,\"event\":\"ble\",\"ok\":true,\"detail\":\"controller_confirmed_advertising\"}"}
+{"host_time": 1796597358.8456845, "direction": "rx", "raw": "{\"id\":11,\"event\":\"memory\",\"stage\":\"ble_after\",\"heap\":54592,\"minimum\":52652,\"largest\":31732,\"internal\":33884,\"uptime_ms\":18784,\"heap_integrity\":true}"}
+{"host_time": 1796597358.8460634, "direction": "rx", "raw": "{\"id\":11,\"event\":\"done\"}"}
+{"host_time": 1796597358.846844, "direction": "tx", "id": 12, "command": "CLASSIC"}
+{"host_time": 1796597358.8650844, "direction": "rx", "raw": "{\"id\":12,\"event\":\"memory\",\"stage\":\"radio_before\",\"heap\":54592,\"minimum\":52652,\"largest\":31732,\"internal\":33884,\"uptime_ms\":18811,\"heap_integrity\":true}"}
+{"host_time": 1796597358.8733108, "direction": "rx", "raw": "{\"id\":12,\"event\":\"classic\",\"ok\":true,\"detail\":\"classic_gap_initialized_not_connectable\"}"}
+{"host_time": 1796597358.8872914, "direction": "rx", "raw": "{\"id\":12,\"event\":\"memory\",\"stage\":\"classic_after\",\"heap\":54172,\"minimum\":52652,\"largest\":31732,\"internal\":33156,\"uptime_ms\":18824,\"heap_integrity\":true}"}
+{"host_time": 1796597358.888366, "direction": "rx", "raw": "{\"id\":12,\"event\":\"done\"}"}
+{"host_time": 1796597358.8891082, "direction": "tx", "id": 13, "command": "CPU"}
+{"host_time": 1796597358.9060223, "direction": "rx", "raw": "{\"id\":13,\"event\":\"memory\",\"stage\":\"cpu_before\",\"heap\":54592,\"minimum\":52612,\"largest\":31732,\"internal\":33884,\"uptime_ms\":18852,\"heap_integrity\":true}"}
+{"host_time": 1796597359.0151122, "direction": "rx", "raw": "{\"id\":13,\"event\":\"core\",\"expected\":0,\"actual\":0,\"iterations\":500000,\"checksum\":3544800801,\"elapsed_us\":100099}"}
+{"host_time": 1796597359.0236497, "direction": "rx", "raw": "{\"id\":13,\"event\":\"core\",\"expected\":1,\"actual\":1,\"iterations\":500000,\"checksum\":3544800801,\"elapsed_us\":100692}"}
+{"host_time": 1796597359.02821, "direction": "rx", "raw": "{\"id\":13,\"event\":\"cpu\",\"ok\":true,\"detail\":\"\"}"}
+{"host_time": 1796597359.0713894, "direction": "rx", "raw": "{\"id\":13,\"event\":\"memory\",\"stage\":\"cpu_after\",\"heap\":54592,\"minimum\":49176,\"largest\":31732,\"internal\":33884,\"uptime_ms\":19018,\"heap_integrity\":true}"}
+{"host_time": 1796597359.0737734, "direction": "rx", "raw": "{\"id\":13,\"event\":\"done\"}"}
+{"host_time": 1796597359.074672, "direction": "tx", "id": 14, "command": "STORE ac04bf66a770e9096a46d072"}
+{"host_time": 1796597359.0954862, "direction": "rx", "raw": "{\"id\":14,\"event\":\"memory\",\"stage\":\"storage_before\",\"heap\":54592,\"minimum\":49176,\"largest\":31732,\"internal\":33884,\"uptime_ms\":19041,\"heap_integrity\":true}"}
+{"host_time": 1796597359.2034206, "direction": "rx", "raw": "{\"id\":14,\"event\":\"storage\",\"ok\":true,\"detail\":\"write_read_verified\"}"}
+{"host_time": 1796597359.21755, "direction": "rx", "raw": "{\"id\":14,\"event\":\"persistence\",\"nvs_ok\":true,\"fs_ok\":true,\"boots\":2,\"nvs_token\":\"ac04bf66a770e9096a46d072\",\"fs_token\":\"ac04bf66a770e9096a46d072\",\"fs_total\":262144,\"fs_used\":8192}"}
+{"host_time": 1796597359.2310724, "direction": "rx", "raw": "{\"id\":14,\"event\":\"memory\",\"stage\":\"storage_after\",\"heap\":54592,\"minimum\":49068,\"largest\":31732,\"internal\":33884,\"uptime_ms\":19172,\"heap_integrity\":true}"}
+{"host_time": 1796597359.2332404, "direction": "rx", "raw": "{\"id\":14,\"event\":\"done\"}"}
+{"host_time": 1796597359.234811, "direction": "tx", "id": 15, "command": "MEM"}
+{"host_time": 1796597359.2518487, "direction": "rx", "raw": "{\"id\":15,\"event\":\"memory\",\"stage\":\"sample\",\"heap\":54592,\"minimum\":49068,\"largest\":31732,\"internal\":33884,\"uptime_ms\":19198,\"heap_integrity\":true}"}
+{"host_time": 1796597359.2541008, "direction": "rx", "raw": "{\"id\":15,\"event\":\"done\"}"}
+{"host_time": 1796597359.2541723, "direction": "tx", "id": 16, "command": "STOP"}
+{"host_time": 1796597359.2720459, "direction": "rx", "raw": "{\"id\":16,\"event\":\"memory\",\"stage\":\"stop_before\",\"heap\":54592,\"minimum\":49068,\"largest\":31732,\"internal\":33884,\"uptime_ms\":19218,\"heap_integrity\":true}"}
+{"host_time": 1796597359.6267965, "direction": "rx", "raw": "{\"id\":16,\"event\":\"stop\",\"ok\":true,\"detail\":\"\"}"}
+{"host_time": 1796597359.640084, "direction": "rx", "raw": "{\"id\":16,\"event\":\"memory\",\"stage\":\"stop_after\",\"heap\":181544,\"minimum\":49068,\"largest\":77812,\"internal\":160836,\"uptime_ms\":19582,\"heap_integrity\":true}"}
+{"host_time": 1796597359.6404872, "direction": "rx", "raw": "{\"id\":16,\"event\":\"done\"}"}
+{"host_time": 1796597359.6414132, "direction": "tx", "id": 17, "command": "MEM"}
+{"host_time": 1796597359.6586947, "direction": "rx", "raw": "{\"id\":17,\"event\":\"memory\",\"stage\":\"sample\",\"heap\":181544,\"minimum\":49068,\"largest\":77812,\"internal\":160836,\"uptime_ms\":19605,\"heap_integrity\":true}"}
+{"host_time": 1796597359.6609204, "direction": "rx", "raw": "{\"id\":17,\"event\":\"done\"}"}
+{"host_time": 1796597359.6610177, "direction": "tx", "id": 18, "command": "WIFI"}
+{"host_time": 1796597359.6783798, "direction": "rx", "raw": "{\"id\":18,\"event\":\"memory\",\"stage\":\"radio_before\",\"heap\":181544,\"minimum\":49068,\"largest\":77812,\"internal\":160836,\"uptime_ms\":19624,\"heap_integrity\":true}"}
+{"host_time": 1796597359.7088501, "direction": "rx", "raw": "{\"id\":18,\"event\":\"memory\",\"stage\":\"wifi_init_after\",\"heap\":145264,\"minimum\":49068,\"largest\":77812,\"internal\":124556,\"uptime_ms\":19653,\"heap_integrity\":true}"}
+{"host_time": 1796597360.0761375, "direction": "rx", "raw": "{\"id\":18,\"event\":\"memory\",\"stage\":\"wifi_ap_after\",\"heap\":142360,\"minimum\":49068,\"largest\":77812,\"internal\":121652,\"uptime_ms\":20022,\"heap_integrity\":true}"}
+{"host_time": 1796597363.336532, "direction": "rx", "raw": "{\"id\":18,\"event\":\"wifi\",\"ok\":true,\"scan_count\":6,\"strongest_rssi\":-61,\"ap_ok\":true,\"ap_ip\":\"192.168.4.1\",\"ap_clients\":0}"}
+{"host_time": 1796597363.3504198, "direction": "rx", "raw": "{\"id\":18,\"event\":\"memory\",\"stage\":\"wifi_scan_after\",\"heap\":142360,\"minimum\":49068,\"largest\":77812,\"internal\":121652,\"uptime_ms\":23286,\"heap_integrity\":true}"}
+{"host_time": 1796597363.3527832, "direction": "rx", "raw": "{\"id\":18,\"event\":\"done\"}"}
+{"host_time": 1796597363.3537538, "direction": "tx", "id": 19, "command": "BLE"}
+{"host_time": 1796597363.3706028, "direction": "rx", "raw": "{\"id\":19,\"event\":\"memory\",\"stage\":\"radio_before\",\"heap\":142360,\"minimum\":49068,\"largest\":77812,\"internal\":121652,\"uptime_ms\":23317,\"heap_integrity\":true}"}
+{"host_time": 1796597363.385547, "direction": "rx", "raw": "{\"id\":19,\"event\":\"memory\",\"stage\":\"bt_controller_before\",\"heap\":142360,\"minimum\":49068,\"largest\":77812,\"internal\":121652,\"uptime_ms\":23329,\"heap_integrity\":true}"}
+{"host_time": 1796597363.402399, "direction": "rx", "raw": "{\"id\":19,\"event\":\"memory\",\"stage\":\"bt_controller_after\",\"heap\":118712,\"minimum\":49068,\"largest\":77812,\"internal\":98004,\"uptime_ms\":23348,\"heap_integrity\":true}"}
+{"host_time": 1796597363.8367093, "direction": "rx", "raw": "{\"id\":19,\"event\":\"memory\",\"stage\":\"bt_host_after\",\"heap\":53656,\"minimum\":49068,\"largest\":30708,\"internal\":33240,\"uptime_ms\":23782,\"heap_integrity\":true}"}
+{"host_time": 1796597363.871915, "direction": "rx", "raw": "{\"id\":19,\"event\":\"ble\",\"ok\":true,\"detail\":\"controller_confirmed_advertising\"}"}
+{"host_time": 1796597363.8866014, "direction": "rx", "raw": "{\"id\":19,\"event\":\"memory\",\"stage\":\"ble_after\",\"heap\":54596,\"minimum\":49068,\"largest\":30708,\"internal\":33888,\"uptime_ms\":23825,\"heap_integrity\":true}"}
+{"host_time": 1796597363.8869865, "direction": "rx", "raw": "{\"id\":19,\"event\":\"done\"}"}
+{"host_time": 1796597363.8879385, "direction": "tx", "id": 20, "command": "CLASSIC"}
+{"host_time": 1796597363.9059887, "direction": "rx", "raw": "{\"id\":20,\"event\":\"memory\",\"stage\":\"radio_before\",\"heap\":54596,\"minimum\":49068,\"largest\":30708,\"internal\":33888,\"uptime_ms\":23852,\"heap_integrity\":true}"}
+{"host_time": 1796597363.9142666, "direction": "rx", "raw": "{\"id\":20,\"event\":\"classic\",\"ok\":true,\"detail\":\"classic_gap_initialized_not_connectable\"}"}
+{"host_time": 1796597363.92829, "direction": "rx", "raw": "{\"id\":20,\"event\":\"memory\",\"stage\":\"classic_after\",\"heap\":53872,\"minimum\":49068,\"largest\":30708,\"internal\":33164,\"uptime_ms\":23865,\"heap_integrity\":true}"}
+{"host_time": 1796597363.9296994, "direction": "rx", "raw": "{\"id\":20,\"event\":\"done\"}"}
+{"host_time": 1796597363.930754, "direction": "tx", "id": 21, "command": "READ"}
+{"host_time": 1796597363.9564326, "direction": "rx", "raw": "{\"id\":21,\"event\":\"persistence\",\"nvs_ok\":true,\"fs_ok\":true,\"boots\":2,\"nvs_token\":\"ac04bf66a770e9096a46d072\",\"fs_token\":\"ac04bf66a770e9096a46d072\",\"fs_total\":262144,\"fs_used\":8192}"}
+{"host_time": 1796597363.9584763, "direction": "rx", "raw": "{\"id\":21,\"event\":\"done\"}"}
+{"host_time": 1796597363.9585536, "direction": "tx", "id": 22, "command": "PING"}
+{"host_time": 1796597363.96677, "direction": "rx", "raw": "{\"id\":22,\"event\":\"ping\",\"ok\":true,\"detail\":\"ESP_OS_0.1.0\"}"}
+{"host_time": 1796597363.9697926, "direction": "rx", "raw": "{\"id\":22,\"event\":\"done\"}"}
+{"host_time": 1796597363.9705303, "direction": "tx", "id": 23, "command": "MEM"}
+{"host_time": 1796597363.9879632, "direction": "rx", "raw": "{\"id\":23,\"event\":\"memory\",\"stage\":\"sample\",\"heap\":54596,\"minimum\":49068,\"largest\":30708,\"internal\":33888,\"uptime_ms\":23934,\"heap_integrity\":true}"}
+{"host_time": 1796597363.9900703, "direction": "rx", "raw": "{\"id\":23,\"event\":\"done\"}"}
+{"host_time": 1796597365.9909787, "direction": "tx", "id": 24, "command": "PING"}
+{"host_time": 1796597365.999483, "direction": "rx", "raw": "{\"id\":24,\"event\":\"ping\",\"ok\":true,\"detail\":\"ESP_OS_0.1.0\"}"}
+{"host_time": 1796597366.0015128, "direction": "rx", "raw": "{\"id\":24,\"event\":\"done\"}"}
+{"host_time": 1796597366.003105, "direction": "tx", "id": 25, "command": "MEM"}
+{"host_time": 1796597366.0197403, "direction": "rx", "raw": "{\"id\":25,\"event\":\"memory\",\"stage\":\"sample\",\"heap\":54596,\"minimum\":49068,\"largest\":30708,\"internal\":33888,\"uptime_ms\":25966,\"heap_integrity\":true}"}
+{"host_time": 1796597366.0217104, "direction": "rx", "raw": "{\"id\":25,\"event\":\"done\"}"}
+{"host_time": 1796597368.022442, "direction": "tx", "id": 26, "command": "PING"}
+{"host_time": 1796597368.030965, "direction": "rx", "raw": "{\"id\":26,\"event\":\"ping\",\"ok\":true,\"detail\":\"ESP_OS_0.1.0\"}"}
+{"host_time": 1796597368.0332794, "direction": "rx", "raw": "{\"id\":26,\"event\":\"done\"}"}
+{"host_time": 1796597368.0356572, "direction": "tx", "id": 27, "command": "MEM"}
+{"host_time": 1796597368.0525124, "direction": "rx", "raw": "{\"id\":27,\"event\":\"memory\",\"stage\":\"sample\",\"heap\":54596,\"minimum\":49068,\"largest\":30708,\"internal\":33888,\"uptime_ms\":27999,\"heap_integrity\":true}"}
+{"host_time": 1796597368.0545614, "direction": "rx", "raw": "{\"id\":27,\"event\":\"done\"}"}
+{"host_time": 1796597368.9588284, "direction": "tx", "id": 28, "command": "READ"}
+{"host_time": 1796597368.9835656, "direction": "rx", "raw": "{\"id\":28,\"event\":\"persistence\",\"nvs_ok\":true,\"fs_ok\":true,\"boots\":2,\"nvs_token\":\"ac04bf66a770e9096a46d072\",\"fs_token\":\"ac04bf66a770e9096a46d072\",\"fs_total\":262144,\"fs_used\":8192}"}
+{"host_time": 1796597368.985739, "direction": "rx", "raw": "{\"id\":28,\"event\":\"done\"}"}
+{"host_time": 1796597368.9868512, "direction": "tx", "id": 29, "command": "STOP"}
+{"host_time": 1796597369.0046031, "direction": "rx", "raw": "{\"id\":29,\"event\":\"memory\",\"stage\":\"stop_before\",\"heap\":54596,\"minimum\":49068,\"largest\":30708,\"internal\":33888,\"uptime_ms\":28950,\"heap_integrity\":true}"}
+{"host_time": 1796597369.3543146, "direction": "rx", "raw": "{\"id\":29,\"event\":\"stop\",\"ok\":true,\"detail\":\"\"}"}
+{"host_time": 1796597369.367995, "direction": "rx", "raw": "{\"id\":29,\"event\":\"memory\",\"stage\":\"stop_after\",\"heap\":181544,\"minimum\":49068,\"largest\":77812,\"internal\":160836,\"uptime_ms\":29310,\"heap_integrity\":true}"}
+{"host_time": 1796597369.368399, "direction": "rx", "raw": "{\"id\":29,\"event\":\"done\"}"}
+{"host_time": 1796597369.369776, "direction": "tx", "id": 30, "command": "STORE 0980f4c8e032bb8849c38c98"}
+{"host_time": 1796597369.3901083, "direction": "rx", "raw": "{\"id\":30,\"event\":\"memory\",\"stage\":\"storage_before\",\"heap\":181544,\"minimum\":49068,\"largest\":77812,\"internal\":160836,\"uptime_ms\":29336,\"heap_integrity\":true}"}
+{"host_time": 1796597369.4206758, "direction": "rx", "raw": "{\"id\":30,\"event\":\"storage\",\"ok\":true,\"detail\":\"write_read_verified\"}"}
+{"host_time": 1796597369.4346125, "direction": "rx", "raw": "{\"id\":30,\"event\":\"persistence\",\"nvs_ok\":true,\"fs_ok\":true,\"boots\":2,\"nvs_token\":\"0980f4c8e032bb8849c38c98\",\"fs_token\":\"0980f4c8e032bb8849c38c98\",\"fs_total\":262144,\"fs_used\":8192}"}
+{"host_time": 1796597369.4484794, "direction": "rx", "raw": "{\"id\":30,\"event\":\"memory\",\"stage\":\"storage_after\",\"heap\":181544,\"minimum\":49068,\"largest\":77812,\"internal\":160836,\"uptime_ms\":29391,\"heap_integrity\":true}"}
+{"host_time": 1796597369.4504838, "direction": "rx", "raw": "{\"id\":30,\"event\":\"done\"}"}
+{"host_time": 1796597369.4512901, "direction": "tx", "id": 31, "command": "RESTART"}
+{"host_time": 1796597369.459889, "direction": "rx", "raw": "{\"id\":31,\"event\":\"restart\",\"ok\":true,\"detail\":\"\"}"}
+{"host_time": 1796597371.4602902, "direction": "tx", "id": 32, "command": "PING"}
+{"host_time": 1796597371.4609206, "direction": "rx", "raw": "ets Jul 29 2019 12:21:46"}
+{"host_time": 1796597371.460999, "direction": "rx", "raw": ""}
+{"host_time": 1796597371.4614105, "direction": "rx", "raw": "rst:0xc (SW_CPU_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)"}
+{"host_time": 1796597371.4616039, "direction": "rx", "raw": "configsip: 0, SPIWP:0xee"}
+{"host_time": 1796597371.4621527, "direction": "rx", "raw": "clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00"}
+{"host_time": 1796597371.4623284, "direction": "rx", "raw": "mode:DIO, clock div:2"}
+{"host_time": 1796597371.462527, "direction": "rx", "raw": "load:0x3fff0040,len:4632"}
+{"host_time": 1796597371.4627335, "direction": "rx", "raw": "load:0x40078000,len:15612"}
+{"host_time": 1796597371.4628978, "direction": "rx", "raw": "ho 0 tail 12 room 4"}
+{"host_time": 1796597371.4630868, "direction": "rx", "raw": "load:0x40080400,len:3248"}
+{"host_time": 1796597371.4632251, "direction": "rx", "raw": "entry 0x4008059c"}
+{"host_time": 1796597371.463595, "direction": "rx", "raw": "\u0000{\"event\":\"ready\",\"protocol\":1,\"firmware\":\"0.1.0\"}"}
+{"host_time": 1796597371.469253, "direction": "rx", "raw": "{\"id\":32,\"event\":\"ping\",\"ok\":true,\"detail\":\"ESP_OS_0.1.0\"}"}
+{"host_time": 1796597371.4722507, "direction": "rx", "raw": "{\"id\":32,\"event\":\"done\"}"}
+{"host_time": 1796597371.4735038, "direction": "tx", "id": 33, "command": "INFO"}
+{"host_time": 1796597371.490024, "direction": "rx", "raw": "{\"id\":33,\"event\":\"info\",\"cpu_mhz\":240,\"cores\":2,\"revision\":301,\"flash_bytes\":4194304,\"heap_total\":248820,\"psram_bytes\":0,\"reset_reason\":3,\"sdk\":\"v6.1.1-dirty\"}"}
+{"host_time": 1796597371.5009437, "direction": "rx", "raw": "{\"id\":33,\"event\":\"partition\",\"label\":\"nvs\",\"type\":1,\"subtype\":2,\"offset\":36864,\"size\":20480,\"encrypted\":false}"}
+{"host_time": 1796597371.511906, "direction": "rx", "raw": "{\"id\":33,\"event\":\"partition\",\"label\":\"otadata\",\"type\":1,\"subtype\":0,\"offset\":57344,\"size\":8192,\"encrypted\":false}"}
+{"host_time": 1796597371.5201514, "direction": "rx", "raw": "{\"id\":33,\"event\":\"partition\",\"label\":\"app0\",\"type\":0,\"subtype\":16,\"offset\":65536,\"size\":1900544,\"encrypted\":false}"}
+{"host_time": 1796597371.5312626, "direction": "rx", "raw": "{\"id\":33,\"event\":\"partition\",\"label\":\"app1\",\"type\":0,\"subtype\":17,\"offset\":1966080,\"size\":1900544,\"encrypted\":false}"}
+{"host_time": 1796597371.539748, "direction": "rx", "raw": "{\"id\":33,\"event\":\"partition\",\"label\":\"spiffs\",\"type\":1,\"subtype\":130,\"offset\":3866624,\"size\":262144,\"encrypted\":false}"}
+{"host_time": 1796597371.5510638, "direction": "rx", "raw": "{\"id\":33,\"event\":\"partition\",\"label\":\"coredump\",\"type\":1,\"subtype\":3,\"offset\":4128768,\"size\":65536,\"encrypted\":false}"}
+{"host_time": 1796597371.5696735, "direction": "rx", "raw": "{\"id\":33,\"event\":\"persistence\",\"nvs_ok\":true,\"fs_ok\":true,\"boots\":3,\"nvs_token\":\"0980f4c8e032bb8849c38c98\",\"fs_token\":\"0980f4c8e032bb8849c38c98\",\"fs_total\":262144,\"fs_used\":8192}"}
+{"host_time": 1796597371.5720968, "direction": "rx", "raw": "{\"id\":33,\"event\":\"done\"}"}
+{"host_time": 1796597371.573315, "direction": "tx", "id": 34, "command": "STORE 64aaaf2030e35e0fccd0e833"}
+{"host_time": 1796597371.5944834, "direction": "rx", "raw": "{\"id\":34,\"event\":\"memory\",\"stage\":\"storage_before\",\"heap\":201112,\"minimum\":195640,\"largest\":110580,\"internal\":180404,\"uptime_ms\":1344,\"heap_integrity\":true}"}
+{"host_time": 1796597371.6263554, "direction": "rx", "raw": "{\"id\":34,\"event\":\"storage\",\"ok\":true,\"detail\":\"write_read_verified\"}"}
+{"host_time": 1796597371.6440883, "direction": "rx", "raw": "{\"id\":34,\"event\":\"persistence\",\"nvs_ok\":true,\"fs_ok\":true,\"boots\":3,\"nvs_token\":\"64aaaf2030e35e0fccd0e833\",\"fs_token\":\"64aaaf2030e35e0fccd0e833\",\"fs_total\":262144,\"fs_used\":8192}"}
+{"host_time": 1796597371.6579072, "direction": "rx", "raw": "{\"id\":34,\"event\":\"memory\",\"stage\":\"storage_after\",\"heap\":201112,\"minimum\":195608,\"largest\":110580,\"internal\":180404,\"uptime_ms\":1404,\"heap_integrity\":true}"}
+{"host_time": 1796597371.6597836, "direction": "rx", "raw": "{\"id\":34,\"event\":\"done\"}"}
+{"host_time": 1796597371.6610467, "direction": "tx", "id": 35, "command": "RESTART"}
+{"host_time": 1796597371.669984, "direction": "rx", "raw": "{\"id\":35,\"event\":\"restart\",\"ok\":true,\"detail\":\"\"}"}
+{"host_time": 1796597373.6702507, "direction": "tx", "id": 36, "command": "PING"}
+{"host_time": 1796597373.67083, "direction": "rx", "raw": "ets Jul 29 2019 12:21:46"}
+{"host_time": 1796597373.670915, "direction": "rx", "raw": ""}
+{"host_time": 1796597373.6714237, "direction": "rx", "raw": "rst:0xc (SW_CPU_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)"}
+{"host_time": 1796597373.671694, "direction": "rx", "raw": "configsip: 0, SPIWP:0xee"}
+{"host_time": 1796597373.6724079, "direction": "rx", "raw": "clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00"}
+{"host_time": 1796597373.6726553, "direction": "rx", "raw": "mode:DIO, clock div:2"}
+{"host_time": 1796597373.6728692, "direction": "rx", "raw": "load:0x3fff0040,len:4632"}
+{"host_time": 1796597373.673079, "direction": "rx", "raw": "load:0x40078000,len:15612"}
+{"host_time": 1796597373.6732738, "direction": "rx", "raw": "ho 0 tail 12 room 4"}
+{"host_time": 1796597373.673478, "direction": "rx", "raw": "load:0x40080400,len:3248"}
+{"host_time": 1796597373.6736166, "direction": "rx", "raw": "entry 0x4008059c"}
+{"host_time": 1796597373.6740234, "direction": "rx", "raw": "\u0000{\"event\":\"ready\",\"protocol\":1,\"firmware\":\"0.1.0\"}"}
+{"host_time": 1796597373.679286, "direction": "rx", "raw": "{\"id\":36,\"event\":\"ping\",\"ok\":true,\"detail\":\"ESP_OS_0.1.0\"}"}
+{"host_time": 1796597373.682241, "direction": "rx", "raw": "{\"id\":36,\"event\":\"done\"}"}
+{"host_time": 1796597373.6830761, "direction": "tx", "id": 37, "command": "INFO"}
+{"host_time": 1796597373.699007, "direction": "rx", "raw": "{\"id\":37,\"event\":\"info\",\"cpu_mhz\":240,\"cores\":2,\"revision\":301,\"flash_bytes\":4194304,\"heap_total\":248820,\"psram_bytes\":0,\"reset_reason\":3,\"sdk\":\"v6.1.1-dirty\"}"}
+{"host_time": 1796597373.7099855, "direction": "rx", "raw": "{\"id\":37,\"event\":\"partition\",\"label\":\"nvs\",\"type\":1,\"subtype\":2,\"offset\":36864,\"size\":20480,\"encrypted\":false}"}
+{"host_time": 1796597373.7208211, "direction": "rx", "raw": "{\"id\":37,\"event\":\"partition\",\"label\":\"otadata\",\"type\":1,\"subtype\":0,\"offset\":57344,\"size\":8192,\"encrypted\":false}"}
+{"host_time": 1796597373.729235, "direction": "rx", "raw": "{\"id\":37,\"event\":\"partition\",\"label\":\"app0\",\"type\":0,\"subtype\":16,\"offset\":65536,\"size\":1900544,\"encrypted\":false}"}
+{"host_time": 1796597373.7401555, "direction": "rx", "raw": "{\"id\":37,\"event\":\"partition\",\"label\":\"app1\",\"type\":0,\"subtype\":17,\"offset\":1966080,\"size\":1900544,\"encrypted\":false}"}
+{"host_time": 1796597373.7486513, "direction": "rx", "raw": "{\"id\":37,\"event\":\"partition\",\"label\":\"spiffs\",\"type\":1,\"subtype\":130,\"offset\":3866624,\"size\":262144,\"encrypted\":false}"}
+{"host_time": 1796597373.7601292, "direction": "rx", "raw": "{\"id\":37,\"event\":\"partition\",\"label\":\"coredump\",\"type\":1,\"subtype\":3,\"offset\":4128768,\"size\":65536,\"encrypted\":false}"}
+{"host_time": 1796597373.7811096, "direction": "rx", "raw": "{\"id\":37,\"event\":\"persistence\",\"nvs_ok\":true,\"fs_ok\":true,\"boots\":4,\"nvs_token\":\"64aaaf2030e35e0fccd0e833\",\"fs_token\":\"64aaaf2030e35e0fccd0e833\",\"fs_total\":262144,\"fs_used\":8192}"}
+{"host_time": 1796597373.7832582, "direction": "rx", "raw": "{\"id\":37,\"event\":\"done\"}"}
+{"host_time": 1796597373.7842646, "direction": "tx", "id": 38, "command": "STORE e9eaf94541221ba8b466d6f7"}
+{"host_time": 1796597373.8054519, "direction": "rx", "raw": "{\"id\":38,\"event\":\"memory\",\"stage\":\"storage_before\",\"heap\":201112,\"minimum\":195640,\"largest\":110580,\"internal\":180404,\"uptime_ms\":1345,\"heap_integrity\":true}"}
+{"host_time": 1796597373.8439605, "direction": "rx", "raw": "{\"id\":38,\"event\":\"storage\",\"ok\":true,\"detail\":\"write_read_verified\"}"}
+{"host_time": 1796597373.8632576, "direction": "rx", "raw": "{\"id\":38,\"event\":\"persistence\",\"nvs_ok\":true,\"fs_ok\":true,\"boots\":4,\"nvs_token\":\"e9eaf94541221ba8b466d6f7\",\"fs_token\":\"e9eaf94541221ba8b466d6f7\",\"fs_total\":262144,\"fs_used\":8192}"}
+{"host_time": 1796597373.8770435, "direction": "rx", "raw": "{\"id\":38,\"event\":\"memory\",\"stage\":\"storage_after\",\"heap\":201112,\"minimum\":195608,\"largest\":110580,\"internal\":180404,\"uptime_ms\":1413,\"heap_integrity\":true}"}
+{"host_time": 1796597373.8792, "direction": "rx", "raw": "{\"id\":38,\"event\":\"done\"}"}
+{"host_time": 1796597373.8805008, "direction": "tx", "id": 39, "command": "RESTART"}
+{"host_time": 1796597373.8890805, "direction": "rx", "raw": "{\"id\":39,\"event\":\"restart\",\"ok\":true,\"detail\":\"\"}"}
+{"host_time": 1796597375.8895164, "direction": "tx", "id": 40, "command": "PING"}
+{"host_time": 1796597375.8900707, "direction": "rx", "raw": "ets Jul 29 2019 12:21:46"}
+{"host_time": 1796597375.890193, "direction": "rx", "raw": ""}
+{"host_time": 1796597375.8906999, "direction": "rx", "raw": "rst:0xc (SW_CPU_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)"}
+{"host_time": 1796597375.8909447, "direction": "rx", "raw": "configsip: 0, SPIWP:0xee"}
+{"host_time": 1796597375.8914623, "direction": "rx", "raw": "clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00"}
+{"host_time": 1796597375.8916557, "direction": "rx", "raw": "mode:DIO, clock div:2"}
+{"host_time": 1796597375.8918505, "direction": "rx", "raw": "load:0x3fff0040,len:4632"}
+{"host_time": 1796597375.892047, "direction": "rx", "raw": "load:0x40078000,len:15612"}
+{"host_time": 1796597375.8922014, "direction": "rx", "raw": "ho 0 tail 12 room 4"}
+{"host_time": 1796597375.892419, "direction": "rx", "raw": "load:0x40080400,len:3248"}
+{"host_time": 1796597375.892562, "direction": "rx", "raw": "entry 0x4008059c"}
+{"host_time": 1796597375.8929453, "direction": "rx", "raw": "\u0000{\"event\":\"ready\",\"protocol\":1,\"firmware\":\"0.1.0\"}"}
+{"host_time": 1796597375.8983839, "direction": "rx", "raw": "{\"id\":40,\"event\":\"ping\",\"ok\":true,\"detail\":\"ESP_OS_0.1.0\"}"}
+{"host_time": 1796597375.901395, "direction": "rx", "raw": "{\"id\":40,\"event\":\"done\"}"}
+{"host_time": 1796597375.9022813, "direction": "tx", "id": 41, "command": "INFO"}
+{"host_time": 1796597375.918224, "direction": "rx", "raw": "{\"id\":41,\"event\":\"info\",\"cpu_mhz\":240,\"cores\":2,\"revision\":301,\"flash_bytes\":4194304,\"heap_total\":248820,\"psram_bytes\":0,\"reset_reason\":3,\"sdk\":\"v6.1.1-dirty\"}"}
+{"host_time": 1796597375.9290216, "direction": "rx", "raw": "{\"id\":41,\"event\":\"partition\",\"label\":\"nvs\",\"type\":1,\"subtype\":2,\"offset\":36864,\"size\":20480,\"encrypted\":false}"}
+{"host_time": 1796597375.9399624, "direction": "rx", "raw": "{\"id\":41,\"event\":\"partition\",\"label\":\"otadata\",\"type\":1,\"subtype\":0,\"offset\":57344,\"size\":8192,\"encrypted\":false}"}
+{"host_time": 1796597375.9483936, "direction": "rx", "raw": "{\"id\":41,\"event\":\"partition\",\"label\":\"app0\",\"type\":0,\"subtype\":16,\"offset\":65536,\"size\":1900544,\"encrypted\":false}"}
+{"host_time": 1796597375.9593987, "direction": "rx", "raw": "{\"id\":41,\"event\":\"partition\",\"label\":\"app1\",\"type\":0,\"subtype\":17,\"offset\":1966080,\"size\":1900544,\"encrypted\":false}"}
+{"host_time": 1796597375.96769, "direction": "rx", "raw": "{\"id\":41,\"event\":\"partition\",\"label\":\"spiffs\",\"type\":1,\"subtype\":130,\"offset\":3866624,\"size\":262144,\"encrypted\":false}"}
+{"host_time": 1796597375.979029, "direction": "rx", "raw": "{\"id\":41,\"event\":\"partition\",\"label\":\"coredump\",\"type\":1,\"subtype\":3,\"offset\":4128768,\"size\":65536,\"encrypted\":false}"}
+{"host_time": 1796597376.002504, "direction": "rx", "raw": "{\"id\":41,\"event\":\"persistence\",\"nvs_ok\":true,\"fs_ok\":true,\"boots\":5,\"nvs_token\":\"e9eaf94541221ba8b466d6f7\",\"fs_token\":\"e9eaf94541221ba8b466d6f7\",\"fs_total\":262144,\"fs_used\":8192}"}
+{"host_time": 1796597376.0047824, "direction": "rx", "raw": "{\"id\":41,\"event\":\"done\"}"}

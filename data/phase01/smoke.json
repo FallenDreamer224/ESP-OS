@@ -1,0 +1,1590 @@
+{
+  "utc": "2026-12-06T22:49:36.007743+00:00",
+  "tests": [
+    {
+      "name": "PING",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "name": "hardware_identity",
+      "status": "passed",
+      "detail": "{'id': 2, 'event': 'info', 'cpu_mhz': 240, 'cores': 2, 'revision': 301, 'flash_bytes': 4194304, 'heap_total': 248820, 'psram_bytes': 0, 'reset_reason': 1, 'sdk': 'v6.1.1-dirty'}"
+    },
+    {
+      "name": "partition_layout",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "name": "CPU",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "name": "unknown_command_rejected",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "name": "oversized_frame_rejected",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "name": "PING",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "name": "PING",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "name": "partial_frame_timeout_recovery",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "name": "invalid_storage_token_rejected",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "name": "WIFI",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "name": "BLE",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "name": "CLASSIC",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "name": "CPU",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "name": "STORE",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "name": "storage_round_trip",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "name": "STOP",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "name": "WIFI",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "name": "BLE",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "name": "CLASSIC",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "name": "PING",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "name": "PING",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "name": "PING",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "name": "coexistence_soak_no_restart",
+      "status": "passed",
+      "detail": "5.0 seconds"
+    },
+    {
+      "name": "STOP",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "name": "STORE",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "name": "PING",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "name": "restart_and_persistence",
+      "status": "passed",
+      "detail": "restart 1"
+    },
+    {
+      "name": "STORE",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "name": "PING",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "name": "restart_and_persistence",
+      "status": "passed",
+      "detail": "restart 2"
+    },
+    {
+      "name": "STORE",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "name": "PING",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "name": "restart_and_persistence",
+      "status": "passed",
+      "detail": "restart 3"
+    },
+    {
+      "name": "heap_integrity_all_samples",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "name": "heap_headroom",
+      "status": "passed",
+      "detail": "minimum observed free=53424, largest=30708"
+    },
+    {
+      "name": "external_ble_reception",
+      "status": "skipped",
+      "detail": "Controller advertising completion checked; no external BLE observer used."
+    },
+    {
+      "name": "classic_pairing_and_data",
+      "status": "skipped",
+      "detail": "Classic GAP initialized; no SPP service or peer data test in this diagnostic."
+    },
+    {
+      "name": "physical_power_cycle",
+      "status": "skipped",
+      "detail": "Software restart exercised; USB power removal requires a physical action."
+    }
+  ],
+  "records": [
+    {
+      "id": 1,
+      "event": "ping",
+      "ok": true,
+      "detail": "ESP_OS_0.1.0"
+    },
+    {
+      "id": 1,
+      "event": "done"
+    },
+    {
+      "id": 2,
+      "event": "info",
+      "cpu_mhz": 240,
+      "cores": 2,
+      "revision": 301,
+      "flash_bytes": 4194304,
+      "heap_total": 248820,
+      "psram_bytes": 0,
+      "reset_reason": 1,
+      "sdk": "v6.1.1-dirty"
+    },
+    {
+      "id": 2,
+      "event": "partition",
+      "label": "nvs",
+      "type": 1,
+      "subtype": 2,
+      "offset": 36864,
+      "size": 20480,
+      "encrypted": false
+    },
+    {
+      "id": 2,
+      "event": "partition",
+      "label": "otadata",
+      "type": 1,
+      "subtype": 0,
+      "offset": 57344,
+      "size": 8192,
+      "encrypted": false
+    },
+    {
+      "id": 2,
+      "event": "partition",
+      "label": "app0",
+      "type": 0,
+      "subtype": 16,
+      "offset": 65536,
+      "size": 1900544,
+      "encrypted": false
+    },
+    {
+      "id": 2,
+      "event": "partition",
+      "label": "app1",
+      "type": 0,
+      "subtype": 17,
+      "offset": 1966080,
+      "size": 1900544,
+      "encrypted": false
+    },
+    {
+      "id": 2,
+      "event": "partition",
+      "label": "spiffs",
+      "type": 1,
+      "subtype": 130,
+      "offset": 3866624,
+      "size": 262144,
+      "encrypted": false
+    },
+    {
+      "id": 2,
+      "event": "partition",
+      "label": "coredump",
+      "type": 1,
+      "subtype": 3,
+      "offset": 4128768,
+      "size": 65536,
+      "encrypted": false
+    },
+    {
+      "id": 2,
+      "event": "persistence",
+      "nvs_ok": true,
+      "fs_ok": true,
+      "boots": 2,
+      "nvs_token": "",
+      "fs_token": "",
+      "fs_total": 262144,
+      "fs_used": 8192
+    },
+    {
+      "id": 2,
+      "event": "done"
+    },
+    {
+      "id": 3,
+      "event": "memory",
+      "stage": "sample",
+      "heap": 201612,
+      "minimum": 200516,
+      "largest": 110580,
+      "internal": 180904,
+      "uptime_ms": 11921,
+      "heap_integrity": true
+    },
+    {
+      "id": 3,
+      "event": "done"
+    },
+    {
+      "id": 4,
+      "event": "memory",
+      "stage": "cpu_before",
+      "heap": 201612,
+      "minimum": 200516,
+      "largest": 110580,
+      "internal": 180904,
+      "uptime_ms": 11940,
+      "heap_integrity": true
+    },
+    {
+      "id": 4,
+      "event": "core",
+      "expected": 0,
+      "actual": 0,
+      "iterations": 500000,
+      "checksum": 3544800801,
+      "elapsed_us": 99545
+    },
+    {
+      "id": 4,
+      "event": "core",
+      "expected": 1,
+      "actual": 1,
+      "iterations": 500000,
+      "checksum": 3544800801,
+      "elapsed_us": 100189
+    },
+    {
+      "id": 4,
+      "event": "cpu",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": 4,
+      "event": "memory",
+      "stage": "cpu_after",
+      "heap": 201612,
+      "minimum": 196244,
+      "largest": 110580,
+      "internal": 180904,
+      "uptime_ms": 12104,
+      "heap_integrity": true
+    },
+    {
+      "id": 4,
+      "event": "done"
+    },
+    {
+      "id": 5,
+      "event": "protocol",
+      "ok": false,
+      "detail": "unknown_command"
+    },
+    {
+      "id": 5,
+      "event": "done"
+    },
+    {
+      "id": 6,
+      "event": "protocol",
+      "ok": false,
+      "detail": "invalid_or_oversized_request"
+    },
+    {
+      "id": 6,
+      "event": "done"
+    },
+    {
+      "id": 7,
+      "event": "ping",
+      "ok": true,
+      "detail": "ESP_OS_0.1.0"
+    },
+    {
+      "id": 7,
+      "event": "done"
+    },
+    {
+      "id": 8,
+      "event": "ping",
+      "ok": true,
+      "detail": "ESP_OS_0.1.0"
+    },
+    {
+      "id": 8,
+      "event": "done"
+    },
+    {
+      "id": 9,
+      "event": "storage",
+      "ok": false,
+      "detail": "invalid_token"
+    },
+    {
+      "id": 9,
+      "event": "done"
+    },
+    {
+      "id": 10,
+      "event": "memory",
+      "stage": "radio_before",
+      "heap": 201612,
+      "minimum": 196244,
+      "largest": 110580,
+      "internal": 180904,
+      "uptime_ms": 14505,
+      "heap_integrity": true
+    },
+    {
+      "id": 10,
+      "event": "memory",
+      "stage": "wifi_init_after",
+      "heap": 147152,
+      "minimum": 146952,
+      "largest": 110580,
+      "internal": 126444,
+      "uptime_ms": 14620,
+      "heap_integrity": true
+    },
+    {
+      "id": 10,
+      "event": "memory",
+      "stage": "wifi_ap_after",
+      "heap": 142592,
+      "minimum": 142152,
+      "largest": 110580,
+      "internal": 121884,
+      "uptime_ms": 14989,
+      "heap_integrity": true
+    },
+    {
+      "id": 10,
+      "event": "wifi",
+      "ok": true,
+      "scan_count": 6,
+      "strongest_rssi": -58,
+      "ap_ok": true,
+      "ap_ip": "192.168.4.1",
+      "ap_clients": 0
+    },
+    {
+      "id": 10,
+      "event": "memory",
+      "stage": "wifi_scan_after",
+      "heap": 142592,
+      "minimum": 139740,
+      "largest": 110580,
+      "internal": 121884,
+      "uptime_ms": 18253,
+      "heap_integrity": true
+    },
+    {
+      "id": 10,
+      "event": "done"
+    },
+    {
+      "id": 11,
+      "event": "memory",
+      "stage": "radio_before",
+      "heap": 142592,
+      "minimum": 139740,
+      "largest": 110580,
+      "internal": 121884,
+      "uptime_ms": 18285,
+      "heap_integrity": true
+    },
+    {
+      "id": 11,
+      "event": "memory",
+      "stage": "bt_controller_before",
+      "heap": 142592,
+      "minimum": 139740,
+      "largest": 110580,
+      "internal": 121884,
+      "uptime_ms": 18297,
+      "heap_integrity": true
+    },
+    {
+      "id": 11,
+      "event": "memory",
+      "stage": "bt_controller_after",
+      "heap": 118780,
+      "minimum": 118580,
+      "largest": 94196,
+      "internal": 98072,
+      "uptime_ms": 18317,
+      "heap_integrity": true
+    },
+    {
+      "id": 11,
+      "event": "memory",
+      "stage": "bt_host_after",
+      "heap": 53424,
+      "minimum": 52652,
+      "largest": 31732,
+      "internal": 33016,
+      "uptime_ms": 18730,
+      "heap_integrity": true
+    },
+    {
+      "id": 11,
+      "event": "ble",
+      "ok": true,
+      "detail": "controller_confirmed_advertising"
+    },
+    {
+      "id": 11,
+      "event": "memory",
+      "stage": "ble_after",
+      "heap": 54592,
+      "minimum": 52652,
+      "largest": 31732,
+      "internal": 33884,
+      "uptime_ms": 18784,
+      "heap_integrity": true
+    },
+    {
+      "id": 11,
+      "event": "done"
+    },
+    {
+      "id": 12,
+      "event": "memory",
+      "stage": "radio_before",
+      "heap": 54592,
+      "minimum": 52652,
+      "largest": 31732,
+      "internal": 33884,
+      "uptime_ms": 18811,
+      "heap_integrity": true
+    },
+    {
+      "id": 12,
+      "event": "classic",
+      "ok": true,
+      "detail": "classic_gap_initialized_not_connectable"
+    },
+    {
+      "id": 12,
+      "event": "memory",
+      "stage": "classic_after",
+      "heap": 54172,
+      "minimum": 52652,
+      "largest": 31732,
+      "internal": 33156,
+      "uptime_ms": 18824,
+      "heap_integrity": true
+    },
+    {
+      "id": 12,
+      "event": "done"
+    },
+    {
+      "id": 13,
+      "event": "memory",
+      "stage": "cpu_before",
+      "heap": 54592,
+      "minimum": 52612,
+      "largest": 31732,
+      "internal": 33884,
+      "uptime_ms": 18852,
+      "heap_integrity": true
+    },
+    {
+      "id": 13,
+      "event": "core",
+      "expected": 0,
+      "actual": 0,
+      "iterations": 500000,
+      "checksum": 3544800801,
+      "elapsed_us": 100099
+    },
+    {
+      "id": 13,
+      "event": "core",
+      "expected": 1,
+      "actual": 1,
+      "iterations": 500000,
+      "checksum": 3544800801,
+      "elapsed_us": 100692
+    },
+    {
+      "id": 13,
+      "event": "cpu",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": 13,
+      "event": "memory",
+      "stage": "cpu_after",
+      "heap": 54592,
+      "minimum": 49176,
+      "largest": 31732,
+      "internal": 33884,
+      "uptime_ms": 19018,
+      "heap_integrity": true
+    },
+    {
+      "id": 13,
+      "event": "done"
+    },
+    {
+      "id": 14,
+      "event": "memory",
+      "stage": "storage_before",
+      "heap": 54592,
+      "minimum": 49176,
+      "largest": 31732,
+      "internal": 33884,
+      "uptime_ms": 19041,
+      "heap_integrity": true
+    },
+    {
+      "id": 14,
+      "event": "storage",
+      "ok": true,
+      "detail": "write_read_verified"
+    },
+    {
+      "id": 14,
+      "event": "persistence",
+      "nvs_ok": true,
+      "fs_ok": true,
+      "boots": 2,
+      "nvs_token": "ac04bf66a770e9096a46d072",
+      "fs_token": "ac04bf66a770e9096a46d072",
+      "fs_total": 262144,
+      "fs_used": 8192
+    },
+    {
+      "id": 14,
+      "event": "memory",
+      "stage": "storage_after",
+      "heap": 54592,
+      "minimum": 49068,
+      "largest": 31732,
+      "internal": 33884,
+      "uptime_ms": 19172,
+      "heap_integrity": true
+    },
+    {
+      "id": 14,
+      "event": "done"
+    },
+    {
+      "id": 15,
+      "event": "memory",
+      "stage": "sample",
+      "heap": 54592,
+      "minimum": 49068,
+      "largest": 31732,
+      "internal": 33884,
+      "uptime_ms": 19198,
+      "heap_integrity": true
+    },
+    {
+      "id": 15,
+      "event": "done"
+    },
+    {
+      "id": 16,
+      "event": "memory",
+      "stage": "stop_before",
+      "heap": 54592,
+      "minimum": 49068,
+      "largest": 31732,
+      "internal": 33884,
+      "uptime_ms": 19218,
+      "heap_integrity": true
+    },
+    {
+      "id": 16,
+      "event": "stop",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": 16,
+      "event": "memory",
+      "stage": "stop_after",
+      "heap": 181544,
+      "minimum": 49068,
+      "largest": 77812,
+      "internal": 160836,
+      "uptime_ms": 19582,
+      "heap_integrity": true
+    },
+    {
+      "id": 16,
+      "event": "done"
+    },
+    {
+      "id": 17,
+      "event": "memory",
+      "stage": "sample",
+      "heap": 181544,
+      "minimum": 49068,
+      "largest": 77812,
+      "internal": 160836,
+      "uptime_ms": 19605,
+      "heap_integrity": true
+    },
+    {
+      "id": 17,
+      "event": "done"
+    },
+    {
+      "id": 18,
+      "event": "memory",
+      "stage": "radio_before",
+      "heap": 181544,
+      "minimum": 49068,
+      "largest": 77812,
+      "internal": 160836,
+      "uptime_ms": 19624,
+      "heap_integrity": true
+    },
+    {
+      "id": 18,
+      "event": "memory",
+      "stage": "wifi_init_after",
+      "heap": 145264,
+      "minimum": 49068,
+      "largest": 77812,
+      "internal": 124556,
+      "uptime_ms": 19653,
+      "heap_integrity": true
+    },
+    {
+      "id": 18,
+      "event": "memory",
+      "stage": "wifi_ap_after",
+      "heap": 142360,
+      "minimum": 49068,
+      "largest": 77812,
+      "internal": 121652,
+      "uptime_ms": 20022,
+      "heap_integrity": true
+    },
+    {
+      "id": 18,
+      "event": "wifi",
+      "ok": true,
+      "scan_count": 6,
+      "strongest_rssi": -61,
+      "ap_ok": true,
+      "ap_ip": "192.168.4.1",
+      "ap_clients": 0
+    },
+    {
+      "id": 18,
+      "event": "memory",
+      "stage": "wifi_scan_after",
+      "heap": 142360,
+      "minimum": 49068,
+      "largest": 77812,
+      "internal": 121652,
+      "uptime_ms": 23286,
+      "heap_integrity": true
+    },
+    {
+      "id": 18,
+      "event": "done"
+    },
+    {
+      "id": 19,
+      "event": "memory",
+      "stage": "radio_before",
+      "heap": 142360,
+      "minimum": 49068,
+      "largest": 77812,
+      "internal": 121652,
+      "uptime_ms": 23317,
+      "heap_integrity": true
+    },
+    {
+      "id": 19,
+      "event": "memory",
+      "stage": "bt_controller_before",
+      "heap": 142360,
+      "minimum": 49068,
+      "largest": 77812,
+      "internal": 121652,
+      "uptime_ms": 23329,
+      "heap_integrity": true
+    },
+    {
+      "id": 19,
+      "event": "memory",
+      "stage": "bt_controller_after",
+      "heap": 118712,
+      "minimum": 49068,
+      "largest": 77812,
+      "internal": 98004,
+      "uptime_ms": 23348,
+      "heap_integrity": true
+    },
+    {
+      "id": 19,
+      "event": "memory",
+      "stage": "bt_host_after",
+      "heap": 53656,
+      "minimum": 49068,
+      "largest": 30708,
+      "internal": 33240,
+      "uptime_ms": 23782,
+      "heap_integrity": true
+    },
+    {
+      "id": 19,
+      "event": "ble",
+      "ok": true,
+      "detail": "controller_confirmed_advertising"
+    },
+    {
+      "id": 19,
+      "event": "memory",
+      "stage": "ble_after",
+      "heap": 54596,
+      "minimum": 49068,
+      "largest": 30708,
+      "internal": 33888,
+      "uptime_ms": 23825,
+      "heap_integrity": true
+    },
+    {
+      "id": 19,
+      "event": "done"
+    },
+    {
+      "id": 20,
+      "event": "memory",
+      "stage": "radio_before",
+      "heap": 54596,
+      "minimum": 49068,
+      "largest": 30708,
+      "internal": 33888,
+      "uptime_ms": 23852,
+      "heap_integrity": true
+    },
+    {
+      "id": 20,
+      "event": "classic",
+      "ok": true,
+      "detail": "classic_gap_initialized_not_connectable"
+    },
+    {
+      "id": 20,
+      "event": "memory",
+      "stage": "classic_after",
+      "heap": 53872,
+      "minimum": 49068,
+      "largest": 30708,
+      "internal": 33164,
+      "uptime_ms": 23865,
+      "heap_integrity": true
+    },
+    {
+      "id": 20,
+      "event": "done"
+    },
+    {
+      "id": 21,
+      "event": "persistence",
+      "nvs_ok": true,
+      "fs_ok": true,
+      "boots": 2,
+      "nvs_token": "ac04bf66a770e9096a46d072",
+      "fs_token": "ac04bf66a770e9096a46d072",
+      "fs_total": 262144,
+      "fs_used": 8192
+    },
+    {
+      "id": 21,
+      "event": "done"
+    },
+    {
+      "id": 22,
+      "event": "ping",
+      "ok": true,
+      "detail": "ESP_OS_0.1.0"
+    },
+    {
+      "id": 22,
+      "event": "done"
+    },
+    {
+      "id": 23,
+      "event": "memory",
+      "stage": "sample",
+      "heap": 54596,
+      "minimum": 49068,
+      "largest": 30708,
+      "internal": 33888,
+      "uptime_ms": 23934,
+      "heap_integrity": true
+    },
+    {
+      "id": 23,
+      "event": "done"
+    },
+    {
+      "id": 24,
+      "event": "ping",
+      "ok": true,
+      "detail": "ESP_OS_0.1.0"
+    },
+    {
+      "id": 24,
+      "event": "done"
+    },
+    {
+      "id": 25,
+      "event": "memory",
+      "stage": "sample",
+      "heap": 54596,
+      "minimum": 49068,
+      "largest": 30708,
+      "internal": 33888,
+      "uptime_ms": 25966,
+      "heap_integrity": true
+    },
+    {
+      "id": 25,
+      "event": "done"
+    },
+    {
+      "id": 26,
+      "event": "ping",
+      "ok": true,
+      "detail": "ESP_OS_0.1.0"
+    },
+    {
+      "id": 26,
+      "event": "done"
+    },
+    {
+      "id": 27,
+      "event": "memory",
+      "stage": "sample",
+      "heap": 54596,
+      "minimum": 49068,
+      "largest": 30708,
+      "internal": 33888,
+      "uptime_ms": 27999,
+      "heap_integrity": true
+    },
+    {
+      "id": 27,
+      "event": "done"
+    },
+    {
+      "id": 28,
+      "event": "persistence",
+      "nvs_ok": true,
+      "fs_ok": true,
+      "boots": 2,
+      "nvs_token": "ac04bf66a770e9096a46d072",
+      "fs_token": "ac04bf66a770e9096a46d072",
+      "fs_total": 262144,
+      "fs_used": 8192
+    },
+    {
+      "id": 28,
+      "event": "done"
+    },
+    {
+      "id": 29,
+      "event": "memory",
+      "stage": "stop_before",
+      "heap": 54596,
+      "minimum": 49068,
+      "largest": 30708,
+      "internal": 33888,
+      "uptime_ms": 28950,
+      "heap_integrity": true
+    },
+    {
+      "id": 29,
+      "event": "stop",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": 29,
+      "event": "memory",
+      "stage": "stop_after",
+      "heap": 181544,
+      "minimum": 49068,
+      "largest": 77812,
+      "internal": 160836,
+      "uptime_ms": 29310,
+      "heap_integrity": true
+    },
+    {
+      "id": 29,
+      "event": "done"
+    },
+    {
+      "id": 30,
+      "event": "memory",
+      "stage": "storage_before",
+      "heap": 181544,
+      "minimum": 49068,
+      "largest": 77812,
+      "internal": 160836,
+      "uptime_ms": 29336,
+      "heap_integrity": true
+    },
+    {
+      "id": 30,
+      "event": "storage",
+      "ok": true,
+      "detail": "write_read_verified"
+    },
+    {
+      "id": 30,
+      "event": "persistence",
+      "nvs_ok": true,
+      "fs_ok": true,
+      "boots": 2,
+      "nvs_token": "0980f4c8e032bb8849c38c98",
+      "fs_token": "0980f4c8e032bb8849c38c98",
+      "fs_total": 262144,
+      "fs_used": 8192
+    },
+    {
+      "id": 30,
+      "event": "memory",
+      "stage": "storage_after",
+      "heap": 181544,
+      "minimum": 49068,
+      "largest": 77812,
+      "internal": 160836,
+      "uptime_ms": 29391,
+      "heap_integrity": true
+    },
+    {
+      "id": 30,
+      "event": "done"
+    },
+    {
+      "id": 32,
+      "event": "ping",
+      "ok": true,
+      "detail": "ESP_OS_0.1.0"
+    },
+    {
+      "id": 32,
+      "event": "done"
+    },
+    {
+      "id": 33,
+      "event": "info",
+      "cpu_mhz": 240,
+      "cores": 2,
+      "revision": 301,
+      "flash_bytes": 4194304,
+      "heap_total": 248820,
+      "psram_bytes": 0,
+      "reset_reason": 3,
+      "sdk": "v6.1.1-dirty"
+    },
+    {
+      "id": 33,
+      "event": "partition",
+      "label": "nvs",
+      "type": 1,
+      "subtype": 2,
+      "offset": 36864,
+      "size": 20480,
+      "encrypted": false
+    },
+    {
+      "id": 33,
+      "event": "partition",
+      "label": "otadata",
+      "type": 1,
+      "subtype": 0,
+      "offset": 57344,
+      "size": 8192,
+      "encrypted": false
+    },
+    {
+      "id": 33,
+      "event": "partition",
+      "label": "app0",
+      "type": 0,
+      "subtype": 16,
+      "offset": 65536,
+      "size": 1900544,
+      "encrypted": false
+    },
+    {
+      "id": 33,
+      "event": "partition",
+      "label": "app1",
+      "type": 0,
+      "subtype": 17,
+      "offset": 1966080,
+      "size": 1900544,
+      "encrypted": false
+    },
+    {
+      "id": 33,
+      "event": "partition",
+      "label": "spiffs",
+      "type": 1,
+      "subtype": 130,
+      "offset": 3866624,
+      "size": 262144,
+      "encrypted": false
+    },
+    {
+      "id": 33,
+      "event": "partition",
+      "label": "coredump",
+      "type": 1,
+      "subtype": 3,
+      "offset": 4128768,
+      "size": 65536,
+      "encrypted": false
+    },
+    {
+      "id": 33,
+      "event": "persistence",
+      "nvs_ok": true,
+      "fs_ok": true,
+      "boots": 3,
+      "nvs_token": "0980f4c8e032bb8849c38c98",
+      "fs_token": "0980f4c8e032bb8849c38c98",
+      "fs_total": 262144,
+      "fs_used": 8192
+    },
+    {
+      "id": 33,
+      "event": "done"
+    },
+    {
+      "id": 34,
+      "event": "memory",
+      "stage": "storage_before",
+      "heap": 201112,
+      "minimum": 195640,
+      "largest": 110580,
+      "internal": 180404,
+      "uptime_ms": 1344,
+      "heap_integrity": true
+    },
+    {
+      "id": 34,
+      "event": "storage",
+      "ok": true,
+      "detail": "write_read_verified"
+    },
+    {
+      "id": 34,
+      "event": "persistence",
+      "nvs_ok": true,
+      "fs_ok": true,
+      "boots": 3,
+      "nvs_token": "64aaaf2030e35e0fccd0e833",
+      "fs_token": "64aaaf2030e35e0fccd0e833",
+      "fs_total": 262144,
+      "fs_used": 8192
+    },
+    {
+      "id": 34,
+      "event": "memory",
+      "stage": "storage_after",
+      "heap": 201112,
+      "minimum": 195608,
+      "largest": 110580,
+      "internal": 180404,
+      "uptime_ms": 1404,
+      "heap_integrity": true
+    },
+    {
+      "id": 34,
+      "event": "done"
+    },
+    {
+      "id": 36,
+      "event": "ping",
+      "ok": true,
+      "detail": "ESP_OS_0.1.0"
+    },
+    {
+      "id": 36,
+      "event": "done"
+    },
+    {
+      "id": 37,
+      "event": "info",
+      "cpu_mhz": 240,
+      "cores": 2,
+      "revision": 301,
+      "flash_bytes": 4194304,
+      "heap_total": 248820,
+      "psram_bytes": 0,
+      "reset_reason": 3,
+      "sdk": "v6.1.1-dirty"
+    },
+    {
+      "id": 37,
+      "event": "partition",
+      "label": "nvs",
+      "type": 1,
+      "subtype": 2,
+      "offset": 36864,
+      "size": 20480,
+      "encrypted": false
+    },
+    {
+      "id": 37,
+      "event": "partition",
+      "label": "otadata",
+      "type": 1,
+      "subtype": 0,
+      "offset": 57344,
+      "size": 8192,
+      "encrypted": false
+    },
+    {
+      "id": 37,
+      "event": "partition",
+      "label": "app0",
+      "type": 0,
+      "subtype": 16,
+      "offset": 65536,
+      "size": 1900544,
+      "encrypted": false
+    },
+    {
+      "id": 37,
+      "event": "partition",
+      "label": "app1",
+      "type": 0,
+      "subtype": 17,
+      "offset": 1966080,
+      "size": 1900544,
+      "encrypted": false
+    },
+    {
+      "id": 37,
+      "event": "partition",
+      "label": "spiffs",
+      "type": 1,
+      "subtype": 130,
+      "offset": 3866624,
+      "size": 262144,
+      "encrypted": false
+    },
+    {
+      "id": 37,
+      "event": "partition",
+      "label": "coredump",
+      "type": 1,
+      "subtype": 3,
+      "offset": 4128768,
+      "size": 65536,
+      "encrypted": false
+    },
+    {
+      "id": 37,
+      "event": "persistence",
+      "nvs_ok": true,
+      "fs_ok": true,
+      "boots": 4,
+      "nvs_token": "64aaaf2030e35e0fccd0e833",
+      "fs_token": "64aaaf2030e35e0fccd0e833",
+      "fs_total": 262144,
+      "fs_used": 8192
+    },
+    {
+      "id": 37,
+      "event": "done"
+    },
+    {
+      "id": 38,
+      "event": "memory",
+      "stage": "storage_before",
+      "heap": 201112,
+      "minimum": 195640,
+      "largest": 110580,
+      "internal": 180404,
+      "uptime_ms": 1345,
+      "heap_integrity": true
+    },
+    {
+      "id": 38,
+      "event": "storage",
+      "ok": true,
+      "detail": "write_read_verified"
+    },
+    {
+      "id": 38,
+      "event": "persistence",
+      "nvs_ok": true,
+      "fs_ok": true,
+      "boots": 4,
+      "nvs_token": "e9eaf94541221ba8b466d6f7",
+      "fs_token": "e9eaf94541221ba8b466d6f7",
+      "fs_total": 262144,
+      "fs_used": 8192
+    },
+    {
+      "id": 38,
+      "event": "memory",
+      "stage": "storage_after",
+      "heap": 201112,
+      "minimum": 195608,
+      "largest": 110580,
+      "internal": 180404,
+      "uptime_ms": 1413,
+      "heap_integrity": true
+    },
+    {
+      "id": 38,
+      "event": "done"
+    },
+    {
+      "id": 40,
+      "event": "ping",
+      "ok": true,
+      "detail": "ESP_OS_0.1.0"
+    },
+    {
+      "id": 40,
+      "event": "done"
+    },
+    {
+      "id": 41,
+      "event": "info",
+      "cpu_mhz": 240,
+      "cores": 2,
+      "revision": 301,
+      "flash_bytes": 4194304,
+      "heap_total": 248820,
+      "psram_bytes": 0,
+      "reset_reason": 3,
+      "sdk": "v6.1.1-dirty"
+    },
+    {
+      "id": 41,
+      "event": "partition",
+      "label": "nvs",
+      "type": 1,
+      "subtype": 2,
+      "offset": 36864,
+      "size": 20480,
+      "encrypted": false
+    },
+    {
+      "id": 41,
+      "event": "partition",
+      "label": "otadata",
+      "type": 1,
+      "subtype": 0,
+      "offset": 57344,
+      "size": 8192,
+      "encrypted": false
+    },
+    {
+      "id": 41,
+      "event": "partition",
+      "label": "app0",
+      "type": 0,
+      "subtype": 16,
+      "offset": 65536,
+      "size": 1900544,
+      "encrypted": false
+    },
+    {
+      "id": 41,
+      "event": "partition",
+      "label": "app1",
+      "type": 0,
+      "subtype": 17,
+      "offset": 1966080,
+      "size": 1900544,
+      "encrypted": false
+    },
+    {
+      "id": 41,
+      "event": "partition",
+      "label": "spiffs",
+      "type": 1,
+      "subtype": 130,
+      "offset": 3866624,
+      "size": 262144,
+      "encrypted": false
+    },
+    {
+      "id": 41,
+      "event": "partition",
+      "label": "coredump",
+      "type": 1,
+      "subtype": 3,
+      "offset": 4128768,
+      "size": 65536,
+      "encrypted": false
+    },
+    {
+      "id": 41,
+      "event": "persistence",
+      "nvs_ok": true,
+      "fs_ok": true,
+      "boots": 5,
+      "nvs_token": "e9eaf94541221ba8b466d6f7",
+      "fs_token": "e9eaf94541221ba8b466d6f7",
+      "fs_total": 262144,
+      "fs_used": 8192
+    },
+    {
+      "id": 41,
+      "event": "done"
+    }
+  ],
+  "latencies": [
+    {
+      "command": "PING",
+      "milliseconds": 11.196999999810942
+    },
+    {
+      "command": "INFO",
+      "milliseconds": 89.56620000026305
+    },
+    {
+      "command": "MEM",
+      "milliseconds": 19.186099998478312
+    },
+    {
+      "command": "CPU",
+      "milliseconds": 183.45880000197212
+    },
+    {
+      "command": "BOGUS",
+      "milliseconds": 11.880800000653835
+    },
+    {
+      "command": "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+      "milliseconds": 28.481200002715923
+    },
+    {
+      "command": "PING",
+      "milliseconds": 10.299000001396053
+    },
+    {
+      "command": "PING",
+      "milliseconds": 11.170199999469332
+    },
+    {
+      "command": "STORE",
+      "milliseconds": 12.343500002316432
+    },
+    {
+      "command": "WIFI",
+      "milliseconds": 3778.2096000009915
+    },
+    {
+      "command": "BLE",
+      "milliseconds": 524.8218000015186
+    },
+    {
+      "command": "CLASSIC",
+      "milliseconds": 41.58889999962412
+    },
+    {
+      "command": "CPU",
+      "milliseconds": 184.74309999874095
+    },
+    {
+      "command": "STORE",
+      "milliseconds": 158.61369999765884
+    },
+    {
+      "command": "MEM",
+      "milliseconds": 19.361800001206575
+    },
+    {
+      "command": "STOP",
+      "milliseconds": 386.3442000001669
+    },
+    {
+      "command": "MEM",
+      "milliseconds": 19.59550000174204
+    },
+    {
+      "command": "WIFI",
+      "milliseconds": 3691.853899999842
+    },
+    {
+      "command": "BLE",
+      "milliseconds": 533.2578999987163
+    },
+    {
+      "command": "CLASSIC",
+      "milliseconds": 41.83809999813093
+    },
+    {
+      "command": "READ",
+      "milliseconds": 27.794400000857422
+    },
+    {
+      "command": "PING",
+      "milliseconds": 11.27749999795924
+    },
+    {
+      "command": "MEM",
+      "milliseconds": 19.628899997769622
+    },
+    {
+      "command": "PING",
+      "milliseconds": 10.642000001098495
+    },
+    {
+      "command": "MEM",
+      "milliseconds": 18.66669999799342
+    },
+    {
+      "command": "PING",
+      "milliseconds": 10.90950000070734
+    },
+    {
+      "command": "MEM",
+      "milliseconds": 18.960200002766214
+    },
+    {
+      "command": "READ",
+      "milliseconds": 27.007400000002235
+    },
+    {
+      "command": "STOP",
+      "milliseconds": 381.58260000273003
+    },
+    {
+      "command": "STORE",
+      "milliseconds": 80.75970000209054
+    },
+    {
+      "command": "PING",
+      "milliseconds": 12.023700001009274
+    },
+    {
+      "command": "INFO",
+      "milliseconds": 98.64430000016
+    },
+    {
+      "command": "STORE",
+      "milliseconds": 86.55089999956544
+    },
+    {
+      "command": "PING",
+      "milliseconds": 12.035599997034296
+    },
+    {
+      "command": "INFO",
+      "milliseconds": 100.21200000119279
+    },
+    {
+      "command": "STORE",
+      "milliseconds": 94.99059999870951
+    },
+    {
+      "command": "PING",
+      "milliseconds": 11.91859999744338
+    },
+    {
+      "command": "INFO",
+      "milliseconds": 102.55250000045635
+    }
+  ]
+}

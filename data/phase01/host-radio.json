@@ -1,0 +1,372 @@
+{
+  "tests": [
+    {
+      "name": "external_ble_reception",
+      "status": "blocked",
+      "detail": {
+        "detail": "Exception calling \"Start\" with \"0\" argument(s): \"The device is not ready for use. (Exception from HRESULT: 0x800710DF)\"",
+        "status": "blocked",
+        "name": "external_ble_reception"
+      }
+    },
+    {
+      "name": "ap_client_connectivity",
+      "status": "passed",
+      "detail": {
+        "connected": true,
+        "ping_exit": 0,
+        "esp32_clients": 1
+      }
+    },
+    {
+      "name": "original_wifi_restored",
+      "status": "passed",
+      "detail": "HUAWEI-0213SS_5G"
+    }
+  ],
+  "commands": [
+    {
+      "args": [
+        "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+        "-NoProfile",
+        "-NonInteractive",
+        "-ExecutionPolicy",
+        "Bypass",
+        "-File",
+        "C:\\Users\\yev\\Documents\\ESP-OS\\scripts\\observe-ble.ps1"
+      ],
+      "exit_code": 0,
+      "stdout": "{\"detail\":\"Exception calling \\\"Start\\\" with \\\"0\\\" argument(s): \\\"The device is not ready for use. (Exception from HRESULT: 0x800710DF)\\\"\",\"status\":\"blocked\",\"name\":\"external_ble_reception\"}\n",
+      "stderr": ""
+    },
+    {
+      "args": [
+        "netsh",
+        "wlan",
+        "show",
+        "interfaces"
+      ],
+      "exit_code": 0,
+      "stdout": "\nThere is 1 interface on the system: \n\n    Name                   : Wi-Fi\n    Description            : Intel(R) Wi-Fi 6 AX201 160MHz\n    GUID                   : e14aa80d-1c69-4ca4-b84c-b756a94e7eb7\n    Physical address       : 70:d8:23:e4:2b:63\n    Interface type         : Primary\n    State                  : connected\n    SSID                   : HUAWEI-0213SS_5G\n    AP BSSID               : d8:a4:91:98:52:7c\n    Band                   : 5 GHz\n    Channel                : 149\n    Connected Akm-cipher   : [ akm = 00-0f-ac:02, cipher =  00-0f-ac:04 ]\n    Network type           : Infrastructure\n    Radio type             : 802.11ax\n    Authentication         : WPA2-Personal\n    Cipher                 : CCMP\n    Connection mode        : Auto Connect\n    Receive rate (Mbps)    : 432\n    Transmit rate (Mbps)   : 360\n    Signal                 : 62% \n    Rssi                   : -68\n    Profile                : HUAWEI-0213SS_5G \n    QoS MSCS Configured         : 0\n    QoS Map Configured          : 0\n    QoS Map Allowed by Policy   : 0\n\n",
+      "stderr": ""
+    },
+    {
+      "args": [
+        "netsh",
+        "wlan",
+        "show",
+        "profiles"
+      ],
+      "exit_code": 0,
+      "stdout": "\nProfiles on interface Wi-Fi:\n\nGroup policy profiles (read only)\n---------------------------------\n    <None>\n\nUser profiles\n-------------\n    All User Profile     : HUAWEI-0213SS_5G\n    All User Profile     : INFINITUM0A9F_5\n    All User Profile     : Sr. Franchesco\n    All User Profile     : Sr, Robles\n    All User Profile     : Sr.Newton\n    All User Profile     : Salonsini\n    All User Profile     : Conexion_Inestable\n    All User Profile     : Conexion_04\n    All User Profile     : Conexion_03\n    All User Profile     : Conexion_02\n    All User Profile     : UndertaleYellow\n    All User Profile     : NoEsWifiNecio\n\n",
+      "stderr": ""
+    },
+    {
+      "args": [
+        "netsh",
+        "wlan",
+        "add",
+        "profile",
+        "filename=C:\\Users\\yev\\AppData\\Local\\Temp\\esp-os-wlan-rj40hyug\\diagnostic.xml",
+        "interface=Wi-Fi",
+        "user=current"
+      ],
+      "exit_code": 0,
+      "stdout": "Profile ESP-OS-Phase01 is added on interface Wi-Fi.\n",
+      "stderr": ""
+    },
+    {
+      "args": [
+        "netsh",
+        "wlan",
+        "connect",
+        "name=ESP-OS-Phase01",
+        "interface=Wi-Fi"
+      ],
+      "exit_code": 0,
+      "stdout": "Connection request was completed successfully.\n",
+      "stderr": ""
+    },
+    {
+      "args": [
+        "netsh",
+        "wlan",
+        "show",
+        "interfaces"
+      ],
+      "exit_code": 0,
+      "stdout": "\nThere is 1 interface on the system: \n\n    Name                   : Wi-Fi\n    Description            : Intel(R) Wi-Fi 6 AX201 160MHz\n    GUID                   : e14aa80d-1c69-4ca4-b84c-b756a94e7eb7\n    Physical address       : 70:d8:23:e4:2b:63\n    Interface type         : Primary\n    State                  : disconnecting\n    Radio status           : Hardware On\n                             Software On\n\n",
+      "stderr": ""
+    },
+    {
+      "args": [
+        "netsh",
+        "wlan",
+        "show",
+        "interfaces"
+      ],
+      "exit_code": 0,
+      "stdout": "\nThere is 1 interface on the system: \n\n    Name                   : Wi-Fi\n    Description            : Intel(R) Wi-Fi 6 AX201 160MHz\n    GUID                   : e14aa80d-1c69-4ca4-b84c-b756a94e7eb7\n    Physical address       : 70:d8:23:e4:2b:63\n    Interface type         : Primary\n    State                  : connected\n    SSID                   : ESP-OS-Diagnostic\n    AP BSSID               : b4:bf:e9:e7:f6:8d\n    Band                   : 2.4 GHz\n    Channel                : 1\n    Connected Akm-cipher   : [ akm = 00-0f-ac:02, cipher =  00-0f-ac:04 ]\n    Network type           : Infrastructure\n    Radio type             : 802.11n\n    Authentication         : WPA2-Personal\n    Cipher                 : CCMP\n    Connection mode        : Profile\n    Receive rate (Mbps)    : 60\n    Transmit rate (Mbps)   : 60\n    Signal                 : 94% \n    Rssi                   : -41\n    Profile                : ESP-OS-Phase01 \n    QoS MSCS Configured         : 0\n    QoS Map Configured          : 0\n    QoS Map Allowed by Policy   : 0\n\n",
+      "stderr": ""
+    },
+    {
+      "args": [
+        "ping",
+        "-n",
+        "3",
+        "-w",
+        "1500",
+        "192.168.4.1"
+      ],
+      "exit_code": 0,
+      "stdout": "\nPinging 192.168.4.1 with 32 bytes of data:\nReply from 192.168.4.1: bytes=32 time=9ms TTL=64\nReply from 192.168.4.1: bytes=32 time=4ms TTL=64\nReply from 192.168.4.1: bytes=32 time=4ms TTL=64\n\nPing statistics for 192.168.4.1:\n    Packets: Sent = 3, Received = 3, Lost = 0 (0% loss),\nApproximate round trip times in milli-seconds:\n    Minimum = 4ms, Maximum = 9ms, Average = 5ms\n",
+      "stderr": ""
+    },
+    {
+      "args": [
+        "netsh",
+        "wlan",
+        "connect",
+        "name=HUAWEI-0213SS_5G",
+        "interface=Wi-Fi"
+      ],
+      "exit_code": 0,
+      "stdout": "Connection request was completed successfully.\n",
+      "stderr": ""
+    },
+    {
+      "args": [
+        "netsh",
+        "wlan",
+        "show",
+        "interfaces"
+      ],
+      "exit_code": 0,
+      "stdout": "\nThere is 1 interface on the system: \n\n    Name                   : Wi-Fi\n    Description            : Intel(R) Wi-Fi 6 AX201 160MHz\n    GUID                   : e14aa80d-1c69-4ca4-b84c-b756a94e7eb7\n    Physical address       : 70:d8:23:e4:2b:63\n    Interface type         : Primary\n    State                  : disconnecting\n    Radio status           : Hardware On\n                             Software On\n\n",
+      "stderr": ""
+    },
+    {
+      "args": [
+        "netsh",
+        "wlan",
+        "show",
+        "interfaces"
+      ],
+      "exit_code": 0,
+      "stdout": "\nThere is 1 interface on the system: \n\n    Name                   : Wi-Fi\n    Description            : Intel(R) Wi-Fi 6 AX201 160MHz\n    GUID                   : e14aa80d-1c69-4ca4-b84c-b756a94e7eb7\n    Physical address       : 70:d8:23:e4:2b:63\n    Interface type         : Primary\n    State                  : connected\n    SSID                   : HUAWEI-0213SS_5G\n    AP BSSID               : d8:a4:91:98:52:7c\n    Band                   : 5 GHz\n    Channel                : 149\n    Connected Akm-cipher   : [ akm = 00-0f-ac:02, cipher =  00-0f-ac:04 ]\n    Network type           : Infrastructure\n    Radio type             : 802.11ax\n    Authentication         : WPA2-Personal\n    Cipher                 : CCMP\n    Connection mode        : Profile\n    Receive rate (Mbps)    : 60\n    Transmit rate (Mbps)   : 60\n    Signal                 : 62% \n    Rssi                   : -71\n    Profile                : HUAWEI-0213SS_5G \n    QoS MSCS Configured         : 0\n    QoS Map Configured          : 0\n    QoS Map Allowed by Policy   : 0\n\n",
+      "stderr": ""
+    },
+    {
+      "args": [
+        "netsh",
+        "wlan",
+        "delete",
+        "profile",
+        "name=ESP-OS-Phase01",
+        "interface=Wi-Fi"
+      ],
+      "exit_code": 0,
+      "stdout": "Profile \"ESP-OS-Phase01\" is deleted from interface \"Wi-Fi\".\n",
+      "stderr": ""
+    }
+  ],
+  "usb": [
+    {
+      "id": 1,
+      "event": "memory",
+      "stage": "radio_before",
+      "heap": 200964,
+      "minimum": 195492,
+      "largest": 110580,
+      "internal": 180256,
+      "uptime_ms": 42263,
+      "heap_integrity": true
+    },
+    {
+      "id": 1,
+      "event": "memory",
+      "stage": "wifi_init_after",
+      "heap": 146732,
+      "minimum": 146532,
+      "largest": 110580,
+      "internal": 126024,
+      "uptime_ms": 42370,
+      "heap_integrity": true
+    },
+    {
+      "id": 1,
+      "event": "memory",
+      "stage": "wifi_ap_after",
+      "heap": 142376,
+      "minimum": 141940,
+      "largest": 110580,
+      "internal": 121668,
+      "uptime_ms": 42739,
+      "heap_integrity": true
+    },
+    {
+      "id": 1,
+      "event": "wifi",
+      "ok": true,
+      "scan_count": 7,
+      "strongest_rssi": -57,
+      "ap_ok": true,
+      "ap_ip": "192.168.4.1",
+      "ap_clients": 0
+    },
+    {
+      "id": 1,
+      "event": "memory",
+      "stage": "wifi_scan_after",
+      "heap": 142376,
+      "minimum": 139504,
+      "largest": 110580,
+      "internal": 121668,
+      "uptime_ms": 46003,
+      "heap_integrity": true
+    },
+    {
+      "id": 1,
+      "event": "done"
+    },
+    {
+      "id": 2,
+      "event": "memory",
+      "stage": "radio_before",
+      "heap": 142376,
+      "minimum": 139504,
+      "largest": 110580,
+      "internal": 121668,
+      "uptime_ms": 46033,
+      "heap_integrity": true
+    },
+    {
+      "id": 2,
+      "event": "memory",
+      "stage": "bt_controller_before",
+      "heap": 142376,
+      "minimum": 139504,
+      "largest": 110580,
+      "internal": 121668,
+      "uptime_ms": 46045,
+      "heap_integrity": true
+    },
+    {
+      "id": 2,
+      "event": "memory",
+      "stage": "bt_controller_after",
+      "heap": 118584,
+      "minimum": 118384,
+      "largest": 94196,
+      "internal": 97876,
+      "uptime_ms": 46065,
+      "heap_integrity": true
+    },
+    {
+      "id": 2,
+      "event": "memory",
+      "stage": "bt_host_after",
+      "heap": 53548,
+      "minimum": 51900,
+      "largest": 30708,
+      "internal": 33132,
+      "uptime_ms": 46474,
+      "heap_integrity": true
+    },
+    {
+      "id": 2,
+      "event": "ble",
+      "ok": true,
+      "detail": "controller_confirmed_advertising"
+    },
+    {
+      "id": 2,
+      "event": "memory",
+      "stage": "ble_after",
+      "heap": 54484,
+      "minimum": 51900,
+      "largest": 30708,
+      "internal": 33776,
+      "uptime_ms": 46517,
+      "heap_integrity": true
+    },
+    {
+      "id": 2,
+      "event": "done"
+    },
+    {
+      "id": 3,
+      "event": "memory",
+      "stage": "radio_before",
+      "heap": 54484,
+      "minimum": 51900,
+      "largest": 30708,
+      "internal": 33776,
+      "uptime_ms": 46542,
+      "heap_integrity": true
+    },
+    {
+      "id": 3,
+      "event": "classic",
+      "ok": true,
+      "detail": "classic_gap_initialized_not_connectable"
+    },
+    {
+      "id": 3,
+      "event": "memory",
+      "stage": "classic_after",
+      "heap": 53760,
+      "minimum": 51900,
+      "largest": 30708,
+      "internal": 33052,
+      "uptime_ms": 46555,
+      "heap_integrity": true
+    },
+    {
+      "id": 3,
+      "event": "done"
+    },
+    {
+      "id": 4,
+      "event": "wifi",
+      "ok": true,
+      "scan_count": 7,
+      "strongest_rssi": -55,
+      "ap_ok": true,
+      "ap_ip": "192.168.4.1",
+      "ap_clients": 1
+    },
+    {
+      "id": 5,
+      "event": "memory",
+      "stage": "stop_before",
+      "heap": 51576,
+      "minimum": 28028,
+      "largest": 26612,
+      "internal": 30868,
+      "uptime_ms": 62418,
+      "heap_integrity": true
+    },
+    {
+      "id": 5,
+      "event": "stop",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": 5,
+      "event": "memory",
+      "stage": "stop_after",
+      "heap": 181268,
+      "minimum": 28028,
+      "largest": 110580,
+      "internal": 160560,
+      "uptime_ms": 62856,
+      "heap_integrity": true
+    },
+    {
+      "id": 5,
+      "event": "done"
+    }
+  ]
+}

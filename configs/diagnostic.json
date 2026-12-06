@@ -1,0 +1,8 @@
+{
+  "fqbn": "esp32:esp32:esp32:CPUFreq=240,FlashSize=4M,FlashMode=dio,FlashFreq=40,PartitionScheme=custom,EraseFlash=none,UploadSpeed=115200",
+  "baud": 115200,
+  "application_max_bytes": 1900544,
+  "filesystem_offset": "0x3b0000",
+  "filesystem_size": 262144,
+  "core_version": "4.0.0"
+}

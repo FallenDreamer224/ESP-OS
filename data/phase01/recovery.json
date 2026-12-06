@@ -1,0 +1,53 @@
+{
+  "tests": [
+    {
+      "name": "rom_serial_reinstall",
+      "status": "passed",
+      "detail": "Same compiled bootloader/partition/app reinstalled without whole-chip erase"
+    },
+    {
+      "name": "physical_application_verify",
+      "status": "passed",
+      "detail": "esptool verify-flash matched application bytes at 0x10000"
+    },
+    {
+      "name": "recovery_preserves_nvs_and_littlefs",
+      "status": "passed",
+      "detail": "Readback compared before/after bootloader recovery and physical Flash verification"
+    }
+  ],
+  "before": {
+    "id": 1,
+    "event": "persistence",
+    "nvs_ok": true,
+    "fs_ok": true,
+    "boots": 9,
+    "nvs_token": "6aeba74e4fca040b704cb5de",
+    "fs_token": "6aeba74e4fca040b704cb5de",
+    "fs_total": 262144,
+    "fs_used": 8192
+  },
+  "after": {
+    "id": 1,
+    "event": "persistence",
+    "nvs_ok": true,
+    "fs_ok": true,
+    "boots": 11,
+    "nvs_token": "6aeba74e4fca040b704cb5de",
+    "fs_token": "6aeba74e4fca040b704cb5de",
+    "fs_total": 262144,
+    "fs_used": 8192
+  },
+  "info": {
+    "id": 1,
+    "event": "info",
+    "cpu_mhz": 240,
+    "cores": 2,
+    "revision": 301,
+    "flash_bytes": 4194304,
+    "heap_total": 248820,
+    "psram_bytes": 0,
+    "reset_reason": 1,
+    "sdk": "v6.1.1-dirty"
+  }
+}

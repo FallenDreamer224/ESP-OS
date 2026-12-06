@@ -1,0 +1,25 @@
+{"host_time": 1796598143.8850334, "direction": "tx", "id": 1, "command": "INFO"}
+{"host_time": 1796598143.9015954, "direction": "rx", "raw": "{\"id\":1,\"event\":\"info\",\"cpu_mhz\":240,\"cores\":2,\"revision\":301,\"flash_bytes\":4194304,\"heap_total\":248820,\"psram_bytes\":0,\"reset_reason\":3,\"sdk\":\"v6.1.1-dirty\"}"}
+{"host_time": 1796598143.9125714, "direction": "rx", "raw": "{\"id\":1,\"event\":\"partition\",\"label\":\"nvs\",\"type\":1,\"subtype\":2,\"offset\":36864,\"size\":20480,\"encrypted\":false}"}
+{"host_time": 1796598143.9208715, "direction": "rx", "raw": "{\"id\":1,\"event\":\"partition\",\"label\":\"otadata\",\"type\":1,\"subtype\":0,\"offset\":57344,\"size\":8192,\"encrypted\":false}"}
+{"host_time": 1796598143.9318414, "direction": "rx", "raw": "{\"id\":1,\"event\":\"partition\",\"label\":\"app0\",\"type\":0,\"subtype\":16,\"offset\":65536,\"size\":1900544,\"encrypted\":false}"}
+{"host_time": 1796598143.9432042, "direction": "rx", "raw": "{\"id\":1,\"event\":\"partition\",\"label\":\"app1\",\"type\":0,\"subtype\":17,\"offset\":1966080,\"size\":1900544,\"encrypted\":false}"}
+{"host_time": 1796598143.9511876, "direction": "rx", "raw": "{\"id\":1,\"event\":\"partition\",\"label\":\"spiffs\",\"type\":1,\"subtype\":130,\"offset\":3866624,\"size\":262144,\"encrypted\":false}"}
+{"host_time": 1796598143.962248, "direction": "rx", "raw": "{\"id\":1,\"event\":\"partition\",\"label\":\"coredump\",\"type\":1,\"subtype\":3,\"offset\":4128768,\"size\":65536,\"encrypted\":false}"}
+{"host_time": 1796598143.9809947, "direction": "rx", "raw": "{\"id\":1,\"event\":\"persistence\",\"nvs_ok\":true,\"fs_ok\":true,\"boots\":9,\"nvs_token\":\"6aeba74e4fca040b704cb5de\",\"fs_token\":\"6aeba74e4fca040b704cb5de\",\"fs_total\":262144,\"fs_used\":8192}"}
+{"host_time": 1796598143.9831822, "direction": "rx", "raw": "{\"id\":1,\"event\":\"done\"}"}
+{"host_time": 1796598157.8666315, "direction": "tx", "id": 1, "command": "INFO"}
+{"host_time": 1796598157.8831158, "direction": "rx", "raw": "{\"id\":1,\"event\":\"info\",\"cpu_mhz\":240,\"cores\":2,\"revision\":301,\"flash_bytes\":4194304,\"heap_total\":248820,\"psram_bytes\":0,\"reset_reason\":1,\"sdk\":\"v6.1.1-dirty\"}"}
+{"host_time": 1796598157.8941274, "direction": "rx", "raw": "{\"id\":1,\"event\":\"partition\",\"label\":\"nvs\",\"type\":1,\"subtype\":2,\"offset\":36864,\"size\":20480,\"encrypted\":false}"}
+{"host_time": 1796598157.9022627, "direction": "rx", "raw": "{\"id\":1,\"event\":\"partition\",\"label\":\"otadata\",\"type\":1,\"subtype\":0,\"offset\":57344,\"size\":8192,\"encrypted\":false}"}
+{"host_time": 1796598157.9133317, "direction": "rx", "raw": "{\"id\":1,\"event\":\"partition\",\"label\":\"app0\",\"type\":0,\"subtype\":16,\"offset\":65536,\"size\":1900544,\"encrypted\":false}"}
+{"host_time": 1796598157.9242456, "direction": "rx", "raw": "{\"id\":1,\"event\":\"partition\",\"label\":\"app1\",\"type\":0,\"subtype\":17,\"offset\":1966080,\"size\":1900544,\"encrypted\":false}"}
+{"host_time": 1796598157.9326231, "direction": "rx", "raw": "{\"id\":1,\"event\":\"partition\",\"label\":\"spiffs\",\"type\":1,\"subtype\":130,\"offset\":3866624,\"size\":262144,\"encrypted\":false}"}
+{"host_time": 1796598157.943651, "direction": "rx", "raw": "{\"id\":1,\"event\":\"partition\",\"label\":\"coredump\",\"type\":1,\"subtype\":3,\"offset\":4128768,\"size\":65536,\"encrypted\":false}"}
+{"host_time": 1796598157.9573157, "direction": "rx", "raw": "{\"id\":1,\"event\":\"memory\",\"stage\":\"littlefs_mount_before\",\"heap\":203216,\"minimum\":200320,\"largest\":110580,\"internal\":182508,\"uptime_ms\":1429,\"heap_integrity\":true}"}
+{"host_time": 1796598157.9714978, "direction": "rx", "raw": "{\"id\":1,\"event\":\"memory\",\"stage\":\"littlefs_mount_after\",\"heap\":201240,\"minimum\":200320,\"largest\":110580,\"internal\":180532,\"uptime_ms\":1444,\"heap_integrity\":true}"}
+{"host_time": 1796598157.9885104, "direction": "rx", "raw": "{\"id\":1,\"event\":\"persistence\",\"nvs_ok\":true,\"fs_ok\":true,\"boots\":11,\"nvs_token\":\"6aeba74e4fca040b704cb5de\",\"fs_token\":\"6aeba74e4fca040b704cb5de\",\"fs_total\":262144,\"fs_used\":8192}"}
+{"host_time": 1796598157.9906912, "direction": "rx", "raw": "{\"id\":1,\"event\":\"done\"}"}
+{"host_time": 1796598157.9907734, "direction": "tx", "id": 2, "command": "PING"}
+{"host_time": 1796598157.9983685, "direction": "rx", "raw": "{\"id\":2,\"event\":\"ping\",\"ok\":true,\"detail\":\"ESP_OS_0.1.0\"}"}
+{"host_time": 1796598158.0011673, "direction": "rx", "raw": "{\"id\":2,\"event\":\"done\"}"}
