@@ -1,7 +1,7 @@
 # ESP OS development rules
 
 - Use English for code, identifiers, and technical documentation.
-- Work in phases. Phase 0.1 is hardware/environment validation only; consult docs/ROADMAP.md before expanding scope.
+- Work in phases. Phase 0.2 implements the production Core/desktop foundation; consult docs/ROADMAP.md before expanding scope. Preserve Phase 0.1 diagnostics as a separate target.
 - Hardware baseline: ESP32 DevKit V1, ESP32-D0WD-V3 rev 3.1, 240 MHz, 4 MB Flash, CH340 USB serial. Do not assume a fixed serial port; auto-detect and refuse ambiguous matches.
 - Require no external modules, sensors, screens, SD cards, paid services, or cloud services.
 - Use the existing `.venv/Scripts/python.exe`. Preserve requirements-lock.txt, configs/hardware.conf, and existing working settings. Add only necessary dependencies with an explicit rationale.
@@ -28,3 +28,16 @@
 .\.venv\Scripts\python.exe tools/hardware_diagnostic.py --cycles 6 --soak-seconds 180
 .\.venv\Scripts\python.exe -m pytest tests -q
 ```
+
+## Production Core rules
+
+- Use scripts/build-core.ps1 and upload-core.ps1 for firmware/core; scripts/build.ps1 and upload.ps1 remain diagnostic-only.
+- Preserve data/phase01, diagnostic sources/configuration and recovery/phase01 images. Never overwrite historical evidence when rerunning validation.
+- Read docs/CORE_ARCHITECTURE.md, PROTOCOL.md, RESOURCE_BUDGET.md and PHASE_0.2_REPORT.md before core changes.
+- Production omits Bluetooth; do not reserve or initialize it by default. All radios and apps start off.
+- No partition migration without evaluated layouts, verified affected-data backups and a tested restore method. No OTA rollback or independent recovery claims without implementation and physical evidence.
+- Protocol 1 uses 192-byte requests, 4096-byte responses, strict IDs/arity, finite deadlines, negotiation and structured errors. USB remains primary. Network commands require authentication and must not reveal bootstrap credentials.
+- Desktop I/O stays in the worker thread; never block the Qt event loop. Offline cards must not show invented connected telemetry.
+- Keep static apps trusted and bounded; admission estimates are not memory protection. Never free live task resources after a failed stop.
+- Validate task cleanup, resource rejection, safe mode, settings/filesystem persistence, watchdog and GUI communication on actual hardware. WDT_TEST CONFIRM deliberately resets the board; do not run it during ordinary desktop use.
+- Run host regressions and applicable physical acceptance tests, report passed/failed/skipped/blocked separately, and commit only after validation.

@@ -1,0 +1,9 @@
+{
+  "firmware/diagnostic/diagnostic.ino": "3604959dd880efc15dabdde499eb2a9cc29a2aef0171a5287bd7c3125dcc4c13",
+  "firmware/diagnostic/diagnostics.h": "b8ef83eef4cb406a07081ba0d7a153662ba377546aeabcb7110b8a9048742eec",
+  "firmware/diagnostic/partitions.csv": "54d70429e6e230664416bcb2e45087b00133911b94d2dcb034c71438df126936",
+  "firmware/diagnostic/radio.cpp": "2b5cd96dc6938ac5e5e10c803bcc0be91fa1af11b8783ade73ad1ba45e29397c",
+  "firmware/diagnostic/storage.cpp": "3b3f9c9fb44dd7171230a949e9ff77894694ab4886208e70146fb14b768dc890",
+  "firmware/diagnostic/system.cpp": "6bc0a16da930eaf8530c787c354a854f3b5a830285c2af1c1fadaf10f8ff8b24",
+  "configs/diagnostic.json": "76bfd5c20904f0c83e47a7362333587ad5d3995c3909681aee8b8befde8c1403"
+}

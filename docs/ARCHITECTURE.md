@@ -1,3 +1,7 @@
+# Architecture index
+
+Production: see [Core architecture](CORE_ARCHITECTURE.md), [protocol](PROTOCOL.md) and [resource budget](RESOURCE_BUDGET.md). The original diagnostic architecture is retained below.
+
 # Phase 0.1 architecture decisions
 
 ## Scope and dependencies

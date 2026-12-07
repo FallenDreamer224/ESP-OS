@@ -1,0 +1,18 @@
+{
+  "sources": {
+    "firmware/core/applications.cpp": "fd19dd1496adc10729f5b6820e47673e72c87f0a5dd40ed20d877e011d264093",
+    "firmware/core/core.ino": "0f64368ddac8eb115e2dc093288402d2d94eb8a84e371500ceb4b1b6672e18d3",
+    "firmware/core/network.cpp": "2f6890b7efd85e553c2fe63e9f53061dedd27f9db5c5c79d72d2cc348fbf872a",
+    "firmware/core/os.h": "1705fcf662551cc899c72edc4eb51b34f21871991befe45d4832ebea5999b14a",
+    "firmware/core/partitions.csv": "54d70429e6e230664416bcb2e45087b00133911b94d2dcb034c71438df126936",
+    "firmware/core/protocol.cpp": "1ff213720d0858c541c34fd46e2b77012a268ead5ce7fee6152b442808ca747d",
+    "firmware/core/system.cpp": "1b9a038db1862c8301737306463dc133a4a2f1d64603d74d106076d44a5272b6"
+  },
+  "binaries": {
+    "boot_app0.bin": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0",
+    "core.ino.bin": "88a1e5be1cc9321733d226ae46f6dc8c6bcaa4dcba682c6fed7179c81ac7a1af",
+    "core.ino.bootloader.bin": "5ec0756f2ef2b3c921799e02d9df74613eb7a3ae37b4c7f668c13390e41433c1",
+    "core.ino.merged.bin": "a7e3fff849023ede66f864bb32e8a01d24e28e4e58d8fc90906901ae7053e099",
+    "core.ino.partitions.bin": "f26d55c34a06f24ed917555cc4608a87f7c2300a6a71e20153d6dd43816e2f18"
+  }
+}

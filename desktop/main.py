@@ -1,0 +1,138 @@
+"""Native PySide6 ESP OS management foundation. Live hardware only; no mock feed."""
+from collections import deque
+import json
+import sys
+from PySide6.QtCore import Qt,QTimer
+from PySide6.QtGui import QColor,QPainter,QPen,QPainterPath
+from PySide6.QtWidgets import (QApplication,QMainWindow,QWidget,QVBoxLayout,QHBoxLayout,QGridLayout,QLabel,QPushButton,QComboBox,QListWidget,QStackedWidget,QFrame,QTableWidget,QTableWidgetItem,QHeaderView,QPlainTextEdit,QLineEdit,QSpinBox,QFormLayout)
+from .worker import DeviceWorker
+
+STYLE='''
+QWidget {background:#0d121b;color:#dce5f3;font-family:Segoe UI;font-size:13px;}
+QMainWindow {background:#0d121b;}
+QLabel#brand {font-size:25px;font-weight:700;color:#62e6bd;}
+QLabel#title {font-size:27px;font-weight:650;color:#f1f6ff;}
+QLabel#muted {color:#8799b3;}
+QFrame#card {background:#151e2c;border:1px solid #263449;border-radius:12px;}
+QFrame#card QLabel {background:transparent;}
+QLabel#value {font-size:27px;font-weight:600;color:#65e9c4;}
+QListWidget {background:#111925;border:0;border-right:1px solid #263449;padding:8px;outline:none;}
+QListWidget::item {padding:10px 8px;border-radius:6px;color:#91a5bf;}
+QListWidget::item:selected {background:#203b3b;color:#76f1cc;}
+QPushButton {background:#23354b;border:1px solid #344c67;border-radius:6px;padding:8px 15px;}
+QPushButton:hover {background:#304b65;}
+QPushButton:disabled {color:#52647d;background:#17212f;}
+QPushButton#primary {background:#2cbea0;color:#071f1a;font-weight:600;border:0;}
+QLineEdit,QComboBox,QSpinBox {background:#172232;border:1px solid #32455e;border-radius:5px;padding:7px;}
+QPlainTextEdit,QTableWidget {background:#111a27;border:1px solid #28384f;border-radius:7px;selection-background-color:#234c50;gridline-color:#253347;}
+QPlainTextEdit {font-family:Consolas;font-size:12px;}
+QHeaderView::section {background:#1b2a3d;color:#9fb4cf;border:0;padding:10px;}
+QTableWidget::item {padding:6px;}
+'''
+
+class Chart(QWidget):
+    def __init__(self):
+        super().__init__();self.samples=deque(maxlen=120);self.setMinimumHeight(150)
+    def paintEvent(self,event):
+        p=QPainter(self);p.setRenderHint(QPainter.Antialiasing)
+        area=self.rect().adjusted(14,14,-14,-22);p.setPen(QColor('#29394c'))
+        for i in range(4):
+            y=area.top()+area.height()*i/3;p.drawLine(area.left(),int(y),area.right(),int(y))
+        if not self.samples:
+            p.setPen(QColor('#8799b3'));p.drawText(area,Qt.AlignCenter,'Connect a device to collect live heap samples');return
+        ceiling=max(max(self.samples)*1.15,1);path=QPainterPath()
+        for i,value in enumerate(self.samples):
+            x=area.left()+area.width()*i/119;y=area.bottom()-value/ceiling*area.height()
+            if i:path.lineTo(x,y)
+            else:path.moveTo(x,y)
+        p.setPen(QPen(QColor('#62e6bd'),2));p.drawPath(path)
+        p.setPen(QColor('#8799b3'));p.drawText(14,self.height()-4,'Free heap · actual device samples · 120 s window')
+
+class Window(QMainWindow):
+    def __init__(self,worker=None):
+        super().__init__();self.setWindowTitle('ESP OS · System Center');self.resize(1240,850);self.setMinimumSize(1040,720)
+        self.online=False;self.current_status={};self.app_data=[];self.frames=0
+        self.worker=worker or DeviceWorker()
+        self.setStyleSheet(STYLE)
+        shell=QWidget();self.setCentralWidget(shell);layout=QHBoxLayout(shell);layout.setContentsMargins(0,0,0,0);layout.setSpacing(0)
+        side=QWidget();side.setFixedWidth(220);sl=QVBoxLayout(side);brand=QLabel('◈  ESP OS');brand.setObjectName('brand');sl.addWidget(brand);sl.addWidget(QLabel('CORE 0.2  /  LOCAL FIRST'))
+        self.nav=QListWidget();names=['Overview','Applications','System logs','Serial terminal','Settings','Diagnostics','Neural Lab · planned','BioSim · planned','PixelForge · planned','Image AI · planned','FileVault · planned','Remote PC · planned','Firmware Hub · planned','System Center · planned'];self.nav.addItems(names);sl.addWidget(self.nav);sl.addWidget(QLabel('FreeRTOS foundation\nUSB recovery available'));layout.addWidget(side)
+        body=QWidget();bl=QVBoxLayout(body);bl.setContentsMargins(26,22,26,22);bl.setSpacing(16);layout.addWidget(body)
+        header=QHBoxLayout();self.heading=QLabel('System overview');self.heading.setObjectName('title');header.addWidget(self.heading);header.addStretch();self.link=QLabel('●  DISCONNECTED');header.addWidget(self.link);bl.addLayout(header)
+        connect=QHBoxLayout();self.port=QComboBox();self.port.setMinimumWidth(155);self.port.addItem('Auto-detect',None);connect.addWidget(self.port)
+        self.connect_button=QPushButton('Connect device');self.connect_button.setObjectName('primary');self.connect_button.clicked.connect(lambda:self.worker.submit(('connect',self.port.currentData())));connect.addWidget(self.connect_button)
+        self.disconnect_button=QPushButton('Disconnect');self.disconnect_button.clicked.connect(lambda:self.worker.submit(('disconnect',)));connect.addWidget(self.disconnect_button);connect.addStretch();self.device=QLabel('CH340 USB · 115200 baud');self.device.setObjectName('muted');connect.addWidget(self.device);bl.addLayout(connect)
+        self.pages=QStackedWidget();bl.addWidget(self.pages,1)
+        overview=QWidget();ov=QVBoxLayout(overview);ov.setContentsMargins(0,0,0,0);grid=QGridLayout();self.values={}
+        for i,(key,name) in enumerate([('heap','Free heap'),('largest','Largest block'),('minimum','Minimum heap'),('uptime_ms','Uptime'),('wifi','Wi-Fi'),('safe_mode','Boot mode')]):
+            card=QFrame();card.setObjectName('card');cl=QVBoxLayout(card);label=QLabel(name);label.setObjectName('muted');cl.addWidget(label);value=QLabel('—');value.setObjectName('value');cl.addWidget(value);self.values[key]=value;grid.addWidget(card,i//3,i%3)
+        ov.addLayout(grid);self.chart=Chart();ov.addWidget(self.chart,1);self.hardware=QLabel('No live device data. Connect the ESP32 to begin.');self.hardware.setWordWrap(True);ov.addWidget(self.hardware);self.pages.addWidget(overview)
+        apppage=QWidget();al=QVBoxLayout(apppage);self.table=QTableWidget(0,5);self.table.setHorizontalHeaderLabels(['Application','Availability','State','Heap request','Error']);self.table.horizontalHeader().setSectionResizeMode(QHeaderView.Stretch);self.table.setSelectionBehavior(QTableWidget.SelectRows);self.table.setEditTriggers(QTableWidget.NoEditTriggers);al.addWidget(self.table);buttons=QHBoxLayout();self.start_button=QPushButton('Start selected');self.stop_button=QPushButton('Stop selected');self.start_button.clicked.connect(lambda:self.app_action('START'));self.stop_button.clicked.connect(lambda:self.app_action('STOP'));self.table.itemSelectionChanged.connect(self.selection_changed);buttons.addWidget(self.start_button);buttons.addWidget(self.stop_button);buttons.addStretch();al.addLayout(buttons);self.pages.addWidget(apppage)
+        self.logview=QPlainTextEdit();self.logview.setReadOnly(True);self.logview.setMaximumBlockCount(600);self.pages.addWidget(self.logview)
+        terminal=QWidget();tl=QVBoxLayout(terminal);self.terminal=QPlainTextEdit();self.terminal.setReadOnly(True);self.terminal.setMaximumBlockCount(600);tl.addWidget(self.terminal);self.command=QLineEdit();self.command.setPlaceholderText('USB command, e.g. STATUS or START pulse');self.command.returnPressed.connect(self.send_terminal);tl.addWidget(self.command);self.pages.addWidget(terminal)
+        settings=QWidget();form=QFormLayout(settings);self.label=QLineEdit();self.label.setMaxLength(32);self.floor=QSpinBox();self.floor.setRange(32768,200000);self.floor.setValue(65536);self.block=QSpinBox();self.block.setRange(16384,200000);self.block.setValue(32768);form.addRow('Device label (letters, digits, underscore)',self.label);form.addRow('Minimum free heap margin (bytes)',self.floor);form.addRow('Minimum contiguous block (bytes)',self.block);save=QPushButton('Save to NVS');save.clicked.connect(self.save_settings);form.addRow(save);restart=QPushButton('Graceful restart');restart.clicked.connect(lambda:self.request('RESTART'));form.addRow(restart);self.pages.addWidget(settings)
+        diagnostic=QWidget();dl=QVBoxLayout(diagnostic);self.diagnostics=QPlainTextEdit();self.diagnostics.setReadOnly(True);self.diagnostics.setMaximumBlockCount(600);dl.addWidget(QLabel('Physical device checks · no synthetic telemetry or CPU utilization'));dl.addWidget(self.diagnostics)
+        for text,cmd in [('Check LittleFS read/write','FS_CHECK'),('Refresh telemetry','STATUS'),('Enter safe mode','SAFE ON'),('Clear safe mode','SAFE CLEAR')]:
+            button=QPushButton(text);button.clicked.connect(lambda checked=False,c=cmd:self.request(c));dl.addWidget(button)
+        self.pages.addWidget(diagnostic)
+        future=QWidget();fl=QVBoxLayout(future);self.future_title=QLabel();self.future_title.setObjectName('title');fl.addStretch();fl.addWidget(self.future_title);fl.addWidget(QLabel('Planned application · not implemented in Phase 0.2\nNo service or resource allocation is activated by this page.'));fl.addStretch();self.pages.addWidget(future)
+        self.notice=QLabel('Ready · select Connect device');self.notice.setObjectName('muted');self.notice.setWordWrap(True);bl.addWidget(self.notice)
+        self.nav.currentRowChanged.connect(self.navigate);self.nav.setCurrentRow(0)
+        self.worker.connection.connect(self.connection);self.worker.status.connect(self.update_status);self.worker.applications.connect(self.update_apps);self.worker.logs.connect(self.update_logs);self.worker.response.connect(self.response);self.worker.error.connect(self.show_error);self.worker.inventory.connect(self.inventory)
+        self.heartbeat=QTimer(self);self.heartbeat.timeout.connect(self.heartbeat_tick);self.heartbeat.start(20);self.connection(False,'Disconnected');self.worker.start()
+    def heartbeat_tick(self):self.frames+=1
+    def navigate(self,row):
+        self.pages.setCurrentIndex(row if row<6 else 6);self.heading.setText(['System overview','Application manager','System logs','USB command terminal','Device settings','Diagnostics'][row] if row<6 else self.nav.item(row).text().split(' ·')[0]);self.future_title.setText(self.heading.text())
+    def inventory(self,ports):
+        previous=self.port.currentData();self.port.clear();self.port.addItem('Auto-detect',None)
+        for p in ports:self.port.addItem(p,p)
+        index=self.port.findData(previous)
+        if index>=0:self.port.setCurrentIndex(index)
+    def connection(self,online,detail):
+        self.online=online;self.link.setText('●  CONNECTED' if online else '○  OFFLINE');self.link.setStyleSheet('color:#62e6bd' if online else 'color:#efb96b');self.device.setText(detail);self.connect_button.setEnabled(not online);self.disconnect_button.setEnabled(True)
+        if not online:
+            for label in self.values.values():label.setText('—')
+            self.current_status={};self.hardware.setText('Live telemetry unavailable · connect or wait for reconnection');self.chart.samples.clear();self.chart.update()
+        self.selection_changed()
+    def update_status(self,data):
+        self.current_status=data
+        for key,label in self.values.items():
+            v=data[key]
+            label.setText(f'{v/1024:.1f} KB' if key in ['heap','largest','minimum'] else f'{v//1000:,} s' if key=='uptime_ms' else ('Enabled' if v else 'Off') if key=='wifi' else ('Safe mode' if v else 'Normal'))
+        self.chart.samples.append(data['heap']);self.chart.update();self.hardware.setText(f"ESP32-D0WD-V3 · {data['cores']} cores at {data['cpu_mhz']} MHz · {data['flash']//1048576} MB Flash · no PSRAM\nLittleFS {data['fs_used']:,} / {data['fs_total']:,} bytes · {data['tasks']} tasks · watchdog {'active' if data['watchdog'] else 'unavailable'} · boot #{data['boots']}\nCPU utilization: unavailable (no fabricated estimate)")
+        if not self.label.hasFocus() and not self.label.isModified():self.label.setText(data['label'])
+        if not self.floor.hasFocus():self.floor.setValue(data['floor'])
+        if not self.block.hasFocus():self.block.setValue(data['block'])
+    def update_apps(self,apps):
+        selected=self.table.currentRow();self.app_data=apps;self.table.setRowCount(len(apps))
+        for row,a in enumerate(apps):
+            for col,value in enumerate([a['name'],'Available' if a['available'] else 'Not implemented',a['state'],f"{a['heap_request']:,} B",a['error']]):self.table.setItem(row,col,QTableWidgetItem(str(value)))
+        if 0<=selected<len(apps):self.table.selectRow(selected)
+        self.selection_changed()
+    def selection_changed(self):
+        row=self.table.currentRow();a=self.app_data[row] if 0<=row<len(self.app_data) else None
+        self.start_button.setEnabled(bool(self.online and a and a['available'] and a['state'] in ['stopped','failed']));self.stop_button.setEnabled(bool(self.online and a and a['state']=='running'))
+    def app_action(self,action):
+        row=self.table.currentRow()
+        if 0<=row<len(self.app_data):self.request(action+' '+self.app_data[row]['id'])
+    def request(self,text):
+        if not self.online:self.show_error('Connect a device first');return
+        self.worker.submit(('request',text))
+    def send_terminal(self):
+        text=self.command.text().strip()
+        if text:self.request(text);self.command.clear()
+    def save_settings(self):
+        for text in [f'SET label {self.label.text()}',f'SET floor {self.floor.value()}',f'SET block {self.block.value()}']:self.request(text)
+        self.label.setModified(False)
+    def response(self,text,data):
+        rendered=json.dumps(data,ensure_ascii=True);self.terminal.appendPlainText('> '+text+'\n'+rendered);self.notice.setText(text+' · '+data['code']);self.diagnostics.appendPlainText(text+' · '+rendered)
+    def update_logs(self,entries):self.logview.setPlainText('\n'.join(f"[{r['ms']:>9} ms] {r['text']}" for r in entries))
+    def show_error(self,message):self.notice.setText(message)
+    def closeEvent(self,event):
+        self.worker.shutdown()
+        if not self.worker.wait(5000):event.ignore();self.notice.setText('Waiting for the communication worker to stop');return
+        event.accept()
+
+def main():
+    app=QApplication(sys.argv);app.setStyle('Fusion');window=Window();window.show();sys.exit(app.exec())
+if __name__=='__main__':main()

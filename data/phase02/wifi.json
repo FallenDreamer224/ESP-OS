@@ -1,0 +1,170 @@
+{
+  "tests": [
+    {
+      "name": "wifi_start",
+      "status": "passed"
+    },
+    {
+      "name": "temporary_profile_added",
+      "status": "passed"
+    },
+    {
+      "name": "unauthenticated_rejected",
+      "status": "passed"
+    },
+    {
+      "name": "wrong_token_rejected",
+      "status": "passed"
+    },
+    {
+      "name": "authenticated",
+      "status": "passed"
+    },
+    {
+      "name": "negotiated",
+      "status": "passed"
+    },
+    {
+      "name": "usb_only_secret",
+      "status": "passed"
+    },
+    {
+      "name": "transport_teardown_protected",
+      "status": "passed"
+    },
+    {
+      "name": "real_tcp_telemetry",
+      "status": "passed"
+    },
+    {
+      "name": "tcp_apps",
+      "status": "passed"
+    },
+    {
+      "name": "tcp_start",
+      "status": "passed"
+    },
+    {
+      "name": "tcp_stop",
+      "status": "passed"
+    },
+    {
+      "name": "original_network_restored",
+      "status": "passed"
+    },
+    {
+      "name": "wifi_stop",
+      "status": "passed"
+    }
+  ],
+  "network_commands": [
+    {
+      "command": [
+        "netsh",
+        "wlan",
+        "show",
+        "interfaces"
+      ],
+      "stdout": "\nThere is 1 interface on the system: \n\n    Name                   : Wi-Fi\n    Description            : Intel(R) Wi-Fi 6 AX201 160MHz\n    GUID                   : e14aa80d-1c69-4ca4-b84c-b756a94e7eb7\n    Physical address       : 70:d8:23:e4:2b:63\n    Interface type         : Primary\n    State                  : connected\n    SSID                   : HUAWEI-0213SS_5G\n    AP BSSID               : d8:a4:91:98:52:7c\n    Band                   : 5 GHz\n    Channel                : 149\n    Connected Akm-cipher   : [ akm = 00-0f-ac:02, cipher =  00-0f-ac:04 ]\n    Network type           : Infrastructure\n    Radio type             : 802.11ax\n    Authentication         : WPA2-Personal\n    Cipher                 : CCMP\n    Connection mode        : Profile\n    Receive rate (Mbps)    : 408\n    Transmit rate (Mbps)   : 432\n    Signal                 : 67% \n    Rssi                   : -66\n    Profile                : HUAWEI-0213SS_5G \n    QoS MSCS Configured         : 0\n    QoS Map Configured          : 0\n    QoS Map Allowed by Policy   : 0\n\n",
+      "exit": 0
+    },
+    {
+      "command": [
+        "netsh",
+        "wlan",
+        "show",
+        "profiles"
+      ],
+      "stdout": "\nProfiles on interface Wi-Fi:\n\nGroup policy profiles (read only)\n---------------------------------\n    <None>\n\nUser profiles\n-------------\n    All User Profile     : HUAWEI-0213SS_5G\n    All User Profile     : INFINITUM0A9F_5\n    All User Profile     : Sr. Franchesco\n    All User Profile     : Sr, Robles\n    All User Profile     : Sr.Newton\n    All User Profile     : Salonsini\n    All User Profile     : Conexion_Inestable\n    All User Profile     : Conexion_04\n    All User Profile     : Conexion_03\n    All User Profile     : Conexion_02\n    All User Profile     : UndertaleYellow\n    All User Profile     : NoEsWifiNecio\n\n",
+      "exit": 0
+    },
+    {
+      "command": [
+        "netsh",
+        "wlan",
+        "add",
+        "profile",
+        "filename=C:\\Users\\yev\\AppData\\Local\\Temp\\esp-core-wlan-3t3efv3j\\network.xml",
+        "interface=Wi-Fi",
+        "user=current"
+      ],
+      "stdout": "Profile ESP-OS-Core-Phase02 is added on interface Wi-Fi.\n",
+      "exit": 0
+    },
+    {
+      "command": [
+        "netsh",
+        "wlan",
+        "connect",
+        "name=ESP-OS-Core-Phase02",
+        "interface=Wi-Fi"
+      ],
+      "stdout": "Connection request was completed successfully.\n",
+      "exit": 0
+    },
+    {
+      "command": [
+        "netsh",
+        "wlan",
+        "connect",
+        "name=HUAWEI-0213SS_5G",
+        "interface=Wi-Fi"
+      ],
+      "stdout": "Connection request was completed successfully.\n",
+      "exit": 0
+    },
+    {
+      "command": [
+        "netsh",
+        "wlan",
+        "show",
+        "interfaces"
+      ],
+      "stdout": "\nThere is 1 interface on the system: \n\n    Name                   : Wi-Fi\n    Description            : Intel(R) Wi-Fi 6 AX201 160MHz\n    GUID                   : e14aa80d-1c69-4ca4-b84c-b756a94e7eb7\n    Physical address       : 70:d8:23:e4:2b:63\n    Interface type         : Primary\n    State                  : connected\n    SSID                   : HUAWEI-0213SS_5G\n    AP BSSID               : d8:a4:91:98:52:7c\n    Band                   : 5 GHz\n    Channel                : 149\n    Connected Akm-cipher   : [ akm = 00-0f-ac:02, cipher =  00-0f-ac:04 ]\n    Network type           : Infrastructure\n    Radio type             : 802.11ax\n    Authentication         : WPA2-Personal\n    Cipher                 : CCMP\n    Connection mode        : Profile\n    Receive rate (Mbps)    : 649\n    Transmit rate (Mbps)   : 360\n    Signal                 : 67% \n    Rssi                   : -73\n    Profile                : HUAWEI-0213SS_5G \n    QoS MSCS Configured         : 0\n    QoS Map Configured          : 0\n    QoS Map Allowed by Policy   : 0\n\n",
+      "exit": 0
+    },
+    {
+      "command": [
+        "netsh",
+        "wlan",
+        "delete",
+        "profile",
+        "name=ESP-OS-Core-Phase02",
+        "interface=Wi-Fi"
+      ],
+      "stdout": "Profile \"ESP-OS-Core-Phase02\" is deleted from interface \"Wi-Fi\".\n",
+      "exit": 0
+    }
+  ],
+  "active_status": {
+    "firmware": "0.2.0",
+    "protocol": 1,
+    "uptime_ms": 20387,
+    "boots": 6,
+    "cpu_mhz": 240,
+    "cores": 2,
+    "model": "ESP32-D0WD-V3",
+    "revision": 301,
+    "heap": 219852,
+    "minimum": 212896,
+    "largest": 110580,
+    "heap_total": 334624,
+    "heap_integrity": true,
+    "flash": 4194304,
+    "fs_total": 262144,
+    "fs_used": 8192,
+    "fs_ready": true,
+    "safe_mode": false,
+    "watchdog": true,
+    "reset_reason": 6,
+    "tasks": 11,
+    "loop_stack_highwater": 5468,
+    "wifi": true,
+    "bluetooth": false,
+    "owners": 58,
+    "event_pending": 0,
+    "label": "Phase02Persist",
+    "floor": 65536,
+    "block": 32768
+  }
+}

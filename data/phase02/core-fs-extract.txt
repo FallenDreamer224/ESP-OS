@@ -1,0 +1,2 @@
+core-state.txt	 > ./files/core-state.txt	size: 14 Bytes
+diagnostic.txt	 > ./files/diagnostic.txt	size: 24 Bytes

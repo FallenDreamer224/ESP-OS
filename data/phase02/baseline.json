@@ -1,0 +1,166 @@
+{
+  "firmware_size": 1039364,
+  "image_bytes": 1039520,
+  "sha256": "88a1e5be1cc9321733d226ae46f6dc8c6bcaa4dcba682c6fed7179c81ac7a1af",
+  "groups": {
+    "Core hardware": {
+      "passed": 490
+    },
+    "Authenticated Wi-Fi": {
+      "passed": 14
+    },
+    "Live desktop": {
+      "passed": 7
+    },
+    "Flash filesystem": {
+      "passed": 2
+    },
+    "Power cycle": {
+      "passed": 1
+    },
+    "Final desktop readiness": {
+      "passed": 1
+    }
+  },
+  "idle": {
+    "firmware": "0.2.0",
+    "protocol": 1,
+    "uptime_ms": 1593,
+    "boots": 4,
+    "cpu_mhz": 240,
+    "cores": 2,
+    "model": "ESP32-D0WD-V3",
+    "revision": 301,
+    "heap": 284092,
+    "minimum": 254288,
+    "largest": 110580,
+    "heap_total": 334624,
+    "heap_integrity": true,
+    "flash": 4194304,
+    "fs_total": 262144,
+    "fs_used": 8192,
+    "fs_ready": true,
+    "safe_mode": false,
+    "watchdog": true,
+    "reset_reason": 1,
+    "tasks": 7,
+    "loop_stack_highwater": 5552,
+    "wifi": false,
+    "bluetooth": false,
+    "owners": 24,
+    "event_pending": 0,
+    "label": "Phase02Persist",
+    "floor": 65536,
+    "block": 32768
+  },
+  "final": {
+    "firmware": "0.2.0",
+    "protocol": 1,
+    "uptime_ms": 2547,
+    "boots": 6,
+    "cpu_mhz": 240,
+    "cores": 2,
+    "model": "ESP32-D0WD-V3",
+    "revision": 301,
+    "heap": 284092,
+    "minimum": 254288,
+    "largest": 110580,
+    "heap_total": 334624,
+    "heap_integrity": true,
+    "flash": 4194304,
+    "fs_total": 262144,
+    "fs_used": 8192,
+    "fs_ready": true,
+    "safe_mode": false,
+    "watchdog": true,
+    "reset_reason": 6,
+    "tasks": 7,
+    "loop_stack_highwater": 5776,
+    "wifi": false,
+    "bluetooth": false,
+    "owners": 24,
+    "event_pending": 0,
+    "label": "Phase02Persist",
+    "floor": 65536,
+    "block": 32768
+  },
+  "stages": {
+    "idle_initial": {
+      "samples": 1,
+      "min_heap": 284092,
+      "max_heap": 284092,
+      "min_largest": 110580,
+      "min_historical": 254288
+    },
+    "active_pulse": {
+      "samples": 15,
+      "min_heap": 275424,
+      "max_heap": 275424,
+      "min_largest": 110580,
+      "min_historical": 254288
+    },
+    "stopped": {
+      "samples": 30,
+      "min_heap": 283768,
+      "max_heap": 283768,
+      "min_largest": 110580,
+      "min_historical": 254288
+    },
+    "active_counter": {
+      "samples": 15,
+      "min_heap": 271200,
+      "max_heap": 271200,
+      "min_largest": 110580,
+      "min_historical": 254288
+    },
+    "wifi_active": {
+      "samples": 5,
+      "min_heap": 226724,
+      "max_heap": 226788,
+      "min_largest": 110580,
+      "min_historical": 226012
+    },
+    "wifi_stopped": {
+      "samples": 5,
+      "min_heap": 264192,
+      "max_heap": 264192,
+      "min_largest": 110580,
+      "min_historical": 226012
+    },
+    "soak": {
+      "samples": 88,
+      "min_heap": 256120,
+      "max_heap": 256124,
+      "min_largest": 110580,
+      "min_historical": 226012
+    },
+    "before_restart": {
+      "samples": 1,
+      "min_heap": 264192,
+      "max_heap": 264192,
+      "min_largest": 110580,
+      "min_historical": 226012
+    },
+    "after_restart": {
+      "samples": 1,
+      "min_heap": 284092,
+      "max_heap": 284092,
+      "min_largest": 110580,
+      "min_historical": 254288
+    },
+    "after_watchdog": {
+      "samples": 1,
+      "min_heap": 284092,
+      "max_heap": 284092,
+      "min_largest": 110580,
+      "min_historical": 254288
+    },
+    "final_idle": {
+      "samples": 1,
+      "min_heap": 284092,
+      "max_heap": 284092,
+      "min_largest": 110580,
+      "min_historical": 254288
+    }
+  }
+}

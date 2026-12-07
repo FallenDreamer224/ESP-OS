@@ -1,59 +1,58 @@
-# ESP OS
+# ESP OS — Core and Windows desktop
 
-Modular embedded operating environment for a 4 MB ESP32 DevKit V1 with a future native Windows management application. **Phase 0.1 provides physical hardware diagnostics only.** No additional hardware modules or paid/cloud services are required.
+ESP OS is a lightweight modular environment on FreeRTOS for an ESP32 DevKit V1, managed by a native PySide6 Windows application. Phase 0.2 adds a production core, static application framework, resource admission, USB protocol, safe startup, watchdog integration and optional authenticated local Wi-Fi. Future applications remain explicitly unavailable. No extra hardware or paid services are required.
 
-## Requirements and current hardware
+## Run the production system
 
-ESP32-D0WD-V3 rev 3.1, CH340 USB data connection, Windows computer. The configured target is `esp32:esp32:esp32`; serial ports are discovered automatically. Existing Python 3.13.7 virtual environment, Arduino CLI 1.5.1, Arduino ESP32 Core 4.0.0, esptool 5.7.0. Existing lock/configuration files remain authoritative. See `data/phase01/environment.json` for fresh installed-version evidence.
-
-## Build, install, validate
-
-Run from this directory in PowerShell:
+Use the existing Python 3.13.7 `.venv`, Arduino CLI 1.5.1 and Arduino ESP32 Core 4.0.0. From this directory:
 
 ```powershell
-.\.venv\Scripts\python.exe tools/validate_environment.py
-.\scripts\build.ps1
-.\scripts\upload.ps1
-# First install ONLY: creates an empty 256 KB LittleFS image and writes its partition.
-# This removes existing LittleFS data; omit for every normal rebuild/recovery upload.
-.\scripts\initialize-filesystem.ps1
-.\.venv\Scripts\python.exe tools/hardware_diagnostic.py --cycles 6 --soak-seconds 180
-.\.venv\Scripts\python.exe -m pytest tests -q --junitxml=data/phase01/host-tests.xml
+.\scripts\build-core.ps1
+.\scripts\upload-core.ps1
+.\scripts\launch-desktop.ps1
+# Equivalent desktop launch:
+.\.venv\Scripts\python.exe -m desktop.main
 ```
 
-`--port COM5` overrides automatic detection. Detection refuses multiple CH340 adapters rather than guessing. Close other serial monitors before upload or testing. A nonzero diagnostic exit code indicates failure or a blocked run. Hardware results are JSON plus complete timestamped USB evidence in `data/phase01/`. Host unit tests are reported separately.
+Select Auto-detect and Connect device. Only one CH340 adapter may be selected automatically; an explicit port can be chosen when multiple adapters are connected. The current validated port is COM5. All connected dashboard values come from the ESP32. Disconnection clears the live cards; the worker retries when a connection is requested. Use Auto-detect to follow a changed port number.
 
-Optional existing-computer RF checks: run `.\.venv\Scripts\python.exe tools/validate_host_radios.py` while no other serial client is open. This tries the Windows BLE receiver and briefly switches Wi-Fi to the diagnostic AP, tests association/IP reachability, then restores the original saved Wi-Fi profile and removes the temporary profile. It needs an available Windows adapter; BLE observation also uses the installed .NET Framework 4.8 reference assemblies. Missing/unready host support is reported as blocked. Exit code 1 means failed assertions; 2 means blocked checks. No new host dependency is installed.
+The dark desktop includes overview, live heap plot, hardware information, application controls, system logs, USB terminal, settings and diagnostics. Available demonstrations: Pulse, Counter, Contained Failure, Admission Rejection and authenticated Wi-Fi. The last two are validation tools: failure/rejection is expected behavior, not an implemented end-user application. Neural Lab, BioSim, PixelForge, Image AI, FileVault, Remote PC, Firmware Hub and System Center application pages are marked planned/not implemented.
 
-Run `.\.venv\Scripts\python.exe tools/check_recovery.py` to exercise same-layout ROM reinstall and physical Flash verification while checking NVS/LittleFS persistence. After collecting all evidence, `.\.venv\Scripts\python.exe tools/summarize_phase01.py` regenerates the report and baseline exports.
+## Hardware validation and host tests
 
-No whole-chip erase is performed. The installer uses 115200 baud uploads, DIO, 40 MHz Flash, 240 MHz CPU, and the versioned custom partition CSV. The Arduino compiler works in a temporary directory to avoid observed Windows file-creation restrictions, then copies artifacts and SHA-256 hashes into `builds/diagnostic/`. No global Arduino settings are changed.
+Close the desktop and other serial clients before exclusive hardware tests:
 
-## Firmware architecture
+```powershell
+.\.venv\Scripts\python.exe -m pytest tests -q --junitxml=data/phase02/host-tests.xml
+.\.venv\Scripts\python.exe tools/validate_core.py --cycles 30 --soak 180
+.\.venv\Scripts\python.exe tools/validate_core_wifi.py
+.\.venv\Scripts\python.exe tools/validate_desktop_live.py
+```
 
-| File | Responsibility |
-| --- | --- |
-| `diagnostic.ino` | Bounded USB frame parser, request completion, 2 second incomplete-frame timeout |
-| `system.cpp` | Hardware information, heap monitoring, pinned FreeRTOS CPU tasks, command dispatch |
-| `storage.cpp` | Partition enumeration, explicit non-formatting LittleFS mount, NVS and file persistence |
-| `radio.cpp` | Wi-Fi AP/scan, Bluedroid dual mode, BLE advertising callbacks, Classic GAP, teardown |
-| `tools/hardware_diagnostic.py` | Discovery, USB transport, finite deadlines, test assertions, raw evidence |
-| `tools/project.py` | Local build/upload and explicit first-install filesystem image |
+`validate_core.py` deliberately triggers a real watchdog reset, verifies safe startup, then clears safe mode. It also changes the test label/margins in NVS. Do not use this test as an unattended production monitoring command. `validate_core_wifi.py` briefly switches the computer to the device AP, tests authentication and TCP commands, then restores its original saved network. No user Wi-Fi password is read. Secrets are redacted from evidence. The native live test opens a real window and talks to physical hardware; separate widget tests use a labelled test worker.
 
-Firmware uses only Arduino Core libraries and ESP-IDF APIs. The Python hardware runner requires PySerial and the standard library. Existing desktop/scientific packages are validated, but no GUI or future feature is implemented in this phase.
+See `docs/PHASE_0.2_REPORT.md` for actual results, memory/performance data and any pending physical power-cycle check. Raw results and serial evidence are under `data/phase02/`; all Phase 0.1 evidence remains under `data/phase01/`.
 
-## Serial protocol
+## Recovery and diagnostic target
 
-115200 baud, 8N1, newline-delimited ASCII requests: `<numeric-id> <COMMAND> [alphanumeric-token]`. Responses are newline-delimited JSON, each including `id` and `event`. `done` ends a request, except `RESTART`, which acknowledges before reboot. Maximum frame buffer is 127 bytes; malformed and oversized frames are rejected. Boot/SDK logs are permitted outside JSON and retained by the host.
+Production keeps the exact Phase 0.1 partition layout and never autoformats LittleFS. No migration or whole-chip erase is performed. To reinstall Core, close serial clients and run `upload-core.ps1`. If automatic reset fails, hold BOOT during Connecting and release when writing begins; press EN afterward if needed.
 
-Commands: `PING`, `INFO`, `MEM`, `CPU`, `WIFI`, `BLE`, `CLASSIC`, `STORE <token>`, `READ`, `STOP`, `RESTART`. Storage tokens are 1–48 alphanumeric characters. `STOP` releases radio runtime allocations without irreversibly releasing Bluetooth mode memory. Default host request deadline is 25 seconds; Wi-Fi scan and BLE event waits are bounded. Unsupported commands fail explicitly.
+The original diagnostic target remains reproducible:
 
-The temporary WPA2 AP is `ESP-OS-Diagnostic` with local diagnostic password `esp-os-01-local`; there is no HTTP server, file server, or remote computer-control channel. BLE uses non-connectable advertisements named `ESP-OS-Diag`. Classic GAP is non-discoverable and non-connectable. These diagnostics validate controller/stack behavior; external RF reception and peer data transfer require separate evidence.
+```powershell
+.\scripts\build.ps1
+.\scripts\upload.ps1
+.\.venv\Scripts\python.exe tools/hardware_diagnostic.py --cycles 6 --soak-seconds 180
+# Return to production afterward:
+.\scripts\upload-core.ps1
+```
 
-## Recovery
+Validated Phase 0.1 images/checksums are preserved in `recovery/phase01/`. The filesystem initialization script is **first-install only** and replaces LittleFS data; do not rerun it on this installed board. `tools/check_recovery.py` is a Phase 0.1 diagnostic recovery test and intentionally reinstalls the diagnostic target. There is no OTA updater, independent second-slot recovery application or guaranteed OTA rollback. ROM USB recovery remains the fallback.
 
-`scripts/upload.ps1` can reinstall the diagnostic application, bootloader, and partition table through the ESP32 ROM bootloader without a whole-chip erase. It preserves NVS/LittleFS sectors with this unchanged layout. If automatic reset fails, hold **BOOT**, start upload, release BOOT once writing begins; press **EN** after completion if needed. Do not run filesystem initialization during routine recovery. A mounted-filesystem failure is reported, never autoformatted. See `recovery/README.md` and the phase report for the actually exercised recovery path.
+## Architecture and limitations
 
-## Evidence and next phase
+Read `docs/CORE_ARCHITECTURE.md`, `docs/PROTOCOL.md`, `docs/RESOURCE_BUDGET.md`, `docs/ROADMAP.md` and `AGENTS.md`. `docs/ARCHITECTURE.md` preserves the diagnostic architecture and points to the production design.
 
-Read `docs/PHASE_0.1_REPORT.md`, `docs/ARCHITECTURE.md`, and `docs/ROADMAP.md`. Measured values describe this build and these finite physical runs; they are not guarantees for future workloads or proof of all radio interoperability.
+The core uses bounded static registries/queues/logs and managed application allocations/tasks. It rejects unavailable/incompatible/resource-heavy applications before activation. Radios are off by default; Bluetooth is omitted from production and remains available in diagnostics. The local Wi-Fi service uses WPA2 plus a random bearer token provisioned over USB. It exposes no arbitrary files, firmware installer or computer-control endpoint. TCP is local and not TLS.
+
+The system does not replace FreeRTOS and does not isolate arbitrary native code in separate memory protection domains. Cooperative failures can be cleaned up; a native crash/hang may require watchdog reset and safe startup. CPU utilization is unavailable and never fabricated. No installed dependency upgrades or eFuse/security setting changes are part of this phase.

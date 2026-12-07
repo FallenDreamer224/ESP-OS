@@ -1,0 +1,39 @@
+{
+  "tests": [
+    {
+      "name": "final_native_desktop_connected_core_ready",
+      "status": "passed"
+    }
+  ],
+  "status": {
+    "block": 32768,
+    "bluetooth": false,
+    "boots": 12,
+    "cores": 2,
+    "cpu_mhz": 240,
+    "event_pending": 0,
+    "firmware": "0.2.0",
+    "flash": 4194304,
+    "floor": 65536,
+    "fs_ready": true,
+    "fs_total": 262144,
+    "fs_used": 8192,
+    "heap": 284092,
+    "heap_integrity": true,
+    "heap_total": 334624,
+    "label": "Phase02Persist",
+    "largest": 110580,
+    "loop_stack_highwater": 5552,
+    "minimum": 254288,
+    "model": "ESP32-D0WD-V3",
+    "owners": 24,
+    "protocol": 1,
+    "reset_reason": 1,
+    "revision": 301,
+    "safe_mode": false,
+    "tasks": 7,
+    "uptime_ms": 271594,
+    "watchdog": true,
+    "wifi": false
+  }
+}
