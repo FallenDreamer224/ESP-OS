@@ -1,3 +1,21 @@
+# Phase 0.4 architecture additions
+
+BioSim (Bio=128) and PixelForge (Pixel=256) are independent trusted static managed apps. applications.cpp owns each worker's task, completion semaphore, initial arena and lifecycle. Each creative worker uses a 4,096-byte stack, priority 1, measured observed CPU core and a one-tick yield; the manager handles watchdog registration/cleanup. BioSim defaults to core 0; PixelForge defaults to core 1. Placement is configurable only while stopped. The physical comparison co-locates these workers on core 0 versus splitting them across 0/1; it is not a unicore SDK build or a parallel BioSim algorithm.
+
+biosim.cpp owns one packed world/fixed organism arena and a static mutex. pixelforge.cpp owns two indexed buffers and a static mutex. Workers never perform transport or Flash I/O. Core requests copy statistics/immutable snapshots while locked, then unlock before CRC calculation or serial/TCP output, so a slow reader does not hold the simulation lock. Save/load pauses the world and validates a candidate before swap. The host does not run either primary algorithm.
+
+studio.cpp/.h supplies bounded CSV parsing, CRC, allocation, session-owned immutable RAM views and lifecycle dispatch. One view at a time is limited by the same free-heap/contiguous checks, ordered chunks, per-chunk/whole CRC, 15-second expiry and cancellation. HELLO, disconnect, safe shutdown and restart release the old view. Full/delta BioSim grids plus compact organism tuples and indexed PixelForge images use 1,536-byte base64 payloads inside the original 4,096-byte response limit; FileVault's 64-byte transfer protocol remains supported unchanged.
+
+Creative resizing allocates a checked candidate before releasing the old arena; a request can be rejected even when the final target alone would fit. Default floor 65,536, contiguous margin 32,768 and task allowance 6,144 bytes remain. Additional measured Wi-Fi transient headroom is 57,344 bytes on Wi-Fi admission while engines are active and 49,152 bytes on creative admission/allocation while Wi-Fi is active. A failed admission preserves the old valid state. This remains cooperative resource policy, not memory isolation.
+
+vaultWriteUser and vaultOpenUser reuse FileVault's protected virtual paths, busy guards, quota/size/entry/free-space rules and staging. Saves verify full SHA-256 by readback before atomic rename, with explicit replacement. Versioned BioSim files include PRNG/counters/traits; timing is excluded from deterministic state. PixelForge files preserve parameters, palette, index data and integrity. See BIOSIM.md, PIXELFORGE.md and PROTOCOL.md for wire/layout details.
+
+Desktop studio.py configures/transfers/validates and exports results without simulation/art generation. studio_widgets.py renders device data; biosim_page.py and pixelforge_page.py provide native controls. services_worker.py serializes all I/O off the GUI thread with finite deadlines, generation-tagged jobs, direct cancellation and stale-work rejection. BioSim history is bounded to 240 samples; image history is 32 entries, favorites 64 and batch size 100. Offline/stopped views explicitly label cached state. Preview conversion, PNG encoding and sprite-sheet assembly are PC work; the underlying pixels/world are device results.
+
+Neural Lab and the other five unavailable standalone apps remain registered. Phase 0.5 preparation adds documentation only. Read PHASE_0.4_REPORT.md for physical acceptance and limitations.
+
+---
+
 # Phase 0.3 architecture additions
 
 FileVault adds vault.cpp/vault.h as a managed service adapter with Vault=64 ownership, a bounded global transfer, protected virtual paths, streaming SHA-256/CRC checks, staged commits and boot/disconnect cleanup. The physical filesystem remains Core-owned; FileVault borrows access only inside /vault. No task is allocated for this service; it runs bounded operations in the Core loop and feeds/yields during streaming hash reads. Its manifest declares a 2 KB service budget; actual allocations are measured separately.
@@ -31,7 +49,7 @@ States are stopped → starting → running → stopping → stopped, with faile
 
 ## Resource policy
 
-Bit assignments: Compute=1, WiFi=2, Bluetooth=4, Filesystem=8, USB=16, Network=32, Vault=64. The core owns Filesystem and USB. Applications cannot claim these exclusively or close the primary recovery channel. Compute demos share an exclusive Compute claim; Wi-Fi owns Wifi/Network. Bluetooth requests are rejected in production because the stack is omitted. The separate diagnostic target retains physical Bluetooth diagnostics.
+Bit assignments: Compute=1, WiFi=2, Bluetooth=4, Filesystem=8, USB=16, Network=32, Vault=64, Bio=128, Pixel=256. The core owns Filesystem and USB. Applications cannot claim these exclusively or close the primary recovery channel. Compute demos share an exclusive Compute claim; Wi-Fi owns Wifi/Network. Bluetooth requests are rejected in production because the stack is omitted. The separate diagnostic target retains physical Bluetooth diagnostics.
 
 Before initialization, admission checks ownership, current free heap minus requested budget and 6144 bytes of task/allocator allowance, configured free-heap floor, and largest contiguous block. Defaults are 64 KB free and 32 KB contiguous. Resource masks provide declared capability ownership, not a security sandbox. Trusted static modules must use the manager and honor their budgets.
 
@@ -53,6 +71,6 @@ The UI clears live cards when disconnected. Widget unit tests use a labelled tes
 
 ## Partition and recovery policy
 
-Read RESOURCE_BUDGET.md before considering a migration. Phase 0.3 keeps the exact original CSV and data offsets because optimization provides sufficient measured headroom. No format or migration is performed. Diagnostic sources and artifacts remain a separate recovery/testing target. There is no OTA updater, rollback guarantee, or independently bootable recovery slot. ROM serial upload is the recovery mechanism.
+Read RESOURCE_BUDGET.md before considering a migration. Phase 0.4 keeps the exact original CSV and data offsets because optimization provides sufficient measured headroom. No format or migration is performed. Diagnostic sources and artifacts remain a separate recovery/testing target. There is no OTA updater, rollback guarantee, or independently bootable recovery slot. ROM serial upload is the recovery mechanism.
 
 Reference: [ESP-IDF task watchdog](https://docs.espressif.com/projects/esp-idf/en/stable/esp32/api-reference/system/wdts.html). Physical watchdog evidence, rather than the reference documentation alone, determines the report's result.

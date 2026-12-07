@@ -1,0 +1,18 @@
+native_production_04_connected True
+native_bio_world_from_device True
+native_bio_page_visible True
+native_organism_inspection True
+native_state_save True
+native_state_load_crc True
+native_pixel_preview_matches_device_palette True
+native_batch_history True
+selected_history_saved_not_latest_buffer True
+native_saved_image_sha256 True
+native_batch_cancel True
+native_offline_telemetry_cleared True
+native_usb_reconnection True
+native_pixel_reconnect_label True
+native_device_restart_reconnect True
+native_application_persistence_after_restart True
+native_event_loop_responsive True
+READY FOR NATIVE INPUT

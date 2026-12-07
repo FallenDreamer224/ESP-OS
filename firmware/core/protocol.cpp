@@ -1,5 +1,6 @@
 #include "os.h"
 #include "vault.h"
+#include "studio.h"
 #include "wireless.h"
 #include <esp_mac.h>
 #include <errno.h>
@@ -20,11 +21,11 @@ void dispatch(Print &out,Frame &frame,bool usb,unsigned id,char *cmd,char *a,cha
   }
   if(!strcmp(cmd,"HELLO")) {
     if(strcmp(a,"1")){reply(out,id,"E_VERSION");return;}
-    vaultDisconnect(frame);frame.session=esp_random();if(!frame.session)frame.session=1;frame.hello=true; uint8_t mac[6];esp_read_mac(mac,ESP_MAC_WIFI_STA);
-    char data[400];snprintf(data,sizeof(data),"{\"device\":\"%02x%02x%02x%02x%02x%02x\",\"firmware\":\"0.3.0\",\"protocol\":1,\"max_request\":192,\"max_response\":4096,\"capabilities\":[\"apps\",\"telemetry\",\"logs\",\"settings\",\"filesystem_check\",\"wifi_auth\",\"safe_mode\",\"filevault\",\"chunk64\",\"net_rotation\"]}",mac[0],mac[1],mac[2],mac[3],mac[4],mac[5]);reply(out,id,"OK",data);return;
+    vaultDisconnect(frame);studioDisconnect(frame);frame.session=esp_random();if(!frame.session)frame.session=1;frame.hello=true; uint8_t mac[6];esp_read_mac(mac,ESP_MAC_WIFI_STA);
+    char data[500];snprintf(data,sizeof(data),"{\"device\":\"%02x%02x%02x%02x%02x%02x\",\"firmware\":\"0.4.0\",\"protocol\":1,\"max_request\":192,\"max_response\":4096,\"capabilities\":[\"apps\",\"telemetry\",\"logs\",\"settings\",\"filesystem_check\",\"wifi_auth\",\"safe_mode\",\"filevault\",\"chunk64\",\"net_rotation\",\"biosim\",\"pixelforge\",\"asset1536\"]}",mac[0],mac[1],mac[2],mac[3],mac[4],mac[5]);reply(out,id,"OK",data);return;
   }
   if(!frame.hello){reply(out,id,"E_HANDSHAKE");return;}
-  if(vaultCommand(out,frame,usb,id,cmd,a,b)||wirelessCommand(out,usb,id,cmd,a,b))return;
+  if(studioCommand(out,frame,usb,id,cmd,a,b)||vaultCommand(out,frame,usb,id,cmd,a,b)||wirelessCommand(out,usb,id,cmd,a,b))return;
   if(!strcmp(cmd,"PING")){reply(out,id,"OK");return;}
   if(!strcmp(cmd,"STATUS")||!strcmp(cmd,"APPS")||!strcmp(cmd,"LOGS")) {
     out.printf("{\"v\":1,\"id\":%u,\"ok\":true,\"code\":\"OK\",\"data\":",id);
@@ -42,13 +43,13 @@ void dispatch(Print &out,Frame &frame,bool usb,unsigned id,char *cmd,char *a,cha
   if(!strcmp(cmd,"SAFE")) {
     if(strcmp(a,"CLEAR")&&strcmp(a,"ON")){reply(out,id,"E_VALUE");return;}
     if(!usb || (!strcmp(a,"CLEAR")&&!fsReady)){reply(out,id,"E_USB_ONLY");return;}
-    vaultAbort();for(unsigned i=0;i<appCount;i++)if(!strcmp(apps[i].state,"running"))stop(apps[i]);
+    vaultAbort();studioAbort();for(unsigned i=0;i<appCount;i++)if(!strcmp(apps[i].state,"running"))stop(apps[i]);
     Preferences p;bool ok=p.begin("esp-os-core",false);if(ok){ok=p.putBool("safe",!strcmp(a,"ON"))==1;p.end();}if(ok)safeMode=!strcmp(a,"ON");reply(out,id,ok?"OK":"E_NVS");log("safe_mode_changed");return;
   }
   if(!strcmp(cmd,"RESTART")||!strcmp(cmd,"WDT_TEST")) {
     if(!usb){reply(out,id,"E_USB_ONLY");return;}
     if(!strcmp(cmd,"WDT_TEST")&&strcmp(a,"CONFIRM")){reply(out,id,"E_VALUE");return;}
-    vaultAbort();for(unsigned i=0;i<appCount;i++)if(!strcmp(apps[i].state,"running"))stop(apps[i]);
+    vaultAbort();studioAbort();for(unsigned i=0;i<appCount;i++)if(!strcmp(apps[i].state,"running"))stop(apps[i]);
     reply(out,id,"OK");Serial.flush();
     if(!strcmp(cmd,"WDT_TEST")){log("watchdog_test_armed");while(true)delay(10);}
     delay(100);ESP.restart();

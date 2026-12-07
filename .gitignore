@@ -6,3 +6,5 @@ backups/
 logs/
 .pytest_cache/
 .env
+
+userdata/

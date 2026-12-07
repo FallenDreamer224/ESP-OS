@@ -1,0 +1,53 @@
+{
+  "tests": [
+    {
+      "name": "native_export_pixels_match_device",
+      "status": "passed"
+    },
+    {
+      "name": "native_export_palette_matches_device",
+      "status": "passed"
+    },
+    {
+      "name": "native_generate_and_reproduce_exact",
+      "status": "passed"
+    },
+    {
+      "name": "native_run_result_received",
+      "status": "passed"
+    },
+    {
+      "name": "native_pause_and_single_step",
+      "status": "passed"
+    },
+    {
+      "name": "native_canvas_organism_inspection",
+      "status": "passed"
+    },
+    {
+      "name": "native_local_favorite_exact",
+      "status": "passed"
+    },
+    {
+      "name": "final_both_apps_and_vault_active",
+      "status": "passed"
+    }
+  ],
+  "kind": "Evidence audit of real native-input results; counted separately from automated acceptance assertions.",
+  "final_host": "desktop2.json and host-tests-final.xml",
+  "native_input": [
+    "BioSim Run (final desktop), Run/Pause/Single step and canvas inspection (earlier host before label-only correction).",
+    "Selected organism 139, lineage 24, position 16,4, age 169, energy 820, health 38 was shown in native traits tab.",
+    "PixelForge Generate, PNG export with actual Windows save dialog, local favorite and Reproduce selected parameters (final desktop).",
+    "PixelForge showed Connected after USB reconnect and Reproduction matched device pixels.",
+    "Final BioSim page open with live world; apps and FileVault active; Wi-Fi off."
+  ],
+  "initial_ui_issue": {
+    "status": "failed",
+    "observation": "Connected desktop retained stale Offline text and cancelled progress on the PixelForge page after reconnect.",
+    "resolution": "set_online resets progress and status; desktop2 includes passing native_pixel_reconnect_label."
+  },
+  "export_pixel_sha256": "37675c31777db60d166e4c9c66cad4adc23678e7604d27291423d9514ef9d906",
+  "export_png_sha256": "09a93b9ee2f423b44f6447fe9e170881a9e3bf8d8b6695efbdc6165592527478",
+  "note": "Prior BioSim native input precedes only a desktop status-label/progress correction; embedded final binary is unchanged. Not every modal/export control or every Windows display scaling configuration was manually exercised."
+}

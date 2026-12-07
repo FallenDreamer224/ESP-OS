@@ -8,6 +8,8 @@ from PySide6.QtWidgets import (QApplication,QMainWindow,QWidget,QVBoxLayout,QHBo
 from .services_worker import ServicesWorker as DeviceWorker
 from .vault_page import VaultPage
 from .wireless_page import WirelessPage
+from .biosim_page import BioSimPage
+from .pixelforge_page import PixelForgePage
 
 STYLE='''
 QWidget {background:#0d121b;color:#dce5f3;font-family:Segoe UI;font-size:13px;}
@@ -57,8 +59,8 @@ class Window(QMainWindow):
         self.worker=worker or DeviceWorker()
         self.setStyleSheet(STYLE)
         shell=QWidget();self.setCentralWidget(shell);layout=QHBoxLayout(shell);layout.setContentsMargins(0,0,0,0);layout.setSpacing(0)
-        side=QWidget();side.setFixedWidth(220);sl=QVBoxLayout(side);brand=QLabel('◈  ESP OS');brand.setObjectName('brand');sl.addWidget(brand);sl.addWidget(QLabel('CORE 0.3  /  LOCAL FIRST'))
-        self.nav=QListWidget();names=['Overview','Applications','System logs','Serial terminal','Settings','Diagnostics','Neural Lab · planned','BioSim · planned','PixelForge · planned','Image AI · planned','FileVault','Remote PC · planned','Firmware Hub · planned','System Center · planned','Wireless services'];self.nav.addItems(names);sl.addWidget(self.nav);sl.addWidget(QLabel('FreeRTOS foundation\nUSB recovery available'));layout.addWidget(side)
+        side=QWidget();side.setFixedWidth(220);sl=QVBoxLayout(side);brand=QLabel('◈  ESP OS');brand.setObjectName('brand');sl.addWidget(brand);sl.addWidget(QLabel('CORE 0.4  /  LOCAL FIRST'))
+        self.nav=QListWidget();names=['Overview','Applications','System logs','Serial terminal','Settings','Diagnostics','Neural Lab · planned','BioSim','PixelForge','Image AI · planned','FileVault','Remote PC · planned','Firmware Hub · planned','System Center · planned','Wireless services'];self.nav.addItems(names);sl.addWidget(self.nav);sl.addWidget(QLabel('FreeRTOS foundation\nUSB recovery available'));layout.addWidget(side)
         body=QWidget();bl=QVBoxLayout(body);bl.setContentsMargins(26,22,26,22);bl.setSpacing(16);layout.addWidget(body)
         header=QHBoxLayout();self.heading=QLabel('System overview');self.heading.setObjectName('title');header.addWidget(self.heading);header.addStretch();self.link=QLabel('●  DISCONNECTED');header.addWidget(self.link);bl.addLayout(header)
         connect=QHBoxLayout();self.port=QComboBox();self.port.setMinimumWidth(155);self.port.addItem('Auto-detect',None);connect.addWidget(self.port)
@@ -77,8 +79,10 @@ class Window(QMainWindow):
         for text,cmd in [('Check LittleFS read/write','FS_CHECK'),('Refresh telemetry','STATUS'),('Enter safe mode','SAFE ON'),('Clear safe mode','SAFE CLEAR')]:
             button=QPushButton(text);button.clicked.connect(lambda checked=False,c=cmd:self.request(c));dl.addWidget(button)
         self.pages.addWidget(diagnostic)
-        future=QWidget();fl=QVBoxLayout(future);self.future_title=QLabel();self.future_title.setObjectName('title');fl.addStretch();fl.addWidget(self.future_title);fl.addWidget(QLabel('Planned application · not implemented in Phase 0.3\nNo service or resource allocation is activated by this page.'));fl.addStretch();self.pages.addWidget(future)
+        future=QWidget();fl=QVBoxLayout(future);self.future_title=QLabel();self.future_title.setObjectName('title');fl.addStretch();fl.addWidget(self.future_title);fl.addWidget(QLabel('Planned application · not implemented in Phase 0.4\nNo service or resource allocation is activated by this page.'));fl.addStretch();self.pages.addWidget(future)
         self.vault_page=VaultPage(self.worker,self.request,lambda:self.online);self.pages.addWidget(self.vault_page);self.wireless_page=WirelessPage(self.worker,self.request);self.pages.addWidget(self.wireless_page)
+        self.bio_page=BioSimPage(self.worker,self.request,lambda:self.online);self.pages.addWidget(self.bio_page)
+        self.pixel_page=PixelForgePage(self.worker,self.request,lambda:self.online);self.pages.addWidget(self.pixel_page)
         self.notice=QLabel('Ready · select Connect device');self.notice.setObjectName('muted');self.notice.setWordWrap(True);bl.addWidget(self.notice)
         self.nav.currentRowChanged.connect(self.navigate);self.nav.setCurrentRow(0)
         self.worker.connection.connect(self.connection);self.worker.status.connect(self.update_status);self.worker.applications.connect(self.update_apps);self.worker.logs.connect(self.update_logs);self.worker.response.connect(self.response);self.worker.error.connect(self.show_error);self.worker.inventory.connect(self.inventory)
@@ -87,14 +91,14 @@ class Window(QMainWindow):
         self.heartbeat=QTimer(self);self.heartbeat.timeout.connect(self.heartbeat_tick);self.heartbeat.start(20);self.connection(False,'Disconnected');self.worker.start()
     def heartbeat_tick(self):self.frames+=1
     def navigate(self,row):
-        self.pages.setCurrentIndex(7 if row==10 else 8 if row==14 else row if row<6 else 6);self.heading.setText(['System overview','Application manager','System logs','USB command terminal','Device settings','Diagnostics'][row] if row<6 else self.nav.item(row).text().split(' ·')[0]);self.future_title.setText(self.heading.text())
+        self.pages.setCurrentIndex(9 if row==7 else 10 if row==8 else 7 if row==10 else 8 if row==14 else row if row<6 else 6);self.heading.setText(['System overview','Application manager','System logs','USB command terminal','Device settings','Diagnostics'][row] if row<6 else self.nav.item(row).text().split(' ·')[0]);self.future_title.setText(self.heading.text())
     def inventory(self,ports):
         previous=self.port.currentData();self.port.clear();self.port.addItem('Auto-detect',None)
         for p in ports:self.port.addItem(p,p)
         index=self.port.findData(previous)
         if index>=0:self.port.setCurrentIndex(index)
     def connection(self,online,detail):
-        self.vault_page.setEnabled(online);self.online=online;self.link.setText('●  CONNECTED' if online else '○  OFFLINE');self.link.setStyleSheet('color:#62e6bd' if online else 'color:#efb96b');self.device.setText(detail);self.connect_button.setEnabled(not online);self.disconnect_button.setEnabled(True)
+        self.vault_page.setEnabled(online);self.bio_page.set_online(online);self.pixel_page.set_online(online);self.online=online;self.link.setText('●  CONNECTED' if online else '○  OFFLINE');self.link.setStyleSheet('color:#62e6bd' if online else 'color:#efb96b');self.device.setText(detail);self.connect_button.setEnabled(not online);self.disconnect_button.setEnabled(True)
         if not online:
             for label in self.values.values():label.setText('—')
             self.service_label.setText('Services offline · no live transfer data');self.current_status={};self.hardware.setText('Live telemetry unavailable · connect or wait for reconnection');self.chart.samples.clear();self.chart.update()
@@ -111,6 +115,7 @@ class Window(QMainWindow):
         if not self.floor.hasFocus():self.floor.setValue(data['floor'])
         if not self.block.hasFocus():self.block.setValue(data['block'])
     def update_apps(self,apps):
+        self.bio_page.update_lifecycle(any(a['id']=='biosim' and a['state']=='running' for a in apps))
         selected=self.table.currentRow();self.app_data=apps;self.table.setRowCount(len(apps))
         for row,a in enumerate(apps):
             for col,value in enumerate([a['name'],'Available' if a['available'] else 'Not implemented',a['state'],f"{a['heap_request']:,} B",a['error']]):self.table.setItem(row,col,QTableWidgetItem(str(value)))

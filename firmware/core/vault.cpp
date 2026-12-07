@@ -69,6 +69,30 @@ bool validMove(const char *source,const char *target,unsigned depth=0) {
   return true;
 }
 }
+const char *vaultOpenUser(const char *encodedPath,File &file) {
+  if(!active)return "E_SERVICE";if(vaultBusy())return "E_BUSY";
+  char path[80];if(!decode(encodedPath,path))return "E_PATH";
+  file=LittleFS.open(path,"r");if(!file)return "E_NOT_FOUND";
+  if(file.isDirectory())return "E_TYPE";if(file.size()>MaxFile)return "E_VALUE";return "OK";
+}
+const char *vaultWriteUser(const char *encodedPath,uint32_t bytes,bool (*writer)(File &,void *),void *context,const char *expectedSHA,bool replace) {
+  if(!active)return "E_SERVICE";if(vaultBusy())return "E_BUSY";
+  if(bytes>MaxFile||!digestString(expectedSHA))return "E_VALUE";
+  char path[80];if(!decode(encodedPath,path))return "E_PATH";if(!strcmp(path,"/vault"))return "E_PROTECTED";
+  auto old=LittleFS.open(path);if(old&&old.isDirectory())return "E_TYPE";
+  bool exists=bool(old);uint32_t oldSize=old?old.size():0;old.close();
+  if(exists&&!replace)return "E_EXISTS";
+  if(used-oldSize+bytes>quota||LittleFS.totalBytes()-LittleFS.usedBytes()<bytes+Reserve||(!exists&&entries>=64))return "E_SPACE";
+  char parent[80];snprintf(parent,80,"%s",path);*strrchr(parent,'/')=0;
+  auto directory=LittleFS.open(parent);if(!directory||!directory.isDirectory())return "E_NOT_FOUND";directory.close();
+  auto staged=LittleFS.open(Stage,"w");if(!staged)return "E_FS";
+  bool ok=writer(staged,context);staged.flush();staged.close();
+  auto verify=LittleFS.open(Stage,"r");char actual[65]{};
+  ok=ok&&verify&&verify.size()==bytes&&hash(verify,actual)&&!strcmp(actual,expectedSHA);verify.close();
+  if(!ok){LittleFS.remove(Stage);return "E_HASH";}
+  if(!LittleFS.rename(Stage,path)){LittleFS.remove(Stage);return "E_FS";}
+  refresh();log("application_save_committed");return "OK";
+}
 bool vaultActive(){return active;}
 bool vaultBusy(){return transfer.id!=0;}
 void vaultAbort(){bool upload=transfer.upload;transfer.file.close();transfer=Transfer{};if(upload)LittleFS.remove(Stage);}

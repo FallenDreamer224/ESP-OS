@@ -1,7 +1,7 @@
 # ESP OS development rules
 
 - Use English for code, identifiers, and technical documentation.
-- Work in phases. Phase 0.3 implements FileVault and local wireless services; consult docs/ROADMAP.md before expanding scope. Preserve Phase 0.1 diagnostics as a separate target.
+- Work in phases. Phase 0.4 implements BioSim and PixelForge; consult docs/ROADMAP.md before expanding scope. Preserve Phase 0.1 diagnostics as a separate target.
 - Hardware baseline: ESP32 DevKit V1, ESP32-D0WD-V3 rev 3.1, 240 MHz, 4 MB Flash, CH340 USB serial. Do not assume a fixed serial port; auto-detect and refuse ambiguous matches.
 - Require no external modules, sensors, screens, SD cards, paid services, or cloud services.
 - Use the existing `.venv/Scripts/python.exe`. Preserve requirements-lock.txt, configs/hardware.conf, and existing working settings. Add only necessary dependencies with an explicit rationale.
@@ -44,7 +44,7 @@
 
 ## FileVault and wireless rules
 
-- Preserve all data/phase01 and data/phase02 evidence and reports. New acceptance outputs belong under data/phase03.
+- Preserve all data/phase01 and data/phase02 evidence and reports. New Phase 0.4 acceptance outputs belong under data/phase04; preserve data/phase03.
 - Read docs/FILEVAULT.md, WIRELESS_SERVICES.md, STORAGE_DECISION_0.3.md and PHASE_0.3_REPORT.md before storage/wireless changes.
 - Never expose physical filesystem paths through ordinary FileVault operations. Keep the virtual / namespace inside /vault and protect system/stage files.
 - Preserve 192-byte input/4096-byte output bounds. Transfer chunks are at most 64 bytes, ordered/session-owned, CRC checked and individually acknowledged.
@@ -56,6 +56,20 @@
 - AP password and TCP token are independent and rotate as one NVS record over USB while Wi-Fi is stopped. Never log credentials; raw NVS backups stay private and ignored.
 - Local TCP is not TLS. AP-only trusted local use is the tested baseline. Do not imply Internet/station/TLS support or firmware installation.
 - Desktop transfers stay in the worker with bounded jobs, direct cancellation, connection-generation checks and verified local previews. Never show invented file timestamps.
-- Keep FileVault available in the static registry and all seven other planned applications explicitly unavailable. Firmware Hub installation remains out of scope until its authorized phase.
+- Keep BioSim, PixelForge and FileVault available in the registry; the other five planned applications remain explicitly unavailable. Firmware Hub installation remains out of scope until its authorized phase.
 
 - Restore previews must validate union entry limits, directory/file conflicts and conservative directory metadata space before mutation; firmware admission still rechecks actual free space. Budget warm radio-off memory from measured telemetry: network initialization can retain heap/tasks until restart.
+
+
+## Phase 0.4 creative engines
+
+- Primary BioSim and PixelForge algorithms execute on the physical ESP32; desktop code renders, configures and exports device results only. Neural Lab is Phase 0.5.
+- Preserve data/phase01, data/phase02, data/phase03 and their reports; use data/phase04 for new evidence and record the exact tested binary hashes.
+- BioSim uses a packed world and fixed organism pool; never allocate per cell/organism. Seeded replay must preserve PRNG, inherited traits and algorithm counters; timing measurements are not deterministic state.
+- PixelForge uses indexed-color buffers and bounded integer algorithms; do not substitute host-generated artwork or trained AI images for device output.
+- Keep original frame limits/authentication and resource margins. RAM views are immutable, session-owned, bounded, checksummed, ordered, cancellable and expiring; new HELLO/disconnect cleans the previous view.
+- Resizing validates free heap and the largest block before and after allocation; reject unsafe concurrency rather than weakening margins. Account for measured radio transient/retained costs.
+- Save/load uses FileVault path/quota/staging checks and versioned integrity-checked formats. No per-tick persistence; malformed loads must preserve the current state.
+
+- Read docs/BIOSIM.md and PIXELFORGE.md before engine changes. Preserve deterministic file/version semantics and original protocol bounds; revision-tag cancellation and compare captured image palette/parameters before saving history entries.
+- Use fresh Phase 0.4 evidence labels/namespaces; never overwrite earlier failed results or delete unverified user files. Keep raw backups/credentials and local favorites out of Git.

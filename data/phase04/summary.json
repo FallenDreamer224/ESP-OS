@@ -1,0 +1,211 @@
+{
+  "phase": "0.4",
+  "firmware": "0.4.0",
+  "application_sha256": "e4eac6411b923e3f5349100a2af45bc7c0bc0e636fa3fd514cea6626c0a4e37e",
+  "automated_counts": {
+    "passed": 1439,
+    "failed": 0,
+    "skipped": 0,
+    "blocked": 0
+  },
+  "groups": [
+    {
+      "name": "Host pytest",
+      "source": "host-tests-final.xml",
+      "counts": {
+        "passed": 58
+      }
+    },
+    {
+      "name": "Core regression",
+      "source": "core-production/hardware.json",
+      "counts": {
+        "passed": 486
+      }
+    },
+    {
+      "name": "FileVault regression",
+      "source": "vault-production/filevault.json",
+      "counts": {
+        "passed": 292
+      }
+    },
+    {
+      "name": "BioSim/PixelForge acceptance",
+      "source": "production/hardware.json",
+      "counts": {
+        "passed": 497
+      }
+    },
+    {
+      "name": "Engine edge cases",
+      "source": "edges/edges.json",
+      "counts": {
+        "passed": 45
+      }
+    },
+    {
+      "name": "CPU placement/USB refresh",
+      "source": "benchmarks/benchmark.json",
+      "counts": {
+        "passed": 8
+      }
+    },
+    {
+      "name": "Authenticated TCP/coexistence",
+      "source": "wireless/wireless.json",
+      "counts": {
+        "passed": 24
+      }
+    },
+    {
+      "name": "Real PySide6 desktop",
+      "source": "desktop2.json",
+      "counts": {
+        "passed": 17
+      }
+    },
+    {
+      "name": "Physical filesystem preservation",
+      "source": "filesystem.json",
+      "counts": {
+        "passed": 2
+      }
+    },
+    {
+      "name": "Physical Flash verification",
+      "source": "flash-verification.json",
+      "counts": {
+        "passed": 4
+      }
+    },
+    {
+      "name": "Preservation audit",
+      "source": "preservation.json",
+      "counts": {
+        "passed": 4
+      }
+    },
+    {
+      "name": "Final connected readiness",
+      "source": "final-readiness.json",
+      "counts": {
+        "passed": 2
+      }
+    }
+  ],
+  "native_record_checks": 8,
+  "earlier_attempts_excluded": [
+    {
+      "label": "candidate-1",
+      "source": "candidate-1/hardware.json",
+      "counts": {
+        "passed": 31,
+        "failed": 1
+      },
+      "error": "AssertionError('hazards_death_extinction')",
+      "app_sha256": "ce4b890226e629c85d3e7738c25fd325a80540c54c3991f2a288c5ba46c558dd",
+      "images": 0
+    },
+    {
+      "label": "candidate-2",
+      "source": "candidate-2/hardware.json",
+      "counts": {
+        "passed": 31,
+        "failed": 1
+      },
+      "error": "AssertionError('hazards_death_extinction')",
+      "app_sha256": "ce4b890226e629c85d3e7738c25fd325a80540c54c3991f2a288c5ba46c558dd",
+      "images": 0
+    },
+    {
+      "label": "candidate-3",
+      "source": "candidate-3/hardware.json",
+      "counts": {
+        "passed": 326
+      },
+      "error": "PortNotOpenError('Attempting to use a port that is not open')",
+      "app_sha256": "ce4b890226e629c85d3e7738c25fd325a80540c54c3991f2a288c5ba46c558dd",
+      "images": 100
+    },
+    {
+      "label": "final",
+      "source": "final/hardware.json",
+      "counts": {
+        "passed": 497
+      },
+      "error": null,
+      "app_sha256": "6d963afda161085f995d2970f1b6a708f81dd068c351f85f07ae2843e19d4b12",
+      "images": 100
+    },
+    {
+      "label": "release",
+      "source": "release/hardware.json",
+      "counts": {
+        "passed": 497
+      },
+      "error": null,
+      "app_sha256": "fefb48a59150dfdc9cecc9979cff428a17b1da2776fa1e5951805b2a37ba12ac",
+      "images": 100
+    },
+    {
+      "label": "core-regression",
+      "source": "core-regression/hardware.json",
+      "counts": {
+        "passed": 486
+      },
+      "error": null,
+      "app_sha256": null,
+      "images": 0
+    },
+    {
+      "label": "filevault-regression",
+      "source": "filevault-regression/filevault.json",
+      "counts": {
+        "passed": 193,
+        "failed": 1
+      },
+      "error": "AssertionError('FV_QUOTA')",
+      "app_sha256": null,
+      "images": 0
+    }
+  ],
+  "coverage_not_executed": [
+    {
+      "name": "Predator/prey model",
+      "status": "skipped",
+      "reason": "Optional; current ecology uses energy/resource competition and inherited behavior."
+    },
+    {
+      "name": "Station mode and TLS",
+      "status": "skipped",
+      "reason": "Not implemented; owner AP/authenticated local TCP remains the validated boundary."
+    },
+    {
+      "name": "Reinstall Phase 0.1 Bluetooth matrix",
+      "status": "skipped",
+      "reason": "Separate unchanged diagnostic target; production omits Bluetooth."
+    },
+    {
+      "name": "New physical cold-power injection during engine save",
+      "status": "skipped",
+      "reason": "Engine persistence was tested with software restart and corrupt-load rejection; prior Phase 0.3 staged-write unplug evidence is preserved, not counted again."
+    },
+    {
+      "name": "Unicore SDK and parallel BioSim implementation",
+      "status": "skipped",
+      "reason": "Placement benchmark compares two workers on one core against split cores; no separate SDK build/parallel world algorithm."
+    },
+    {
+      "name": "Long endurance and all allocator/network timing combinations",
+      "status": "skipped",
+      "reason": "Bounded 60-second max-world, 180-second Core and 120-second FileVault soaks do not establish lifetime reliability."
+    },
+    {
+      "name": "Every native modal/export/scaling path and Phase 0.4 GUI TCP clicking",
+      "status": "skipped",
+      "reason": "Actual native USB workflows and direct physical authenticated TCP engine views were exercised; not every GUI control/Windows configuration was clicked."
+    }
+  ],
+  "provenance": "All selected hardware groups ran after the final production build/upload, without any subsequent embedded source/binary change. Core/FileVault legacy result files lack their own build field; production pipeline ordering and copied compile/upload logs establish that association. Final desktop includes a subsequent host-only reconnect-label correction and a complete rerun."
+}

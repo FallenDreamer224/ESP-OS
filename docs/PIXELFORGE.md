@@ -1,0 +1,38 @@
+# PixelForge 0.4
+
+PixelForge is an ESP32 procedural indexed-color engine, not Stable Diffusion or a trained generative model. Its algorithms and pixel buffers execute on the physical ESP32. The desktop supplies parameters, decodes verified indices, displays/compares them, and encodes PNGs/sprite sheets. No host artwork generator supplies the connected device view.
+
+## Algorithms
+
+There are 33 category-specific algorithms:
+
+| Group | Algorithms and rules |
+| --- | --- |
+| Characters | Humanoid silhouettes with head/torso/limbs; monsters with horns/mouth; segmented robots/antennae; wide-headed multi-limb aliens; decorative NPC shapes |
+| Items | Bottle/flask potions with liquid; faceted polygon crystals; shaft/head tools; rectangular containers/latches; orb/pedestal relics |
+| Terrain | Coherent periodic grass patches, stone veins, sand ripples, water bands, snow/rock, wrapped lunar craters and alien bands |
+| Space | Spherical planets with bands/lighting; cratered moons; irregular asteroids; stars/rays; spaceship hulls/engines; coherent nebula clouds and sparse stars |
+| Maps | Seeded rooms with L corridors; radial islands; cellular-automaton caves; integer noise heightmaps; height/moisture biomes |
+| Abstract | Q12 Mandelbrot; geometric rings/checkers; symmetrical patterns; coherent/noisy fields; nearest-feature Voronoi-like regions |
+
+The categories are distinct rule sets, not renamed random pixel arrays. All shape/noise inputs derive from numerical seed and parameters. Cave passes are bounded to eight; Mandelbrot iterations and Voronoi feature points are bounded. Work is split by row and yields between rows.
+
+## Parameters and memory
+
+Supported square sizes are 8, 16, 24, 32, 48, 64, 96 and 128. Indexed colors are 2–16. Six predefined palettes (Forest, Cosmic, Retro, Monochrome, Candy, Earth) and explicit custom RRGGBB palettes are supported. Controls include seed/random seed, symmetry, noise, shape variation, outline, shading, density, complexity, details and transparency. Effects are category-specific: e.g. crater details affect lunar/space surfaces, density affects textures/caves, and noise blending applies to the noise field. Not every slider changes every category.
+
+The device owns two one-byte-per-pixel buffers, one output and one scratch: `2*width*width` bytes, at most 32,768 B. It never allocates a device RGBA image. Palette/parameters/task stack and optional immutable transfer view are separate costs. The managed task uses a 4,096-byte stack and defaults to core 1; core selection is permitted only while stopped. Resizing allocates a checked candidate and preserves the previous buffer on admission/parameter failure.
+
+Symmetry is applied through mirrored source coordinates. Outline/shading postprocessing uses the scratch buffer. Terrain sampling and shading wrap opposite edges for tileability. Index zero is transparent when requested and an ordinary opaque background color otherwise. Two-color opaque silhouettes preserve foreground/background contrast. With transparency, one palette entry is reserved for transparency. Palettes and actual transferred indices are used for previews and exports, without inventing colors on the host.
+
+Generation exposes actual row-based progress, elapsed generation time, measured algorithm work, worst row time, buffer/arena bytes, sampled heap minimum, contiguous block and task watermark. Elapsed generation includes cooperative scheduling; it is not pure arithmetic time. Generation ACK includes a revision; cancellation with a stale revision is rejected and cannot cancel newer work. Cancellation leaves no partially ready image. A disconnect does not invent completion: a later connection can inspect the device's actual generation status.
+
+## Desktop workflow
+
+The native page provides algorithm/size/seed controls, a custom palette editor, nearest-neighbor zoom/panning, transparency checkerboard, optional grid, live progress/timing, side-by-side selected history comparisons, up to 32 cached frames, seeded reproduction, and cancellable batches of up to 100 images. Displayed history is labelled cached device artwork. Local favorites are capped at 64 under ignored `userdata/pixelforge/favorites`; they contain PNGs and reproduction metadata, not network secrets.
+
+PNG export preserves indexed pixels/palette/transparency. Raw indexed bytes have a metadata sidecar. Sprite sheets are assembled on the computer from selected device frames; each RGBA cell preserves its original pixel values, including transparent RGB. Terrain tiles and metadata JSON can be exported. Saved metadata records parameters, source device/firmware, pixel SHA-256/CRC, measured generation statistics and transfer time.
+
+Saving a selected history image regenerates its recorded parameters on the ESP32 and verifies the original pixel SHA-256 before saving, so it cannot silently save a different current device buffer. Device saves use the versioned `PX04` format: an 82-byte header (parameters, palette, length and CRC), followed by raw indexed pixels. FileVault path/quota/staging guards and source/readback SHA-256 verification apply. Existing destinations require explicit replacement confirmation. This is image storage, not firmware installation.
+
+There is no desktop manual pixel editor in this phase. PNG encoding/sheet assembly are host operations explicitly distinct from device generation. Same parameters are reproducible on the same engine version; future algorithm changes require version-aware comparisons. See PHASE_0.4_REPORT.md for physically tested categories/resolutions, representative artwork and actual performance.

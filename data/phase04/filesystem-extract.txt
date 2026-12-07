@@ -1,0 +1,8 @@
+core-state.txt	 > ./files/core-state.txt	size: 14 Bytes
+diagnostic.txt	 > ./files/diagnostic.txt	size: 24 Bytes
+vault//accept/persistent.bin	 > ./files/vault/accept/persistent.bin	size: 1024 Bytes
+vault//fv04-production/persistent.bin	 > ./files/vault/fv04-production/persistent.bin	size: 1024 Bytes
+vault/gui-file.txt	 > ./files/vault/gui-file.txt	size: 2250 Bytes
+vault/native-preview.png	 > ./files/vault/native-preview.png	size: 206 Bytes
+vault/native-preview.txt	 > ./files/vault/native-preview.txt	size: 87 Bytes
+vault/phase04-smoke.bsv	 > ./files/vault/phase04-smoke.bsv	size: 4166 Bytes

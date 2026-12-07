@@ -1,6 +1,47 @@
-# Protocol 1 — Phase 0.3 extensions
+# Protocol 1 — Phase 0.4 extensions
 
-Core commands and framing below remain supported. The production firmware version is 0.3.0. HELLO additionally advertises filevault, chunk64 and net_rotation. The parser's token buffers were redesigned within the unchanged 192-byte frame: up to 80 bytes in arg1 and 129 in arg2, subject to the total frame limit and strict command validation. Request IDs remain positive uint32 values; the host wraps only between completed requests. Responses remain capped at 4096 bytes.
+Core commands and framing below remain supported. The production firmware version is 0.4.0. HELLO additionally advertises filevault, chunk64 and net_rotation. The parser's token buffers were redesigned within the unchanged 192-byte frame: up to 80 bytes in arg1 and 129 in arg2, subject to the total frame limit and strict command validation. Request IDs remain positive uint32 values; the host wraps only between completed requests. Responses remain capped at 4096 bytes.
+
+
+## Creative engine commands
+
+HELLO additionally advertises biosim, pixelforge and asset1536. Existing version 1 framing, 192-byte input, 4,096-byte response, USB trust and TCP AUTH→HELLO requirements are unchanged. No engine mutation is allowed in safe mode; status, inspection, pause/cancel remain available. Start apps explicitly or use the desktop's managed startup. Commands return structured errors, including E_STATE for absent/busy state, E_RESOURCE for insufficient memory, E_BUSY for an owned view/transfer, E_SAVE for incompatible/corrupt BioSim saves and E_TRANSFER for incorrect ownership/revision.
+
+| Command | arg1 | arg2 | Behavior |
+| --- | --- | --- | --- |
+| BIO_STATUS | none | none | Actual config/population/counters/traits/timing/arena/heap/stack/core/epoch/CRC |
+| BIO_NEW | width,capacity,initial,seed,environment,mutation,regeneration,food,hazards,rate | none | Checked candidate creation; seed is uint32 |
+| BIO_RUN | ticks/s, 1–200 | none | Autonomous run; measured rate can be lower |
+| BIO_PAUSE / BIO_CANCEL | none | none | Pause/cancel pending stepping |
+| BIO_STEP | count, 1–20000 | none | Queue exact bounded worker steps, then pause |
+| BIO_RESET | none | none | Recreate current seed/configuration |
+| BIO_INSPECT | organism ID | none | Actual compact traits, cell, energy, age, health, lineage/generation |
+| BIO_VIEW | epoch:tick or - | none | Immutable full/delta world and all active organism tuples |
+| BIO_SAVE | encoded FileVault path | state or config; append :replace for explicit replacement | Versioned integrity-checked staged save; pauses world |
+| BIO_LOAD | encoded FileVault path | none | Validate whole candidate; preserve current state on failure |
+| BIO_CORE | 0 or 1 | none | Change worker placement only while app stopped |
+| PIX_STATUS | none | none | Actual params/palette/revision/progress/timing/CRC/heap/arena/stack/core |
+| PIX_GEN | category,width,seed,colors,preset,symmetry,noise,variation,outline,shading,density,complexity,detail,transparent | custom RGB hex or - | Begin bounded generation; ACK includes revision |
+| PIX_CANCEL | optional revision | none | Correct revision cancels it; stale revision fails E_TRANSFER |
+| PIX_VIEW | none | none | Immutable finished indexed data, revision, palette and CRC |
+| PIX_SAVE | encoded FileVault path | optional CONFIRM | Save current finished PX04; existing destination requires CONFIRM |
+| PIX_CORE | 0 or 1 | none | Change worker placement only while app stopped |
+
+Bio environment 0–6 means uniform, clustered, islands, desert, forest, hazards and randomized. Width 16 fallback/32/64/96/128, pool 16–1024 and at most world cells; initial ≤ pool, mutation 0–1000 per thousand, regeneration 0–64, food 0–15, hazards 0–100. Pixel category 0–32 and width 8/16/24/32/48/64/96/128; palette 2–16 colors, preset 0–5; symmetry 0–3; percentage parameters 0–100; outline/transparency 0/1; shading 0–100; complexity 1–16 and detail 0–16. Custom RGB is exactly colors×6 hex characters. The full request must still fit 192 bytes. See BIOSIM.md/PIXELFORGE.md for precise semantics.
+
+### Immutable RAM views
+
+BIO_VIEW/PIX_VIEW return id, size, crc (unsigned decimal CRC-32), chunk:1536, kind and metadata. Each view owns a bounded RAM copy, not a mutable worker pointer. The session/transport which created it alone may read/end/cancel it. It expires after 15 seconds without a read. New HELLO, disconnect and shutdown clean it. Only one view exists globally. An app cannot stop while its view is active; cancel first. Generation may continue without changing an earlier immutable image view.
+
+| Command | arg1 | arg2 | Behavior |
+| --- | --- | --- | --- |
+| ASSET_READ | id:offset | length 1–1536 | Ordered base64 data, explicit offset/length, chunk CRC |
+| ASSET_END | id | expected whole CRC | Require complete length/checksum, release RAM |
+| ASSET_CANCEL | id | none | Session-owned cancellation/release |
+
+Bio full grid is width² bytes (food low four bits, terrain in upper bits); delta records are little-endian u16 cell + u8 grid value. Delta is sent only for the session's known epoch/tick baseline and when smaller; otherwise a full view is sent. Active organisms follow the grid section as 12-byte little-endian `<IIHH>` id,lineage,cell,energy tuples. Metadata supplies mode, grid bytes/count, population, epoch and tick; the host validates lengths/positions/duplicates and retains the baseline. No per-cell request or JSON cell array is needed. Pixel bytes are one palette index per cell, row-major; metadata includes width, colors, RGB hex, revision and transparency. Desktop checks parameter/revision/palette agreement and CRC before display/export.
+
+Payloads are base64 (maximum 2,048 encoded characters per chunk), streamed into the existing 256-byte socket TX batch. Both chunk and whole checks use the existing IEEE reflected CRC-32. Host metadata records SHA-256 as well. This visualization path leaves persistent FileVault transfers at 64 bytes/hex and does not write Flash during views/progress. The measured timing comparison and transfer sizes are in PHASE_0.4_REPORT.md.
 
 ## FileVault commands
 
@@ -40,7 +81,7 @@ Response, one JSON line, maximum 4096 bytes:
 {"v":1,"id":42,"ok":true,"code":"OK","data":{}}
 ```
 
-Boot notification: `{"event":"boot","firmware":"0.3.0","protocol":1}`. SDK/ROM logs may appear outside JSON. The host bounds its receive buffer, ignores noise/foreign IDs, and detects a boot event as a restart. A request has a 3 second deadline by default; timeouts and I/O failures close the connection in the desktop worker, which retries every 2 seconds. Serial commands are serialized through one worker queue (32 entries). The GUI thread never waits on serial I/O.
+Boot notification: `{"event":"boot","firmware":"0.4.0","protocol":1}`. SDK/ROM logs may appear outside JSON. The host bounds its receive buffer, ignores noise/foreign IDs, and detects a boot event as a restart. A request has a 3 second deadline by default; timeouts and I/O failures close the connection in the desktop worker, which retries every 2 seconds. Serial commands are serialized through one worker queue (32 entries). The GUI thread never waits on serial I/O.
 
 Start each connection with `HELLO 1`. Unknown versions fail with E_VERSION. Successful HELLO returns the MAC-derived device ID, selected protocol, firmware version, frame limits, and capability list. No state-changing command can run before negotiation. The USB firmware session persists across host port closes; clients nevertheless always renegotiate on open. TCP requires AUTH before HELLO.
 

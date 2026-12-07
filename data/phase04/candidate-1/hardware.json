@@ -1,0 +1,267 @@
+{
+  "tests": [
+    {
+      "name": "production_04_negotiated",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "private_test_namespace_new",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "energy_accounting_exact",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "aging_single_tick",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "population_snapshot_consistent",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "population_accounting",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "energy_snapshot_consistent",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "resource_snapshot_consistent",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "trait_population_consistent",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "movement_and_occupancy_valid",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "reproduction_observed",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "inherited_traits",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "no_mutations_when_disabled",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "seed_replay_full_state",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "population_snapshot_consistent",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "population_accounting",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "energy_snapshot_consistent",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "resource_snapshot_consistent",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "trait_population_consistent",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "movement_and_occupancy_valid",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "multi_generation_evolution",
+      "status": "passed",
+      "detail": {
+        "width": 64,
+        "capacity": 256,
+        "population": 256,
+        "tick": 2000,
+        "births": 712,
+        "deaths": 520,
+        "mutations": 712,
+        "extinctions": 0,
+        "generation": 9,
+        "energy_sum": 260043,
+        "age_sum": 123368,
+        "resources": 45768,
+        "running": false,
+        "pending": 0,
+        "rate": 20,
+        "seed": 42,
+        "environment": 4,
+        "mutation_permille": 1000,
+        "regeneration": 32,
+        "initial_food": 8,
+        "hazards": 0,
+        "initial_population": 64,
+        "tps_milli": 0,
+        "tick_us": 837,
+        "median_us": 837,
+        "worst_us": 905,
+        "execution_us": 1702771,
+        "arena_bytes": 14848,
+        "heap": 261232,
+        "largest": 110580,
+        "stack": 3456,
+        "core": 0,
+        "epoch": 8,
+        "crc": 330683040,
+        "metabolism": [
+          57,
+          58,
+          60,
+          81
+        ],
+        "genomes": [
+          7,
+          15,
+          16,
+          30,
+          11,
+          7,
+          27,
+          25,
+          3,
+          9,
+          8,
+          22,
+          10,
+          15,
+          24,
+          27
+        ]
+      }
+    },
+    {
+      "name": "mutation_frequency_exact_at_1000",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "saved_full_state_integrity",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "restored_subsequent_determinism",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "configuration_round_trip",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "BIO_LOAD_E_SAVE",
+      "status": "passed",
+      "detail": "E_SAVE"
+    },
+    {
+      "name": "invalid_load_preserves_state",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "BIO_LOAD_E_SAVE",
+      "status": "passed",
+      "detail": "E_SAVE"
+    },
+    {
+      "name": "run_pause_physical",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "single_step",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "step_cancellation",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "hazards_death_extinction",
+      "status": "failed",
+      "detail": null
+    }
+  ],
+  "bio_benchmarks": [],
+  "images": [],
+  "samples": [
+    {
+      "stage": "idle",
+      "firmware": "0.4.0",
+      "protocol": 1,
+      "uptime_ms": 507327,
+      "boots": 34,
+      "cpu_mhz": 240,
+      "cores": 2,
+      "model": "ESP32-D0WD-V3",
+      "revision": 301,
+      "heap": 281736,
+      "minimum": 247992,
+      "largest": 110580,
+      "heap_total": 332784,
+      "heap_integrity": true,
+      "flash": 4194304,
+      "fs_total": 262144,
+      "fs_used": 57344,
+      "fs_ready": true,
+      "safe_mode": false,
+      "watchdog": true,
+      "reset_reason": 1,
+      "tasks": 7,
+      "loop_stack_highwater": 2448,
+      "wifi": false,
+      "bluetooth": false,
+      "owners": 88,
+      "event_pending": 0,
+      "label": "Phase02Persist",
+      "floor": 65536,
+      "block": 32768
+    }
+  ],
+  "build": {
+    "boot_app0.bin": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0",
+    "core.ino.bin": "ce4b890226e629c85d3e7738c25fd325a80540c54c3991f2a288c5ba46c558dd",
+    "core.ino.bootloader.bin": "5ec0756f2ef2b3c921799e02d9df74613eb7a3ae37b4c7f668c13390e41433c1",
+    "core.ino.merged.bin": "74b4f2ab4f58198b387f5228426ed6017830141dc476cb18574f9ed3d390ed61",
+    "core.ino.partitions.bin": "f26d55c34a06f24ed917555cc4608a87f7c2300a6a71e20153d6dd43816e2f18"
+  },
+  "error": "AssertionError('hazards_death_extinction')"
+}

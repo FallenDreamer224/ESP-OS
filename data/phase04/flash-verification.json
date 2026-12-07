@@ -1,0 +1,81 @@
+{
+  "tests": [
+    {
+      "name": "physical_core.ino.bin_matches",
+      "status": "passed"
+    },
+    {
+      "name": "physical_core.ino.partitions.bin_matches",
+      "status": "passed"
+    },
+    {
+      "name": "physical_core.ino.bootloader.bin_matches",
+      "status": "passed"
+    },
+    {
+      "name": "verified_binary_boots_healthy",
+      "status": "passed"
+    }
+  ],
+  "components": [
+    {
+      "name": "core.ino.bin",
+      "offset": "0x10000",
+      "bytes": 1079232,
+      "sha256": "e4eac6411b923e3f5349100a2af45bc7c0bc0e636fa3fd514cea6626c0a4e37e",
+      "log": "phase04-verify-core.ino.bin.txt"
+    },
+    {
+      "name": "core.ino.partitions.bin",
+      "offset": "0x8000",
+      "bytes": 3072,
+      "sha256": "f26d55c34a06f24ed917555cc4608a87f7c2300a6a71e20153d6dd43816e2f18",
+      "log": "phase04-verify-core.ino.partitions.bin.txt"
+    },
+    {
+      "name": "core.ino.bootloader.bin",
+      "offset": "0x1000",
+      "bytes": 23584,
+      "sha256": "5ec0756f2ef2b3c921799e02d9df74613eb7a3ae37b4c7f668c13390e41433c1",
+      "log": "phase04-verify-core.ino.bootloader.bin.txt"
+    }
+  ],
+  "build": {
+    "boot_app0.bin": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0",
+    "core.ino.bin": "e4eac6411b923e3f5349100a2af45bc7c0bc0e636fa3fd514cea6626c0a4e37e",
+    "core.ino.bootloader.bin": "5ec0756f2ef2b3c921799e02d9df74613eb7a3ae37b4c7f668c13390e41433c1",
+    "core.ino.merged.bin": "b85e1f92261b379644516c7976ead976b7b3b172163b7197bef304ce3bd213c9",
+    "core.ino.partitions.bin": "f26d55c34a06f24ed917555cc4608a87f7c2300a6a71e20153d6dd43816e2f18"
+  },
+  "after": {
+    "firmware": "0.4.0",
+    "protocol": 1,
+    "uptime_ms": 618,
+    "boots": 46,
+    "cpu_mhz": 240,
+    "cores": 2,
+    "model": "ESP32-D0WD-V3",
+    "revision": 301,
+    "heap": 282012,
+    "minimum": 252252,
+    "largest": 110580,
+    "heap_total": 332736,
+    "heap_integrity": true,
+    "flash": 4194304,
+    "fs_total": 262144,
+    "fs_used": 86016,
+    "fs_ready": true,
+    "safe_mode": false,
+    "watchdog": true,
+    "reset_reason": 1,
+    "tasks": 7,
+    "loop_stack_highwater": 5452,
+    "wifi": false,
+    "bluetooth": false,
+    "owners": 24,
+    "event_pending": 0,
+    "label": "Phase02Persist",
+    "floor": 65536,
+    "block": 32768
+  }
+}

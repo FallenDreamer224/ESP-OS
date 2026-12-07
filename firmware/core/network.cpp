@@ -1,5 +1,6 @@
 #include "os.h"
 #include "vault.h"
+#include "studio.h"
 #include "wireless.h"
 #include <sys/socket.h>
 #include <errno.h>
@@ -56,16 +57,16 @@ bool wifiStart(){
   WiFi.persistent(false);bool ok=WiFi.mode(WIFI_AP)&&WiFi.softAP(apName,apPassword,1,false,1);
   if(ok){server.begin();server.setNoDelay(true);}return ok;
 }
-void wifiStop(){vaultDisconnect(frame);client.stop();server.end();frame=Frame{};WiFi.softAPdisconnect(true);WiFi.mode(WIFI_OFF);}
+void wifiStop(){vaultDisconnect(frame);studioDisconnect(frame);client.stop();server.end();frame=Frame{};WiFi.softAPdisconnect(true);WiFi.mode(WIFI_OFF);}
 void networkTick(){
   if(!(owners&Wifi))return;
   if(!client){
-    vaultDisconnect(frame);auto next=server.accept();
+    vaultDisconnect(frame);studioDisconnect(frame);auto next=server.accept();
     if(next){client=next;client.setTimeout(100);client.setNoDelay(true);frame=Frame{};accepted=millis();}
   }
-  if(!client){vaultDisconnect(frame);return;}
-  if((!frame.authenticated&&millis()-accepted>5000)||(frame.last&&millis()-frame.last>15000)||frame.failures>=3){vaultDisconnect(frame);client.stop();return;}
+  if(!client){vaultDisconnect(frame);studioDisconnect(frame);return;}
+  if((!frame.authenticated&&millis()-accepted>5000)||(frame.last&&millis()-frame.last>15000)||frame.failures>=3){vaultDisconnect(frame);studioDisconnect(frame);client.stop();return;}
   channel.reset();consume(channel,frame,false);channel.finish();
-  if(channel.error()){vaultDisconnect(frame);client.stop();log("network_send_deadline_or_limit");}
+  if(channel.error()){vaultDisconnect(frame);studioDisconnect(frame);client.stop();log("network_send_deadline_or_limit");}
 }
 }

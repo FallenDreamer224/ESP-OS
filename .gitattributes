@@ -11,3 +11,13 @@
 
 # Preserve raw tool progress whitespace in Phase 0.3 evidence.
 data/phase03/*.txt -whitespace
+
+# Preserve raw tool progress whitespace in Phase 0.4 evidence.
+data/phase04/*.txt -whitespace
+
+# Device images, snapshots and versioned saves must never undergo text conversion.
+*.bin binary
+*.bsv binary
+*.bsc binary
+*.pxi binary
+*.idx binary

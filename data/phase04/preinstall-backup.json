@@ -1,0 +1,12 @@
+{
+  "nvs": {
+    "offset": 36864,
+    "size": 20480,
+    "sha256": "8238dba5f8a4295d13478ad47eee36325e316bd13d56216351d773818d46c70f"
+  },
+  "littlefs": {
+    "offset": 3866624,
+    "size": 262144,
+    "sha256": "1ee1ba08816d462728071d8fd0f41233db06aeac7daee385c02f71fa4c4a8f6f"
+  }
+}

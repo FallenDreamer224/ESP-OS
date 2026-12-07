@@ -1,0 +1,171 @@
+{
+  "origin": "ESP32",
+  "layout": "Nearest-neighbor integer scaling and checkerboard/labels only; no procedural generation on PC.",
+  "images": [
+    {
+      "source": "data/phase04/production/artwork/099-00-32.png",
+      "png_sha256": "0307017ecccec1fb2bf6b14a478805e6774a463af7d289804a2e2187fb5fb459",
+      "pixel_sha256": "814d61053c84714a8e13ba30961b0b603334c5d813c006970ca372e08cf6dce6"
+    },
+    {
+      "source": "data/phase04/production/artwork/067-01-32.png",
+      "png_sha256": "744d04dd36ccabfc255530385856febc5fa2df260a55a15f5535f568559006a1",
+      "pixel_sha256": "79ab4f8efcaf50ea51ae56ad83d79105586b6a72f298d5de35de476f6013426f"
+    },
+    {
+      "source": "data/phase04/production/artwork/068-02-48.png",
+      "png_sha256": "1592f96d97112d2df2ffd854d839ce2addd145cc92c9385c39420c26fc458995",
+      "pixel_sha256": "28e43da60065ee187c031bafd57034adec0a689121694ad6f6b6138b790b0e38"
+    },
+    {
+      "source": "data/phase04/production/artwork/069-03-64.png",
+      "png_sha256": "d6aed60fb7e9eda9d43b83a20d783447ebf58ecbe9c59fd282ec933a84c8f0a0",
+      "pixel_sha256": "56c9b57de5e88a5f139d02ef25c962148b2c968bd923537cd974ac774d655066"
+    },
+    {
+      "source": "data/phase04/production/artwork/070-04-96.png",
+      "png_sha256": "774ee49560f5b6168c3965101f9067057dc851c47ace32edc51f977789e717f6",
+      "pixel_sha256": "4f4b140983462a26e37142cf721b41414ad638028dd2177e7c59d6b3fc5486bf"
+    },
+    {
+      "source": "data/phase04/production/artwork/071-05-128.png",
+      "png_sha256": "0a2d0b398a52b8a87369bd471bc37bcf55f9609027f41bda3cef79c9ef237a4e",
+      "pixel_sha256": "8344334b51d8de1ebe052b1bb393f07ed043d079d11c7c9076c86c6fa09095df"
+    },
+    {
+      "source": "data/phase04/production/artwork/039-06-128.png",
+      "png_sha256": "82b5c38f8dac64c4109656138045677ff1daa040864693faa46e65400425bf12",
+      "pixel_sha256": "fe5ce80dac34f7f004cce38c94f4a079c88e7368d94bbca842abde89d5df59cd"
+    },
+    {
+      "source": "data/phase04/production/artwork/007-07-128.png",
+      "png_sha256": "86cee91d6062336d1a545f0275ba1ac52a754dc2cfa9854315fa7238bb3c6dc9",
+      "pixel_sha256": "41f6b7804e2c836b49c1e2fe5ea81120521c484a2fd3cf37105304787d0aa678"
+    },
+    {
+      "source": "data/phase04/production/artwork/074-08-24.png",
+      "png_sha256": "b5356ba78c821bddba884ed2f30e34bcd2660f31d9d5818aaf0574e3b9f482eb",
+      "pixel_sha256": "4c05416b30288e36cf78cb713009f6058cee6300fa721ec4619644f075d263f5"
+    },
+    {
+      "source": "data/phase04/production/artwork/075-09-32.png",
+      "png_sha256": "1a5f7b373816c736cfcf3d545be6c45da4a39215c8f3a9b84a35657d6eed8098",
+      "pixel_sha256": "4fb40e6d40a7ae4f6b223381d1ca5ee4ccf84f3d6eb93856608325d1993e1758"
+    },
+    {
+      "source": "data/phase04/production/artwork/076-10-48.png",
+      "png_sha256": "4de8ff166899ab267fe424b4486856de64a1930c03801a21a30e56428d8df696",
+      "pixel_sha256": "a9319ea7042ec64252f008f8bdb4b24beb425a96abe169651bfd24beef62847f"
+    },
+    {
+      "source": "data/phase04/production/artwork/077-11-64.png",
+      "png_sha256": "468283c24f08b2ea340b00ef68fe5216643119e7760e42cb782b167963075c66",
+      "pixel_sha256": "46daae39fbcedd353049bf2fbaea5df94e78d1ed1f79de25b3ef12d14bc9b6d9"
+    },
+    {
+      "source": "data/phase04/production/artwork/078-12-96.png",
+      "png_sha256": "a82e4e42fc422baf5cbf9d1bd3bf7876a5c61a8e42a864162903f10f172857e9",
+      "pixel_sha256": "2354d32517da87829e20e6067bb9e7d4e5587539c51ad2afa0cb78c6ec4f991c"
+    },
+    {
+      "source": "data/phase04/production/artwork/079-13-128.png",
+      "png_sha256": "863501e71b4a6c7f2e98c9b831e02a13e8cc899cf635c95b2c68921117bb8f75",
+      "pixel_sha256": "bfde155fbf069ec5eb733854b66112c30e41836f610fba65b62acc5d71c2f00f"
+    },
+    {
+      "source": "data/phase04/production/artwork/047-14-128.png",
+      "png_sha256": "e5ce5c27833626e0d2e6cd01b040d569890db994943b63bd417140c329407cad",
+      "pixel_sha256": "faf95bba8f1f3eca123c3a0438e55d64613fa6428925996eaa2903aa63bd5dc2"
+    },
+    {
+      "source": "data/phase04/production/artwork/015-15-128.png",
+      "png_sha256": "55981d5cdb11047c0059505c4ae679cf4c20f963007c677614f587f0d4fd7dc1",
+      "pixel_sha256": "f22408f1684bdba575a833f65e8b1adbf8bc34849163a000f7fb40f3b1604bda"
+    },
+    {
+      "source": "data/phase04/production/artwork/082-16-24.png",
+      "png_sha256": "83cf6f7f0d2a769be0cb6007569ecad3fcad94cf6d161c32959d34dcf767ad9b",
+      "pixel_sha256": "c2a6a24141c066a7fb55e5ac233b589f8de4976d8672222086b7a55415262939"
+    },
+    {
+      "source": "data/phase04/production/artwork/083-17-32.png",
+      "png_sha256": "0a3498e50802096cbfe1e9bba795a6164d423b5cb67194d2732553e30240407c",
+      "pixel_sha256": "911cc00b9683e2fc43cf0adb7b7e4c209866ca1428b5f4b2ab4a410c83e6c07a"
+    },
+    {
+      "source": "data/phase04/production/artwork/084-18-48.png",
+      "png_sha256": "022f78b577a7b03f918e54dab9bafc9cc9d6bcdebed4b364dae4682ebd6c0689",
+      "pixel_sha256": "576a4169c910d44a830b7c98d9c4076e7c62849646c8a9eed0dabecbce0994b1"
+    },
+    {
+      "source": "data/phase04/production/artwork/085-19-64.png",
+      "png_sha256": "97739abc5c1ed1152db1501f0e186d50e672ca26501cd2a210da8e951a584da3",
+      "pixel_sha256": "85791c719b15f67de690e5cc214ad3ba24e8a204ea62d9419fba672097225f09"
+    },
+    {
+      "source": "data/phase04/production/artwork/086-20-96.png",
+      "png_sha256": "c3de4e4edf20b47c20d2268fac2cc5a3102c0ec4eb4634f2489e1542cf32feb8",
+      "pixel_sha256": "b53989d5197dd99065c23e38594ba8396f1873fc4de027069698d24d550a8ca3"
+    },
+    {
+      "source": "data/phase04/production/artwork/087-21-128.png",
+      "png_sha256": "0cd4103d887a2a2e623bba0a3362cd40499569e35870a010501ea73e565cb9a2",
+      "pixel_sha256": "96b479db90c3b5f84aa759ef06e26ea07c0f48bf4fee115a86a8a67121103c10"
+    },
+    {
+      "source": "data/phase04/production/artwork/055-22-128.png",
+      "png_sha256": "4c9877e07266eb197f588d9543d85594f61119913f414ead62143b1ba3e3cae7",
+      "pixel_sha256": "ebd1e73bc1c06aed0a5b5a0c099cc251d566bb900d6d5aca81aec94f2b7a56ad"
+    },
+    {
+      "source": "data/phase04/production/artwork/023-23-128.png",
+      "png_sha256": "20fac59c705a32a68f4223fe264d227a635eb96607a9cba4cea5c1f9c08e22ca",
+      "pixel_sha256": "74533e20bb8ef69863e0d6e12b7539f3760685e4c25e8a0e0472fb104af3d9f7"
+    },
+    {
+      "source": "data/phase04/production/artwork/090-24-24.png",
+      "png_sha256": "499bb360a6ba7971d8383d7579858bc2751735fc396b2a36e319f71950ba677f",
+      "pixel_sha256": "42e3f5efe8fea9ed504fed838922f3422e38f2ffae409f786600a0bf9d7f4c73"
+    },
+    {
+      "source": "data/phase04/production/artwork/091-25-32.png",
+      "png_sha256": "05298aa76f729bd9f781f554c29c4f855603fa472558714ce78e6c20d37c362c",
+      "pixel_sha256": "d2b4421e1c70327f99c2498661af73322d013e36fced0d9966b97c2c2d7b142d"
+    },
+    {
+      "source": "data/phase04/production/artwork/092-26-48.png",
+      "png_sha256": "b3c2eae93b154f7cf3df6965fe4e8174952ef7ac83efe32f8f6ef634ce7fa10e",
+      "pixel_sha256": "12ba9ea61875a15eca985a95d40fac1bdb958221735c664fe25fda56a050c978"
+    },
+    {
+      "source": "data/phase04/production/artwork/093-27-64.png",
+      "png_sha256": "f7139aedc5f4c9e0fd122481e23a31c68343b006bfdd47f224a6bb782e4b415c",
+      "pixel_sha256": "2fa52fd19f5d4fb9a2b150c6c25a326b9f3bfeadf590be9120f6c70f2f7c17a9"
+    },
+    {
+      "source": "data/phase04/production/artwork/094-28-96.png",
+      "png_sha256": "42fc295c7fa7bfd833516a97f51ef041fd930626fba0b8bc7bc321f4f810bb57",
+      "pixel_sha256": "4aa9b94d32c413c4b39cc9c81a16e1b1fe39a82be6820cbaf5661bbc6599f5d7"
+    },
+    {
+      "source": "data/phase04/production/artwork/095-29-128.png",
+      "png_sha256": "8251813b2f9c25ec99a8d81cc6b24edd636a4af8a1f3585f66728a65720e71b3",
+      "pixel_sha256": "83988dd3ae416575e1ad69981c6517d025f9602f1cde6808e76090a76245d2c2"
+    },
+    {
+      "source": "data/phase04/production/artwork/063-30-128.png",
+      "png_sha256": "2e6e2528a8f3e19a10b8c6222f3e7a90b6dc1ad90de4f069681e713df6d81487",
+      "pixel_sha256": "ecb8be981c4a9534813e7a76da9c826a570d5202df332e01fe32a1b1c9ae7b76"
+    },
+    {
+      "source": "data/phase04/production/artwork/031-31-128.png",
+      "png_sha256": "2b352e3dd270eaccca6a59373ed00efa76895b48710490902f0a76700a554a2e",
+      "pixel_sha256": "87ca7601c8f761be50eb1112c7ab88b601898a192140d61fbf9f2f42d4301e88"
+    },
+    {
+      "source": "data/phase04/production/artwork/098-32-24.png",
+      "png_sha256": "d0fdcd31d005badb5a9c84860c08c72568f887468880610a4c3e28929cd89481",
+      "pixel_sha256": "cb24a6557662f30bccd8bbbe935e69794b4d779be6296e1e84d76c3616922cd2"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "migration": false,
+  "flash_bytes": 4194304,
+  "regions": [
+    {
+      "name": "NVS",
+      "offset": "0x9000",
+      "bytes": 20480
+    },
+    {
+      "name": "OTA metadata",
+      "offset": "0xe000",
+      "bytes": 8192
+    },
+    {
+      "name": "app0",
+      "offset": "0x10000",
+      "bytes": 1900544
+    },
+    {
+      "name": "app1",
+      "offset": "0x1e0000",
+      "bytes": 1900544
+    },
+    {
+      "name": "LittleFS (legacy spiffs label)",
+      "offset": "0x3b0000",
+      "bytes": 262144
+    },
+    {
+      "name": "Core dump",
+      "offset": "0x3f0000",
+      "bytes": 65536
+    }
+  ],
+  "csv_sha256": "54d70429e6e230664416bcb2e45087b00133911b94d2dcb034c71438df126936",
+  "physically_verified_partition_sha256": "f26d55c34a06f24ed917555cc4608a87f7c2300a6a71e20153d6dd43816e2f18"
+}

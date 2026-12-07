@@ -1,5 +1,6 @@
 #include "os.h"
 #include "vault.h"
+#include "studio.h"
 #include "wireless.h"
 #include <esp_system.h>
 #include <esp_mac.h>
@@ -57,7 +58,7 @@ void boot() {
   if(!watchdogReady)safeMode=true;
   if(opened){p.putBool("booting",false);p.end();}
   log(safeMode?"boot_safe_mode":"boot_ready");
-  Serial.println("{\"event\":\"boot\",\"firmware\":\"0.3.0\",\"protocol\":1}");
+  Serial.println("{\"event\":\"boot\",\"firmware\":\"0.4.0\",\"protocol\":1}");
 }
 bool fsCheck() {
   if(!fsReady||vaultBusy())return false;
@@ -68,12 +69,12 @@ bool fsCheck() {
 }
 void telemetry(Print &out) {
   uint32_t high=uxTaskGetStackHighWaterMark(nullptr);
-  out.printf("{\"firmware\":\"0.3.0\",\"protocol\":1,\"uptime_ms\":%lu,\"boots\":%u,\"cpu_mhz\":%u,\"cores\":%u,\"model\":\"%s\",\"revision\":%u,\"heap\":%u,\"minimum\":%u,\"largest\":%u,\"heap_total\":%u,\"heap_integrity\":%s,\"flash\":%u,\"fs_total\":%u,\"fs_used\":%u,\"fs_ready\":%s,\"safe_mode\":%s,\"watchdog\":%s,\"reset_reason\":%u,\"tasks\":%u,\"loop_stack_highwater\":%u,\"wifi\":%s,\"bluetooth\":false,\"owners\":%u,\"event_pending\":%u,\"label\":\"%s\",\"floor\":%u,\"block\":%u}",millis(),settings.boots,ESP.getCpuFreqMHz(),ESP.getChipCores(),ESP.getChipModel(),ESP.getChipRevision(),ESP.getFreeHeap(),ESP.getMinFreeHeap(),ESP.getMaxAllocHeap(),ESP.getHeapSize(),heap_caps_check_integrity_all(false)?"true":"false",ESP.getFlashChipSize(),fsReady?LittleFS.totalBytes():0,fsReady?LittleFS.usedBytes():0,fsReady?"true":"false",safeMode?"true":"false",watchdogReady?"true":"false",esp_reset_reason(),uxTaskGetNumberOfTasks(),high,(owners&Wifi)?"true":"false",owners,events?uxQueueMessagesWaiting(events):0,settings.label,settings.floor,settings.block);
+  out.printf("{\"firmware\":\"0.4.0\",\"protocol\":1,\"uptime_ms\":%lu,\"boots\":%u,\"cpu_mhz\":%u,\"cores\":%u,\"model\":\"%s\",\"revision\":%u,\"heap\":%u,\"minimum\":%u,\"largest\":%u,\"heap_total\":%u,\"heap_integrity\":%s,\"flash\":%u,\"fs_total\":%u,\"fs_used\":%u,\"fs_ready\":%s,\"safe_mode\":%s,\"watchdog\":%s,\"reset_reason\":%u,\"tasks\":%u,\"loop_stack_highwater\":%u,\"wifi\":%s,\"bluetooth\":false,\"owners\":%u,\"event_pending\":%u,\"label\":\"%s\",\"floor\":%u,\"block\":%u}",millis(),settings.boots,ESP.getCpuFreqMHz(),ESP.getChipCores(),ESP.getChipModel(),ESP.getChipRevision(),ESP.getFreeHeap(),ESP.getMinFreeHeap(),ESP.getMaxAllocHeap(),ESP.getHeapSize(),heap_caps_check_integrity_all(false)?"true":"false",ESP.getFlashChipSize(),fsReady?LittleFS.totalBytes():0,fsReady?LittleFS.usedBytes():0,fsReady?"true":"false",safeMode?"true":"false",watchdogReady?"true":"false",esp_reset_reason(),uxTaskGetNumberOfTasks(),high,(owners&Wifi)?"true":"false",owners,events?uxQueueMessagesWaiting(events):0,settings.label,settings.floor,settings.block);
 }
 void tick() {
   if(watchdogReady)esp_task_wdt_reset();
   consume(Serial,usbFrame,true);
-  networkTick(); vaultTick(); appsTick();
+  networkTick(); vaultTick(); studioTick(); appsTick();
   uint32_t event;
   for(unsigned i=0;i<4 && events && xQueueReceive(events,&event,0)==pdTRUE;i++) if(!(event%20))log("application_heartbeat");
 }

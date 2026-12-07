@@ -1,0 +1,3162 @@
+{
+  "config": {
+    "width": 96,
+    "capacity": 384,
+    "initial": 96,
+    "seed": 71,
+    "environment": 4,
+    "mutation": 100,
+    "regeneration": 32,
+    "food": 8,
+    "hazards": 0,
+    "rate": 20
+  },
+  "stats": {
+    "width": 96,
+    "capacity": 384,
+    "population": 384,
+    "tick": 200,
+    "births": 288,
+    "deaths": 0,
+    "mutations": 36,
+    "extinctions": 0,
+    "generation": 2,
+    "energy_sum": 392277,
+    "age_sum": 73628,
+    "resources": 101281,
+    "running": false,
+    "pending": 0,
+    "rate": 20,
+    "seed": 71,
+    "environment": 4,
+    "mutation_permille": 100,
+    "regeneration": 32,
+    "initial_food": 8,
+    "hazards": 0,
+    "initial_population": 96,
+    "tps_milli": 0,
+    "tick_us": 1300,
+    "median_us": 1291,
+    "worst_us": 1325,
+    "execution_us": 251875,
+    "arena_bytes": 28800,
+    "heap": 246896,
+    "largest": 110580,
+    "stack": 3460,
+    "core": 0,
+    "epoch": 13,
+    "crc": 919877910,
+    "metabolism": [
+      70,
+      82,
+      131,
+      101
+    ],
+    "genomes": [
+      18,
+      29,
+      23,
+      21,
+      20,
+      21,
+      38,
+      36,
+      35,
+      30,
+      16,
+      16,
+      21,
+      30,
+      10,
+      20
+    ]
+  },
+  "view": {
+    "id": 19,
+    "size": 13824,
+    "crc": 3376724845,
+    "chunk": 1536,
+    "kind": "bio",
+    "width": 96,
+    "epoch": 13,
+    "tick": 200,
+    "population": 384,
+    "mode": "full",
+    "records": 9216,
+    "grid_bytes": 9216
+  },
+  "organisms": [
+    {
+      "id": 1,
+      "lineage": 1,
+      "cell": 782,
+      "energy": 1023,
+      "x": 14,
+      "y": 8
+    },
+    {
+      "id": 2,
+      "lineage": 2,
+      "cell": 4419,
+      "energy": 1023,
+      "x": 3,
+      "y": 46
+    },
+    {
+      "id": 3,
+      "lineage": 3,
+      "cell": 2275,
+      "energy": 1023,
+      "x": 67,
+      "y": 23
+    },
+    {
+      "id": 4,
+      "lineage": 4,
+      "cell": 983,
+      "energy": 1023,
+      "x": 23,
+      "y": 10
+    },
+    {
+      "id": 5,
+      "lineage": 5,
+      "cell": 5523,
+      "energy": 1023,
+      "x": 51,
+      "y": 57
+    },
+    {
+      "id": 6,
+      "lineage": 6,
+      "cell": 7266,
+      "energy": 1023,
+      "x": 66,
+      "y": 75
+    },
+    {
+      "id": 7,
+      "lineage": 7,
+      "cell": 1180,
+      "energy": 1023,
+      "x": 28,
+      "y": 12
+    },
+    {
+      "id": 8,
+      "lineage": 8,
+      "cell": 2833,
+      "energy": 1023,
+      "x": 49,
+      "y": 29
+    },
+    {
+      "id": 9,
+      "lineage": 9,
+      "cell": 8494,
+      "energy": 1023,
+      "x": 46,
+      "y": 88
+    },
+    {
+      "id": 10,
+      "lineage": 10,
+      "cell": 16,
+      "energy": 1023,
+      "x": 16,
+      "y": 0
+    },
+    {
+      "id": 11,
+      "lineage": 11,
+      "cell": 4906,
+      "energy": 1023,
+      "x": 10,
+      "y": 51
+    },
+    {
+      "id": 12,
+      "lineage": 12,
+      "cell": 6622,
+      "energy": 1023,
+      "x": 94,
+      "y": 68
+    },
+    {
+      "id": 13,
+      "lineage": 13,
+      "cell": 6440,
+      "energy": 1023,
+      "x": 8,
+      "y": 67
+    },
+    {
+      "id": 14,
+      "lineage": 14,
+      "cell": 6919,
+      "energy": 1023,
+      "x": 7,
+      "y": 72
+    },
+    {
+      "id": 15,
+      "lineage": 15,
+      "cell": 6951,
+      "energy": 1018,
+      "x": 39,
+      "y": 72
+    },
+    {
+      "id": 16,
+      "lineage": 16,
+      "cell": 6348,
+      "energy": 955,
+      "x": 12,
+      "y": 66
+    },
+    {
+      "id": 17,
+      "lineage": 17,
+      "cell": 3013,
+      "energy": 1023,
+      "x": 37,
+      "y": 31
+    },
+    {
+      "id": 18,
+      "lineage": 18,
+      "cell": 5801,
+      "energy": 1023,
+      "x": 41,
+      "y": 60
+    },
+    {
+      "id": 19,
+      "lineage": 19,
+      "cell": 1296,
+      "energy": 1023,
+      "x": 48,
+      "y": 13
+    },
+    {
+      "id": 20,
+      "lineage": 20,
+      "cell": 8799,
+      "energy": 1023,
+      "x": 63,
+      "y": 91
+    },
+    {
+      "id": 21,
+      "lineage": 21,
+      "cell": 6054,
+      "energy": 1023,
+      "x": 6,
+      "y": 63
+    },
+    {
+      "id": 22,
+      "lineage": 22,
+      "cell": 507,
+      "energy": 1019,
+      "x": 27,
+      "y": 5
+    },
+    {
+      "id": 23,
+      "lineage": 23,
+      "cell": 7020,
+      "energy": 1023,
+      "x": 12,
+      "y": 73
+    },
+    {
+      "id": 24,
+      "lineage": 24,
+      "cell": 6195,
+      "energy": 1023,
+      "x": 51,
+      "y": 64
+    },
+    {
+      "id": 25,
+      "lineage": 25,
+      "cell": 5406,
+      "energy": 1023,
+      "x": 30,
+      "y": 56
+    },
+    {
+      "id": 26,
+      "lineage": 26,
+      "cell": 4731,
+      "energy": 1023,
+      "x": 27,
+      "y": 49
+    },
+    {
+      "id": 27,
+      "lineage": 27,
+      "cell": 4304,
+      "energy": 1023,
+      "x": 80,
+      "y": 44
+    },
+    {
+      "id": 28,
+      "lineage": 28,
+      "cell": 1301,
+      "energy": 1023,
+      "x": 53,
+      "y": 13
+    },
+    {
+      "id": 29,
+      "lineage": 29,
+      "cell": 4502,
+      "energy": 1023,
+      "x": 86,
+      "y": 46
+    },
+    {
+      "id": 30,
+      "lineage": 30,
+      "cell": 5438,
+      "energy": 1023,
+      "x": 62,
+      "y": 56
+    },
+    {
+      "id": 31,
+      "lineage": 31,
+      "cell": 2059,
+      "energy": 1023,
+      "x": 43,
+      "y": 21
+    },
+    {
+      "id": 32,
+      "lineage": 32,
+      "cell": 7113,
+      "energy": 1023,
+      "x": 9,
+      "y": 74
+    },
+    {
+      "id": 33,
+      "lineage": 33,
+      "cell": 3480,
+      "energy": 1023,
+      "x": 24,
+      "y": 36
+    },
+    {
+      "id": 34,
+      "lineage": 34,
+      "cell": 4199,
+      "energy": 1023,
+      "x": 71,
+      "y": 43
+    },
+    {
+      "id": 35,
+      "lineage": 35,
+      "cell": 2171,
+      "energy": 1023,
+      "x": 59,
+      "y": 22
+    },
+    {
+      "id": 36,
+      "lineage": 36,
+      "cell": 6729,
+      "energy": 1020,
+      "x": 9,
+      "y": 70
+    },
+    {
+      "id": 37,
+      "lineage": 37,
+      "cell": 8944,
+      "energy": 1023,
+      "x": 16,
+      "y": 93
+    },
+    {
+      "id": 38,
+      "lineage": 38,
+      "cell": 4122,
+      "energy": 1023,
+      "x": 90,
+      "y": 42
+    },
+    {
+      "id": 39,
+      "lineage": 39,
+      "cell": 9081,
+      "energy": 1023,
+      "x": 57,
+      "y": 94
+    },
+    {
+      "id": 40,
+      "lineage": 40,
+      "cell": 8859,
+      "energy": 1023,
+      "x": 27,
+      "y": 92
+    },
+    {
+      "id": 41,
+      "lineage": 41,
+      "cell": 5109,
+      "energy": 1023,
+      "x": 21,
+      "y": 53
+    },
+    {
+      "id": 42,
+      "lineage": 42,
+      "cell": 6628,
+      "energy": 1023,
+      "x": 4,
+      "y": 69
+    },
+    {
+      "id": 43,
+      "lineage": 43,
+      "cell": 9061,
+      "energy": 1023,
+      "x": 37,
+      "y": 94
+    },
+    {
+      "id": 44,
+      "lineage": 44,
+      "cell": 1160,
+      "energy": 1023,
+      "x": 8,
+      "y": 12
+    },
+    {
+      "id": 45,
+      "lineage": 45,
+      "cell": 6473,
+      "energy": 1023,
+      "x": 41,
+      "y": 67
+    },
+    {
+      "id": 46,
+      "lineage": 46,
+      "cell": 8809,
+      "energy": 1023,
+      "x": 73,
+      "y": 91
+    },
+    {
+      "id": 47,
+      "lineage": 47,
+      "cell": 8863,
+      "energy": 1023,
+      "x": 31,
+      "y": 92
+    },
+    {
+      "id": 48,
+      "lineage": 48,
+      "cell": 3102,
+      "energy": 1023,
+      "x": 30,
+      "y": 32
+    },
+    {
+      "id": 49,
+      "lineage": 49,
+      "cell": 4774,
+      "energy": 1023,
+      "x": 70,
+      "y": 49
+    },
+    {
+      "id": 50,
+      "lineage": 50,
+      "cell": 2838,
+      "energy": 1023,
+      "x": 54,
+      "y": 29
+    },
+    {
+      "id": 51,
+      "lineage": 51,
+      "cell": 72,
+      "energy": 1023,
+      "x": 72,
+      "y": 0
+    },
+    {
+      "id": 52,
+      "lineage": 52,
+      "cell": 7495,
+      "energy": 1023,
+      "x": 7,
+      "y": 78
+    },
+    {
+      "id": 53,
+      "lineage": 53,
+      "cell": 5834,
+      "energy": 1023,
+      "x": 74,
+      "y": 60
+    },
+    {
+      "id": 54,
+      "lineage": 54,
+      "cell": 2951,
+      "energy": 1023,
+      "x": 71,
+      "y": 30
+    },
+    {
+      "id": 55,
+      "lineage": 55,
+      "cell": 6908,
+      "energy": 1023,
+      "x": 92,
+      "y": 71
+    },
+    {
+      "id": 56,
+      "lineage": 56,
+      "cell": 8293,
+      "energy": 1023,
+      "x": 37,
+      "y": 86
+    },
+    {
+      "id": 57,
+      "lineage": 57,
+      "cell": 4255,
+      "energy": 1023,
+      "x": 31,
+      "y": 44
+    },
+    {
+      "id": 58,
+      "lineage": 58,
+      "cell": 4865,
+      "energy": 1023,
+      "x": 65,
+      "y": 50
+    },
+    {
+      "id": 59,
+      "lineage": 59,
+      "cell": 1851,
+      "energy": 1023,
+      "x": 27,
+      "y": 19
+    },
+    {
+      "id": 60,
+      "lineage": 60,
+      "cell": 4471,
+      "energy": 1023,
+      "x": 55,
+      "y": 46
+    },
+    {
+      "id": 61,
+      "lineage": 61,
+      "cell": 8694,
+      "energy": 1023,
+      "x": 54,
+      "y": 90
+    },
+    {
+      "id": 62,
+      "lineage": 62,
+      "cell": 5388,
+      "energy": 1018,
+      "x": 12,
+      "y": 56
+    },
+    {
+      "id": 63,
+      "lineage": 63,
+      "cell": 7629,
+      "energy": 1023,
+      "x": 45,
+      "y": 79
+    },
+    {
+      "id": 64,
+      "lineage": 64,
+      "cell": 3838,
+      "energy": 984,
+      "x": 94,
+      "y": 39
+    },
+    {
+      "id": 65,
+      "lineage": 65,
+      "cell": 502,
+      "energy": 1023,
+      "x": 22,
+      "y": 5
+    },
+    {
+      "id": 66,
+      "lineage": 66,
+      "cell": 1920,
+      "energy": 1023,
+      "x": 0,
+      "y": 20
+    },
+    {
+      "id": 67,
+      "lineage": 67,
+      "cell": 6643,
+      "energy": 1023,
+      "x": 19,
+      "y": 69
+    },
+    {
+      "id": 68,
+      "lineage": 68,
+      "cell": 5798,
+      "energy": 1023,
+      "x": 38,
+      "y": 60
+    },
+    {
+      "id": 69,
+      "lineage": 69,
+      "cell": 8149,
+      "energy": 1023,
+      "x": 85,
+      "y": 84
+    },
+    {
+      "id": 70,
+      "lineage": 70,
+      "cell": 1541,
+      "energy": 1023,
+      "x": 5,
+      "y": 16
+    },
+    {
+      "id": 71,
+      "lineage": 71,
+      "cell": 6411,
+      "energy": 1023,
+      "x": 75,
+      "y": 66
+    },
+    {
+      "id": 72,
+      "lineage": 72,
+      "cell": 8108,
+      "energy": 1023,
+      "x": 44,
+      "y": 84
+    },
+    {
+      "id": 73,
+      "lineage": 73,
+      "cell": 4902,
+      "energy": 1023,
+      "x": 6,
+      "y": 51
+    },
+    {
+      "id": 74,
+      "lineage": 74,
+      "cell": 6180,
+      "energy": 1023,
+      "x": 36,
+      "y": 64
+    },
+    {
+      "id": 75,
+      "lineage": 75,
+      "cell": 773,
+      "energy": 1023,
+      "x": 5,
+      "y": 8
+    },
+    {
+      "id": 76,
+      "lineage": 76,
+      "cell": 2924,
+      "energy": 1023,
+      "x": 44,
+      "y": 30
+    },
+    {
+      "id": 77,
+      "lineage": 77,
+      "cell": 4633,
+      "energy": 1013,
+      "x": 25,
+      "y": 48
+    },
+    {
+      "id": 78,
+      "lineage": 78,
+      "cell": 4722,
+      "energy": 1023,
+      "x": 18,
+      "y": 49
+    },
+    {
+      "id": 79,
+      "lineage": 79,
+      "cell": 6572,
+      "energy": 1023,
+      "x": 44,
+      "y": 68
+    },
+    {
+      "id": 80,
+      "lineage": 80,
+      "cell": 7132,
+      "energy": 1023,
+      "x": 28,
+      "y": 74
+    },
+    {
+      "id": 81,
+      "lineage": 81,
+      "cell": 4439,
+      "energy": 1013,
+      "x": 23,
+      "y": 46
+    },
+    {
+      "id": 82,
+      "lineage": 82,
+      "cell": 1748,
+      "energy": 1023,
+      "x": 20,
+      "y": 18
+    },
+    {
+      "id": 83,
+      "lineage": 83,
+      "cell": 2729,
+      "energy": 1023,
+      "x": 41,
+      "y": 28
+    },
+    {
+      "id": 84,
+      "lineage": 84,
+      "cell": 1351,
+      "energy": 1023,
+      "x": 7,
+      "y": 14
+    },
+    {
+      "id": 85,
+      "lineage": 85,
+      "cell": 8097,
+      "energy": 1023,
+      "x": 33,
+      "y": 84
+    },
+    {
+      "id": 86,
+      "lineage": 86,
+      "cell": 757,
+      "energy": 1023,
+      "x": 85,
+      "y": 7
+    },
+    {
+      "id": 87,
+      "lineage": 87,
+      "cell": 8845,
+      "energy": 1023,
+      "x": 13,
+      "y": 92
+    },
+    {
+      "id": 88,
+      "lineage": 88,
+      "cell": 4917,
+      "energy": 1023,
+      "x": 21,
+      "y": 51
+    },
+    {
+      "id": 89,
+      "lineage": 89,
+      "cell": 6254,
+      "energy": 1015,
+      "x": 14,
+      "y": 65
+    },
+    {
+      "id": 90,
+      "lineage": 90,
+      "cell": 6757,
+      "energy": 1023,
+      "x": 37,
+      "y": 70
+    },
+    {
+      "id": 91,
+      "lineage": 91,
+      "cell": 1364,
+      "energy": 1023,
+      "x": 20,
+      "y": 14
+    },
+    {
+      "id": 92,
+      "lineage": 92,
+      "cell": 1174,
+      "energy": 1023,
+      "x": 22,
+      "y": 12
+    },
+    {
+      "id": 93,
+      "lineage": 93,
+      "cell": 1596,
+      "energy": 1023,
+      "x": 60,
+      "y": 16
+    },
+    {
+      "id": 94,
+      "lineage": 94,
+      "cell": 4950,
+      "energy": 1023,
+      "x": 54,
+      "y": 51
+    },
+    {
+      "id": 95,
+      "lineage": 95,
+      "cell": 8038,
+      "energy": 1023,
+      "x": 70,
+      "y": 83
+    },
+    {
+      "id": 96,
+      "lineage": 96,
+      "cell": 2277,
+      "energy": 1023,
+      "x": 69,
+      "y": 23
+    },
+    {
+      "id": 97,
+      "lineage": 1,
+      "cell": 1250,
+      "energy": 1023,
+      "x": 2,
+      "y": 13
+    },
+    {
+      "id": 98,
+      "lineage": 2,
+      "cell": 5090,
+      "energy": 1023,
+      "x": 2,
+      "y": 53
+    },
+    {
+      "id": 99,
+      "lineage": 3,
+      "cell": 2677,
+      "energy": 1023,
+      "x": 85,
+      "y": 27
+    },
+    {
+      "id": 100,
+      "lineage": 4,
+      "cell": 2984,
+      "energy": 1023,
+      "x": 8,
+      "y": 31
+    },
+    {
+      "id": 101,
+      "lineage": 5,
+      "cell": 5421,
+      "energy": 1023,
+      "x": 45,
+      "y": 56
+    },
+    {
+      "id": 102,
+      "lineage": 6,
+      "cell": 8886,
+      "energy": 1023,
+      "x": 54,
+      "y": 92
+    },
+    {
+      "id": 103,
+      "lineage": 7,
+      "cell": 1485,
+      "energy": 1023,
+      "x": 45,
+      "y": 15
+    },
+    {
+      "id": 104,
+      "lineage": 8,
+      "cell": 3974,
+      "energy": 1023,
+      "x": 38,
+      "y": 41
+    },
+    {
+      "id": 105,
+      "lineage": 9,
+      "cell": 5259,
+      "energy": 1023,
+      "x": 75,
+      "y": 54
+    },
+    {
+      "id": 106,
+      "lineage": 10,
+      "cell": 1355,
+      "energy": 1023,
+      "x": 11,
+      "y": 14
+    },
+    {
+      "id": 107,
+      "lineage": 11,
+      "cell": 4913,
+      "energy": 1017,
+      "x": 17,
+      "y": 51
+    },
+    {
+      "id": 108,
+      "lineage": 12,
+      "cell": 6330,
+      "energy": 1023,
+      "x": 90,
+      "y": 65
+    },
+    {
+      "id": 109,
+      "lineage": 14,
+      "cell": 8366,
+      "energy": 1023,
+      "x": 14,
+      "y": 87
+    },
+    {
+      "id": 110,
+      "lineage": 15,
+      "cell": 7148,
+      "energy": 1023,
+      "x": 44,
+      "y": 74
+    },
+    {
+      "id": 111,
+      "lineage": 16,
+      "cell": 5959,
+      "energy": 1008,
+      "x": 7,
+      "y": 62
+    },
+    {
+      "id": 112,
+      "lineage": 17,
+      "cell": 3292,
+      "energy": 1023,
+      "x": 28,
+      "y": 34
+    },
+    {
+      "id": 113,
+      "lineage": 18,
+      "cell": 5686,
+      "energy": 1023,
+      "x": 22,
+      "y": 59
+    },
+    {
+      "id": 114,
+      "lineage": 19,
+      "cell": 2348,
+      "energy": 1023,
+      "x": 44,
+      "y": 24
+    },
+    {
+      "id": 115,
+      "lineage": 20,
+      "cell": 7645,
+      "energy": 1023,
+      "x": 61,
+      "y": 79
+    },
+    {
+      "id": 116,
+      "lineage": 21,
+      "cell": 7115,
+      "energy": 1023,
+      "x": 11,
+      "y": 74
+    },
+    {
+      "id": 117,
+      "lineage": 22,
+      "cell": 231,
+      "energy": 1019,
+      "x": 39,
+      "y": 2
+    },
+    {
+      "id": 118,
+      "lineage": 23,
+      "cell": 8462,
+      "energy": 1023,
+      "x": 14,
+      "y": 88
+    },
+    {
+      "id": 119,
+      "lineage": 24,
+      "cell": 7343,
+      "energy": 1023,
+      "x": 47,
+      "y": 76
+    },
+    {
+      "id": 120,
+      "lineage": 25,
+      "cell": 4351,
+      "energy": 1023,
+      "x": 31,
+      "y": 45
+    },
+    {
+      "id": 121,
+      "lineage": 26,
+      "cell": 6561,
+      "energy": 1017,
+      "x": 33,
+      "y": 68
+    },
+    {
+      "id": 122,
+      "lineage": 27,
+      "cell": 1884,
+      "energy": 1023,
+      "x": 60,
+      "y": 19
+    },
+    {
+      "id": 123,
+      "lineage": 28,
+      "cell": 922,
+      "energy": 1023,
+      "x": 58,
+      "y": 9
+    },
+    {
+      "id": 124,
+      "lineage": 29,
+      "cell": 5267,
+      "energy": 1023,
+      "x": 83,
+      "y": 54
+    },
+    {
+      "id": 125,
+      "lineage": 30,
+      "cell": 5439,
+      "energy": 1023,
+      "x": 63,
+      "y": 56
+    },
+    {
+      "id": 126,
+      "lineage": 31,
+      "cell": 3008,
+      "energy": 1023,
+      "x": 32,
+      "y": 31
+    },
+    {
+      "id": 127,
+      "lineage": 32,
+      "cell": 7787,
+      "energy": 1023,
+      "x": 11,
+      "y": 81
+    },
+    {
+      "id": 128,
+      "lineage": 33,
+      "cell": 775,
+      "energy": 1023,
+      "x": 7,
+      "y": 8
+    },
+    {
+      "id": 129,
+      "lineage": 34,
+      "cell": 5647,
+      "energy": 1023,
+      "x": 79,
+      "y": 58
+    },
+    {
+      "id": 130,
+      "lineage": 35,
+      "cell": 3900,
+      "energy": 1023,
+      "x": 60,
+      "y": 40
+    },
+    {
+      "id": 131,
+      "lineage": 36,
+      "cell": 6926,
+      "energy": 1023,
+      "x": 14,
+      "y": 72
+    },
+    {
+      "id": 132,
+      "lineage": 37,
+      "cell": 8553,
+      "energy": 1023,
+      "x": 9,
+      "y": 89
+    },
+    {
+      "id": 133,
+      "lineage": 38,
+      "cell": 4012,
+      "energy": 1023,
+      "x": 76,
+      "y": 41
+    },
+    {
+      "id": 134,
+      "lineage": 39,
+      "cell": 6412,
+      "energy": 1023,
+      "x": 76,
+      "y": 66
+    },
+    {
+      "id": 135,
+      "lineage": 40,
+      "cell": 8467,
+      "energy": 1023,
+      "x": 19,
+      "y": 88
+    },
+    {
+      "id": 136,
+      "lineage": 41,
+      "cell": 5977,
+      "energy": 1023,
+      "x": 25,
+      "y": 62
+    },
+    {
+      "id": 137,
+      "lineage": 42,
+      "cell": 5957,
+      "energy": 1023,
+      "x": 5,
+      "y": 62
+    },
+    {
+      "id": 138,
+      "lineage": 43,
+      "cell": 8774,
+      "energy": 1023,
+      "x": 38,
+      "y": 91
+    },
+    {
+      "id": 139,
+      "lineage": 44,
+      "cell": 2602,
+      "energy": 1023,
+      "x": 10,
+      "y": 27
+    },
+    {
+      "id": 140,
+      "lineage": 45,
+      "cell": 6075,
+      "energy": 1023,
+      "x": 27,
+      "y": 63
+    },
+    {
+      "id": 141,
+      "lineage": 46,
+      "cell": 7850,
+      "energy": 1023,
+      "x": 74,
+      "y": 81
+    },
+    {
+      "id": 142,
+      "lineage": 47,
+      "cell": 6645,
+      "energy": 1023,
+      "x": 21,
+      "y": 69
+    },
+    {
+      "id": 143,
+      "lineage": 48,
+      "cell": 3192,
+      "energy": 1023,
+      "x": 24,
+      "y": 33
+    },
+    {
+      "id": 144,
+      "lineage": 49,
+      "cell": 4391,
+      "energy": 1023,
+      "x": 71,
+      "y": 45
+    },
+    {
+      "id": 145,
+      "lineage": 50,
+      "cell": 3044,
+      "energy": 1023,
+      "x": 68,
+      "y": 31
+    },
+    {
+      "id": 146,
+      "lineage": 51,
+      "cell": 44,
+      "energy": 1023,
+      "x": 44,
+      "y": 0
+    },
+    {
+      "id": 147,
+      "lineage": 52,
+      "cell": 7223,
+      "energy": 1023,
+      "x": 23,
+      "y": 75
+    },
+    {
+      "id": 148,
+      "lineage": 53,
+      "cell": 8347,
+      "energy": 1023,
+      "x": 91,
+      "y": 86
+    },
+    {
+      "id": 149,
+      "lineage": 55,
+      "cell": 8250,
+      "energy": 1023,
+      "x": 90,
+      "y": 85
+    },
+    {
+      "id": 150,
+      "lineage": 56,
+      "cell": 6356,
+      "energy": 1023,
+      "x": 20,
+      "y": 66
+    },
+    {
+      "id": 151,
+      "lineage": 57,
+      "cell": 4160,
+      "energy": 1019,
+      "x": 32,
+      "y": 43
+    },
+    {
+      "id": 152,
+      "lineage": 58,
+      "cell": 6498,
+      "energy": 1023,
+      "x": 66,
+      "y": 67
+    },
+    {
+      "id": 153,
+      "lineage": 59,
+      "cell": 220,
+      "energy": 1023,
+      "x": 28,
+      "y": 2
+    },
+    {
+      "id": 154,
+      "lineage": 60,
+      "cell": 5230,
+      "energy": 1023,
+      "x": 46,
+      "y": 54
+    },
+    {
+      "id": 155,
+      "lineage": 61,
+      "cell": 8950,
+      "energy": 1023,
+      "x": 22,
+      "y": 93
+    },
+    {
+      "id": 156,
+      "lineage": 62,
+      "cell": 2786,
+      "energy": 1023,
+      "x": 2,
+      "y": 29
+    },
+    {
+      "id": 157,
+      "lineage": 63,
+      "cell": 8001,
+      "energy": 1023,
+      "x": 33,
+      "y": 83
+    },
+    {
+      "id": 158,
+      "lineage": 64,
+      "cell": 3551,
+      "energy": 1023,
+      "x": 95,
+      "y": 36
+    },
+    {
+      "id": 159,
+      "lineage": 65,
+      "cell": 709,
+      "energy": 1023,
+      "x": 37,
+      "y": 7
+    },
+    {
+      "id": 160,
+      "lineage": 66,
+      "cell": 5112,
+      "energy": 1023,
+      "x": 24,
+      "y": 53
+    },
+    {
+      "id": 161,
+      "lineage": 67,
+      "cell": 5011,
+      "energy": 1023,
+      "x": 19,
+      "y": 52
+    },
+    {
+      "id": 162,
+      "lineage": 68,
+      "cell": 6540,
+      "energy": 1023,
+      "x": 12,
+      "y": 68
+    },
+    {
+      "id": 163,
+      "lineage": 69,
+      "cell": 8508,
+      "energy": 1023,
+      "x": 60,
+      "y": 88
+    },
+    {
+      "id": 164,
+      "lineage": 70,
+      "cell": 3951,
+      "energy": 1023,
+      "x": 15,
+      "y": 41
+    },
+    {
+      "id": 165,
+      "lineage": 71,
+      "cell": 6210,
+      "energy": 1023,
+      "x": 66,
+      "y": 64
+    },
+    {
+      "id": 166,
+      "lineage": 72,
+      "cell": 7024,
+      "energy": 1023,
+      "x": 16,
+      "y": 73
+    },
+    {
+      "id": 167,
+      "lineage": 73,
+      "cell": 4048,
+      "energy": 1023,
+      "x": 16,
+      "y": 42
+    },
+    {
+      "id": 168,
+      "lineage": 74,
+      "cell": 6074,
+      "energy": 1023,
+      "x": 26,
+      "y": 63
+    },
+    {
+      "id": 169,
+      "lineage": 75,
+      "cell": 2716,
+      "energy": 1023,
+      "x": 28,
+      "y": 28
+    },
+    {
+      "id": 170,
+      "lineage": 76,
+      "cell": 3500,
+      "energy": 1023,
+      "x": 44,
+      "y": 36
+    },
+    {
+      "id": 171,
+      "lineage": 77,
+      "cell": 5215,
+      "energy": 1023,
+      "x": 31,
+      "y": 54
+    },
+    {
+      "id": 172,
+      "lineage": 78,
+      "cell": 5485,
+      "energy": 1023,
+      "x": 13,
+      "y": 57
+    },
+    {
+      "id": 173,
+      "lineage": 79,
+      "cell": 3599,
+      "energy": 1023,
+      "x": 47,
+      "y": 37
+    },
+    {
+      "id": 174,
+      "lineage": 80,
+      "cell": 7605,
+      "energy": 1023,
+      "x": 21,
+      "y": 79
+    },
+    {
+      "id": 175,
+      "lineage": 81,
+      "cell": 5484,
+      "energy": 1014,
+      "x": 12,
+      "y": 57
+    },
+    {
+      "id": 176,
+      "lineage": 82,
+      "cell": 1477,
+      "energy": 1023,
+      "x": 37,
+      "y": 15
+    },
+    {
+      "id": 177,
+      "lineage": 83,
+      "cell": 3117,
+      "energy": 1023,
+      "x": 45,
+      "y": 32
+    },
+    {
+      "id": 178,
+      "lineage": 84,
+      "cell": 787,
+      "energy": 1023,
+      "x": 19,
+      "y": 8
+    },
+    {
+      "id": 179,
+      "lineage": 85,
+      "cell": 8375,
+      "energy": 1023,
+      "x": 23,
+      "y": 87
+    },
+    {
+      "id": 180,
+      "lineage": 86,
+      "cell": 6906,
+      "energy": 1023,
+      "x": 90,
+      "y": 71
+    },
+    {
+      "id": 181,
+      "lineage": 87,
+      "cell": 8646,
+      "energy": 1023,
+      "x": 6,
+      "y": 90
+    },
+    {
+      "id": 182,
+      "lineage": 88,
+      "cell": 4630,
+      "energy": 1023,
+      "x": 22,
+      "y": 48
+    },
+    {
+      "id": 183,
+      "lineage": 89,
+      "cell": 6349,
+      "energy": 980,
+      "x": 13,
+      "y": 66
+    },
+    {
+      "id": 184,
+      "lineage": 90,
+      "cell": 5408,
+      "energy": 1023,
+      "x": 32,
+      "y": 56
+    },
+    {
+      "id": 185,
+      "lineage": 91,
+      "cell": 2703,
+      "energy": 1023,
+      "x": 15,
+      "y": 28
+    },
+    {
+      "id": 186,
+      "lineage": 92,
+      "cell": 2321,
+      "energy": 1023,
+      "x": 17,
+      "y": 24
+    },
+    {
+      "id": 187,
+      "lineage": 93,
+      "cell": 2058,
+      "energy": 1023,
+      "x": 42,
+      "y": 21
+    },
+    {
+      "id": 188,
+      "lineage": 94,
+      "cell": 4565,
+      "energy": 1023,
+      "x": 53,
+      "y": 47
+    },
+    {
+      "id": 189,
+      "lineage": 95,
+      "cell": 8211,
+      "energy": 1023,
+      "x": 51,
+      "y": 85
+    },
+    {
+      "id": 190,
+      "lineage": 96,
+      "cell": 558,
+      "energy": 1023,
+      "x": 78,
+      "y": 5
+    },
+    {
+      "id": 191,
+      "lineage": 6,
+      "cell": 8795,
+      "energy": 1023,
+      "x": 59,
+      "y": 91
+    },
+    {
+      "id": 192,
+      "lineage": 9,
+      "cell": 7546,
+      "energy": 1023,
+      "x": 58,
+      "y": 78
+    },
+    {
+      "id": 193,
+      "lineage": 13,
+      "cell": 6346,
+      "energy": 1023,
+      "x": 10,
+      "y": 66
+    },
+    {
+      "id": 194,
+      "lineage": 15,
+      "cell": 6382,
+      "energy": 1023,
+      "x": 46,
+      "y": 66
+    },
+    {
+      "id": 195,
+      "lineage": 16,
+      "cell": 6068,
+      "energy": 973,
+      "x": 20,
+      "y": 63
+    },
+    {
+      "id": 196,
+      "lineage": 21,
+      "cell": 6252,
+      "energy": 1018,
+      "x": 12,
+      "y": 65
+    },
+    {
+      "id": 197,
+      "lineage": 22,
+      "cell": 23,
+      "energy": 1023,
+      "x": 23,
+      "y": 0
+    },
+    {
+      "id": 198,
+      "lineage": 24,
+      "cell": 8984,
+      "energy": 1023,
+      "x": 56,
+      "y": 93
+    },
+    {
+      "id": 199,
+      "lineage": 25,
+      "cell": 4712,
+      "energy": 1023,
+      "x": 8,
+      "y": 49
+    },
+    {
+      "id": 200,
+      "lineage": 26,
+      "cell": 4539,
+      "energy": 1018,
+      "x": 27,
+      "y": 47
+    },
+    {
+      "id": 201,
+      "lineage": 27,
+      "cell": 94,
+      "energy": 1023,
+      "x": 94,
+      "y": 0
+    },
+    {
+      "id": 202,
+      "lineage": 28,
+      "cell": 1203,
+      "energy": 1023,
+      "x": 51,
+      "y": 12
+    },
+    {
+      "id": 203,
+      "lineage": 32,
+      "cell": 7110,
+      "energy": 1023,
+      "x": 6,
+      "y": 74
+    },
+    {
+      "id": 204,
+      "lineage": 33,
+      "cell": 3196,
+      "energy": 1023,
+      "x": 28,
+      "y": 33
+    },
+    {
+      "id": 205,
+      "lineage": 39,
+      "cell": 7093,
+      "energy": 1023,
+      "x": 85,
+      "y": 73
+    },
+    {
+      "id": 206,
+      "lineage": 40,
+      "cell": 8577,
+      "energy": 1023,
+      "x": 33,
+      "y": 89
+    },
+    {
+      "id": 207,
+      "lineage": 41,
+      "cell": 1927,
+      "energy": 1023,
+      "x": 7,
+      "y": 20
+    },
+    {
+      "id": 208,
+      "lineage": 44,
+      "cell": 4232,
+      "energy": 1023,
+      "x": 8,
+      "y": 44
+    },
+    {
+      "id": 209,
+      "lineage": 45,
+      "cell": 3688,
+      "energy": 1023,
+      "x": 40,
+      "y": 38
+    },
+    {
+      "id": 210,
+      "lineage": 49,
+      "cell": 4493,
+      "energy": 1018,
+      "x": 77,
+      "y": 46
+    },
+    {
+      "id": 211,
+      "lineage": 50,
+      "cell": 2934,
+      "energy": 1023,
+      "x": 54,
+      "y": 30
+    },
+    {
+      "id": 212,
+      "lineage": 54,
+      "cell": 4173,
+      "energy": 1023,
+      "x": 45,
+      "y": 43
+    },
+    {
+      "id": 213,
+      "lineage": 56,
+      "cell": 7631,
+      "energy": 1023,
+      "x": 47,
+      "y": 79
+    },
+    {
+      "id": 214,
+      "lineage": 58,
+      "cell": 7728,
+      "energy": 1023,
+      "x": 48,
+      "y": 80
+    },
+    {
+      "id": 215,
+      "lineage": 59,
+      "cell": 1177,
+      "energy": 1023,
+      "x": 25,
+      "y": 12
+    },
+    {
+      "id": 216,
+      "lineage": 60,
+      "cell": 3780,
+      "energy": 1023,
+      "x": 36,
+      "y": 39
+    },
+    {
+      "id": 217,
+      "lineage": 62,
+      "cell": 4896,
+      "energy": 1023,
+      "x": 0,
+      "y": 51
+    },
+    {
+      "id": 218,
+      "lineage": 64,
+      "cell": 3837,
+      "energy": 1023,
+      "x": 93,
+      "y": 39
+    },
+    {
+      "id": 219,
+      "lineage": 68,
+      "cell": 5765,
+      "energy": 1023,
+      "x": 5,
+      "y": 60
+    },
+    {
+      "id": 220,
+      "lineage": 69,
+      "cell": 7659,
+      "energy": 1023,
+      "x": 75,
+      "y": 79
+    },
+    {
+      "id": 221,
+      "lineage": 70,
+      "cell": 4033,
+      "energy": 1023,
+      "x": 1,
+      "y": 42
+    },
+    {
+      "id": 222,
+      "lineage": 74,
+      "cell": 7800,
+      "energy": 1023,
+      "x": 24,
+      "y": 81
+    },
+    {
+      "id": 223,
+      "lineage": 75,
+      "cell": 1645,
+      "energy": 1023,
+      "x": 13,
+      "y": 17
+    },
+    {
+      "id": 224,
+      "lineage": 76,
+      "cell": 3214,
+      "energy": 999,
+      "x": 46,
+      "y": 33
+    },
+    {
+      "id": 225,
+      "lineage": 77,
+      "cell": 3274,
+      "energy": 1023,
+      "x": 10,
+      "y": 34
+    },
+    {
+      "id": 226,
+      "lineage": 80,
+      "cell": 6264,
+      "energy": 973,
+      "x": 24,
+      "y": 65
+    },
+    {
+      "id": 227,
+      "lineage": 82,
+      "cell": 101,
+      "energy": 1023,
+      "x": 5,
+      "y": 1
+    },
+    {
+      "id": 228,
+      "lineage": 83,
+      "cell": 2624,
+      "energy": 1023,
+      "x": 32,
+      "y": 27
+    },
+    {
+      "id": 229,
+      "lineage": 90,
+      "cell": 7548,
+      "energy": 1023,
+      "x": 60,
+      "y": 78
+    },
+    {
+      "id": 230,
+      "lineage": 91,
+      "cell": 3170,
+      "energy": 1023,
+      "x": 2,
+      "y": 33
+    },
+    {
+      "id": 231,
+      "lineage": 92,
+      "cell": 4051,
+      "energy": 1023,
+      "x": 19,
+      "y": 42
+    },
+    {
+      "id": 232,
+      "lineage": 93,
+      "cell": 2151,
+      "energy": 1023,
+      "x": 39,
+      "y": 22
+    },
+    {
+      "id": 233,
+      "lineage": 96,
+      "cell": 1225,
+      "energy": 1023,
+      "x": 73,
+      "y": 12
+    },
+    {
+      "id": 234,
+      "lineage": 4,
+      "cell": 307,
+      "energy": 1023,
+      "x": 19,
+      "y": 3
+    },
+    {
+      "id": 235,
+      "lineage": 23,
+      "cell": 5762,
+      "energy": 1023,
+      "x": 2,
+      "y": 60
+    },
+    {
+      "id": 236,
+      "lineage": 35,
+      "cell": 3829,
+      "energy": 1023,
+      "x": 85,
+      "y": 39
+    },
+    {
+      "id": 237,
+      "lineage": 37,
+      "cell": 8167,
+      "energy": 1023,
+      "x": 7,
+      "y": 85
+    },
+    {
+      "id": 238,
+      "lineage": 38,
+      "cell": 4673,
+      "energy": 1023,
+      "x": 65,
+      "y": 48
+    },
+    {
+      "id": 239,
+      "lineage": 47,
+      "cell": 8377,
+      "energy": 1023,
+      "x": 25,
+      "y": 87
+    },
+    {
+      "id": 240,
+      "lineage": 66,
+      "cell": 2208,
+      "energy": 1023,
+      "x": 0,
+      "y": 23
+    },
+    {
+      "id": 241,
+      "lineage": 72,
+      "cell": 5603,
+      "energy": 1018,
+      "x": 35,
+      "y": 58
+    },
+    {
+      "id": 242,
+      "lineage": 96,
+      "cell": 85,
+      "energy": 1023,
+      "x": 85,
+      "y": 0
+    },
+    {
+      "id": 243,
+      "lineage": 1,
+      "cell": 102,
+      "energy": 1023,
+      "x": 6,
+      "y": 1
+    },
+    {
+      "id": 244,
+      "lineage": 15,
+      "cell": 8019,
+      "energy": 1023,
+      "x": 51,
+      "y": 83
+    },
+    {
+      "id": 245,
+      "lineage": 18,
+      "cell": 5132,
+      "energy": 988,
+      "x": 44,
+      "y": 53
+    },
+    {
+      "id": 246,
+      "lineage": 22,
+      "cell": 1449,
+      "energy": 1023,
+      "x": 9,
+      "y": 15
+    },
+    {
+      "id": 247,
+      "lineage": 26,
+      "cell": 3670,
+      "energy": 1007,
+      "x": 22,
+      "y": 38
+    },
+    {
+      "id": 248,
+      "lineage": 31,
+      "cell": 4648,
+      "energy": 1023,
+      "x": 40,
+      "y": 48
+    },
+    {
+      "id": 249,
+      "lineage": 33,
+      "cell": 1470,
+      "energy": 1023,
+      "x": 30,
+      "y": 15
+    },
+    {
+      "id": 250,
+      "lineage": 39,
+      "cell": 7675,
+      "energy": 1023,
+      "x": 91,
+      "y": 79
+    },
+    {
+      "id": 251,
+      "lineage": 45,
+      "cell": 5417,
+      "energy": 1023,
+      "x": 41,
+      "y": 56
+    },
+    {
+      "id": 252,
+      "lineage": 52,
+      "cell": 7690,
+      "energy": 1023,
+      "x": 10,
+      "y": 80
+    },
+    {
+      "id": 253,
+      "lineage": 53,
+      "cell": 6688,
+      "energy": 1023,
+      "x": 64,
+      "y": 69
+    },
+    {
+      "id": 254,
+      "lineage": 58,
+      "cell": 7164,
+      "energy": 1023,
+      "x": 60,
+      "y": 74
+    },
+    {
+      "id": 255,
+      "lineage": 61,
+      "cell": 8687,
+      "energy": 1023,
+      "x": 47,
+      "y": 90
+    },
+    {
+      "id": 256,
+      "lineage": 67,
+      "cell": 6737,
+      "energy": 1023,
+      "x": 17,
+      "y": 70
+    },
+    {
+      "id": 257,
+      "lineage": 69,
+      "cell": 9023,
+      "energy": 1023,
+      "x": 95,
+      "y": 93
+    },
+    {
+      "id": 258,
+      "lineage": 78,
+      "cell": 4825,
+      "energy": 1023,
+      "x": 25,
+      "y": 50
+    },
+    {
+      "id": 259,
+      "lineage": 79,
+      "cell": 5234,
+      "energy": 1023,
+      "x": 50,
+      "y": 54
+    },
+    {
+      "id": 260,
+      "lineage": 80,
+      "cell": 6173,
+      "energy": 1023,
+      "x": 29,
+      "y": 64
+    },
+    {
+      "id": 261,
+      "lineage": 83,
+      "cell": 3875,
+      "energy": 1023,
+      "x": 35,
+      "y": 40
+    },
+    {
+      "id": 262,
+      "lineage": 92,
+      "cell": 2141,
+      "energy": 1023,
+      "x": 29,
+      "y": 22
+    },
+    {
+      "id": 263,
+      "lineage": 93,
+      "cell": 906,
+      "energy": 1023,
+      "x": 42,
+      "y": 9
+    },
+    {
+      "id": 264,
+      "lineage": 6,
+      "cell": 4870,
+      "energy": 1023,
+      "x": 70,
+      "y": 50
+    },
+    {
+      "id": 265,
+      "lineage": 8,
+      "cell": 3121,
+      "energy": 1023,
+      "x": 49,
+      "y": 32
+    },
+    {
+      "id": 266,
+      "lineage": 9,
+      "cell": 4555,
+      "energy": 1023,
+      "x": 43,
+      "y": 47
+    },
+    {
+      "id": 267,
+      "lineage": 10,
+      "cell": 587,
+      "energy": 1023,
+      "x": 11,
+      "y": 6
+    },
+    {
+      "id": 268,
+      "lineage": 16,
+      "cell": 5872,
+      "energy": 1023,
+      "x": 16,
+      "y": 61
+    },
+    {
+      "id": 269,
+      "lineage": 17,
+      "cell": 3872,
+      "energy": 1023,
+      "x": 32,
+      "y": 40
+    },
+    {
+      "id": 270,
+      "lineage": 25,
+      "cell": 4622,
+      "energy": 1023,
+      "x": 14,
+      "y": 48
+    },
+    {
+      "id": 271,
+      "lineage": 28,
+      "cell": 529,
+      "energy": 1023,
+      "x": 49,
+      "y": 5
+    },
+    {
+      "id": 272,
+      "lineage": 30,
+      "cell": 4971,
+      "energy": 1023,
+      "x": 75,
+      "y": 51
+    },
+    {
+      "id": 273,
+      "lineage": 32,
+      "cell": 8468,
+      "energy": 1023,
+      "x": 20,
+      "y": 88
+    },
+    {
+      "id": 274,
+      "lineage": 34,
+      "cell": 4851,
+      "energy": 1023,
+      "x": 51,
+      "y": 50
+    },
+    {
+      "id": 275,
+      "lineage": 41,
+      "cell": 1537,
+      "energy": 1023,
+      "x": 1,
+      "y": 16
+    },
+    {
+      "id": 276,
+      "lineage": 43,
+      "cell": 8382,
+      "energy": 1023,
+      "x": 30,
+      "y": 87
+    },
+    {
+      "id": 277,
+      "lineage": 44,
+      "cell": 3747,
+      "energy": 1023,
+      "x": 3,
+      "y": 39
+    },
+    {
+      "id": 278,
+      "lineage": 48,
+      "cell": 2048,
+      "energy": 1023,
+      "x": 32,
+      "y": 21
+    },
+    {
+      "id": 279,
+      "lineage": 49,
+      "cell": 4300,
+      "energy": 1023,
+      "x": 76,
+      "y": 44
+    },
+    {
+      "id": 280,
+      "lineage": 56,
+      "cell": 8587,
+      "energy": 1023,
+      "x": 43,
+      "y": 89
+    },
+    {
+      "id": 281,
+      "lineage": 57,
+      "cell": 3772,
+      "energy": 1023,
+      "x": 28,
+      "y": 39
+    },
+    {
+      "id": 282,
+      "lineage": 62,
+      "cell": 3863,
+      "energy": 1023,
+      "x": 23,
+      "y": 40
+    },
+    {
+      "id": 283,
+      "lineage": 68,
+      "cell": 5392,
+      "energy": 1023,
+      "x": 16,
+      "y": 56
+    },
+    {
+      "id": 284,
+      "lineage": 71,
+      "cell": 6804,
+      "energy": 1023,
+      "x": 84,
+      "y": 70
+    },
+    {
+      "id": 285,
+      "lineage": 74,
+      "cell": 7507,
+      "energy": 1023,
+      "x": 19,
+      "y": 78
+    },
+    {
+      "id": 286,
+      "lineage": 77,
+      "cell": 3575,
+      "energy": 1023,
+      "x": 23,
+      "y": 37
+    },
+    {
+      "id": 287,
+      "lineage": 86,
+      "cell": 2005,
+      "energy": 1023,
+      "x": 85,
+      "y": 20
+    },
+    {
+      "id": 288,
+      "lineage": 89,
+      "cell": 6730,
+      "energy": 1023,
+      "x": 10,
+      "y": 70
+    },
+    {
+      "id": 289,
+      "lineage": 90,
+      "cell": 6641,
+      "energy": 1023,
+      "x": 17,
+      "y": 69
+    },
+    {
+      "id": 290,
+      "lineage": 91,
+      "cell": 1057,
+      "energy": 1023,
+      "x": 1,
+      "y": 11
+    },
+    {
+      "id": 291,
+      "lineage": 95,
+      "cell": 7950,
+      "energy": 1023,
+      "x": 78,
+      "y": 82
+    },
+    {
+      "id": 292,
+      "lineage": 12,
+      "cell": 6910,
+      "energy": 1017,
+      "x": 94,
+      "y": 71
+    },
+    {
+      "id": 293,
+      "lineage": 21,
+      "cell": 6065,
+      "energy": 1023,
+      "x": 17,
+      "y": 63
+    },
+    {
+      "id": 294,
+      "lineage": 27,
+      "cell": 3444,
+      "energy": 1023,
+      "x": 84,
+      "y": 35
+    },
+    {
+      "id": 295,
+      "lineage": 36,
+      "cell": 6156,
+      "energy": 1023,
+      "x": 12,
+      "y": 64
+    },
+    {
+      "id": 296,
+      "lineage": 42,
+      "cell": 5186,
+      "energy": 1021,
+      "x": 2,
+      "y": 54
+    },
+    {
+      "id": 297,
+      "lineage": 46,
+      "cell": 8311,
+      "energy": 1023,
+      "x": 55,
+      "y": 86
+    },
+    {
+      "id": 298,
+      "lineage": 50,
+      "cell": 2944,
+      "energy": 1023,
+      "x": 64,
+      "y": 30
+    },
+    {
+      "id": 299,
+      "lineage": 59,
+      "cell": 224,
+      "energy": 1023,
+      "x": 32,
+      "y": 2
+    },
+    {
+      "id": 300,
+      "lineage": 60,
+      "cell": 4117,
+      "energy": 1023,
+      "x": 85,
+      "y": 42
+    },
+    {
+      "id": 301,
+      "lineage": 64,
+      "cell": 3355,
+      "energy": 1023,
+      "x": 91,
+      "y": 34
+    },
+    {
+      "id": 302,
+      "lineage": 75,
+      "cell": 497,
+      "energy": 1023,
+      "x": 17,
+      "y": 5
+    },
+    {
+      "id": 303,
+      "lineage": 76,
+      "cell": 3105,
+      "energy": 1023,
+      "x": 33,
+      "y": 32
+    },
+    {
+      "id": 304,
+      "lineage": 81,
+      "cell": 5383,
+      "energy": 1023,
+      "x": 7,
+      "y": 56
+    },
+    {
+      "id": 305,
+      "lineage": 82,
+      "cell": 1287,
+      "energy": 1023,
+      "x": 39,
+      "y": 13
+    },
+    {
+      "id": 306,
+      "lineage": 88,
+      "cell": 4345,
+      "energy": 988,
+      "x": 25,
+      "y": 45
+    },
+    {
+      "id": 307,
+      "lineage": 94,
+      "cell": 5228,
+      "energy": 1023,
+      "x": 44,
+      "y": 54
+    },
+    {
+      "id": 308,
+      "lineage": 96,
+      "cell": 380,
+      "energy": 1023,
+      "x": 92,
+      "y": 3
+    },
+    {
+      "id": 309,
+      "lineage": 3,
+      "cell": 1525,
+      "energy": 1023,
+      "x": 85,
+      "y": 15
+    },
+    {
+      "id": 310,
+      "lineage": 4,
+      "cell": 1251,
+      "energy": 1023,
+      "x": 3,
+      "y": 13
+    },
+    {
+      "id": 311,
+      "lineage": 5,
+      "cell": 5904,
+      "energy": 1023,
+      "x": 48,
+      "y": 61
+    },
+    {
+      "id": 312,
+      "lineage": 15,
+      "cell": 6479,
+      "energy": 1023,
+      "x": 47,
+      "y": 67
+    },
+    {
+      "id": 313,
+      "lineage": 20,
+      "cell": 8029,
+      "energy": 1023,
+      "x": 61,
+      "y": 83
+    },
+    {
+      "id": 314,
+      "lineage": 22,
+      "cell": 594,
+      "energy": 1023,
+      "x": 18,
+      "y": 6
+    },
+    {
+      "id": 315,
+      "lineage": 23,
+      "cell": 7015,
+      "energy": 1023,
+      "x": 7,
+      "y": 73
+    },
+    {
+      "id": 316,
+      "lineage": 26,
+      "cell": 5012,
+      "energy": 1023,
+      "x": 20,
+      "y": 52
+    },
+    {
+      "id": 317,
+      "lineage": 33,
+      "cell": 2506,
+      "energy": 1023,
+      "x": 10,
+      "y": 26
+    },
+    {
+      "id": 318,
+      "lineage": 39,
+      "cell": 7572,
+      "energy": 1023,
+      "x": 84,
+      "y": 78
+    },
+    {
+      "id": 319,
+      "lineage": 45,
+      "cell": 4728,
+      "energy": 1011,
+      "x": 24,
+      "y": 49
+    },
+    {
+      "id": 320,
+      "lineage": 58,
+      "cell": 6573,
+      "energy": 1023,
+      "x": 45,
+      "y": 68
+    },
+    {
+      "id": 321,
+      "lineage": 69,
+      "cell": 4163,
+      "energy": 1023,
+      "x": 35,
+      "y": 43
+    },
+    {
+      "id": 322,
+      "lineage": 70,
+      "cell": 4325,
+      "energy": 1023,
+      "x": 5,
+      "y": 45
+    },
+    {
+      "id": 323,
+      "lineage": 72,
+      "cell": 9053,
+      "energy": 1023,
+      "x": 29,
+      "y": 94
+    },
+    {
+      "id": 324,
+      "lineage": 80,
+      "cell": 6752,
+      "energy": 1023,
+      "x": 32,
+      "y": 70
+    },
+    {
+      "id": 325,
+      "lineage": 83,
+      "cell": 3673,
+      "energy": 1023,
+      "x": 25,
+      "y": 38
+    },
+    {
+      "id": 326,
+      "lineage": 84,
+      "cell": 1825,
+      "energy": 1023,
+      "x": 1,
+      "y": 19
+    },
+    {
+      "id": 327,
+      "lineage": 92,
+      "cell": 3572,
+      "energy": 1023,
+      "x": 20,
+      "y": 37
+    },
+    {
+      "id": 328,
+      "lineage": 93,
+      "cell": 2438,
+      "energy": 1023,
+      "x": 38,
+      "y": 25
+    },
+    {
+      "id": 329,
+      "lineage": 2,
+      "cell": 5283,
+      "energy": 1023,
+      "x": 3,
+      "y": 55
+    },
+    {
+      "id": 330,
+      "lineage": 9,
+      "cell": 6771,
+      "energy": 1023,
+      "x": 51,
+      "y": 70
+    },
+    {
+      "id": 331,
+      "lineage": 14,
+      "cell": 7393,
+      "energy": 1023,
+      "x": 1,
+      "y": 77
+    },
+    {
+      "id": 332,
+      "lineage": 16,
+      "cell": 6058,
+      "energy": 997,
+      "x": 10,
+      "y": 63
+    },
+    {
+      "id": 333,
+      "lineage": 18,
+      "cell": 7715,
+      "energy": 1023,
+      "x": 35,
+      "y": 80
+    },
+    {
+      "id": 334,
+      "lineage": 24,
+      "cell": 7517,
+      "energy": 1023,
+      "x": 29,
+      "y": 78
+    },
+    {
+      "id": 335,
+      "lineage": 25,
+      "cell": 4909,
+      "energy": 1023,
+      "x": 13,
+      "y": 51
+    },
+    {
+      "id": 336,
+      "lineage": 28,
+      "cell": 1784,
+      "energy": 1023,
+      "x": 56,
+      "y": 18
+    },
+    {
+      "id": 337,
+      "lineage": 29,
+      "cell": 4107,
+      "energy": 1023,
+      "x": 75,
+      "y": 42
+    },
+    {
+      "id": 338,
+      "lineage": 40,
+      "cell": 8388,
+      "energy": 1023,
+      "x": 36,
+      "y": 87
+    },
+    {
+      "id": 339,
+      "lineage": 44,
+      "cell": 2024,
+      "energy": 1023,
+      "x": 8,
+      "y": 21
+    },
+    {
+      "id": 340,
+      "lineage": 52,
+      "cell": 7684,
+      "energy": 1023,
+      "x": 4,
+      "y": 80
+    },
+    {
+      "id": 341,
+      "lineage": 56,
+      "cell": 8195,
+      "energy": 1023,
+      "x": 35,
+      "y": 85
+    },
+    {
+      "id": 342,
+      "lineage": 61,
+      "cell": 7515,
+      "energy": 1023,
+      "x": 27,
+      "y": 78
+    },
+    {
+      "id": 343,
+      "lineage": 62,
+      "cell": 3669,
+      "energy": 1023,
+      "x": 21,
+      "y": 38
+    },
+    {
+      "id": 344,
+      "lineage": 65,
+      "cell": 351,
+      "energy": 1023,
+      "x": 63,
+      "y": 3
+    },
+    {
+      "id": 345,
+      "lineage": 73,
+      "cell": 5210,
+      "energy": 1023,
+      "x": 26,
+      "y": 54
+    },
+    {
+      "id": 346,
+      "lineage": 79,
+      "cell": 7451,
+      "energy": 1023,
+      "x": 59,
+      "y": 77
+    },
+    {
+      "id": 347,
+      "lineage": 85,
+      "cell": 6835,
+      "energy": 1023,
+      "x": 19,
+      "y": 71
+    },
+    {
+      "id": 348,
+      "lineage": 87,
+      "cell": 8547,
+      "energy": 1023,
+      "x": 3,
+      "y": 89
+    },
+    {
+      "id": 349,
+      "lineage": 91,
+      "cell": 3294,
+      "energy": 1023,
+      "x": 30,
+      "y": 34
+    },
+    {
+      "id": 350,
+      "lineage": 6,
+      "cell": 6495,
+      "energy": 1023,
+      "x": 63,
+      "y": 67
+    },
+    {
+      "id": 351,
+      "lineage": 7,
+      "cell": 1000,
+      "energy": 1023,
+      "x": 40,
+      "y": 10
+    },
+    {
+      "id": 352,
+      "lineage": 11,
+      "cell": 5673,
+      "energy": 1023,
+      "x": 9,
+      "y": 59
+    },
+    {
+      "id": 353,
+      "lineage": 19,
+      "cell": 1294,
+      "energy": 1023,
+      "x": 46,
+      "y": 13
+    },
+    {
+      "id": 354,
+      "lineage": 27,
+      "cell": 3247,
+      "energy": 1023,
+      "x": 79,
+      "y": 33
+    },
+    {
+      "id": 355,
+      "lineage": 32,
+      "cell": 6720,
+      "energy": 1018,
+      "x": 0,
+      "y": 70
+    },
+    {
+      "id": 356,
+      "lineage": 35,
+      "cell": 2661,
+      "energy": 1023,
+      "x": 69,
+      "y": 27
+    },
+    {
+      "id": 357,
+      "lineage": 38,
+      "cell": 5183,
+      "energy": 1023,
+      "x": 95,
+      "y": 53
+    },
+    {
+      "id": 358,
+      "lineage": 41,
+      "cell": 3800,
+      "energy": 1023,
+      "x": 56,
+      "y": 39
+    },
+    {
+      "id": 359,
+      "lineage": 49,
+      "cell": 4480,
+      "energy": 1023,
+      "x": 64,
+      "y": 46
+    },
+    {
+      "id": 360,
+      "lineage": 51,
+      "cell": 1102,
+      "energy": 1023,
+      "x": 46,
+      "y": 11
+    },
+    {
+      "id": 361,
+      "lineage": 63,
+      "cell": 7623,
+      "energy": 1023,
+      "x": 39,
+      "y": 79
+    },
+    {
+      "id": 362,
+      "lineage": 68,
+      "cell": 5393,
+      "energy": 1023,
+      "x": 17,
+      "y": 56
+    },
+    {
+      "id": 363,
+      "lineage": 74,
+      "cell": 5505,
+      "energy": 1023,
+      "x": 33,
+      "y": 57
+    },
+    {
+      "id": 364,
+      "lineage": 77,
+      "cell": 4341,
+      "energy": 1014,
+      "x": 21,
+      "y": 45
+    },
+    {
+      "id": 365,
+      "lineage": 89,
+      "cell": 7695,
+      "energy": 1018,
+      "x": 15,
+      "y": 80
+    },
+    {
+      "id": 366,
+      "lineage": 90,
+      "cell": 6258,
+      "energy": 1023,
+      "x": 18,
+      "y": 65
+    },
+    {
+      "id": 367,
+      "lineage": 96,
+      "cell": 1049,
+      "energy": 1023,
+      "x": 89,
+      "y": 10
+    },
+    {
+      "id": 368,
+      "lineage": 1,
+      "cell": 576,
+      "energy": 1023,
+      "x": 0,
+      "y": 6
+    },
+    {
+      "id": 369,
+      "lineage": 2,
+      "cell": 4705,
+      "energy": 1023,
+      "x": 1,
+      "y": 49
+    },
+    {
+      "id": 370,
+      "lineage": 3,
+      "cell": 2577,
+      "energy": 1023,
+      "x": 81,
+      "y": 26
+    },
+    {
+      "id": 371,
+      "lineage": 4,
+      "cell": 2310,
+      "energy": 1023,
+      "x": 6,
+      "y": 24
+    },
+    {
+      "id": 372,
+      "lineage": 5,
+      "cell": 5331,
+      "energy": 1023,
+      "x": 51,
+      "y": 55
+    },
+    {
+      "id": 373,
+      "lineage": 6,
+      "cell": 8874,
+      "energy": 1023,
+      "x": 42,
+      "y": 92
+    },
+    {
+      "id": 374,
+      "lineage": 7,
+      "cell": 1277,
+      "energy": 1023,
+      "x": 29,
+      "y": 13
+    },
+    {
+      "id": 375,
+      "lineage": 8,
+      "cell": 4854,
+      "energy": 1023,
+      "x": 54,
+      "y": 50
+    },
+    {
+      "id": 376,
+      "lineage": 9,
+      "cell": 4564,
+      "energy": 1023,
+      "x": 52,
+      "y": 47
+    },
+    {
+      "id": 377,
+      "lineage": 10,
+      "cell": 18,
+      "energy": 1023,
+      "x": 18,
+      "y": 0
+    },
+    {
+      "id": 378,
+      "lineage": 11,
+      "cell": 4721,
+      "energy": 1023,
+      "x": 17,
+      "y": 49
+    },
+    {
+      "id": 379,
+      "lineage": 12,
+      "cell": 5662,
+      "energy": 1002,
+      "x": 94,
+      "y": 58
+    },
+    {
+      "id": 380,
+      "lineage": 14,
+      "cell": 7219,
+      "energy": 1023,
+      "x": 19,
+      "y": 75
+    },
+    {
+      "id": 381,
+      "lineage": 15,
+      "cell": 7444,
+      "energy": 1023,
+      "x": 52,
+      "y": 77
+    },
+    {
+      "id": 382,
+      "lineage": 16,
+      "cell": 6536,
+      "energy": 1023,
+      "x": 8,
+      "y": 68
+    },
+    {
+      "id": 383,
+      "lineage": 17,
+      "cell": 2016,
+      "energy": 1023,
+      "x": 0,
+      "y": 21
+    },
+    {
+      "id": 384,
+      "lineage": 18,
+      "cell": 5306,
+      "energy": 1023,
+      "x": 26,
+      "y": 55
+    }
+  ]
+}
