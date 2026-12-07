@@ -1,0 +1,84 @@
+["C:\\Users\\yev\\Documents\\ESP-OS\\.venv\\Scripts\\python.exe", "-m", "esptool", "--chip", "esp32", "--port", "COM5", "--baud", "460800", "read-flash", "0x3b0000", "0x40000", "C:\\Users\\yev\\AppData\\Local\\Temp\\esp-core-inspect-jxhelz0o\\littlefs.bin"]
+esptool v5.7.0
+Serial port COM5:
+Connecting....
+Connected to ESP32 on COM5:
+Chip type:          ESP32-D0WD-V3 (revision v3.1)
+Features:           Wi-Fi, BT, Dual Core + LP Core, 240MHz, Vref calibration in eFuse, Coding Scheme None
+Crystal frequency:  40MHz
+MAC:                b4:bf:e9:e7:f6:8c
+
+Uploading stub flasher...
+Running stub flasher...
+Stub flasher running.
+Changing baud rate to 460800...
+Changed.
+
+Configuring flash size...
+Reading from 0x003b1000                                  1.6% 4.00kB/256.00kB [0s] 
+Reading from 0x003b2000 >                                3.1% 8.00kB/256.00kB [0s] 
+Reading from 0x003b3000 =                                4.7% 12.00kB/256.00kB [0s] 
+Reading from 0x003b4000 =>                               6.2% 16.00kB/256.00kB [0s] 
+Reading from 0x003b5000 ==                               7.8% 20.00kB/256.00kB [0s] 
+Reading from 0x003b6000 ==>                              9.4% 24.00kB/256.00kB [0s] 
+Reading from 0x003b7000 ===                             10.9% 28.00kB/256.00kB [0s] 
+Reading from 0x003b8000 ===>                            12.5% 32.00kB/256.00kB [0s] 
+Reading from 0x003b9000 ====                            14.1% 36.00kB/256.00kB [0s] 
+Reading from 0x003ba000 ====>                           15.6% 40.00kB/256.00kB [0s] 
+Reading from 0x003bb000 =====                           17.2% 44.00kB/256.00kB [1s] 
+Reading from 0x003bc000 =====>                          18.8% 48.00kB/256.00kB [1s] 
+Reading from 0x003bd000 ======                          20.3% 52.00kB/256.00kB [1s] 
+Reading from 0x003be000 ======>                         21.9% 56.00kB/256.00kB [1s] 
+Reading from 0x003bf000 =======                         23.4% 60.00kB/256.00kB [1s] 
+Reading from 0x003c0000 =======>                        25.0% 64.00kB/256.00kB [1s] 
+Reading from 0x003c1000 =======>                        26.6% 68.00kB/256.00kB [1s] 
+Reading from 0x003c2000 ========                        28.1% 72.00kB/256.00kB [1s] 
+Reading from 0x003c3000 ========>                       29.7% 76.00kB/256.00kB [1s] 
+Reading from 0x003c4000 =========                       31.2% 80.00kB/256.00kB [2s] 
+Reading from 0x003c5000 =========>                      32.8% 84.00kB/256.00kB [2s] 
+Reading from 0x003c6000 ==========                      34.4% 88.00kB/256.00kB [2s] 
+Reading from 0x003c7000 ==========>                     35.9% 92.00kB/256.00kB [2s] 
+Reading from 0x003c8000 ===========                     37.5% 96.00kB/256.00kB [2s] 
+Reading from 0x003c9000 ===========>                    39.1% 100.00kB/256.00kB [2s] 
+Reading from 0x003ca000 ============                    40.6% 104.00kB/256.00kB [2s] 
+Reading from 0x003cb000 ============>                   42.2% 108.00kB/256.00kB [2s] 
+Reading from 0x003cc000 =============                   43.8% 112.00kB/256.00kB [2s] 
+Reading from 0x003cd000 =============>                  45.3% 116.00kB/256.00kB [2s] 
+Reading from 0x003ce000 ==============                  46.9% 120.00kB/256.00kB [3s] 
+Reading from 0x003cf000 ==============>                 48.4% 124.00kB/256.00kB [3s] 
+Reading from 0x003d0000 ===============                 50.0% 128.00kB/256.00kB [3s] 
+Reading from 0x003d1000 ===============                 51.6% 132.00kB/256.00kB [3s] 
+Reading from 0x003d2000 ===============>                53.1% 136.00kB/256.00kB [3s] 
+Reading from 0x003d3000 ================                54.7% 140.00kB/256.00kB [3s] 
+Reading from 0x003d4000 ================>               56.2% 144.00kB/256.00kB [3s] 
+Reading from 0x003d5000 =================               57.8% 148.00kB/256.00kB [3s] 
+Reading from 0x003d6000 =================>              59.4% 152.00kB/256.00kB [3s] 
+Reading from 0x003d7000 ==================              60.9% 156.00kB/256.00kB [3s] 
+Reading from 0x003d8000 ==================>             62.5% 160.00kB/256.00kB [4s] 
+Reading from 0x003d9000 ===================             64.1% 164.00kB/256.00kB [4s] 
+Reading from 0x003da000 ===================>            65.6% 168.00kB/256.00kB [4s] 
+Reading from 0x003db000 ====================            67.2% 172.00kB/256.00kB [4s] 
+Reading from 0x003dc000 ====================>           68.8% 176.00kB/256.00kB [4s] 
+Reading from 0x003dd000 =====================           70.3% 180.00kB/256.00kB [4s] 
+Reading from 0x003de000 =====================>          71.9% 184.00kB/256.00kB [4s] 
+Reading from 0x003df000 ======================          73.4% 188.00kB/256.00kB [4s] 
+Reading from 0x003e0000 ======================>         75.0% 192.00kB/256.00kB [4s] 
+Reading from 0x003e1000 ======================>         76.6% 196.00kB/256.00kB [4s] 
+Reading from 0x003e2000 =======================         78.1% 200.00kB/256.00kB [5s] 
+Reading from 0x003e3000 =======================>        79.7% 204.00kB/256.00kB [5s] 
+Reading from 0x003e4000 ========================        81.2% 208.00kB/256.00kB [5s] 
+Reading from 0x003e5000 ========================>       82.8% 212.00kB/256.00kB [5s] 
+Reading from 0x003e6000 =========================       84.4% 216.00kB/256.00kB [5s] 
+Reading from 0x003e7000 =========================>      85.9% 220.00kB/256.00kB [5s] 
+Reading from 0x003e8000 ==========================      87.5% 224.00kB/256.00kB [5s] 
+Reading from 0x003e9000 ==========================>     89.1% 228.00kB/256.00kB [5s] 
+Reading from 0x003ea000 ===========================     90.6% 232.00kB/256.00kB [5s] 
+Reading from 0x003eb000 ===========================>    92.2% 236.00kB/256.00kB [6s] 
+Reading from 0x003ec000 ============================    93.8% 240.00kB/256.00kB [6s] 
+Reading from 0x003ed000 ============================>   95.3% 244.00kB/256.00kB [6s] 
+Reading from 0x003ee000 =============================   96.9% 248.00kB/256.00kB [6s] 
+Reading from 0x003ef000 =============================>  98.4% 252.00kB/256.00kB [6s] 
+Reading from 0x003f0000 ============================== 100.0% 256.00kB/256.00kB [6s] 
+Read 262144 bytes from 0x003b0000 in 6.5 seconds (320.9 kbit/s) to 'C:\Users\yev\AppData\Local\Temp\esp-core-inspect-jxhelz0o\littlefs.bin'.
+
+Hard resetting via RTS pin...

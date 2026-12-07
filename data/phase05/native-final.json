@@ -1,0 +1,135 @@
+{
+  "neural_load": {
+    "loaded": true,
+    "name": "native_xor05-int8",
+    "format": 1,
+    "mode": 1,
+    "inputs": 2,
+    "outputs": 2,
+    "layers": 2,
+    "parameters": 42,
+    "model_bytes": 260,
+    "arena_bytes": 372,
+    "crc": 4246593121,
+    "busy": false,
+    "ready": false,
+    "cancelled": false,
+    "error": "OK",
+    "job": 0,
+    "requested": 0,
+    "completed": 0,
+    "total_inferences": 0,
+    "input_offset": 0,
+    "last_us": 0,
+    "median_us": 0,
+    "worst_us": 0,
+    "total_us": 0,
+    "input_clipped": 0,
+    "argmax": -1,
+    "heap": 275732,
+    "minimum": 251568,
+    "largest": 110580,
+    "stack": 3356,
+    "core": 0
+  },
+  "neural_infer": {
+    "origin": "ESP32",
+    "model": {
+      "version": 1,
+      "name": "native_xor05-int8",
+      "topology": [
+        2,
+        8,
+        2
+      ],
+      "activations": [
+        "relu",
+        "linear"
+      ],
+      "parameters": 42,
+      "macs": 32,
+      "mode": "INT8"
+    },
+    "inputs": [
+      0.0,
+      1.0
+    ],
+    "output": [
+      -9.25,
+      0.375
+    ],
+    "trace": [
+      [
+        1,
+        0,
+        6,
+        0,
+        0,
+        30,
+        112,
+        0
+      ],
+      [
+        -74,
+        3
+      ]
+    ],
+    "reference_trace": [
+      [
+        1,
+        0,
+        6,
+        0,
+        0,
+        30,
+        112,
+        0
+      ],
+      [
+        -74,
+        3
+      ]
+    ],
+    "raw_max_difference": 0.0,
+    "exact": true,
+    "comparison_passed": true,
+    "status": {
+      "loaded": true,
+      "name": "native_xor05-int8",
+      "format": 1,
+      "mode": 1,
+      "inputs": 2,
+      "outputs": 2,
+      "layers": 2,
+      "parameters": 42,
+      "model_bytes": 260,
+      "arena_bytes": 372,
+      "crc": 4246593121,
+      "busy": false,
+      "ready": true,
+      "cancelled": false,
+      "error": "OK",
+      "job": 1,
+      "requested": 100,
+      "completed": 100,
+      "total_inferences": 100,
+      "input_offset": 2,
+      "last_us": 37,
+      "median_us": 37,
+      "worst_us": 284,
+      "total_us": 3960,
+      "input_clipped": 0,
+      "argmax": 1,
+      "heap": 275732,
+      "minimum": 251568,
+      "largest": 110580,
+      "stack": 3356,
+      "core": 0
+    },
+    "seconds": 0.24939439999798196,
+    "transfer_seconds": 0.029441800001222873,
+    "requested_inferences": 100,
+    "predicted_class": 1,
+    "score_semantics": "Raw output scores, not probabilities/confidence"
+  }
+}

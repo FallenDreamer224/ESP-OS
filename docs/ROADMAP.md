@@ -16,9 +16,13 @@ Protected internal-Flash files, bounded CRC/SHA transfers, staged replacement, b
 
 Two actual embedded applications: bounded artificial life with deterministic persistence and 33 indexed procedural-art algorithms. Native world/image UI, inspection, stats/graphs, palette/parameter controls, local favorites, history, batch and exports. Compact session-owned RAM views extend Protocol 1 without changing its frame/auth boundaries. Physically validated USB/TCP streaming, resource admission, concurrency, memory/stack behavior and prior Core/FileVault regression. Read PHASE_0.4_REPORT.md, BIOSIM.md and PIXELFORGE.md for exact measured limits and provenance.
 
-## Phase 0.5 — Neural Lab preparation
+## Phase 0.5 — Neural Lab and experimental neuroevolution
 
-Implement tiny deterministic integer/quantized inference fixtures only after defining tensor, arena, scratch, stack and radio headroom. NEURAL_LAB_PREPARATION.md records measured contiguous-memory constraints and a proposed shared-arena contract. No neural network engine or ML dependency is implemented in Phase 0.4. Compare device outputs against a host reference; define numerical/saturation error tolerances before optimization. Keep BioSim neural behavior optional and seeded, and never spend the resource safety reserve.
+Bounded NN05 dense runtime with FP32 and explicitly defined INT8/INT16 arithmetic, complete validation/candidate preservation, native designer/datasets/local NumPy training/quantization/model library and actual USB/TCP inference. Optional seeded/inherited 8-4-4 BioSim policy retains rule mode and old saves. Read PHASE_0.5_REPORT.md for actual numerical comparisons, measured model/population ceilings and coverage; NEURAL_LAB_PREPARATION.md remains the historical Phase 0.4 proposal.
+
+## Phase 0.6 recommendations
+
+Prioritize extended numerical/endurance and cancellation/disconnect testing, validation of calibrated ranges and a stable NN05 operator/version policy. Evaluate any requested next application against measured model/creative/radio headroom. Image AI can remain a local ComfyUI PC terminal with clear processing roles; do not silently start remote-control or firmware-installation work. Consider Flash-resident execution or additional operators only with physical numerical, memory and timing evidence. Preserve the 65,536 B floor/32,768 B contiguous reserve and ROM USB recovery.
 
 ## Later applications and hardening
 

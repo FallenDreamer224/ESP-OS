@@ -1,3 +1,11 @@
+# Phase 0.5 architecture additions
+
+Neural Lab uses Neural=512, a managed 4,096-byte-stack worker, static mutex and one preallocated model/input/dual-activation/trace arena. studio.cpp dispatches its lifecycle and authenticated neural commands, and cancels session-owned work on HELLO/disconnect. The existing floor/block/task and extra radio reserves also apply to Neural admission. Models are validated before an atomic in-RAM candidate swap; no arbitrary executable graph is loaded. BIOSIM rule behavior remains unchanged; optional neural genes append 56 bytes per bounded organism slot, using fixed policy scratch in the Bio worker, not Neural Lab's live arena.
+
+Desktop neural_model.py owns independent scalar FP32/exact integer reference and NN05 codec; neural_training.py owns bounded datasets/NumPy backprop; neural_client.py owns physical transfers/tensor checks; neural_page.py owns the six-tab interface and cancellable local QThread work. Device I/O remains in the existing worker with generation/job ownership. Local reference modes never replace disconnected hardware. See NEURAL_LAB.md, NEURAL_MODEL_FORMAT.md, NEURAL_BIOSIM.md and PHASE_0.5_REPORT.md.
+
+---
+
 # Phase 0.4 architecture additions
 
 BioSim (Bio=128) and PixelForge (Pixel=256) are independent trusted static managed apps. applications.cpp owns each worker's task, completion semaphore, initial arena and lifecycle. Each creative worker uses a 4,096-byte stack, priority 1, measured observed CPU core and a one-tick yield; the manager handles watchdog registration/cleanup. BioSim defaults to core 0; PixelForge defaults to core 1. Placement is configurable only while stopped. The physical comparison co-locates these workers on core 0 versus splitting them across 0/1; it is not a unicore SDK build or a parallel BioSim algorithm.

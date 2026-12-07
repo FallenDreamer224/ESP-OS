@@ -21,6 +21,7 @@ struct Organism {
 struct Counters {
   uint32_t tick=0,births=0,deaths=0,mutations=0,extinctions=0,nextId=1,rng=1,maxGeneration=0;
 };
+struct PolicyRecord {uint64_t evaluations=0;uint32_t mutations=0,version=1;};
 struct SaveHeader {
   char magic[4]={'B','S','0','4'};
   uint16_t version=1,headerBytes=sizeof(SaveHeader);
@@ -32,7 +33,7 @@ struct SaveHeader {
 static_assert(sizeof(Organism)==24,"Organism layout is part of the versioned save format");
 static_assert(sizeof(Config)==22,"Config layout must remain explicit");
 struct State {
-  Config config;Counters counters;
+  Config config;Counters counters;PolicyRecord policy;int8_t *genes=nullptr;
   App *app=nullptr;uint8_t *world=nullptr,*previous=nullptr,*occupied=nullptr;
   Organism *organisms=nullptr;
   uint16_t population=0,freeHint=0;
@@ -52,11 +53,12 @@ struct Guard {
   ~Guard(){release();}
 };
 uint32_t cells(const Config &c){return uint32_t(c.width)*c.width;}
-uint32_t arenaSize(const Config &c){return 2*cells(c)+(cells(c)+7)/8+sizeof(Organism)*c.capacity;}
+uint32_t arenaSize(const Config &c){return 2*cells(c)+(cells(c)+7)/8+sizeof(Organism)*c.capacity+(c.reserved[0]?56*c.capacity:0);}
 void layout(State &s,void *memory) {
   s.world=static_cast<uint8_t *>(memory);s.previous=s.world+cells(s.config);
   s.occupied=s.previous+cells(s.config);
   s.organisms=reinterpret_cast<Organism *>(s.occupied+(cells(s.config)+7)/8);
+  s.genes=reinterpret_cast<int8_t *>(s.organisms+s.config.capacity);
 }
 uint32_t hash32(uint32_t n){n^=n>>16;n*=0x7feb352d;n^=n>>15;n*=0x846ca68b;return n^(n>>16);}
 uint32_t random(State &s){auto &r=s.counters.rng;r^=r<<13;r^=r>>17;r^=r<<5;return r;}
@@ -69,7 +71,7 @@ void foodAt(State &s,unsigned cell,unsigned food) {
 bool validConfig(const Config &c) {
   return (c.width==16||c.width==32||c.width==64||c.width==96||c.width==128)&&
     c.capacity>=16&&c.capacity<=1024&&c.capacity<=cells(c)&&c.initial<=c.capacity&&
-    c.environment<=6&&c.food<=15&&c.mutation<=1000&&c.regeneration<=64&&c.hazards<=100&&c.rate>=1&&c.rate<=200;
+    c.reserved[0]<=1&&c.reserved[1]==c.reserved[0]&&!c.reserved[2]&&(!c.reserved[0]||c.capacity<=256)&&c.environment<=6&&c.food<=15&&c.mutation<=1000&&c.regeneration<=64&&c.hazards<=100&&c.rate>=1&&c.rate<=200;
 }
 bool initialize(State &s) {
   auto &c=s.config;unsigned n=cells(c);s.food=0;s.population=0;
@@ -98,7 +100,8 @@ bool initialize(State &s) {
     auto &o=s.organisms[i];o.id=s.counters.nextId++;o.lineage=o.id;o.cell=cell;
     o.energy=100+random(s)%120;o.health=100;o.movement=1+random(s)%4;
     o.metabolism=1+random(s)%4;o.sense=1+random(s)%4;o.breed=60+random(s)%100;
-    o.genome=random(s)&255;o.behavior=random(s)&3;o.active=1;occupy(s,cell,true);s.population++;
+    o.genome=random(s)&255;o.behavior=random(s)&3;o.active=1;
+    if(c.reserved[0])for(unsigned g=0;g<56;g++)s.genes[i*56+g]=int(random(s)%64)-32;occupy(s,cell,true);s.population++;
   }
   return true;
 }
@@ -123,6 +126,16 @@ int neighbor(const State &s,unsigned cell,unsigned direction) {
   if(direction==2)return x?int(cell-1):-1;
   return y?int(cell-w):-1;
 }
+void observations(const State &s,const Organism &o,int32_t *input) {
+  input[0]=o.energy*127/1023;input[1]=o.health*127/100;input[2]=min(127u,unsigned(o.age)*127/800);
+  for(unsigned d=0;d<4;d++){int n=neighbor(s,o.cell,d);input[3+d]=n<0||occupied(s,n)||!walkable(s.world[n])?-127:int(s.world[n]&15)*8-((s.world[n]>>4)==3?32:0);}
+  input[7]=(s.world[o.cell]>>4)==3?-127:0;
+}
+void policyForward(const int8_t *g,const int32_t *input,int32_t *output) {
+  int32_t hidden[4];
+  for(unsigned j=0;j<4;j++){int32_t n=int(g[32+j])*127;for(unsigned i=0;i<8;i++)n+=int(g[j*8+i])*input[i];n=n<0?-((-n+16)/32):(n+16)/32;hidden[j]=constrain(n,0,127);}
+  for(unsigned j=0;j<4;j++){int32_t n=int(g[52+j])*127;for(unsigned i=0;i<4;i++)n+=int(g[36+j*4+i])*hidden[i];n=n<0?-((-n+16)/32):(n+16)/32;output[j]=constrain(n,-127,127);}
+}
 void evolve(State &s) {
   auto &c=s.config;uint32_t firstChild=s.counters.nextId;unsigned before=s.population;
   for(unsigned i=0;i<c.capacity;i++) {
@@ -133,14 +146,15 @@ void evolve(State &s) {
     if((s.world[o.cell]>>4)==3)o.health=o.health>8?o.health-8:0;
     if(!o.health||o.age>600+(o.genome&63)*4){die(s,o);continue;}
     if(random(s)%4<o.movement) {
-      unsigned start=random(s)%4;int chosen=-1,best=-100;
+      unsigned start=random(s)%4;int chosen=-1,best=-1000;int32_t scores[4]{};
+      if(c.reserved[0]){int32_t input[8];observations(s,o,input);policyForward(s.genes+i*56,input,scores);s.policy.evaluations++;}
       for(unsigned d=0;d<4;d++) {
         int next=neighbor(s,o.cell,(start+d)%4);
         if(next<0||occupied(s,next)||!walkable(s.world[next]))continue;
-        int score=(s.world[next]&15)*(o.sense+1);
-        if((s.world[next]>>4)==3&&(o.behavior&1))score-=40;
+        int score=c.reserved[0]?scores[(start+d)%4]:int(s.world[next]&15)*(o.sense+1);
+        if(!c.reserved[0]&&(s.world[next]>>4)==3&&(o.behavior&1))score-=40;
         if(chosen<0||score>best){chosen=next;best=score;}
-        if(!(o.behavior&2))break;
+        if(!c.reserved[0]&&!(o.behavior&2))break;
       }
       if(chosen>=0){occupy(s,o.cell,false);o.cell=chosen;occupy(s,o.cell,true);if(o.energy)o.energy--;}
     }
@@ -154,6 +168,7 @@ void evolve(State &s) {
         unsigned slot=s.freeHint;
         while(s.organisms[slot].active)slot=(slot+1)%c.capacity;
         auto &child=s.organisms[slot];child=o;child.id=s.counters.nextId++;child.cell=cell;
+        if(c.reserved[0])memcpy(s.genes+slot*56,s.genes+i*56,56);
         child.age=0;child.health=100;child.energy=(o.energy-20)/2;o.energy=child.energy;
         child.generation=min(65535u,unsigned(o.generation)+1);s.counters.maxGeneration=max(s.counters.maxGeneration,uint32_t(child.generation));
         if(random(s)%1000<c.mutation) {
@@ -164,6 +179,7 @@ void evolve(State &s) {
           else if(trait==3)child.breed=constrain(int(child.breed)+delta*8,20,240);
           else if(trait==4)child.behavior^=1u<<(random(s)%2);
           child.genome^=1u<<(random(s)%8);s.counters.mutations++;
+          if(c.reserved[0]){unsigned gene=random(s)%56;int8_t &v=s.genes[slot*56+gene];int delta=(random(s)&1?1:-1)*(1+random(s)%4);int next=constrain(int(v)+delta,-64,63);if(next==v)next=constrain(int(v)-delta,-64,63);v=next;s.policy.mutations++;}
         }
         occupy(s,cell,true);s.population++;s.counters.births++;s.freeHint=(slot+1)%c.capacity;
       }
@@ -177,36 +193,41 @@ void evolve(State &s) {
   s.counters.tick++;if(before&&!s.population)s.counters.extinctions++;
 }
 SaveHeader header(bool configOnly=false) {
-  SaveHeader h;h.config=state.config;h.counters=state.counters;
-  h.bytes=sizeof(h)+(configOnly?0:cells(h.config)+sizeof(Organism)*h.config.capacity);
-  if(configOnly)memcpy(h.magic,"BC04",4);
+  SaveHeader h;h.config=state.config;h.counters=state.counters;bool neural=h.config.reserved[0];
+  h.bytes=sizeof(h)+(neural?sizeof(PolicyRecord):0)+(configOnly?0:cells(h.config)+sizeof(Organism)*h.config.capacity+(neural?56*h.config.capacity:0));
+  if(neural)memcpy(h.magic,configOnly?"BC05":"BS05",4);else if(configOnly)memcpy(h.magic,"BC04",4);
   return h;
 }
 uint32_t stateCRC(SaveHeader h,bool configOnly=false) {
-  h.crc=0;uint32_t crc=studioCRC(&h,sizeof(h));
-  if(!configOnly){crc=studioCRC(state.world,cells(h.config),crc);crc=studioCRC(state.organisms,sizeof(Organism)*h.config.capacity,crc);}
+  h.crc=0;uint32_t crc=studioCRC(&h,sizeof(h));auto pc=configOnly?PolicyRecord{}:state.policy;
+  if(h.config.reserved[0])crc=studioCRC(&pc,sizeof(pc),crc);
+  if(!configOnly){crc=studioCRC(state.world,cells(h.config),crc);crc=studioCRC(state.organisms,sizeof(Organism)*h.config.capacity,crc);if(h.config.reserved[0])crc=studioCRC(state.genes,56*h.config.capacity,crc);}
   return crc;
 }
 bool writeState(File &file,void *context) {
-  auto h=static_cast<SaveHeader *>(context);
-  return file.write(reinterpret_cast<uint8_t *>(h),sizeof(*h))==sizeof(*h)&&
-    (memcmp(h->magic,"BC04",4)==0||(file.write(state.world,cells(h->config))==cells(h->config)&&file.write(reinterpret_cast<uint8_t *>(state.organisms),sizeof(Organism)*h->config.capacity)==sizeof(Organism)*h->config.capacity));
+  auto h=static_cast<SaveHeader *>(context);bool configOnly=h->magic[1]=='C';auto pc=configOnly?PolicyRecord{}:state.policy;
+  if(file.write(reinterpret_cast<uint8_t *>(h),sizeof(*h))!=sizeof(*h))return false;
+  if(h->config.reserved[0]&&file.write(reinterpret_cast<uint8_t *>(&pc),sizeof(pc))!=sizeof(pc))return false;
+  return configOnly||(file.write(state.world,cells(h->config))==cells(h->config)&&file.write(reinterpret_cast<uint8_t *>(state.organisms),sizeof(Organism)*h->config.capacity)==sizeof(Organism)*h->config.capacity&&(!h->config.reserved[0]||file.write(reinterpret_cast<uint8_t *>(state.genes),56*h->config.capacity)==56*h->config.capacity));
 }
 const char *loadState(const char *path) {
   if(viewBusy("bio"))return "E_BUSY";
   File file;const char *code=vaultOpenUser(path,file);if(strcmp(code,"OK"))return code;
   SaveHeader h;
   if(file.size()<sizeof(h)||file.read(reinterpret_cast<uint8_t *>(&h),sizeof(h))!=sizeof(h)||h.version!=1||h.headerBytes!=sizeof(h)||!validConfig(h.config)||h.bytes!=file.size())return "E_SAVE";
-  if(!memcmp(h.magic,"BC04",4)) {
-    auto expected=h.crc;h.crc=0;
-    if(h.bytes!=sizeof(h)||studioCRC(&h,sizeof(h))!=expected)return "E_CRC";
+  bool neural=h.config.reserved[0];bool configOnly=!memcmp(h.magic,neural?"BC05":"BC04",4);PolicyRecord pc;
+  if(neural&&(file.read(reinterpret_cast<uint8_t *>(&pc),sizeof(pc))!=sizeof(pc)||pc.version!=1||pc.evaluations>uint64_t(h.counters.tick)*h.config.capacity||pc.mutations>h.counters.births||(!configOnly&&pc.mutations!=h.counters.mutations)))return "E_SAVE";
+  if(configOnly) {
+    auto expected=h.crc;h.crc=0;uint32_t crc=studioCRC(&h,sizeof(h));if(neural)crc=studioCRC(&pc,sizeof(pc),crc);
+    if(h.bytes!=sizeof(h)+(neural?sizeof(pc):0)||crc!=expected)return "E_CRC";
     return newWorld(h.config);
   }
-  if(memcmp(h.magic,"BS04",4)||h.bytes!=sizeof(h)+cells(h.config)+sizeof(Organism)*h.config.capacity)return "E_SAVE";
+  if(memcmp(h.magic,neural?"BS05":"BS04",4)||h.bytes!=sizeof(h)+(neural?sizeof(pc):0)+cells(h.config)+sizeof(Organism)*h.config.capacity+(neural?56*h.config.capacity:0))return "E_SAVE";
   auto memory=studioAllocate(arenaSize(h.config));if(!memory)return "E_RESOURCE";
-  State candidate;candidate.config=h.config;candidate.counters=h.counters;candidate.app=state.app;layout(candidate,memory);memset(memory,0,arenaSize(h.config));
+  State candidate;candidate.config=h.config;candidate.counters=h.counters;candidate.policy=pc;candidate.app=state.app;layout(candidate,memory);memset(memory,0,arenaSize(h.config));
   bool ok=file.read(candidate.world,cells(h.config))==cells(h.config)&&file.read(reinterpret_cast<uint8_t *>(candidate.organisms),sizeof(Organism)*h.config.capacity)==sizeof(Organism)*h.config.capacity;
-  auto expected=h.crc;h.crc=0;uint32_t crc=studioCRC(&h,sizeof(h));crc=studioCRC(candidate.world,cells(h.config),crc);crc=studioCRC(candidate.organisms,sizeof(Organism)*h.config.capacity,crc);
+  if(neural){if(file.read(reinterpret_cast<uint8_t *>(candidate.genes),56*h.config.capacity)!=56*h.config.capacity)ok=false;for(unsigned i=0;i<56*h.config.capacity;i++)if(candidate.genes[i]<-64||candidate.genes[i]>63)ok=false;}
+  auto expected=h.crc;h.crc=0;uint32_t crc=studioCRC(&h,sizeof(h));if(neural)crc=studioCRC(&pc,sizeof(pc),crc);crc=studioCRC(candidate.world,cells(h.config),crc);crc=studioCRC(candidate.organisms,sizeof(Organism)*h.config.capacity,crc);if(neural)crc=studioCRC(candidate.genes,56*h.config.capacity,crc);
   if(crc!=expected)ok=false;
   for(unsigned i=0;i<cells(h.config);i++){if((candidate.world[i]>>4)>3)ok=false;candidate.food+=candidate.world[i]&15;}
   uint32_t maximumId=0;
@@ -230,7 +251,7 @@ void status(Print &out,unsigned id,Guard &guard) {
   State snapshot=state;uint32_t checksum=stateCRC(header());guard.release();
   auto &c=snapshot.config;auto &s=snapshot.counters;
   out.printf("{\"v\":1,\"id\":%u,\"ok\":true,\"code\":\"OK\",\"data\":{\"width\":%u,\"capacity\":%u,\"population\":%u,\"tick\":%u,\"births\":%u,\"deaths\":%u,\"mutations\":%u,\"extinctions\":%u,\"generation\":%u,\"energy_sum\":%u,\"age_sum\":%u,\"resources\":%u,\"running\":%s,\"pending\":%u,\"rate\":%u,\"seed\":%u,\"environment\":%u,\"mutation_permille\":%u,\"regeneration\":%u,\"initial_food\":%u,\"hazards\":%u,\"initial_population\":%u,\"tps_milli\":%u,\"tick_us\":%u,\"median_us\":%u,\"worst_us\":%u,\"execution_us\":%llu,\"arena_bytes\":%u,\"heap\":%u,\"largest\":%u,\"stack\":%u,\"core\":%u,\"epoch\":%u,\"crc\":%u,\"metabolism\":[%u,%u,%u,%u],\"genomes\":[",id,c.width,c.capacity,snapshot.population,s.tick,s.births,s.deaths,s.mutations,s.extinctions,s.maxGeneration,energy,age,snapshot.food,snapshot.running?"true":"false",snapshot.pending,c.rate,c.seed,c.environment,c.mutation,c.regeneration,c.food,c.hazards,c.initial,snapshot.running?snapshot.tps:0,snapshot.lastUs,count?sorted[count/2]:0,snapshot.worstUs,snapshot.totalUs,snapshot.app->ownedBytes,ESP.getFreeHeap(),ESP.getMaxAllocHeap(),snapshot.app->highwater.load(),snapshot.app->observedCore.load(),snapshot.epoch,checksum,traits[0],traits[1],traits[2],traits[3]);
-  for(unsigned i=0;i<16;i++){if(i)out.print(',');out.print(genomes[i]);}out.println("]}}");
+  for(unsigned i=0;i<16;i++){if(i)out.print(',');out.print(genomes[i]);}out.printf("],\"neural\":%s,\"policy_evaluations\":%llu,\"gene_mutations\":%u,\"genome_bytes\":%u,\"policy_architecture\":\"8-4-4 Q5 INT8\"}}\n",c.reserved[0]?"true":"false",snapshot.policy.evaluations,snapshot.policy.mutations,c.reserved[0]?56:0);
 }
 }
 unsigned bioCore(){return preferredCore;}
@@ -263,13 +284,19 @@ bool bioCommand(Print &out,Frame &frame,bool usb,unsigned id,const char *cmd,cha
   };
   if(!strcmp(cmd,"BIO_CORE")){uint32_t core;if(*b||!studioNumbers(a,&core,1)||core>1)return done("E_VALUE");if(state.app)return done("E_STATE");preferredCore=core;return done("OK");}
   if(!state.app)return done("E_SERVICE");
-  if(safeMode&&strcmp(cmd,"BIO_STATUS")&&strcmp(cmd,"BIO_PAUSE")&&strcmp(cmd,"BIO_CANCEL")&&strcmp(cmd,"BIO_INSPECT"))return done("E_SAFE_MODE");
+  if(safeMode&&strcmp(cmd,"BIO_STATUS")&&strcmp(cmd,"BIO_PAUSE")&&strcmp(cmd,"BIO_CANCEL")&&strcmp(cmd,"BIO_INSPECT")&&strcmp(cmd,"BIO_GENOME"))return done("E_SAFE_MODE");
   Guard guard;if(!guard.held)return done("E_BUSY");
   if(!strcmp(cmd,"BIO_STATUS")){if(*a||*b)return done("E_INPUT");status(out,id,guard);return true;}
   if(!strcmp(cmd,"BIO_NEW")) {
-    uint32_t p[10];if(*b||!studioNumbers(a,p,10))return done("E_INPUT");
+    uint32_t p[10];if((*b&&strcmp(b,"NEURAL"))||!studioNumbers(a,p,10))return done("E_INPUT");
     if(p[0]>128||p[1]>1024||p[2]>1024||p[4]>6||p[5]>1000||p[6]>64||p[7]>15||p[8]>100||p[9]>200)return done("E_VALUE");
-    Config c;c.width=p[0];c.capacity=p[1];c.initial=p[2];c.seed=p[3];c.environment=p[4];c.mutation=p[5];c.regeneration=p[6];c.food=p[7];c.hazards=p[8];c.rate=p[9];return done(newWorld(c));
+    Config c;c.width=p[0];c.capacity=p[1];c.initial=p[2];c.seed=p[3];c.environment=p[4];c.mutation=p[5];c.regeneration=p[6];c.food=p[7];c.hazards=p[8];c.rate=p[9];c.reserved[0]=*b?1:0;c.reserved[1]=c.reserved[0];return done(newWorld(c));
+  }
+  if(!strcmp(cmd,"BIO_NEURAL")){if(*b||(strcmp(a,"ON")&&strcmp(a,"OFF")))return done("E_INPUT");Config c=state.config;c.reserved[0]=!strcmp(a,"ON");c.reserved[1]=c.reserved[0];return done(newWorld(c));}
+  if(!strcmp(cmd,"BIO_GENOME")) {
+    uint32_t target;if(*b||!studioNumbers(a,&target,1))return done("E_INPUT");if(!state.config.reserved[0])return done("E_STATE");
+    for(unsigned i=0;i<state.config.capacity;i++){auto &o=state.organisms[i];if(o.active&&o.id==target){int8_t genes[56];int32_t input[8],output[4];memcpy(genes,state.genes+i*56,56);observations(state,o,input);policyForward(genes,input,output);uint32_t lineage=o.lineage;guard.release();out.printf("{\"v\":1,\"id\":%u,\"ok\":true,\"code\":\"OK\",\"data\":{\"id\":%u,\"lineage\":%u,\"weights\":[",id,target,lineage);for(unsigned j=0;j<56;j++){if(j)out.print(',');out.print(int(genes[j]));}out.print("],\"observations\":[");for(unsigned j=0;j<8;j++){if(j)out.print(',');out.print(input[j]);}out.print("],\"outputs\":[");for(unsigned j=0;j<4;j++){if(j)out.print(',');out.print(output[j]);}out.println("]}}");return true;}}
+    return done("E_NOT_FOUND");
   }
   if(!strcmp(cmd,"BIO_RESET")){if(*a||*b)return done("E_INPUT");return done(newWorld(state.config));}
   if(!strcmp(cmd,"BIO_PAUSE")||!strcmp(cmd,"BIO_CANCEL")){if(*a||*b)return done("E_INPUT");state.running=false;state.pending=0;return done("OK");}
@@ -288,7 +315,10 @@ bool bioCommand(Print &out,Frame &frame,bool usb,unsigned id,const char *cmd,cha
     bool replace=!strcmp(b,"state:replace")||!strcmp(b,"config:replace");
     if(strcmp(b,"state")&&strcmp(b,"config")&&!replace)return done("E_INPUT");
     bool configOnly=!strcmp(b,"config")||!strcmp(b,"config:replace");auto h=header(configOnly);h.crc=stateCRC(h,configOnly);
-    char digest[65];studioDigest(&h,sizeof(h),state.world,configOnly?0:cells(h.config),state.organisms,configOnly?0:sizeof(Organism)*h.config.capacity,digest);
+    char digest[65];SHA256Builder hash;hash.begin();hash.add(reinterpret_cast<uint8_t *>(&h),sizeof(h));auto pc=configOnly?PolicyRecord{}:state.policy;
+    if(h.config.reserved[0])hash.add(reinterpret_cast<uint8_t *>(&pc),sizeof(pc));
+    if(!configOnly){hash.add(state.world,cells(h.config));hash.add(reinterpret_cast<uint8_t *>(state.organisms),sizeof(Organism)*h.config.capacity);if(h.config.reserved[0])hash.add(reinterpret_cast<uint8_t *>(state.genes),56*h.config.capacity);}
+    hash.calculate();uint8_t bytes[32];hash.getBytes(bytes);for(unsigned i=0;i<32;i++)snprintf(digest+2*i,3,"%02x",bytes[i]);
     state.running=false;state.pending=0;return done(vaultWriteUser(a,h.bytes,writeState,&h,digest,replace));
   }
   if(!strcmp(cmd,"BIO_LOAD")){if(*b)return done("E_INPUT");return done(loadState(a));}

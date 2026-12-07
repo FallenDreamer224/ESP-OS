@@ -1,0 +1,6 @@
+{
+  "selected_direct_neural_completed_operations": 28976,
+  "final_neural_suite_operations": 25476,
+  "neural_BioSim_evaluations_in_recorded_soak": 253890,
+  "note": "Excludes cancelled/unreported operations, prior standalone runs and GUI jobs; BioSim policy evaluations are reported separately, not double-counted as Neural Lab jobs."
+}

@@ -1,7 +1,7 @@
 # ESP OS development rules
 
 - Use English for code, identifiers, and technical documentation.
-- Work in phases. Phase 0.4 implements BioSim and PixelForge; consult docs/ROADMAP.md before expanding scope. Preserve Phase 0.1 diagnostics as a separate target.
+- Work in phases. Phase 0.5 implements Neural Lab and bounded BioSim neural behavior; consult docs/ROADMAP.md before expanding scope. Preserve Phase 0.1 diagnostics as a separate target.
 - Hardware baseline: ESP32 DevKit V1, ESP32-D0WD-V3 rev 3.1, 240 MHz, 4 MB Flash, CH340 USB serial. Do not assume a fixed serial port; auto-detect and refuse ambiguous matches.
 - Require no external modules, sensors, screens, SD cards, paid services, or cloud services.
 - Use the existing `.venv/Scripts/python.exe`. Preserve requirements-lock.txt, configs/hardware.conf, and existing working settings. Add only necessary dependencies with an explicit rationale.
@@ -56,7 +56,7 @@
 - AP password and TCP token are independent and rotate as one NVS record over USB while Wi-Fi is stopped. Never log credentials; raw NVS backups stay private and ignored.
 - Local TCP is not TLS. AP-only trusted local use is the tested baseline. Do not imply Internet/station/TLS support or firmware installation.
 - Desktop transfers stay in the worker with bounded jobs, direct cancellation, connection-generation checks and verified local previews. Never show invented file timestamps.
-- Keep BioSim, PixelForge and FileVault available in the registry; the other five planned applications remain explicitly unavailable. Firmware Hub installation remains out of scope until its authorized phase.
+- Keep BioSim, PixelForge and FileVault available in the registry; Neural Lab is activated in Phase 0.5; the other four planned applications remain explicitly unavailable. Firmware Hub installation remains out of scope until its authorized phase.
 
 - Restore previews must validate union entry limits, directory/file conflicts and conservative directory metadata space before mutation; firmware admission still rechecks actual free space. Budget warm radio-off memory from measured telemetry: network initialization can retain heap/tasks until restart.
 
@@ -73,3 +73,17 @@
 
 - Read docs/BIOSIM.md and PIXELFORGE.md before engine changes. Preserve deterministic file/version semantics and original protocol bounds; revision-tag cancellation and compare captured image palette/parameters before saving history entries.
 - Use fresh Phase 0.4 evidence labels/namespaces; never overwrite earlier failed results or delete unverified user files. Keep raw backups/credentials and local favorites out of Git.
+
+## Phase 0.5 neural rules
+
+- Use data/phase05 for new evidence; preserve data/phase01–04, prior phase reports, environment, diagnostic target, partition CSV and recovery images.
+- Physical inference executes on ESP32. Host training/reference/quantization must be labelled. Never fall back silently to PC inference.
+- Validate complete NN05 headers, dimensions, offsets, numeric metadata and CRC before candidate activation. Preserve old active models on failure.
+- Keep FP32 arithmetic and deterministic INT8/INT16 semantics explicit. Reject unsupported operators; compare complete layer tensors on hardware.
+- No per-inference allocations or Flash writes. Account for models, activations, traces, stacks, validation candidates and views; preserve existing margins/radio reserves.
+- Standalone physical numerical fixtures must pass before implementing optional BioSim neural behavior. Rule mode and old BS04/BC04 saves remain compatible.
+
+- Neural world creation must use the single checked `BIO_NEW <config> NEURAL` candidate/swap; never replace an existing world via a preliminary rule-world reset. Failed admission must preserve its CRC.
+- Selecting/importing an integer-only model must clear unrelated FP32 training/calibration weights. Label reference results, raw scores and mathematically supported probabilities explicitly; verify captured model identity before physical tensor comparison.
+- Host request deadlines are 3 seconds on USB and 8 seconds on local TCP, with explicit caller overrides. Never automatically resend a timed-out mutation. Preserve device authentication, partial-frame/send/session deadlines.
+- New physical acceptance suites must record the exact firmware component hashes and use fresh output/fixture labels. Keep incomplete/failed evidence separate from selected final passes; distinguish native OS input, automated real-widget flows and host tests.

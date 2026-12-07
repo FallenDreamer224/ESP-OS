@@ -1,0 +1,71 @@
+{
+  "classification": "Native Windows input observations and exported-artifact audits, separate from pytest and automated QWidget acceptance",
+  "tests": [
+    {
+      "name": "native_network_creation",
+      "status": "passed",
+      "detail": "Model named/initialized through native input; diagram and 42-parameter estimate observed."
+    },
+    {
+      "name": "native_CSV_import",
+      "status": "passed",
+      "detail": "Native Open dialog selected the generated local CSV; 80-row preview and x0/x1/target columns observed."
+    },
+    {
+      "name": "native_NumPy_training",
+      "status": "passed",
+      "detail": "450 epochs via Windows input; actual 80-row held-out XOR result, not general-purpose accuracy."
+    },
+    {
+      "name": "native_three_mode_conversion",
+      "status": "passed",
+      "detail": "All three measured mode results observed in the conversion pane."
+    },
+    {
+      "name": "native_model_export_import",
+      "status": "passed",
+      "detail": "Native Save/Open dialogs; NN05 decodes, re-encodes identically and matches active device CRC."
+    },
+    {
+      "name": "native_device_deployment",
+      "status": "passed",
+      "detail": "Native deployment to /native-05-xor.nn05; staged readback SHA matches the exported local file."
+    },
+    {
+      "name": "native_actual_full_tensor_inference",
+      "status": "passed",
+      "detail": "Native Execute button; class 1, scores [-9.25, 0.375], 100 completed operations, all intermediate tensors exact; scores explicitly not probabilities."
+    },
+    {
+      "name": "native_integer_only_training_guard",
+      "status": "passed",
+      "detail": "Observed Initialize/import an FP32 model first after importing INT8 weights and pressing Train; unrelated FP32 weights were not trained."
+    },
+    {
+      "name": "native_layer_controls_readable",
+      "status": "passed",
+      "detail": "Fresh final-source native designer showed the 8-neuron value and relu selector in expanded columns/rows."
+    },
+    {
+      "name": "final_connected_physical_readiness",
+      "status": "passed",
+      "detail": "Desktop was reopened after its window closed; a fresh real inference and healthy connected telemetry were captured, with no firmware change."
+    }
+  ],
+  "export": {
+    "path": "native-export.nn05",
+    "bytes": 260,
+    "sha256": "eaef7caf56d81579c01a9839ae1744128ba4d327ac4f3f5f7a589b7fcd7180a4",
+    "crc": 4246593121
+  },
+  "native_input_sources": [
+    "native-offline.json",
+    "native-session.json"
+  ],
+  "final_reopened_window_sources": [
+    "native-final.json",
+    "final-readiness.json",
+    "native-desktop.png"
+  ],
+  "limitations": "Native input did not exercise every modal, display scale, dataset type or cancellation interleaving. Full connected workflow/cancellation/error/reconnect/genotype checks are separately recorded in desktop2.json."
+}

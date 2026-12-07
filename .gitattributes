@@ -21,3 +21,7 @@ data/phase04/*.txt -whitespace
 *.bsc binary
 *.pxi binary
 *.idx binary
+
+# Neural models are binary data, never newline-normalized.
+*.nn05 binary
+data/phase05/*.txt -whitespace

@@ -55,15 +55,15 @@ def image_from_indices(pixels,palette,width,transparent=False):
     image=QImage(pixels,width,width,width,QImage.Format_Indexed8).copy();image.setColorTable(colors);return image
 
 class HistoryPlot(QWidget):
-    def __init__(self,labels=('Population','Births','Deaths')):
-        super().__init__();self.values=deque(maxlen=240);self.labels=labels;self.setMinimumHeight(120)
+    def __init__(self,labels=('Population','Births','Deaths'),minimum_scale=1):
+        super().__init__();self.values=deque(maxlen=240);self.labels=labels;self.minimum_scale=minimum_scale;self.setMinimumHeight(120)
     def append(self,values):self.values.append(tuple(values));self.update()
     def paintEvent(self,event):
         painter=QPainter(self);painter.setRenderHint(QPainter.Antialiasing);painter.fillRect(self.rect(),QColor('#111a27'))
         colors=['#62e6bd','#92b9ff','#ee8b9c'];area=self.rect().adjusted(10,25,-10,-12)
         painter.setPen(QColor('#91a5bf'));painter.drawText(10,17,' / '.join(self.labels)+' · measured samples')
         if not self.values:return
-        maximum=max(1,max(max(v) for v in self.values));length=max(2,len(self.values))
+        maximum=max(self.minimum_scale,max(max(v) for v in self.values));length=max(2,len(self.values))
         for series in range(len(self.labels)):
             path=QPainterPath()
             for i,values in enumerate(self.values):

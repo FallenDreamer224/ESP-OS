@@ -97,9 +97,10 @@ class Studio:
             if tid is not None:
                 try:self.call(f'ASSET_CANCEL {tid}')
                 except Exception:pass
-    def bio_new(self,config):
+    def bio_new(self,config,neural=False):
         if isinstance(config,dict):config=BioConfig(**config)
-        self.start('biosim');self.call('BIO_NEW '+config.wire());self.bio_grid=None;self.bio_revision='-';return self.bio_frame()
+        self.start('biosim');self.call('BIO_NEW '+config.wire()+(' NEURAL' if neural else ''))
+        self.bio_grid=None;self.bio_revision='-';return self.bio_frame()
     def bio_frame(self):
         stats=self.call('BIO_STATUS');info=self.call('BIO_VIEW '+self.bio_revision)
         if info.get('unchanged'):
@@ -174,7 +175,7 @@ def export_image(frame,destination):
     destination.with_suffix('.json').write_text(json.dumps(frame['metadata'],indent=2),encoding='utf-8')
 
 def export_sheet(frames,destination,columns=8):
-    if not frames or len(frames)>100:raise ValueError('Select 1–100 device images')
+    if not frames or len(frames)>100:raise ValueError('Select 1-100 device images')
     tile=max(f['metadata']['parameters']['width'] for f in frames);columns=max(1,min(columns,len(frames)));rows=(len(frames)+columns-1)//columns
     sheet=Image.new('RGBA',(tile*columns,tile*rows),(0,0,0,0));metadata=[]
     for i,frame in enumerate(frames):
@@ -182,9 +183,13 @@ def export_sheet(frames,destination,columns=8):
     sheet.save(destination,format='PNG');Path(destination).with_suffix('.json').write_text(json.dumps({'format':'esp-os-sprite-sheet','tile':tile,'images':metadata},indent=2),encoding='utf-8')
 
 def dispatch_studio(studio,operation,args,emit_item=None):
-    if operation=='bio_new':return studio.bio_new(args['config'])
+    if operation.startswith('neural_'):
+        from .neural_client import dispatch_neural
+        return dispatch_neural(studio,operation,args)
+    if operation=='bio_new':return studio.bio_new(args['config'],args.get('neural',False))
     if operation=='bio_frame':return studio.bio_frame()
     if operation=='bio_control':return studio.bio_control(**args)
+    if operation=='bio_genome':return studio.call('BIO_GENOME '+str(args['id']))
     if operation=='bio_inspect':return studio.call('BIO_INSPECT '+str(args['id']))
     if operation=='bio_save':return studio.bio_save(**args)
     if operation=='bio_load':return studio.bio_load(**args)

@@ -1,7 +1,13 @@
-# Protocol 1 — Phase 0.4 extensions
+# Protocol 1 — Phase 0.5 extensions
 
-Core commands and framing below remain supported. The production firmware version is 0.4.0. HELLO additionally advertises filevault, chunk64 and net_rotation. The parser's token buffers were redesigned within the unchanged 192-byte frame: up to 80 bytes in arg1 and 129 in arg2, subject to the total frame limit and strict command validation. Request IDs remain positive uint32 values; the host wraps only between completed requests. Responses remain capped at 4096 bytes.
+Core commands and framing below remain supported. The production firmware version is 0.5.0. HELLO additionally advertises filevault, chunk64 and net_rotation. The parser's token buffers were redesigned within the unchanged 192-byte frame: up to 80 bytes in arg1 and 129 in arg2, subject to the total frame limit and strict command validation. Request IDs remain positive uint32 values; the host wraps only between completed requests. Responses remain capped at 4096 bytes.
 
+
+## Neural extensions
+
+HELLO advertises neural_lab/nn05. NN_CAPS, NN_CHECK path, NN_LOAD path, NN_UNLOAD, NN_STATUS, stopped-only NN_CORE 0|1, NN_INPUT offset csv, NN_RUN repetitions, NN_CANCEL job and NN_VIEW reuse Protocol 1, AUTH/HELLO, FileVault and immutable ASSET protection. FV_LIST/FV_STAT enumerate and hash stored model files. Model/job ownership, numeric formats, exact argument bounds, raw layer-trace layout and additional E_MODEL*/E_OPERATOR/E_NUMERIC errors are specified in NEURAL_MODEL_FORMAT.md. Physical jobs are asynchronous; cancellation/disconnect never substitutes reference output. Activation is global to the trusted owner, while job/input/view ownership follows the negotiated session.
+
+BIO_NEURAL ON|OFF creates a checked seeded replacement with rule/default or bounded neural mode. BIO_GENOME organism-id inspects 56 genes plus eight current observations/four outputs without advancing simulation. BIO_STATUS adds neural, policy_evaluations, gene_mutations, genome_bytes and policy_architecture. Old BS04/BC04 saves remain supported; BS05/BC05 extension layout/validation is in NEURAL_BIOSIM.md. Original request/response bounds, authentication, quotas, recovery and safety margins remain.
 
 ## Creative engine commands
 
@@ -81,7 +87,7 @@ Response, one JSON line, maximum 4096 bytes:
 {"v":1,"id":42,"ok":true,"code":"OK","data":{}}
 ```
 
-Boot notification: `{"event":"boot","firmware":"0.4.0","protocol":1}`. SDK/ROM logs may appear outside JSON. The host bounds its receive buffer, ignores noise/foreign IDs, and detects a boot event as a restart. A request has a 3 second deadline by default; timeouts and I/O failures close the connection in the desktop worker, which retries every 2 seconds. Serial commands are serialized through one worker queue (32 entries). The GUI thread never waits on serial I/O.
+Boot notification: `{"event":"boot","firmware":"0.5.0","protocol":1}`. SDK/ROM logs may appear outside JSON. The host bounds its receive buffer, ignores noise/foreign IDs, and detects a boot event as a restart. A request has a 3 second deadline by default; timeouts and I/O failures close the connection in the desktop worker, which retries every 2 seconds. Serial commands are serialized through one worker queue (32 entries). The GUI thread never waits on serial I/O.
 
 Start each connection with `HELLO 1`. Unknown versions fail with E_VERSION. Successful HELLO returns the MAC-derived device ID, selected protocol, firmware version, frame limits, and capability list. No state-changing command can run before negotiation. The USB firmware session persists across host port closes; clients nevertheless always renegotiate on open. TCP requires AUTH before HELLO.
 
@@ -114,3 +120,7 @@ One client/frame and one 256-byte TX batching buffer are maintained. Dispatch is
 Heap/frequency/chip/Flash/filesystem and task-count APIs return real device values. Stack watermark and task tick counts are provided where available. CPU utilization is deliberately unavailable; no percentage is synthesized. `bluetooth:false` is the build's unavailable/off state, not an external RF measurement. Planned apps report `available:false`, never a synthetic running state.
 
 Graceful shutdown to USB maintenance is provided by SAFE ON: applications stop and release their resources while Core telemetry/watchdog/USB remain available. The board cannot electrically remove its own USB power without additional hardware.
+
+Neural world creation uses `BIO_NEW <10-field-config> NEURAL` as one checked candidate allocation and atomic state swap. A rejected capacity or allocation leaves the original world intact. `BIO_NEW <config>` remains rule-based; `BIO_NEURAL ON/OFF` resets the current configuration with the same candidate protection.
+
+Host response deadlines remain finite: 3 seconds for USB and 8 seconds for local TCP to tolerate measured Wi-Fi response jitter. An explicit caller deadline overrides the default. Requests are never automatically resent; a timeout reaches the worker error/reconnect path, avoiding duplicate mutations. Firmware partial-frame, send and session deadlines are unchanged.

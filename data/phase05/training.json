@@ -1,0 +1,398 @@
+{
+  "role": "Desktop NumPy training/reference; not hardware inference",
+  "demos": [
+    {
+      "demo": "XOR",
+      "provenance": "Synthetic, generated locally by ESP OS NumPy routines; no external dataset.",
+      "configuration": {
+        "version": 1,
+        "name": "xor",
+        "topology": [
+          2,
+          8,
+          2
+        ],
+        "activations": [
+          "relu",
+          "linear"
+        ],
+        "parameters": 42,
+        "macs": 32,
+        "mode": "FP32"
+      },
+      "seconds": 1.6856314000000339,
+      "split": {
+        "train": 240,
+        "validation": 80,
+        "test": 80,
+        "seed": 17
+      },
+      "metrics": {
+        "loss": 2.2721602363162674e-05,
+        "accuracy": 1.0,
+        "confusion": [
+          [
+            37,
+            0
+          ],
+          [
+            0,
+            43
+          ]
+        ]
+      },
+      "modes": [
+        {
+          "mode": 0,
+          "file_bytes": 316,
+          "arena_bytes": 428,
+          "max_output_deviation_fp32": 0.0,
+          "mean_output_deviation_fp32": 0.0,
+          "accuracy": 1.0
+        },
+        {
+          "mode": 1,
+          "file_bytes": 260,
+          "arena_bytes": 372,
+          "max_output_deviation_fp32": 0.09243345260620117,
+          "mean_output_deviation_fp32": 0.05236128866672516,
+          "accuracy": 1.0
+        },
+        {
+          "mode": 2,
+          "file_bytes": 292,
+          "arena_bytes": 404,
+          "max_output_deviation_fp32": 0.000308990478515625,
+          "mean_output_deviation_fp32": 0.00012084543704986573,
+          "accuracy": 1.0
+        }
+      ],
+      "training": {
+        "dataset_seed": 71,
+        "initialization_seed": 11,
+        "shuffle_seed": 17,
+        "epochs": 450,
+        "optimizer": "Adam",
+        "rate": 0.01,
+        "batch": 32,
+        "normalize": true,
+        "l2": 0
+      }
+    },
+    {
+      "demo": "Geometry",
+      "provenance": "Synthetic, generated locally by ESP OS NumPy routines; no external dataset.",
+      "configuration": {
+        "version": 1,
+        "name": "geometry",
+        "topology": [
+          2,
+          16,
+          8,
+          2
+        ],
+        "activations": [
+          "relu",
+          "relu",
+          "linear"
+        ],
+        "parameters": 202,
+        "macs": 176,
+        "mode": "FP32"
+      },
+      "seconds": 4.592445999999995,
+      "split": {
+        "train": 540,
+        "validation": 180,
+        "test": 180,
+        "seed": 17
+      },
+      "metrics": {
+        "loss": 0.05454380065202713,
+        "accuracy": 0.9777777777777777,
+        "confusion": [
+          [
+            95,
+            3
+          ],
+          [
+            1,
+            81
+          ]
+        ]
+      },
+      "modes": [
+        {
+          "mode": 0,
+          "file_bytes": 988,
+          "arena_bytes": 1228,
+          "max_output_deviation_fp32": 0.0,
+          "mean_output_deviation_fp32": 0.0,
+          "accuracy": 0.9777777777777777
+        },
+        {
+          "mode": 1,
+          "file_bytes": 564,
+          "arena_bytes": 804,
+          "max_output_deviation_fp32": 1.0869622230529785,
+          "mean_output_deviation_fp32": 0.24087074597676594,
+          "accuracy": 0.9777777777777777
+        },
+        {
+          "mode": 2,
+          "file_bytes": 740,
+          "arena_bytes": 980,
+          "max_output_deviation_fp32": 0.005367279052734375,
+          "mean_output_deviation_fp32": 0.0010195705625745985,
+          "accuracy": 0.9777777777777777
+        }
+      ],
+      "training": {
+        "dataset_seed": 71,
+        "initialization_seed": 11,
+        "shuffle_seed": 17,
+        "epochs": 350,
+        "optimizer": "Adam",
+        "rate": 0.01,
+        "batch": 32,
+        "normalize": true,
+        "l2": 0
+      }
+    },
+    {
+      "demo": "Function",
+      "provenance": "Synthetic, generated locally by ESP OS NumPy routines; no external dataset.",
+      "configuration": {
+        "version": 1,
+        "name": "function",
+        "topology": [
+          1,
+          16,
+          16,
+          1
+        ],
+        "activations": [
+          "relu",
+          "relu",
+          "linear"
+        ],
+        "parameters": 321,
+        "macs": 288,
+        "mode": "FP32"
+      },
+      "seconds": 2.3621084999999766,
+      "split": {
+        "train": 420,
+        "validation": 140,
+        "test": 140,
+        "seed": 17
+      },
+      "metrics": {
+        "loss": 5.327373855834594e-06,
+        "mae": 0.0019268410978838801
+      },
+      "modes": [
+        {
+          "mode": 0,
+          "file_bytes": 1456,
+          "arena_bytes": 1720,
+          "max_output_deviation_fp32": 0.0,
+          "mean_output_deviation_fp32": 0.0,
+          "mse": 5.327360828026486e-06
+        },
+        {
+          "mode": 1,
+          "file_bytes": 724,
+          "arena_bytes": 988,
+          "max_output_deviation_fp32": 0.01902151107788086,
+          "mean_output_deviation_fp32": 0.00655926045895155,
+          "mse": 7.76799354409111e-05
+        },
+        {
+          "mode": 2,
+          "file_bytes": 1012,
+          "arena_bytes": 1276,
+          "max_output_deviation_fp32": 8.618831634521484e-05,
+          "mean_output_deviation_fp32": 2.0634512683110578e-05,
+          "mse": 5.3162946862579205e-06
+        }
+      ],
+      "training": {
+        "dataset_seed": 71,
+        "initialization_seed": 11,
+        "shuffle_seed": 17,
+        "epochs": 350,
+        "optimizer": "Adam",
+        "rate": 0.01,
+        "batch": 32,
+        "normalize": true,
+        "l2": 0
+      }
+    },
+    {
+      "demo": "Patterns",
+      "provenance": "Synthetic, generated locally by ESP OS NumPy routines; no external dataset.",
+      "configuration": {
+        "version": 1,
+        "name": "patterns",
+        "topology": [
+          9,
+          12,
+          3
+        ],
+        "activations": [
+          "relu",
+          "linear"
+        ],
+        "parameters": 159,
+        "macs": 144,
+        "mode": "FP32"
+      },
+      "seconds": 1.8073227999999517,
+      "split": {
+        "train": 360,
+        "validation": 120,
+        "test": 120,
+        "seed": 17
+      },
+      "metrics": {
+        "loss": 4.518051355262287e-06,
+        "accuracy": 1.0,
+        "confusion": [
+          [
+            40,
+            0,
+            0
+          ],
+          [
+            0,
+            42,
+            0
+          ],
+          [
+            0,
+            0,
+            38
+          ]
+        ]
+      },
+      "modes": [
+        {
+          "mode": 0,
+          "file_bytes": 840,
+          "arena_bytes": 1032,
+          "max_output_deviation_fp32": 0.0,
+          "mean_output_deviation_fp32": 0.0,
+          "accuracy": 1.0
+        },
+        {
+          "mode": 1,
+          "file_bytes": 468,
+          "arena_bytes": 660,
+          "max_output_deviation_fp32": 0.28224849700927734,
+          "mean_output_deviation_fp32": 0.07213108804490831,
+          "accuracy": 1.0
+        },
+        {
+          "mode": 2,
+          "file_bytes": 612,
+          "arena_bytes": 804,
+          "max_output_deviation_fp32": 0.0012297630310058594,
+          "mean_output_deviation_fp32": 0.00029268132315741645,
+          "accuracy": 1.0
+        }
+      ],
+      "training": {
+        "dataset_seed": 71,
+        "initialization_seed": 11,
+        "shuffle_seed": 17,
+        "epochs": 350,
+        "optimizer": "Adam",
+        "rate": 0.01,
+        "batch": 32,
+        "normalize": true,
+        "l2": 0
+      }
+    },
+    {
+      "demo": "Anomaly",
+      "provenance": "Synthetic, generated locally by ESP OS NumPy routines; no external dataset.",
+      "configuration": {
+        "version": 1,
+        "name": "anomaly",
+        "topology": [
+          3,
+          12,
+          8,
+          2
+        ],
+        "activations": [
+          "relu",
+          "relu",
+          "linear"
+        ],
+        "parameters": 170,
+        "macs": 148,
+        "mode": "FP32"
+      },
+      "seconds": 6.296222899999975,
+      "split": {
+        "train": 540,
+        "validation": 180,
+        "test": 180,
+        "seed": 17
+      },
+      "metrics": {
+        "loss": 0.2626017928123474,
+        "accuracy": 0.9333333333333333,
+        "confusion": [
+          [
+            77,
+            8
+          ],
+          [
+            4,
+            91
+          ]
+        ]
+      },
+      "modes": [
+        {
+          "mode": 0,
+          "file_bytes": 868,
+          "arena_bytes": 1064,
+          "max_output_deviation_fp32": 0.0,
+          "mean_output_deviation_fp32": 0.0,
+          "accuracy": 0.9333333333333333
+        },
+        {
+          "mode": 1,
+          "file_bytes": 512,
+          "arena_bytes": 708,
+          "max_output_deviation_fp32": 1.8932762145996094,
+          "mean_output_deviation_fp32": 0.48888671828640834,
+          "accuracy": 0.9333333333333333
+        },
+        {
+          "mode": 2,
+          "file_bytes": 660,
+          "arena_bytes": 856,
+          "max_output_deviation_fp32": 0.01021575927734375,
+          "mean_output_deviation_fp32": 0.0017584234476089478,
+          "accuracy": 0.9333333333333333
+        }
+      ],
+      "training": {
+        "dataset_seed": 71,
+        "initialization_seed": 11,
+        "shuffle_seed": 17,
+        "epochs": 350,
+        "optimizer": "Adam",
+        "rate": 0.01,
+        "batch": 32,
+        "normalize": true,
+        "l2": 0
+      }
+    }
+  ]
+}

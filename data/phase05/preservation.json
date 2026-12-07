@@ -1,0 +1,42 @@
+{
+  "baseline": "0e4ee350e9c7f14e11813e1425662468a0c1d58a",
+  "protected_paths": [
+    "data/phase01",
+    "data/phase02",
+    "data/phase03",
+    "data/phase04",
+    "firmware/diagnostic",
+    "recovery/phase01",
+    "recovery/phase02",
+    "recovery/phase03",
+    "configs/hardware.conf",
+    "configs/diagnostic.json",
+    "configs/core.json",
+    "requirements-lock.txt",
+    "firmware/core/partitions.csv",
+    "docs/PHASE_0.1_REPORT.md",
+    "docs/PHASE_0.2_REPORT.md",
+    "docs/PHASE_0.3_REPORT.md",
+    "docs/PHASE_0.4_REPORT.md"
+  ],
+  "changed": [],
+  "credential_scan_matches": [],
+  "tests": [
+    {
+      "name": "previous_phases_configuration_diagnostics_unchanged",
+      "status": "passed"
+    },
+    {
+      "name": "prior_production_components_match_phase04",
+      "status": "passed"
+    },
+    {
+      "name": "partition_map_preserved",
+      "status": "passed"
+    },
+    {
+      "name": "new_evidence_omits_raw_credentials",
+      "status": "passed"
+    }
+  ]
+}

@@ -24,3 +24,8 @@ Use trusted USB ROM recovery with serial clients closed. Verify all component ha
 ## Phase 0.3 components retained during Phase 0.4
 
 phase03/ contains the previous production application, bootloader, partition table and boot_app0. sha256.json matches data/phase03/artifacts.json. No downgrade was executed in Phase 0.4; preserved inputs are not a new physical rollback claim. The current Phase 0.4 application is separately installed/readback-verified. Close serial clients and use the unchanged partition CSV and individual component offsets; never write a merged whole-chip image over user data. New BS04/BC04/PX04 files stay inside FileVault /vault; older firmware will not interpret these engine formats. USB ROM upload remains the recovery route.
+
+
+## Phase 0.4 components retained during Phase 0.5
+
+phase04/ contains the previous production application, bootloader, partition table and boot_app0, verified against data/phase04/artifacts.json. These are preserved inputs; no new downgrade/whole-layout restore is claimed. Current Phase 0.5 component verification is recorded separately. Use individual trusted component offsets with serial clients closed; never write merged full-chip images over storage. NN05 and BS05/BC05 are ordinary FileVault data; older firmware will not execute these newer formats. Raw NVS/LittleFS preinstall backups remain ignored/private. No whole-chip erase, automatic format or eFuse/security change is a recovery step.

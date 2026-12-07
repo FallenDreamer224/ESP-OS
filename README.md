@@ -1,6 +1,12 @@
-# ESP OS — BioSim & PixelForge 0.4
+# ESP OS — Neural Lab & embedded neuroevolution 0.5
 
 ESP OS is a modular ESP32 environment on FreeRTOS with a native Windows PySide6 application. BioSim runs artificial life, inheritance, mutation and resource competition on the ESP32. PixelForge runs 33 deterministic indexed pixel-art algorithms on the ESP32. Windows visualizes and exports their results. FileVault stores small files in internal Flash and supports verified USB/authenticated local TCP transfers. Only the ESP32, a USB data cable and a computer are required.
+
+## Neural Lab
+
+Neural Lab adds local NumPy network design, datasets, cancellable SGD/Adam training, explicit FP32/INT8/INT16 calibration, NN05 model storage/deployment, actual ESP32 inference and complete tensor comparison. Open its native page and follow Network designer → Datasets → Training → Quantize/deploy → Inference/compare. The ESP32 performs device inference; reference modes are explicitly labelled. See [NEURAL_LAB.md](docs/NEURAL_LAB.md), [NEURAL_MODEL_FORMAT.md](docs/NEURAL_MODEL_FORMAT.md) and actual measurements in [PHASE_0.5_REPORT.md](docs/PHASE_0.5_REPORT.md).
+
+BioSim additionally offers an experimental inherited 8-4-4 integer policy, at most 256 organisms and 56 gene bytes each. Rule mode remains default and older saves stay compatible. See [NEURAL_BIOSIM.md](docs/NEURAL_BIOSIM.md). No neural behavior or fitness claim is based on PC simulation.
 
 ## Run
 
@@ -53,7 +59,7 @@ Close all serial clients before exclusive hardware tests. Use a fresh evidence l
 .\scripts\validate-phase04.ps1 -Stage desktop
 ```
 
-The new physical evidence is in data/phase04. It includes device-generated PNGs and indexed files/metadata, versioned example worlds, actual timings/heap/stack measurements, protocol evidence and complete final-binary Core/FileVault regressions. [PHASE_0.4_REPORT.md](docs/PHASE_0.4_REPORT.md) separates earlier failed attempts from final passes and names unexecuted coverage. data/phase01–03 and their phase reports remain historical and unchanged. Host unit tests do not substitute for hardware validation.
+Phase 0.4 physical evidence is preserved in data/phase04. New neural evidence belongs in data/phase05. It includes device-generated PNGs and indexed files/metadata, versioned example worlds, actual timings/heap/stack measurements, protocol evidence and complete final-binary Core/FileVault regressions. [PHASE_0.4_REPORT.md](docs/PHASE_0.4_REPORT.md) separates earlier failed attempts from final passes and names unexecuted coverage. data/phase01–04 and their phase reports remain historical and unchanged. Host unit tests do not substitute for hardware validation.
 
 ## Recovery and project boundaries
 
@@ -70,6 +76,19 @@ The original partition CSV and Flash data offsets are unchanged. No migration, a
 
 Preserved component images/checksums are in recovery/phase01–03. Never rerun filesystem initialization on this data-bearing device. USB ROM upload is the recovery route; no OTA updater, independent recovery app or rollback guarantee is implemented. Firmware Hub installation remains Phase 0.8.
 
-The desktop retains dashboard, lifecycle controls, resource graphs, logs, terminal, NVS settings and diagnostics. Pulse/Counter/Contained Failure/Admission Rejection remain framework demonstrations. All eight planned app identities remain registered: FileVault, BioSim and PixelForge work; Neural Lab (Phase 0.5), Image AI, Remote PC, Firmware Hub and System Center remain explicitly unavailable as standalone apps. Bluetooth stays in the separate diagnostic target. No PSRAM or native-code isolation is assumed.
+The desktop retains dashboard, lifecycle controls, resource graphs, logs, terminal, NVS settings and diagnostics. Pulse/Counter/Contained Failure/Admission Rejection remain framework demonstrations. All eight planned app identities remain registered: FileVault, BioSim, PixelForge and Neural Lab work; Image AI, Remote PC, Firmware Hub and System Center remain explicitly unavailable as standalone apps. Bluetooth stays in the separate diagnostic target. No PSRAM or native-code isolation is assumed.
 
 Read AGENTS.md, [CORE_ARCHITECTURE.md](docs/CORE_ARCHITECTURE.md), [PROTOCOL.md](docs/PROTOCOL.md), [RESOURCE_BUDGET.md](docs/RESOURCE_BUDGET.md) and [ROADMAP.md](docs/ROADMAP.md) before changes.
+
+
+Phase 0.5 validation (exclusive hardware access; close the desktop first):
+
+```powershell
+.\.venv\Scripts\python.exe -m pytest tests -q
+.\.venv\Scripts\python.exe tools/validate_neural.py --label fresh-run --soak 60
+.\.venv\Scripts\python.exe tools/validate_neuro_biosim.py --label fresh-bio --soak 30
+```
+
+Use fresh labels/namespaces and preserve failed evidence. Further fixed-destination regression tools must be reviewed before rerunning. The report separates earlier standalone builds, final-binary tests, host tests, automated real-widget flows and native Windows input. Never interpret a format limit or model-size estimate as physical admission.
+
+Reproduce Phase 0.5 physical acceptance with `scripts/validate-phase05.ps1 -Stage Neural -Label freshNN` (stages: Neural, Bio, Creative, Core, Vault, Capacity, Wireless, Desktop). Each run requires a fresh evidence label; close other serial clients first. Wireless joins the owner AP temporarily and restores the prior PC network. Use `tools/train_neural_examples.py --output-dir <empty-directory>` for the deterministic demo training recipe. `tools/inspect_flash05.py` and `verify_flash05.py` perform read-only final component/storage checks; archive their prior evidence before repeating.

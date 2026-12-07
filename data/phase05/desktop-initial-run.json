@@ -1,0 +1,5 @@
+{
+  "source": "desktop.json",
+  "outcome": "incomplete runner; not a completed acceptance pass",
+  "reason": "Stage 195 incorrectly exceeded the stage<50 collection/deadline gate, so the pause reply was not collected. Corrected to 19.5 and added an incomplete-exit failure guard. Physical UI results before that point are retained."
+}

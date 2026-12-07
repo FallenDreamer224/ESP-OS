@@ -1,0 +1,126 @@
+{
+  "steps": [
+    {
+      "command": [
+        "core_project.py",
+        "upload"
+      ],
+      "started": 1796656781.924303,
+      "code": 0,
+      "finished": 1796656859.1461499,
+      "log": "C:\\Users\\yev\\Documents\\ESP-OS\\logs\\release-core_project.py.txt"
+    },
+    {
+      "command": [
+        "validate_neural_wifi.py"
+      ],
+      "started": 1796656859.14676,
+      "code": 0,
+      "finished": 1796656859.3239121,
+      "log": "C:\\Users\\yev\\Documents\\ESP-OS\\logs\\release-validate_neural_wifi.py.txt",
+      "disposition": "Initial launch produced no evidence during a concurrent script update; not counted as an executed hardware test. See the separately completed fresh wireless-release run."
+    },
+    {
+      "command": [
+        "validate_neural.py",
+        "--label",
+        "nn-release",
+        "--soak",
+        "60"
+      ],
+      "started": 1796656859.325497,
+      "code": 0,
+      "finished": 1796657124.4239142,
+      "log": "C:\\Users\\yev\\Documents\\ESP-OS\\logs\\release-validate_neural.py.txt"
+    },
+    {
+      "command": [
+        "validate_neuro_biosim.py",
+        "--label",
+        "bio-release",
+        "--soak",
+        "30"
+      ],
+      "started": 1796657124.425221,
+      "code": 0,
+      "finished": 1796657209.9134045,
+      "log": "C:\\Users\\yev\\Documents\\ESP-OS\\logs\\release-validate_neuro_biosim.py.txt"
+    },
+    {
+      "command": [
+        "regress_creative05.py",
+        "--label",
+        "creative-release",
+        "--images",
+        "100",
+        "--soak",
+        "60"
+      ],
+      "started": 1796657209.9147527,
+      "code": 0,
+      "finished": 1796657475.167674,
+      "log": "C:\\Users\\yev\\Documents\\ESP-OS\\logs\\release-regress_creative05.py.txt"
+    },
+    {
+      "command": [
+        "regress_core05.py",
+        "--cycles",
+        "30",
+        "--soak",
+        "180"
+      ],
+      "started": 1796657475.1685824,
+      "code": 0,
+      "finished": 1796657695.8973973,
+      "log": "C:\\Users\\yev\\Documents\\ESP-OS\\logs\\release-regress_core05.py.txt"
+    },
+    {
+      "command": [
+        "regress_filevault05.py"
+      ],
+      "started": 1796657695.8991158,
+      "code": 0,
+      "finished": 1796658121.7301624,
+      "log": "C:\\Users\\yev\\Documents\\ESP-OS\\logs\\release-regress_filevault05.py.txt"
+    },
+    {
+      "command": [
+        "benchmark_neural.py"
+      ],
+      "started": 1796658121.7318418,
+      "code": 0,
+      "finished": 1796658267.3082955,
+      "log": "C:\\Users\\yev\\Documents\\ESP-OS\\logs\\release-benchmark_neural.py.txt"
+    },
+    {
+      "command": [
+        "inspect_flash05.py"
+      ],
+      "started": 1796658267.309622,
+      "code": 0,
+      "finished": 1796658276.9328706,
+      "log": "C:\\Users\\yev\\Documents\\ESP-OS\\logs\\release-inspect_flash05.py.txt"
+    },
+    {
+      "command": [
+        "verify_flash05.py"
+      ],
+      "started": 1796658276.9355657,
+      "code": 0,
+      "finished": 1796658292.0034883,
+      "log": "C:\\Users\\yev\\Documents\\ESP-OS\\logs\\release-verify_flash05.py.txt"
+    }
+  ],
+  "wireless_final": {
+    "source": "wireless-release/wireless.json",
+    "checks": 33,
+    "error": null,
+    "build": {
+      "boot_app0.bin": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0",
+      "core.ino.bin": "c974592ffa925a8091b04cd4d263daef660116f00b31cd8c9e51705b4d2ef689",
+      "core.ino.bootloader.bin": "5ec0756f2ef2b3c921799e02d9df74613eb7a3ae37b4c7f668c13390e41433c1",
+      "core.ino.merged.bin": "0c7a0e0013d46aaf8d4c9c1bd2d62b7bb1622b5872492d3336bb4be9f33024d6",
+      "core.ino.partitions.bin": "f26d55c34a06f24ed917555cc4608a87f7c2300a6a71e20153d6dd43816e2f18"
+    }
+  }
+}

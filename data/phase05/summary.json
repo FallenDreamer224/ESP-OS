@@ -1,0 +1,248 @@
+{
+  "phase": "0.5",
+  "firmware": "0.5.0",
+  "app_sha256": "c974592ffa925a8091b04cd4d263daef660116f00b31cd8c9e51705b4d2ef689",
+  "automated_counts": {
+    "passed": 1947,
+    "failed": 0,
+    "skipped": 0,
+    "blocked": 0
+  },
+  "groups": [
+    {
+      "name": "Host pytest",
+      "source": "host-final3.xml",
+      "counts": {
+        "passed": 97
+      }
+    },
+    {
+      "name": "Final neural numerical/runtime",
+      "source": "nn-release/neural.json",
+      "counts": {
+        "passed": 461
+      }
+    },
+    {
+      "name": "Neural BioSim",
+      "source": "bio-release/biosim.json",
+      "counts": {
+        "passed": 58
+      }
+    },
+    {
+      "name": "BioSim/PixelForge regression",
+      "source": "creative-release/hardware.json",
+      "counts": {
+        "passed": 495
+      }
+    },
+    {
+      "name": "Core/watchdog regression",
+      "source": "core-release/hardware.json",
+      "counts": {
+        "passed": 486
+      }
+    },
+    {
+      "name": "FileVault regression",
+      "source": "vault-release/filevault.json",
+      "counts": {
+        "passed": 263
+      }
+    },
+    {
+      "name": "Model capacity/placement/session",
+      "source": "capacity-release/neural.json",
+      "counts": {
+        "passed": 19
+      }
+    },
+    {
+      "name": "Authenticated TCP/coexistence",
+      "source": "wireless-release/wireless.json",
+      "counts": {
+        "passed": 33
+      }
+    },
+    {
+      "name": "Actual PySide6 training/device workflow",
+      "source": "desktop2.json",
+      "counts": {
+        "passed": 22
+      }
+    },
+    {
+      "name": "Physical filesystem preservation",
+      "source": "filesystem.json",
+      "counts": {
+        "passed": 2
+      }
+    },
+    {
+      "name": "Physical Flash verification",
+      "source": "flash-verification.json",
+      "counts": {
+        "passed": 5
+      }
+    },
+    {
+      "name": "Preservation audit",
+      "source": "preservation.json",
+      "counts": {
+        "passed": 4
+      }
+    },
+    {
+      "name": "Final native readiness",
+      "source": "final-readiness.json",
+      "counts": {
+        "passed": 2
+      }
+    }
+  ],
+  "native_audit_counts": {
+    "passed": 10
+  },
+  "earlier_excluded": [
+    {
+      "name": "standalone before BioSim",
+      "source": "standalone/neural.json",
+      "counts": {
+        "passed": 58
+      },
+      "error": "ProtocolError('E_SPACE: FV_PUT')",
+      "inferences": 1834,
+      "build": {
+        "boot_app0.bin": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0",
+        "core.ino.bin": "98ea63de39fe42d21e4760a12dc84615950c51cceecc27f5602e8c5b670d4b6c",
+        "core.ino.bootloader.bin": "5ec0756f2ef2b3c921799e02d9df74613eb7a3ae37b4c7f668c13390e41433c1",
+        "core.ino.merged.bin": "875aa867d1bb2620ded7785189ab899da731c883b10fbf7d8b8571879be812e5",
+        "core.ino.partitions.bin": "f26d55c34a06f24ed917555cc4608a87f7c2300a6a71e20153d6dd43816e2f18"
+      }
+    },
+    {
+      "name": "completed standalone gate",
+      "source": "standalone2/neural.json",
+      "counts": {
+        "passed": 157
+      },
+      "error": null,
+      "inferences": 14636,
+      "build": {
+        "boot_app0.bin": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0",
+        "core.ino.bin": "98ea63de39fe42d21e4760a12dc84615950c51cceecc27f5602e8c5b670d4b6c",
+        "core.ino.bootloader.bin": "5ec0756f2ef2b3c921799e02d9df74613eb7a3ae37b4c7f668c13390e41433c1",
+        "core.ino.merged.bin": "875aa867d1bb2620ded7785189ab899da731c883b10fbf7d8b8571879be812e5",
+        "core.ino.partitions.bin": "f26d55c34a06f24ed917555cc4608a87f7c2300a6a71e20153d6dd43816e2f18"
+      }
+    },
+    {
+      "name": "initial FileVault near-full assumption",
+      "source": "vault-final/filevault.json",
+      "counts": {
+        "passed": 199,
+        "failed": 1
+      },
+      "error": "AssertionError('measured_fill_capacity')",
+      "inferences": null,
+      "build": null
+    },
+    {
+      "name": "initial wireless timeout",
+      "source": "wireless/wireless.json",
+      "counts": {
+        "passed": 29
+      },
+      "error": "ProtocolError('E_TIMEOUT: BIO_STATUS')",
+      "inferences": null,
+      "build": {
+        "boot_app0.bin": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0",
+        "core.ino.bin": "b7f5a2bb94cd878a8a74f252550fe952e25da74772bd62dfd4e703703efcc3c0",
+        "core.ino.bootloader.bin": "5ec0756f2ef2b3c921799e02d9df74613eb7a3ae37b4c7f668c13390e41433c1",
+        "core.ino.merged.bin": "f9379b0bb5369272f54eda9eca50756d5e3024540ea7d61d9e1eec22643e44f9",
+        "core.ino.partitions.bin": "f26d55c34a06f24ed917555cc4608a87f7c2300a6a71e20153d6dd43816e2f18"
+      }
+    },
+    {
+      "name": "pre-atomic-fix neural suite",
+      "source": "nn-final/neural.json",
+      "counts": {
+        "passed": 462
+      },
+      "error": null,
+      "inferences": 25676,
+      "build": {
+        "boot_app0.bin": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0",
+        "core.ino.bin": "b7f5a2bb94cd878a8a74f252550fe952e25da74772bd62dfd4e703703efcc3c0",
+        "core.ino.bootloader.bin": "5ec0756f2ef2b3c921799e02d9df74613eb7a3ae37b4c7f668c13390e41433c1",
+        "core.ino.merged.bin": "f9379b0bb5369272f54eda9eca50756d5e3024540ea7d61d9e1eec22643e44f9",
+        "core.ino.partitions.bin": "f26d55c34a06f24ed917555cc4608a87f7c2300a6a71e20153d6dd43816e2f18"
+      }
+    },
+    {
+      "name": "pre-atomic-fix BioSim suite",
+      "source": "bio-candidate/biosim.json",
+      "counts": {
+        "passed": 54
+      },
+      "error": null,
+      "inferences": null,
+      "build": {
+        "boot_app0.bin": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0",
+        "core.ino.bin": "b7f5a2bb94cd878a8a74f252550fe952e25da74772bd62dfd4e703703efcc3c0",
+        "core.ino.bootloader.bin": "5ec0756f2ef2b3c921799e02d9df74613eb7a3ae37b4c7f668c13390e41433c1",
+        "core.ino.merged.bin": "f9379b0bb5369272f54eda9eca50756d5e3024540ea7d61d9e1eec22643e44f9",
+        "core.ino.partitions.bin": "f26d55c34a06f24ed917555cc4608a87f7c2300a6a71e20153d6dd43816e2f18"
+      }
+    },
+    {
+      "name": "incomplete initial GUI harness",
+      "source": "desktop.json",
+      "counts": {
+        "passed": 20
+      },
+      "error": null,
+      "inferences": null,
+      "build": null
+    }
+  ],
+  "coverage_not_executed": [
+    {
+      "name": "Convolution/pooling/unrestricted graph",
+      "status": "skipped",
+      "reason": "Optional operators not implemented; dense-only format is explicitly validated."
+    },
+    {
+      "name": "Integer sigmoid/tanh/softmax",
+      "status": "skipped",
+      "reason": "Unsupported arithmetic/operator combinations are rejected, not approximated."
+    },
+    {
+      "name": "Flash-resident weight execution and Flash-vs-RAM timing",
+      "status": "skipped",
+      "reason": "Persistent files are in Flash; validated active weights are RAM-resident. No mapped/streaming Flash execution claim."
+    },
+    {
+      "name": "TLS/station/public networking and Bluetooth retest",
+      "status": "skipped",
+      "reason": "No new service/radio stack; owner AP/TCP and preserved separate diagnostic target only."
+    },
+    {
+      "name": "New power-cut/endurance/exhaustive interleavings",
+      "status": "skipped",
+      "reason": "Controlled restarts, finite soaks, malformed inputs and prior historical power-loss evidence do not prove lifetime/rename-instant reliability."
+    },
+    {
+      "name": "Fitness improvement/general intelligence",
+      "status": "skipped",
+      "reason": "No causal fitness experiment or realism/intelligence claim; initial rule/neural PRNG consumption differs."
+    },
+    {
+      "name": "Every native modal/display-scale/driver combination",
+      "status": "skipped",
+      "reason": "Actual native input and unmocked automated widget flows are distinguished from universal UI/driver coverage."
+    }
+  ],
+  "provenance": "Standalone gate was physically passed before BioSim neural code was added. Final selected NN, BioSim, creative, capacity and TCP files embed the final binary hash. Core/FileVault also embed the final build hash and were executed sequentially after that upload. The atomic BIO_NEW NEURAL correction was followed by complete fresh final-binary regressions. All host/native fixes afterward leave the embedded binary unchanged."
+}

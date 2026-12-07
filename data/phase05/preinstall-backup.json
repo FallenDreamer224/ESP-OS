@@ -1,0 +1,49 @@
+{
+  "before": {
+    "firmware": "0.4.0",
+    "protocol": 1,
+    "uptime_ms": 322968,
+    "boots": 49,
+    "cpu_mhz": 240,
+    "cores": 2,
+    "model": "ESP32-D0WD-V3",
+    "revision": 301,
+    "heap": 281864,
+    "minimum": 252104,
+    "largest": 110580,
+    "heap_total": 332736,
+    "heap_integrity": true,
+    "flash": 4194304,
+    "fs_total": 262144,
+    "fs_used": 110592,
+    "fs_ready": true,
+    "safe_mode": false,
+    "watchdog": true,
+    "reset_reason": 1,
+    "tasks": 7,
+    "loop_stack_highwater": 5452,
+    "wifi": false,
+    "bluetooth": false,
+    "owners": 24,
+    "event_pending": 0,
+    "label": "Phase02Persist",
+    "floor": 65536,
+    "block": 32768
+  },
+  "regions": [
+    {
+      "region": "nvs",
+      "offset": "0x9000",
+      "size": 20480,
+      "sha256": "d7e56d9bc4b67783600b6b7eec44729c100bfa503e60aaab95795183cab96578",
+      "private_ignored_path": "backups\\phase05\\nvs-preinstall.bin"
+    },
+    {
+      "region": "littlefs",
+      "offset": "0x3b0000",
+      "size": 262144,
+      "sha256": "997fca6f21fb4dde8fadec61b285ea5fed640946e6a1d6c3f30d97d63440ebc4",
+      "private_ignored_path": "backups\\phase05\\littlefs-preinstall.bin"
+    }
+  ]
+}

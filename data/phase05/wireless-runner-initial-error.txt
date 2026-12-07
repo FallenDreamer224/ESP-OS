@@ -1,0 +1,1 @@
+Before hardware/network work, the new runner failed to import export_image from neural_model. Corrected import to desktop.studio; the wireless stage is rerun.

@@ -1,0 +1,172 @@
+{
+  "jobs": [
+    {
+      "operation": "neural_deploy",
+      "job": 3000010,
+      "value": {
+        "status": {
+          "loaded": true,
+          "name": "native_xor05-int8",
+          "format": 1,
+          "mode": 1,
+          "inputs": 2,
+          "outputs": 2,
+          "layers": 2,
+          "parameters": 42,
+          "model_bytes": 260,
+          "arena_bytes": 372,
+          "crc": 4246593121,
+          "busy": false,
+          "ready": false,
+          "cancelled": false,
+          "error": "OK",
+          "job": 0,
+          "requested": 0,
+          "completed": 0,
+          "total_inferences": 0,
+          "input_offset": 0,
+          "last_us": 0,
+          "median_us": 0,
+          "worst_us": 0,
+          "total_us": 0,
+          "input_clipped": 0,
+          "argmax": -1,
+          "heap": 244100,
+          "minimum": 83432,
+          "largest": 110580,
+          "stack": 3364,
+          "core": 0
+        },
+        "upload": {
+          "path": "/native-05-xor.nn05",
+          "size": 260,
+          "sha256": "eaef7caf56d81579c01a9839ae1744128ba4d327ac4f3f5f7a589b7fcd7180a4",
+          "seconds": 1.2482946000000084,
+          "bytes_per_second": 208.28411619729502
+        },
+        "configuration": {
+          "version": 1,
+          "name": "native_xor05-int8",
+          "topology": [
+            2,
+            8,
+            2
+          ],
+          "activations": [
+            "relu",
+            "linear"
+          ],
+          "parameters": 42,
+          "macs": 32,
+          "mode": "INT8"
+        }
+      },
+      "seconds": 210.77623689999928
+    },
+    {
+      "operation": "neural_infer",
+      "job": 3000011,
+      "value": {
+        "origin": "ESP32",
+        "model": {
+          "version": 1,
+          "name": "native_xor05-int8",
+          "topology": [
+            2,
+            8,
+            2
+          ],
+          "activations": [
+            "relu",
+            "linear"
+          ],
+          "parameters": 42,
+          "macs": 32,
+          "mode": "INT8"
+        },
+        "inputs": [
+          0.0,
+          1.0
+        ],
+        "output": [
+          -9.25,
+          0.375
+        ],
+        "trace": [
+          [
+            1,
+            0,
+            6,
+            0,
+            0,
+            30,
+            112,
+            0
+          ],
+          [
+            -74,
+            3
+          ]
+        ],
+        "reference_trace": [
+          [
+            1,
+            0,
+            6,
+            0,
+            0,
+            30,
+            112,
+            0
+          ],
+          [
+            -74,
+            3
+          ]
+        ],
+        "raw_max_difference": 0.0,
+        "exact": true,
+        "comparison_passed": true,
+        "status": {
+          "loaded": true,
+          "name": "native_xor05-int8",
+          "format": 1,
+          "mode": 1,
+          "inputs": 2,
+          "outputs": 2,
+          "layers": 2,
+          "parameters": 42,
+          "model_bytes": 260,
+          "arena_bytes": 372,
+          "crc": 4246593121,
+          "busy": false,
+          "ready": true,
+          "cancelled": false,
+          "error": "OK",
+          "job": 29,
+          "requested": 100,
+          "completed": 100,
+          "total_inferences": 100,
+          "input_offset": 2,
+          "last_us": 37,
+          "median_us": 37,
+          "worst_us": 53,
+          "total_us": 3735,
+          "input_clipped": 0,
+          "argmax": 1,
+          "heap": 244100,
+          "minimum": 83432,
+          "largest": 110580,
+          "stack": 3364,
+          "core": 0
+        },
+        "seconds": 0.25185270000019955,
+        "transfer_seconds": 0.03140869999970164,
+        "requested_inferences": 100,
+        "predicted_class": 1,
+        "score_semantics": "Raw output scores, not probabilities/confidence"
+      },
+      "seconds": 237.2846942999995
+    }
+  ]
+}

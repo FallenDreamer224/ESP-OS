@@ -11,7 +11,7 @@ App apps[]={
   {{"fault-demo","Contained failure demo",4096,Compute,true}},
   {{"oversize-demo","Admission rejection demo",400000,Compute,true}},
   {{"wifi","Local authenticated Wi-Fi",60000,Wifi|Network,true}},
-  {{"neural-lab","Neural Lab",0,Compute,false}}, {{"biosim","BioSim",8192,Bio,true}},
+  {{"neural-lab","Neural Lab",4096,Neural,true}}, {{"biosim","BioSim",8192,Bio,true}},
   {{"pixelforge","PixelForge",4096,Pixel,true}}, {{"image-ai","Image AI",0,Network,false}},
   {{"filevault","FileVault",2048,Vault,true}}, {{"remote-pc","Remote PC",0,Network,false}},
   {{"firmware-hub","Firmware Hub",0,Filesystem,false}}, {{"system-center","System Center",0,Usb,false}}
@@ -19,7 +19,7 @@ App apps[]={
 const unsigned appCount=sizeof(apps)/sizeof(apps[0]);
 bool admit(uint32_t bytes,uint16_t resources) {
   if(resources&Bluetooth || (owners&resources))return false;
-  uint32_t extra=((resources&Wifi)&&(owners&(Bio|Pixel)))?57344:((resources&(Bio|Pixel))&&(owners&Wifi))?49152:0;
+  uint32_t extra=((resources&Wifi)&&(owners&(Bio|Pixel|Neural)))?57344:((resources&(Bio|Pixel|Neural))&&(owners&Wifi))?49152:0;
   uint32_t needed=bytes+6144+extra; // task stack, TCB, semaphore, allocator allowance
   return needed>=bytes && ESP.getFreeHeap()>needed+settings.floor && ESP.getMaxAllocHeap()>max(bytes,settings.block);
 }
@@ -28,7 +28,7 @@ static void worker(void *arg) {
   bool watched=esp_task_wdt_add(nullptr)==ESP_OK;
   while(!a.stop.load()) {
     if(watched)esp_task_wdt_reset();
-    if(a.manifest.resources&(Bio|Pixel)){studioWork(a);a.highwater=uxTaskGetStackHighWaterMark(nullptr);vTaskDelay(1);continue;}
+    if(a.manifest.resources&(Bio|Pixel|Neural)){studioWork(a);a.highwater=uxTaskGetStackHighWaterMark(nullptr);vTaskDelay(1);continue;}
     uint32_t n=++a.ticks; if(events)xQueueSend(events,&n,0);
     a.highwater=uxTaskGetStackHighWaterMark(nullptr);
     if(!strcmp(a.manifest.id,"fault-demo") && n>=3){a.fault=true;break;}
@@ -39,7 +39,7 @@ static void worker(void *arg) {
 }
 const char *stop(App &a) {
   if(strcmp(a.state,"running"))return "E_STATE";
-  if((a.manifest.resources&(Bio|Pixel))&&studioBusy(a))return "E_BUSY";
+  if((a.manifest.resources&(Bio|Pixel|Neural))&&studioBusy(a))return "E_BUSY";
   if(vaultBusy() && (a.manifest.resources&(Vault|Wifi)))return "E_BUSY";
   a.state="stopping";
   if(a.manifest.resources&Vault)vaultStop();
@@ -48,7 +48,7 @@ const char *stop(App &a) {
     a.stop=true;
     if(xSemaphoreTake(a.done,pdMS_TO_TICKS(1000))!=pdTRUE) {a.state="failed";a.error="E_TASK_TIMEOUT";safeMode=true;log("task_stop_timeout_restart_required");return a.error;}
     a.task=nullptr; vSemaphoreDelete(a.done);a.done=nullptr;
-    if(a.manifest.resources&(Bio|Pixel))studioRelease(a);
+    if(a.manifest.resources&(Bio|Pixel|Neural))studioRelease(a);
     free(a.arena);a.arena=nullptr;a.ownedBytes=0;
   }
   owners&=~a.manifest.resources; a.state=a.fault?"failed":"stopped"; a.error=a.fault?"E_APP_FAILURE":"OK";
@@ -69,12 +69,12 @@ const char *start(App &a) {
     a.done=xSemaphoreCreateBinary();
     if(a.arena && a.done) {
       memset(a.arena,0,a.manifest.bytes);a.ownedBytes=a.manifest.bytes;
-      bool creative=a.manifest.resources&(Bio|Pixel);
+      bool creative=a.manifest.resources&(Bio|Pixel|Neural);
       bool prepared=!creative||studioPrepare(a);
       if(prepared)ok=xTaskCreatePinnedToCore(worker,a.manifest.id,creative?4096:3072,&a,1,&a.task,creative?studioCore(a):0)==pdPASS;
     }
   }
-  if(!ok){if(a.manifest.resources&(Bio|Pixel))studioRelease(a);a.ownedBytes=0;if(a.manifest.resources&Wifi)wifiStop();if(a.done)vSemaphoreDelete(a.done);a.done=nullptr;free(a.arena);a.arena=nullptr;a.task=nullptr;owners&=~a.manifest.resources;a.state="failed";a.error="E_INIT";log("application_init_failed");return a.error;}
+  if(!ok){if(a.manifest.resources&(Bio|Pixel|Neural))studioRelease(a);a.ownedBytes=0;if(a.manifest.resources&Wifi)wifiStop();if(a.done)vSemaphoreDelete(a.done);a.done=nullptr;free(a.arena);a.arena=nullptr;a.task=nullptr;owners&=~a.manifest.resources;a.state="failed";a.error="E_INIT";log("application_init_failed");return a.error;}
   a.after=ESP.getFreeHeap();a.state="running";log("application_started");return "OK";
 }
 void appsTick(){ for(unsigned i=0;i<appCount;i++)if(apps[i].fault && !strcmp(apps[i].state,"running"))stop(apps[i]); }

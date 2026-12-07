@@ -14,6 +14,8 @@ class BioSimPage(QWidget):
         root=QHBoxLayout(self);root.setContentsMargins(0,0,0,0);split=QSplitter();root.addWidget(split)
         controls=QWidget();form=QFormLayout(controls);self.width=QComboBox();self.width.addItems(['16','32','64','96','128']);self.width.setCurrentText('32');form.addRow('World dimensions',self.width)
         self.capacity=self.spin(16,1024,128);self.initial=self.spin(0,1024,32);form.addRow('Population limit',self.capacity);form.addRow('Initial organisms',self.initial)
+        self.policy=QComboBox();self.policy.addItems(['Rule-based (default)','Experimental neural 8-4-4']);form.addRow('Organism policy',self.policy)
+        inspect_genome=QPushButton('Inspect selected neural genotype');inspect_genome.clicked.connect(self.inspect_genome);form.addRow(inspect_genome)
         self.seed=QLineEdit('1');form.addRow('Numerical seed',self.seed);random=QPushButton('Random seed');random.clicked.connect(lambda:self.seed.setText(str(secrets.randbits(32))));form.addRow(random)
         self.environment=QComboBox();self.environment.addItems(ENVIRONMENTS);form.addRow('Environment',self.environment)
         self.mutation=self.spin(0,1000,60);self.regeneration=self.spin(0,64,8);self.food=self.spin(0,15,8);self.hazards=self.spin(0,100,4)
@@ -55,11 +57,13 @@ class BioSimPage(QWidget):
         if self.worker.submit(('studio',{'job':job,'operation':operation,'args':args or {}})) is False:self.pending=None;self.info.setText('Worker queue full');return
         self.info.setText(operation.replace('_',' ')+' · waiting for device');return job
     def new_world(self,checked=False,confirm=True):
-        try:config=self.config();config.wire()
+        try:
+            config=self.config();config.wire()
+            if self.policy.currentIndex() and config.capacity>256:raise ValueError('Neural mode population limit is 256; reduce the pool before creating a world')
         except Exception as exc:self.info.setText(str(exc));return
         if confirm and self.current and QMessageBox.question(self,'Create new world?','Replace the current in-memory simulation? Save it first if needed.')!=QMessageBox.Yes:return
         self.worker.cancel_current() if hasattr(self.worker,'cancel_current') else None
-        self.history.clear();self.plot.values.clear();self.job('bio_new',{'config':asdict(config)})
+        self.history.clear();self.plot.values.clear();self.job('bio_new',{'config':asdict(config),'neural':bool(self.policy.currentIndex())})
     def control(self,action,value=None):
         if hasattr(self.worker,'cancel_current'):self.worker.cancel_current()
         self.job('bio_control',{'action':action,'value':value})
@@ -77,16 +81,22 @@ class BioSimPage(QWidget):
     def result(self,operation,payload):
         if not operation.startswith('bio_'):return
         value=payload['value']
+        if operation=='bio_genome':self.inspector.setPlainText(json.dumps(value,indent=2));return
         if operation=='bio_inspect':self.inspector.setPlainText(json.dumps(value,indent=2));return
         if operation=='bio_save':self.info.setText('Verified save committed: '+value['path']);return
         if 'stats' not in value:return
-        self.current=value;stats=value['stats'];self.render_current()
+        self.current=value;stats=value['stats'];self.policy.setCurrentIndex(int(stats.get('neural',False)));self.render_current()
         population=stats['population'];average_energy=stats['energy_sum']/max(1,population);average_age=stats['age_sum']/max(1,population)
         view=value.get('view');transfer=view['transfer_seconds'] if view else 0
         rate=f"{stats['tps_milli']/1000:.2f} ticks/s" if stats['running'] and stats['tps_milli'] else 'warming up' if stats['running'] else 'paused / manual steps'
         self.metrics.setText(f"Tick {stats['tick']:,} · population {population}/{stats['capacity']} · generation {stats['generation']} · {'RUNNING' if stats['running'] else 'PAUSED'}\nBirths {stats['births']} · deaths {stats['deaths']} · mutations {stats['mutations']} · extinction events {stats['extinctions']} · resources {stats['resources']}\nAverage energy {average_energy:.1f} · age {average_age:.1f} · device auto rate: {rate} · desktop redraws {self.canvas.redraw_rate:.1f}/s\nTick median/worst {stats['median_us']}/{stats['worst_us']} µs · arena {stats['arena_bytes']:,} B · heap {stats['heap']:,} B · view {transfer:.3f} s")
+        if stats.get('neural'):self.metrics.setText(self.metrics.text()+f"\nNeural 8-4-4 · {stats['genome_bytes']} B/genome · {stats['policy_evaluations']:,} evaluations · {stats['gene_mutations']} neural mutations")
         self.plot.append((population,stats['births'],stats['deaths']));self.history.append({'host_time':time.time(),**stats})
         self.traits.setPlainText('Metabolism bins (1–4): '+str(stats['metabolism'])+'\nGenome high-nibble distribution:\n'+str(stats['genomes'])+'\nMutation events / births: '+str(stats['mutations'])+' / '+str(stats['births']))
+        if view:
+            from collections import Counter
+            lineages=Counter(o['lineage'] for o in view['organisms'])
+            self.traits.appendPlainText('\nRoot lineage population counts (current device snapshot):\n'+str(lineages.most_common(32))+('\nAdditional roots: '+str(len(lineages)-32) if len(lineages)>32 else ''))
         self.info.setText('ESP32 snapshot '+(value.get('view') or {}).get('metadata',{}).get('mode','cached')+' · view refresh and simulation rate are independent')
     def done(self,data):
         if not data['operation'].startswith('bio_'):return
@@ -115,6 +125,9 @@ class BioSimPage(QWidget):
             for o in self.current['view']['organisms']:
                 if o['x']==x and o['y']==y:self.job('bio_inspect',{'id':o['id']});return
         self.inspector.setPlainText(f'Cell ({x}, {y}) has no organism in the displayed snapshot.')
+    def inspect_genome(self):
+        try:oid=json.loads(self.inspector.toPlainText())['id'];self.job('bio_genome',{'id':oid})
+        except Exception:self.info.setText('Select an organism and inspect it before requesting its neural genotype')
     def export(self):
         if not self.current:return
         path,_=QFileDialog.getSaveFileName(self,'Export BioSim statistics','','JSON (*.json)')
