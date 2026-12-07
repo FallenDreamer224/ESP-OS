@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "reference": "2a0a50808b0646c18d98d46354862f62",
+  "state": "submitted",
+  "created": 1796678155.220947,
+  "config": {
+    "checkpoint": "illustriousXL11_v11.safetensors",
+    "positive": "a small green plant, simple illustration",
+    "negative": "text, watermark",
+    "width": 256,
+    "height": 256,
+    "steps": 8,
+    "cfg": 5.0,
+    "sampler": "euler",
+    "scheduler": "normal",
+    "batch": 1,
+    "seed": 47
+  },
+  "prompt_retention": true,
+  "backend_id": "f93bbefb-8ea8-4aab-b45c-a251da2efe98",
+  "outputs": [],
+  "device_id": 3,
+  "epoch": 463032037,
+  "submitted": 1796678155.3396878
+}

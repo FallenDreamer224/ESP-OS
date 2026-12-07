@@ -1,0 +1,14 @@
+{
+  "tests": [
+    {
+      "name": "phase01_file_preserved",
+      "status": "passed"
+    },
+    {
+      "name": "core_persisted_file",
+      "status": "passed"
+    }
+  ],
+  "image_sha256": "3d5f45aa3ce66bfe14c9cbefab5da70140a2a70dc7ca2048ef095c974a4a0ef6",
+  "core_file": "Phase02Persist"
+}

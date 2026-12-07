@@ -82,3 +82,9 @@ The UI clears live cards when disconnected. Widget unit tests use a labelled tes
 Read RESOURCE_BUDGET.md before considering a migration. Phase 0.4 keeps the exact original CSV and data offsets because optimization provides sufficient measured headroom. No format or migration is performed. Diagnostic sources and artifacts remain a separate recovery/testing target. There is no OTA updater, rollback guarantee, or independently bootable recovery slot. ROM serial upload is the recovery mechanism.
 
 Reference: [ESP-IDF task watchdog](https://docs.espressif.com/projects/esp-idf/en/stable/esp32/api-reference/system/wdts.html). Physical watchdog evidence, rather than the reference documentation alone, determines the report's result.
+
+## Phase 0.6 Image AI
+
+ImageAI=1024 is a managed creative worker resource using a fixed placement-new arena and mutex-protected four-record queue. No full image/workflow or progress persistence enters device storage. Disconnect/HELLO interrupts live jobs and releases session binding; capability/epoch/reference checks govern explicit reconciliation. See IMAGE_AI.md for transitions and failure semantics.
+
+The desktop separates bounded Comfy HTTP/workflow building, persistent coordination and native view modules. Backend QThread requests device operations through an event relay to the existing serial worker; the Qt event loop never waits for network/device responses. Host output storage is independent of FileVault. Other app identities/lifecycle, authentication, framing and margins remain intact.

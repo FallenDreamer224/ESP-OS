@@ -1,0 +1,71 @@
+{
+  "system": {
+    "os": "win32",
+    "ram_total": 25503457280,
+    "ram_free": 10140884992,
+    "comfyui_version": "0.36.0",
+    "required_frontend_version": "1.52.7",
+    "installed_templates_version": "0.11.62",
+    "required_templates_version": "0.11.62",
+    "comfy_package_versions": [
+      {
+        "name": "comfyui-frontend-package",
+        "installed": "1.52.7",
+        "required": "1.52.7"
+      },
+      {
+        "name": "comfyui-workflow-templates",
+        "installed": "0.11.62",
+        "required": "0.11.62"
+      },
+      {
+        "name": "comfyui-embedded-docs",
+        "installed": "0.5.11",
+        "required": "0.5.11"
+      },
+      {
+        "name": "comfy-kitchen",
+        "installed": "0.2.34",
+        "required": "0.2.34"
+      },
+      {
+        "name": "comfy-aimdo",
+        "installed": "0.5.3",
+        "required": "0.5.3"
+      }
+    ],
+    "python_version": "3.13.12 (main, Feb 12 2026, 00:38:53) [MSC v.1944 64 bit (AMD64)]",
+    "pytorch_version": "2.12.1+cu130",
+    "embedded_python": false,
+    "deploy_environment": "local-desktop2-standalone",
+    "argv": [
+      "C:\\Users\\yev\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Installs\\ComfyUI\\ComfyUI\\main.py",
+      "--listen",
+      "127.0.0.1",
+      "--port",
+      "8188",
+      "--lowvram",
+      "--disable-all-custom-nodes",
+      "--extra-model-paths-config",
+      "C:\\Users\\yev\\Documents\\ESP-OS\\userdata\\image-ai\\backend\\model-paths.yaml",
+      "--input-directory",
+      "C:\\Users\\yev\\Documents\\ESP-OS\\userdata\\image-ai\\backend\\input",
+      "--output-directory",
+      "C:\\Users\\yev\\Documents\\ESP-OS\\userdata\\image-ai\\backend\\output",
+      "--user-directory",
+      "C:\\Users\\yev\\Documents\\ESP-OS\\userdata\\image-ai\\backend\\user",
+      "--disable-auto-launch"
+    ]
+  },
+  "devices": [
+    {
+      "name": "cuda:0 NVIDIA GeForce RTX 3050 Laptop GPU : cudaMallocAsync",
+      "type": "cuda",
+      "index": 0,
+      "vram_total": 4294443008,
+      "vram_free": 3466277684,
+      "torch_vram_total": 0,
+      "torch_vram_free": 0
+    }
+  ]
+}

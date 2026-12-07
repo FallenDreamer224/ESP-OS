@@ -1,6 +1,10 @@
-# ESP OS — Neural Lab & embedded neuroevolution 0.5
+# ESP OS — Image AI Studio 0.6
 
 ESP OS is a modular ESP32 environment on FreeRTOS with a native Windows PySide6 application. BioSim runs artificial life, inheritance, mutation and resource competition on the ESP32. PixelForge runs 33 deterministic indexed pixel-art algorithms on the ESP32. Windows visualizes and exports their results. FileVault stores small files in internal Flash and supports verified USB/authenticated local TCP transfers. Only the ESP32, a USB data cable and a computer are required.
+
+## Image AI Studio
+
+Run **START_ESP_OS.bat** using the existing virtual environment. Connect the physical ESP32, open Image AI → Backend / workflow and probe your manually started local ComfyUI. The ESP32 owns a four-record coordination queue; Windows/GPU generates text-to-image outputs. Generation, actual job progress, checked output retrieval, gallery/preview/favorites, reproduction and PNG/metadata export are implemented. Start at the validated 256×256, batch 1, eight-step euler/normal SDXL preset. Optional image modes are unavailable. See [IMAGE_AI.md](docs/IMAGE_AI.md), [COMFYUI_INTEGRATION.md](docs/COMFYUI_INTEGRATION.md) and [PHASE_0.6_REPORT.md](docs/PHASE_0.6_REPORT.md).
 
 ## Neural Lab
 
@@ -74,9 +78,9 @@ The original partition CSV and Flash data offsets are unchanged. No migration, a
 .\scripts\upload-core.ps1
 ```
 
-Preserved component images/checksums are in recovery/phase01–03. Never rerun filesystem initialization on this data-bearing device. USB ROM upload is the recovery route; no OTA updater, independent recovery app or rollback guarantee is implemented. Firmware Hub installation remains Phase 0.8.
+Preserved component images/checksums are in recovery/phase01–05. Never rerun filesystem initialization on this data-bearing device. USB ROM upload is the recovery route; no OTA updater, independent recovery app or rollback guarantee is implemented. Firmware Hub installation remains Phase 0.8.
 
-The desktop retains dashboard, lifecycle controls, resource graphs, logs, terminal, NVS settings and diagnostics. Pulse/Counter/Contained Failure/Admission Rejection remain framework demonstrations. All eight planned app identities remain registered: FileVault, BioSim, PixelForge and Neural Lab work; Image AI, Remote PC, Firmware Hub and System Center remain explicitly unavailable as standalone apps. Bluetooth stays in the separate diagnostic target. No PSRAM or native-code isolation is assumed.
+The desktop retains dashboard, lifecycle controls, resource graphs, logs, terminal, NVS settings and diagnostics. Pulse/Counter/Contained Failure/Admission Rejection remain framework demonstrations. All eight planned app identities remain registered: FileVault, BioSim, PixelForge, Neural Lab and Image AI work; Remote PC, Firmware Hub and System Center remain explicitly unavailable as standalone apps. Bluetooth stays in the separate diagnostic target. No PSRAM or native-code isolation is assumed.
 
 Read AGENTS.md, [CORE_ARCHITECTURE.md](docs/CORE_ARCHITECTURE.md), [PROTOCOL.md](docs/PROTOCOL.md), [RESOURCE_BUDGET.md](docs/RESOURCE_BUDGET.md) and [ROADMAP.md](docs/ROADMAP.md) before changes.
 

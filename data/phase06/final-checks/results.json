@@ -1,0 +1,116 @@
+{
+  "tests": [
+    {
+      "name": "FileVault_actual_upload_download_SHA256",
+      "status": "passed"
+    },
+    {
+      "name": "FileVault_coexists_with_ImageAI",
+      "status": "passed"
+    },
+    {
+      "name": "backend_unavailable_error",
+      "status": "failed",
+      "detail": "Invalid initial harness: called nonexistent health method; AttributeError did not test transport. Superseded by backend-unavailable.json."
+    },
+    {
+      "name": "USB_healthy_with_backend_unavailable",
+      "status": "passed"
+    },
+    {
+      "name": "native_PNG_export_exact_hash",
+      "status": "passed"
+    },
+    {
+      "name": "native_preview_actual_256_pixels",
+      "status": "passed"
+    },
+    {
+      "name": "launcher_exits_success",
+      "status": "passed"
+    }
+  ],
+  "final": {
+    "firmware": "0.6.0",
+    "protocol": 1,
+    "uptime_ms": 1266639,
+    "boots": 76,
+    "cpu_mhz": 240,
+    "cores": 2,
+    "model": "ESP32-D0WD-V3",
+    "revision": 301,
+    "heap": 280900,
+    "minimum": 251464,
+    "largest": 110580,
+    "heap_total": 332096,
+    "heap_integrity": true,
+    "flash": 4194304,
+    "fs_total": 262144,
+    "fs_used": 139264,
+    "fs_ready": true,
+    "safe_mode": false,
+    "watchdog": true,
+    "reset_reason": 1,
+    "tasks": 7,
+    "loop_stack_highwater": 3616,
+    "wifi": false,
+    "bluetooth": false,
+    "owners": 24,
+    "event_pending": 0,
+    "label": "Phase02Persist",
+    "floor": 65536,
+    "block": 32768
+  },
+  "native_job": {
+    "version": 1,
+    "reference": "c9868ee76d384fcfafff3d2100122219",
+    "state": "completed",
+    "created": 1796677171.7211084,
+    "config": {
+      "checkpoint": "illustriousXL11_v11.safetensors",
+      "positive": "a tiny red robot tending a green plant, clean pixel art illustration, simple cream background",
+      "negative": "text, watermark, blurry",
+      "width": 256,
+      "height": 256,
+      "seed": 43,
+      "steps": 8,
+      "cfg": 5.0,
+      "sampler": "euler",
+      "scheduler": "normal",
+      "batch": 1
+    },
+    "prompt_retention": true,
+    "backend_id": "18687d94-d75a-4f1d-b734-609701bb700a",
+    "outputs": [
+      {
+        "file": "c9868ee76d384fcfafff3d2100122219.png",
+        "sha256": "ea9669a20ba530a8cdc918d8b48b2e2feab2c4ac4556703c5d8f67bf2c4198fb",
+        "width": 256,
+        "height": 256,
+        "bytes": 67057,
+        "retrieval_seconds": 0.24994800000058603
+      }
+    ],
+    "device_id": 1,
+    "epoch": 1299154955,
+    "submitted": 1796677173.396996,
+    "backend_messages": [
+      {
+        "type": "execution_start",
+        "timestamp": 1796677173398
+      },
+      {
+        "type": "execution_cached",
+        "timestamp": 1796677173400
+      },
+      {
+        "type": "execution_success",
+        "timestamp": 1796677179643
+      }
+    ],
+    "backend_event_elapsed_seconds": 6.245,
+    "elapsed_seconds": 7.499845100002858,
+    "finished": 1796677180.8877108
+  },
+  "export_sha256": "ea9669a20ba530a8cdc918d8b48b2e2feab2c4ac4556703c5d8f67bf2c4198fb"
+}

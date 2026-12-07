@@ -1,0 +1,42 @@
+{
+  "error": "ComfyError('Backend execution failed; inspect its execution error; no automatic retry')",
+  "job": {
+    "version": 1,
+    "reference": "5e857e7313e540f483124672c31d314c",
+    "state": "failed",
+    "created": 1796675254.3203223,
+    "config": {
+      "checkpoint": "illustriousXL11_v11.safetensors",
+      "positive": "a tiny red robot tending a green plant, clean pixel art illustration, simple cream background",
+      "negative": "text, watermark, blurry",
+      "width": 256,
+      "height": 256,
+      "steps": 8,
+      "cfg": 5.0,
+      "sampler": "euler",
+      "scheduler": "normal",
+      "batch": 1,
+      "seed": 42
+    },
+    "prompt_retention": true,
+    "backend_id": "8d19c5c9-07c6-40af-bb1d-bd184fbb4cac",
+    "outputs": [],
+    "device_id": 108,
+    "epoch": 1802342327,
+    "submitted": 1796675254.3978117,
+    "backend_messages": [
+      {
+        "type": "execution_start",
+        "timestamp": 1796675254398
+      },
+      {
+        "type": "execution_cached",
+        "timestamp": 1796675254400
+      },
+      {
+        "type": "execution_error",
+        "timestamp": 1796675268966
+      }
+    ]
+  }
+}

@@ -65,7 +65,7 @@ class Client:
             if response.get('id')!=self.sequence:continue
             if response.get('v')!=1:raise ProtocolError('E_VERSION','Unexpected response version')
             if self.evidence:
-                safe_command=command.split()[0] if command.startswith('AUTH ') else command
+                safe_command=command.split()[0] if command.startswith(('AUTH ','IA_BIND ')) else command
                 safe_response={**response,'data':'<redacted>'} if command=='NETKEY' else response
                 self.evidence.write(json.dumps({'time':time.time(),'command':safe_command,'response':safe_response,'rtt_ms':(time.monotonic()-start)*1000})+'\n');self.evidence.flush()
             return response

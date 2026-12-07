@@ -124,3 +124,25 @@ Graceful shutdown to USB maintenance is provided by SAFE ON: applications stop a
 Neural world creation uses `BIO_NEW <10-field-config> NEURAL` as one checked candidate allocation and atomic state swap. A rejected capacity or allocation leaves the original world intact. `BIO_NEW <config>` remains rule-based; `BIO_NEURAL ON/OFF` resets the current configuration with the same candidate protection.
 
 Host response deadlines remain finite: 3 seconds for USB and 8 seconds for local TCP to tolerate measured Wi-Fi response jitter. An explicit caller deadline overrides the default. Requests are never automatically resent; a timeout reaches the worker error/reconnect path, avoiding duplicate mutations. Firmware partial-frame, send and session deadlines are unchanged.
+
+## Phase 0.6 Image AI extension
+
+Firmware 0.6.0 advertises image_ai within Protocol 1. Existing 192-byte requests, 4096-byte responses, IDs, negotiation, finite deadlines and TCP AUTH remain unchanged. All mutations require the bound owner/session; USB is trusted primary. IA_BIND capability is redacted like AUTH.
+
+| Command | Arguments / behavior |
+| --- | --- |
+| IA_CAPS | Fixed queue/limits; can query before app start |
+| IA_BIND | 32 lowercase hex private host capability; one active owner session |
+| IA_BACKEND | ON or OFF; ON liveness expires after 20 seconds |
+| IA_NEW | reference32hex width,height,steps,batch,seed,ttlSeconds |
+| IA_LIST | Epoch, capacity4, queue bytes, memory/stack and bounded jobs |
+| IA_STATUS | uint32 job ID; returns compact actual metadata/reference |
+| IA_STATE | id submitted:UUID, running, completed:SHA256, failed:code, cancelled or interrupted:code |
+| IA_PROGRESS | id done,total; running state only, bounded actual integer sampler events |
+| IA_CANCEL | id; queued cancels immediately, submitted/running requests backend acknowledgment |
+| IA_RECON | id existingUUID; only interrupted with exactly the acknowledged UUID |
+| IA_DROP | terminal id; explicitly free queue slot |
+
+Embedded bounds: dimensions64–1024 multiples8, steps1–100, batch1–2, uint32seed, TTL10–600 seconds. The conservative host preset further limits each dimension512 and batch1. Full queue returns E_QUEUE_FULL; duplicate reference E_EXISTS; bad transitions E_STATE; owner/session mismatch E_OWNER; unsafe memory E_RESOURCE. Submitted requires backend ON. No full prompts/workflows/images travel to the device. Terminal completion carries an output SHA.
+
+Valid paths are queued→submitted→running→completed, queued→cancelled, submitted/running→cancelled only after cancel request/ack, nonterminal→failed/interrupted and interrupted→submitted only through matching IA_RECON. Direct submitted→completed is permitted when cache/history completes before a running event. Repeated submitted is rejected. HELLO/disconnect interrupts live records/unbinds; service restart clears queue and changes epoch. Stable host references prevent numeric-ID reuse from mutating a different job. Host state is reconciliation evidence, not a substitute for the physical queue.

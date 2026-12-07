@@ -25,3 +25,6 @@ data/phase04/*.txt -whitespace
 # Neural models are binary data, never newline-normalized.
 *.nn05 binary
 data/phase05/*.txt -whitespace
+
+# Preserve raw Phase 0.6 tool output.
+data/phase06/*.txt -whitespace

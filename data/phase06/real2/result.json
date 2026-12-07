@@ -1,0 +1,133 @@
+{
+  "role": "REAL ComfyUI host diffusion with physical ESP32 authoritative state",
+  "job": {
+    "version": 1,
+    "reference": "50edb0c10b4b462b9b0e4def752a6cf9",
+    "state": "completed",
+    "created": 1796675397.8301175,
+    "config": {
+      "checkpoint": "illustriousXL11_v11.safetensors",
+      "positive": "a tiny red robot tending a green plant, clean pixel art illustration, simple cream background",
+      "negative": "text, watermark, blurry",
+      "width": 256,
+      "height": 256,
+      "steps": 8,
+      "cfg": 5.0,
+      "sampler": "euler",
+      "scheduler": "normal",
+      "batch": 1,
+      "seed": 42
+    },
+    "prompt_retention": true,
+    "backend_id": "39ffc560-939e-43b7-af57-6adb3314b9df",
+    "outputs": [
+      {
+        "file": "50edb0c10b4b462b9b0e4def752a6cf9.png",
+        "sha256": "7edc18837fa0bfdcdbc0bd06887e221fcb3d0445b8dd1d7a0f13a5d3a55e3a98",
+        "width": 256,
+        "height": 256,
+        "bytes": 92843,
+        "retrieval_seconds": 0.058158199997706106
+      }
+    ],
+    "device_id": 109,
+    "epoch": 1802342327,
+    "submitted": 1796675397.9117136,
+    "backend_messages": [
+      {
+        "type": "execution_start",
+        "timestamp": 1796675397912
+      },
+      {
+        "type": "execution_cached",
+        "timestamp": 1796675397914
+      },
+      {
+        "type": "execution_success",
+        "timestamp": 1796675410418
+      }
+    ],
+    "elapsed_seconds": 12.914250400001038,
+    "finished": 1796675410.7967086
+  },
+  "device": {
+    "id": 109,
+    "reference": "50edb0c10b4b462b9b0e4def752a6cf9",
+    "backend_id": "39ffc560-939e-43b7-af57-6adb3314b9df",
+    "state": "completed",
+    "cancel_requested": false,
+    "width": 256,
+    "height": 256,
+    "steps": 8,
+    "batch": 1,
+    "seed": 42,
+    "progress_done": 8,
+    "progress_total": 8,
+    "created_ms": 290126,
+    "updated_ms": 303094,
+    "ttl_ms": 600000,
+    "detail": "7edc18837fa0bfdcdbc0bd06887e221fcb3d0445b8dd1d7a0f13a5d3a55e3a98"
+  },
+  "gpu_samples": [
+    {
+      "time": 1796675397.8063347,
+      "device_total_mib_and_utilization": "63, 0"
+    },
+    {
+      "time": 1796675398.8729844,
+      "device_total_mib_and_utilization": "415, 100"
+    },
+    {
+      "time": 1796675399.9430754,
+      "device_total_mib_and_utilization": "1535, 28"
+    },
+    {
+      "time": 1796675401.0049436,
+      "device_total_mib_and_utilization": "1695, 0"
+    },
+    {
+      "time": 1796675402.0882235,
+      "device_total_mib_and_utilization": "807, 22"
+    },
+    {
+      "time": 1796675403.1521006,
+      "device_total_mib_and_utilization": "1735, 35"
+    },
+    {
+      "time": 1796675404.2376006,
+      "device_total_mib_and_utilization": "2663, 27"
+    },
+    {
+      "time": 1796675405.2967553,
+      "device_total_mib_and_utilization": "3015, 31"
+    },
+    {
+      "time": 1796675406.3681693,
+      "device_total_mib_and_utilization": "2983, 32"
+    },
+    {
+      "time": 1796675407.435285,
+      "device_total_mib_and_utilization": "3015, 100"
+    },
+    {
+      "time": 1796675408.5001922,
+      "device_total_mib_and_utilization": "3015, 100"
+    },
+    {
+      "time": 1796675409.5707533,
+      "device_total_mib_and_utilization": "3015, 100"
+    },
+    {
+      "time": 1796675410.6332493,
+      "device_total_mib_and_utilization": "2797, 39"
+    }
+  ],
+  "gpu_sample_scope": "Total device memory/utilization including other desktop processes; sampled, not a certified process peak",
+  "build": {
+    "boot_app0.bin": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0",
+    "core.ino.bin": "e5330e74eae7f341a80f44d917d37b06af6a079b47a885454771d1c9529c2143",
+    "core.ino.bootloader.bin": "5ec0756f2ef2b3c921799e02d9df74613eb7a3ae37b4c7f668c13390e41433c1",
+    "core.ino.merged.bin": "f6f400d81aea3914ac13ab4845e7258c1fa70db3b8bb087aaaf2ddaa1a15363f",
+    "core.ino.partitions.bin": "f26d55c34a06f24ed917555cc4608a87f7c2300a6a71e20153d6dd43816e2f18"
+  }
+}

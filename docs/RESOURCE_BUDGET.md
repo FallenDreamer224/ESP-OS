@@ -1,4 +1,8 @@
-# Resource budget — Phase 0.5
+# Resource budget — Phase 0.6
+
+Current measured production: linked 1,097,636 B (+4,072), static 55,832 B (+104), heap pool 332,096 B, initial free 281,224 B, largest 110,580 B. Image AI owns a fixed 756 B queue inside a 2,048 B arena plus 4,096 B worker stack/manager costs; measured active heap 274,032 B, delta 7,192 B, stack watermark 3,452 B. Queue-full has no per-job allocation. Four slots; terminal records require explicit release. Cleanup sampled 280,900 B with retained FileVault bookkeeping, stable across eight samples. Floors/radio reserves remain unchanged. See data/phase06/baseline.json and PHASE_0.6_REPORT.md. Diffusion/GPU memory is a separate Windows budget; only 256² SDXL batch1 was tested.
+
+## Preserved Phase 0.5 measurements
 
 Physical ESP32-D0WD-V3 rev 3.1, 240 MHz, 4 MiB Flash, no PSRAM. Baseline/provenance: data/phase05/baseline.json and artifacts.json. Previous reports remain historical.
 

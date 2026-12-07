@@ -1,0 +1,6 @@
+{
+  "stopped_owned_idle_pid": 6008,
+  "new_pid": 25352,
+  "reason": "Initial server failed SaveImage and database creation under the isolated project output; retry under a writable workspace with no installation/settings changes",
+  "only_owned_instance_restarted": true
+}

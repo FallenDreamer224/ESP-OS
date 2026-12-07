@@ -7,7 +7,7 @@
 
 namespace os {
 constexpr unsigned Protocol=1, FrameMax=192;
-enum Resource : uint16_t { Compute=1, Wifi=2, Bluetooth=4, Filesystem=8, Usb=16, Network=32, Vault=64, Bio=128, Pixel=256, Neural=512 };
+enum Resource : uint16_t { Compute=1, Wifi=2, Bluetooth=4, Filesystem=8, Usb=16, Network=32, Vault=64, Bio=128, Pixel=256, Neural=512, ImageAI=1024 };
 struct Frame { char text[FrameMax+1]{}; size_t used=0; bool overflow=false, hello=false, authenticated=false; uint8_t failures=0; uint32_t last=0,session=0; };
 struct Settings { uint32_t floor=65536, block=32768, boots=0; bool safe=false; char label[33]="ESP32"; char key[33]{}; };
 struct Log { uint32_t time; char message[72]; };

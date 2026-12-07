@@ -1,0 +1,85 @@
+{
+  "job": {
+    "version": 1,
+    "reference": "2a0a50808b0646c18d98d46354862f62",
+    "state": "completed",
+    "created": 1796678155.220947,
+    "config": {
+      "checkpoint": "illustriousXL11_v11.safetensors",
+      "positive": "a small green plant, simple illustration",
+      "negative": "text, watermark",
+      "width": 256,
+      "height": 256,
+      "steps": 8,
+      "cfg": 5.0,
+      "sampler": "euler",
+      "scheduler": "normal",
+      "batch": 1,
+      "seed": 47
+    },
+    "prompt_retention": true,
+    "backend_id": "f93bbefb-8ea8-4aab-b45c-a251da2efe98",
+    "outputs": [
+      {
+        "file": "2a0a50808b0646c18d98d46354862f62.png",
+        "sha256": "b3dbed8ae08075f24511a56ef2f200917d5bf708b887a083c6999837987a18b5",
+        "width": 256,
+        "height": 256,
+        "bytes": 74512,
+        "retrieval_seconds": 0.03617270000177086
+      }
+    ],
+    "device_id": 3,
+    "epoch": 463032037,
+    "submitted": 1796678155.3396878,
+    "backend_messages": [
+      {
+        "type": "execution_start",
+        "timestamp": 1796678155340
+      },
+      {
+        "type": "execution_cached",
+        "timestamp": 1796678155342
+      },
+      {
+        "type": "execution_success",
+        "timestamp": 1796678161768
+      }
+    ],
+    "backend_event_elapsed_seconds": 6.428,
+    "elapsed_seconds": 6.249452500000189,
+    "finished": 1796678162.218972
+  },
+  "device": {
+    "id": 3,
+    "reference": "2a0a50808b0646c18d98d46354862f62",
+    "backend_id": "f93bbefb-8ea8-4aab-b45c-a251da2efe98",
+    "state": "completed",
+    "cancel_requested": false,
+    "width": 256,
+    "height": 256,
+    "steps": 8,
+    "batch": 1,
+    "seed": 47,
+    "progress_done": 8,
+    "progress_total": 8,
+    "created_ms": 2101872,
+    "updated_ms": 2108872,
+    "ttl_ms": 600000,
+    "detail": "b3dbed8ae08075f24511a56ef2f200917d5bf708b887a083c6999837987a18b5"
+  },
+  "tests": [
+    {
+      "name": "new_interpreter_resumes_same_backend_UUID",
+      "status": "passed"
+    },
+    {
+      "name": "actual_USB_close_reconnect_HELLO_reconciliation",
+      "status": "passed"
+    },
+    {
+      "name": "recovered_real_output_matches_device_SHA",
+      "status": "passed"
+    }
+  ]
+}

@@ -1,0 +1,351 @@
+{
+  "role": "Native Windows generation inputs with actual ESP32 and ComfyUI; passive UI observation",
+  "tests": [
+    {
+      "name": "native_connected06",
+      "status": "passed"
+    },
+    {
+      "name": "native_ImageAI_navigation",
+      "status": "passed"
+    },
+    {
+      "name": "native_real_completed_output",
+      "status": "passed"
+    },
+    {
+      "name": "GUI_responsive",
+      "status": "passed"
+    },
+    {
+      "name": "final_heap_watchdog",
+      "status": "passed"
+    }
+  ],
+  "status": {
+    "block": 32768,
+    "bluetooth": false,
+    "boots": 76,
+    "cores": 2,
+    "cpu_mhz": 240,
+    "event_pending": 0,
+    "firmware": "0.6.0",
+    "flash": 4194304,
+    "floor": 65536,
+    "fs_ready": true,
+    "fs_total": 262144,
+    "fs_used": 139264,
+    "heap": 274032,
+    "heap_integrity": true,
+    "heap_total": 332096,
+    "label": "Phase02Persist",
+    "largest": 110580,
+    "loop_stack_highwater": 4796,
+    "minimum": 251464,
+    "model": "ESP32-D0WD-V3",
+    "owners": 1048,
+    "protocol": 1,
+    "reset_reason": 1,
+    "revision": 301,
+    "safe_mode": false,
+    "tasks": 8,
+    "uptime_ms": 1194946,
+    "watchdog": true,
+    "wifi": false
+  },
+  "apps": [
+    {
+      "arena_bytes": 0,
+      "available": true,
+      "error": "OK",
+      "heap_after": 0,
+      "heap_before": 0,
+      "heap_request": 4096,
+      "id": "pulse",
+      "name": "Pulse demo",
+      "resources": 1,
+      "stack_highwater": 0,
+      "state": "stopped",
+      "ticks": 0
+    },
+    {
+      "arena_bytes": 0,
+      "available": true,
+      "error": "OK",
+      "heap_after": 0,
+      "heap_before": 0,
+      "heap_request": 8192,
+      "id": "counter",
+      "name": "Counter demo",
+      "resources": 1,
+      "stack_highwater": 0,
+      "state": "stopped",
+      "ticks": 0
+    },
+    {
+      "arena_bytes": 0,
+      "available": true,
+      "error": "OK",
+      "heap_after": 0,
+      "heap_before": 0,
+      "heap_request": 4096,
+      "id": "fault-demo",
+      "name": "Contained failure demo",
+      "resources": 1,
+      "stack_highwater": 0,
+      "state": "stopped",
+      "ticks": 0
+    },
+    {
+      "arena_bytes": 0,
+      "available": true,
+      "error": "OK",
+      "heap_after": 0,
+      "heap_before": 0,
+      "heap_request": 400000,
+      "id": "oversize-demo",
+      "name": "Admission rejection demo",
+      "resources": 1,
+      "stack_highwater": 0,
+      "state": "stopped",
+      "ticks": 0
+    },
+    {
+      "arena_bytes": 0,
+      "available": true,
+      "error": "OK",
+      "heap_after": 0,
+      "heap_before": 0,
+      "heap_request": 60000,
+      "id": "wifi",
+      "name": "Local authenticated Wi-Fi",
+      "resources": 34,
+      "stack_highwater": 0,
+      "state": "stopped",
+      "ticks": 0
+    },
+    {
+      "arena_bytes": 0,
+      "available": true,
+      "error": "OK",
+      "heap_after": 0,
+      "heap_before": 0,
+      "heap_request": 4096,
+      "id": "neural-lab",
+      "name": "Neural Lab",
+      "resources": 512,
+      "stack_highwater": 0,
+      "state": "stopped",
+      "ticks": 0
+    },
+    {
+      "arena_bytes": 0,
+      "available": true,
+      "error": "OK",
+      "heap_after": 0,
+      "heap_before": 0,
+      "heap_request": 8192,
+      "id": "biosim",
+      "name": "BioSim",
+      "resources": 128,
+      "stack_highwater": 0,
+      "state": "stopped",
+      "ticks": 0
+    },
+    {
+      "arena_bytes": 0,
+      "available": true,
+      "error": "OK",
+      "heap_after": 0,
+      "heap_before": 0,
+      "heap_request": 4096,
+      "id": "pixelforge",
+      "name": "PixelForge",
+      "resources": 256,
+      "stack_highwater": 0,
+      "state": "stopped",
+      "ticks": 0
+    },
+    {
+      "arena_bytes": 2048,
+      "available": true,
+      "error": "OK",
+      "heap_after": 274064,
+      "heap_before": 281224,
+      "heap_request": 2048,
+      "id": "image-ai",
+      "name": "Image AI",
+      "resources": 1024,
+      "stack_highwater": 3452,
+      "state": "running",
+      "ticks": 74285
+    },
+    {
+      "arena_bytes": 0,
+      "available": true,
+      "error": "OK",
+      "heap_after": 0,
+      "heap_before": 0,
+      "heap_request": 2048,
+      "id": "filevault",
+      "name": "FileVault",
+      "resources": 64,
+      "stack_highwater": 0,
+      "state": "stopped",
+      "ticks": 0
+    },
+    {
+      "arena_bytes": 0,
+      "available": false,
+      "error": "OK",
+      "heap_after": 0,
+      "heap_before": 0,
+      "heap_request": 0,
+      "id": "remote-pc",
+      "name": "Remote PC",
+      "resources": 32,
+      "stack_highwater": 0,
+      "state": "stopped",
+      "ticks": 0
+    },
+    {
+      "arena_bytes": 0,
+      "available": false,
+      "error": "OK",
+      "heap_after": 0,
+      "heap_before": 0,
+      "heap_request": 0,
+      "id": "firmware-hub",
+      "name": "Firmware Hub",
+      "resources": 8,
+      "stack_highwater": 0,
+      "state": "stopped",
+      "ticks": 0
+    },
+    {
+      "arena_bytes": 0,
+      "available": false,
+      "error": "OK",
+      "heap_after": 0,
+      "heap_before": 0,
+      "heap_request": 0,
+      "id": "system-center",
+      "name": "System Center",
+      "resources": 16,
+      "stack_highwater": 0,
+      "state": "stopped",
+      "ticks": 0
+    }
+  ],
+  "changes": [
+    {
+      "seconds": 0.10742430000027525,
+      "text": "Connect ESP32, then probe the local ComfyUI backend. Nothing starts ComfyUI automatically. | ESP32 disconnected \u00b7 no live coordination state; backend job may still exist. Reconnect and explicitly reconcile; no automatic resubmission."
+    },
+    {
+      "seconds": 0.21187930000087363,
+      "text": "Connect ESP32, then probe the local ComfyUI backend. Nothing starts ComfyUI automatically. | ESP32 connected \u00b7 queue not yet queried; ComfyUI availability is shown after an explicit probe"
+    },
+    {
+      "seconds": 54.53912599999967,
+      "text": "probe \u00b7 local backend worker active; device I/O stays in its existing worker | ESP32 connected \u00b7 queue not yet queried; ComfyUI availability is shown after an explicit probe"
+    },
+    {
+      "seconds": 54.64924710000196,
+      "text": "probe completed \u00b7 host generation and ESP32 coordination remain distinct | ComfyUI reachable \u00b7 installed models discovered \u00b7 ESP32 is independently connected"
+    },
+    {
+      "seconds": 882.0899391000021,
+      "text": "generate \u00b7 local backend worker active; device I/O stays in its existing worker | ComfyUI reachable \u00b7 installed models discovered \u00b7 ESP32 is independently connected"
+    },
+    {
+      "seconds": 886.3670990999999,
+      "text": "generate \u00b7 local backend worker active; device I/O stays in its existing worker | ESP32 job 1 \u00b7 backend 18687d94-d75a-4f1d-b734-609701bb700a \u00b7 running \u00b7 backend working; step progress unavailable \u00b7 host elapsed 0.9s"
+    },
+    {
+      "seconds": 886.807251000002,
+      "text": "generate \u00b7 local backend worker active; device I/O stays in its existing worker | ESP32 job 1 \u00b7 backend 18687d94-d75a-4f1d-b734-609701bb700a \u00b7 running \u00b7 backend working; step progress unavailable \u00b7 host elapsed 2.1s"
+    },
+    {
+      "seconds": 887.6865625000028,
+      "text": "generate \u00b7 local backend worker active; device I/O stays in its existing worker | ESP32 job 1 \u00b7 backend 18687d94-d75a-4f1d-b734-609701bb700a \u00b7 running \u00b7 sampler event 2/8 (not overall progress) \u00b7 host elapsed 2.7s"
+    },
+    {
+      "seconds": 888.5633720000005,
+      "text": "generate \u00b7 local backend worker active; device I/O stays in its existing worker | ESP32 job 1 \u00b7 backend 18687d94-d75a-4f1d-b734-609701bb700a \u00b7 running \u00b7 sampler event 2/8 (not overall progress) \u00b7 host elapsed 3.4s"
+    },
+    {
+      "seconds": 889.438286200002,
+      "text": "generate \u00b7 local backend worker active; device I/O stays in its existing worker | ESP32 job 1 \u00b7 backend 18687d94-d75a-4f1d-b734-609701bb700a \u00b7 running \u00b7 sampler event 3/8 (not overall progress) \u00b7 host elapsed 4.3s"
+    },
+    {
+      "seconds": 890.3068313000003,
+      "text": "generate \u00b7 local backend worker active; device I/O stays in its existing worker | ESP32 job 1 \u00b7 backend 18687d94-d75a-4f1d-b734-609701bb700a \u00b7 running \u00b7 sampler event 3/8 (not overall progress) \u00b7 host elapsed 5.1s"
+    },
+    {
+      "seconds": 891.5065141000014,
+      "text": "generate \u00b7 local backend worker active; device I/O stays in its existing worker | ESP32 job 1 \u00b7 backend 18687d94-d75a-4f1d-b734-609701bb700a \u00b7 running \u00b7 sampler event 4/8 (not overall progress) \u00b7 host elapsed 6.0s"
+    },
+    {
+      "seconds": 892.4075745000009,
+      "text": "generate completed \u00b7 host generation and ESP32 coordination remain distinct | ESP32 job 1 \u00b7 backend 18687d94-d75a-4f1d-b734-609701bb700a \u00b7 completed \u00b7 output retrieved and hash verified \u00b7 host elapsed 7.5s"
+    }
+  ],
+  "max_probe_interval_ms": 358.62039999847184,
+  "heartbeat_ticks": 47716,
+  "rows": [
+    {
+      "version": 1,
+      "reference": "c9868ee76d384fcfafff3d2100122219",
+      "state": "completed",
+      "created": 1796677171.7211084,
+      "config": {
+        "checkpoint": "illustriousXL11_v11.safetensors",
+        "positive": "a tiny red robot tending a green plant, clean pixel art illustration, simple cream background",
+        "negative": "text, watermark, blurry",
+        "width": 256,
+        "height": 256,
+        "seed": 43,
+        "steps": 8,
+        "cfg": 5.0,
+        "sampler": "euler",
+        "scheduler": "normal",
+        "batch": 1
+      },
+      "prompt_retention": true,
+      "backend_id": "18687d94-d75a-4f1d-b734-609701bb700a",
+      "outputs": [
+        {
+          "file": "c9868ee76d384fcfafff3d2100122219.png",
+          "sha256": "ea9669a20ba530a8cdc918d8b48b2e2feab2c4ac4556703c5d8f67bf2c4198fb",
+          "width": 256,
+          "height": 256,
+          "bytes": 67057,
+          "retrieval_seconds": 0.24994800000058603
+        }
+      ],
+      "device_id": 1,
+      "epoch": 1299154955,
+      "submitted": 1796677173.396996,
+      "backend_messages": [
+        {
+          "type": "execution_start",
+          "timestamp": 1796677173398
+        },
+        {
+          "type": "execution_cached",
+          "timestamp": 1796677173400
+        },
+        {
+          "type": "execution_success",
+          "timestamp": 1796677179643
+        }
+      ],
+      "backend_event_elapsed_seconds": 6.245,
+      "elapsed_seconds": 7.499845100002858,
+      "finished": 1796677180.8877108
+    }
+  ],
+  "preview_width": 256,
+  "seconds": 959.6671454000025
+}

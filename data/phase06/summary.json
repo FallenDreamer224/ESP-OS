@@ -1,0 +1,139 @@
+{
+  "phase": "0.6",
+  "firmware": "0.6.0",
+  "baseline_commit": "462b3562744fefb001c4b537646fca968559f4e3",
+  "automated_counts": {
+    "passed": 1478,
+    "failed": 0,
+    "skipped": 0,
+    "blocked": 0
+  },
+  "suites": {
+    "embedded_fixture": {
+      "passed": 1271,
+      "failed": 0,
+      "skipped": 0,
+      "blocked": 0
+    },
+    "physical_edges_and_real_cancel_reconcile": {
+      "passed": 50,
+      "failed": 0,
+      "skipped": 0,
+      "blocked": 0
+    },
+    "filesystem": {
+      "passed": 2,
+      "failed": 0,
+      "skipped": 0,
+      "blocked": 0
+    },
+    "physical_flash_verify": {
+      "passed": 5,
+      "failed": 0,
+      "skipped": 0,
+      "blocked": 0
+    },
+    "native_observation": {
+      "passed": 5,
+      "failed": 0,
+      "skipped": 0,
+      "blocked": 0
+    },
+    "final_storage_export_launcher": {
+      "passed": 6,
+      "failed": 0,
+      "skipped": 0,
+      "blocked": 0
+    },
+    "backend_unavailable": {
+      "passed": 1,
+      "failed": 0,
+      "skipped": 0,
+      "blocked": 0
+    },
+    "host": {
+      "passed": 128,
+      "failed": 0,
+      "skipped": 0,
+      "blocked": 0
+    },
+    "identity-final2": {
+      "passed": 3,
+      "failed": 0,
+      "skipped": 0,
+      "blocked": 0
+    },
+    "process-restart-final2": {
+      "passed": 3,
+      "failed": 0,
+      "skipped": 0,
+      "blocked": 0
+    },
+    "preservation": {
+      "passed": 2,
+      "failed": 0,
+      "skipped": 0,
+      "blocked": 0
+    },
+    "native_queue": {
+      "passed": 2,
+      "failed": 0,
+      "skipped": 0,
+      "blocked": 0
+    }
+  },
+  "embedded_deterministic_cycles": 100,
+  "provenance": "Physical ESP32 queue and application regressions; deterministic backend fixtures explicitly labelled. Actual local GPU generation, targeted cancel and journal reconciliation are separate from fixtures. Native Windows input exercised probe, seed, Generate, Gallery, Fit and Save PNG.",
+  "earlier_failures": [
+    "Real SaveImage failed in isolated output location; preserved in real1/error.json; corrected output directory and rerun succeeded.",
+    "Host width bound mismatch corrected; host-second.xml preserved; final suite passed.",
+    "Initial unavailable-backend harness called nonexistent health method; final-checks/results.json records failed invalid assertion; replaced by actual discover connection failure.",
+    "Final recovery harness initially found COM5 busy after a UI-tool reset, then treated normal already-stopped E_STATE as failure; fresh preserved attempts followed by successful identity-final2/process-restart-final2."
+  ],
+  "limitations": [
+    "No deliberate CUDA OOM. An actual interpreter exit/new-process reconstruction and USB serial close/reconnect were executed; literal cable unplug was not.",
+    "No literal USB cable removal during Phase 0.6; HELLO/session reset and TCP disconnect exercised.",
+    "Finite 100 fixture cycles are not endurance certification.",
+    "Optional img2img, PixelForge source transfer, LoRA/VAE overrides, inpainting/upscale and ESP job-summary persistence skipped.",
+    "SD1.5 absent; noobaiXL discovered but not generation-tested; only 256x256 SDXL preset physically tested."
+  ],
+  "native_audit_counts": {
+    "passed": 7,
+    "failed": 0,
+    "skipped": 0,
+    "blocked": 0
+  },
+  "coverage": [
+    {
+      "name": "literal USB cable unplug",
+      "status": "skipped",
+      "reason": "Serial transport close/new-process reconnect tested instead; no physical power interruption requested."
+    },
+    {
+      "name": "forced CUDA OOM",
+      "status": "skipped",
+      "reason": "Avoid unnecessary GPU pressure; bounded backend execution-error handling implemented."
+    },
+    {
+      "name": "long endurance/max concurrency",
+      "status": "skipped",
+      "reason": "Finite measured tests only."
+    },
+    {
+      "name": "SD1.5/noobai generation",
+      "status": "skipped",
+      "reason": "SD1.5 absent; noobai discovery only; no downloads."
+    },
+    {
+      "name": "optional image modes and PixelForge transfer",
+      "status": "skipped",
+      "reason": "Outside required text-to-image delivery."
+    },
+    {
+      "name": "embedded durable summary",
+      "status": "skipped",
+      "reason": "Optional; host journal implemented."
+    }
+  ],
+  "selected_host_evidence": "host-publication.xml"
+}

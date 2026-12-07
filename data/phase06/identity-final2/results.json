@@ -1,0 +1,16 @@
+{
+  "tests": [
+    {
+      "name": "physical_correct_reference_accepted",
+      "status": "passed"
+    },
+    {
+      "name": "physical_stale_reference_rejected_before_POST",
+      "status": "passed"
+    },
+    {
+      "name": "original_queue_preserved",
+      "status": "passed"
+    }
+  ]
+}

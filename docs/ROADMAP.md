@@ -20,13 +20,17 @@ Two actual embedded applications: bounded artificial life with deterministic per
 
 Bounded NN05 dense runtime with FP32 and explicitly defined INT8/INT16 arithmetic, complete validation/candidate preservation, native designer/datasets/local NumPy training/quantization/model library and actual USB/TCP inference. Optional seeded/inherited 8-4-4 BioSim policy retains rule mode and old saves. Read PHASE_0.5_REPORT.md for actual numerical comparisons, measured model/population ceilings and coverage; NEURAL_LAB_PREPARATION.md remains the historical Phase 0.4 proposal.
 
-## Phase 0.6 recommendations
+## Phase 0.6 — Image AI Studio
 
-Prioritize extended numerical/endurance and cancellation/disconnect testing, validation of calibrated ranges and a stable NN05 operator/version policy. Evaluate any requested next application against measured model/creative/radio headroom. Image AI can remain a local ComfyUI PC terminal with clear processing roles; do not silently start remote-control or firmware-installation work. Consider Flash-resident execution or additional operators only with physical numerical, memory and timing evidence. Preserve the 65,536 B floor/32,768 B contiguous reserve and ROM USB recovery.
+Implemented local ComfyUI text-to-image, authoritative four-record ESP32 coordination, native generation/jobs/gallery/backend, explicit reconciliation, private bounded history, actual PNG/metadata exports and conservative source-verified owned cancellation. Physical 100 fixture cycles and actual local GPU/native generation are distinct evidence. Read PHASE_0.6_REPORT.md and IMAGE_AI.md. Optional image modes remain unavailable.
+
+## Phase 0.7 — Remote PC next
+
+Design explicit local consent, strong authentication, narrow host capabilities, revocation and audit before enabling computer control. Keep it unavailable by default. First extend controlled interruption/OOM/endurance checks for Image AI; preserve margins and independent USB recovery. Firmware Hub remains Phase 0.8.
 
 ## Later applications and hardening
 
-- Image AI: optional local ComfyUI terminal on the PC, independent of paid cloud services.
+- Image AI: optional image modes only after compatible backend, consent and measured resource validation.
 - Remote PC: explicit local consent, authentication, narrow permissions and audit; unavailable by default.
 - Firmware Hub: verified backup, installation and ROM recovery; firmware installation remains authorized for Phase 0.8.
 - System Center: fuller diagnostics and resource/system management as a standalone app.

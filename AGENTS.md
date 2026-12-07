@@ -1,7 +1,7 @@
 # ESP OS development rules
 
 - Use English for code, identifiers, and technical documentation.
-- Work in phases. Phase 0.5 implements Neural Lab and bounded BioSim neural behavior; consult docs/ROADMAP.md before expanding scope. Preserve Phase 0.1 diagnostics as a separate target.
+- Work in phases. Phase 0.6 implements Image AI Studio and local ComfyUI coordination; consult docs/ROADMAP.md before expanding scope. Preserve Phase 0.1 diagnostics as a separate target.
 - Hardware baseline: ESP32 DevKit V1, ESP32-D0WD-V3 rev 3.1, 240 MHz, 4 MB Flash, CH340 USB serial. Do not assume a fixed serial port; auto-detect and refuse ambiguous matches.
 - Require no external modules, sensors, screens, SD cards, paid services, or cloud services.
 - Use the existing `.venv/Scripts/python.exe`. Preserve requirements-lock.txt, configs/hardware.conf, and existing working settings. Add only necessary dependencies with an explicit rationale.
@@ -56,7 +56,7 @@
 - AP password and TCP token are independent and rotate as one NVS record over USB while Wi-Fi is stopped. Never log credentials; raw NVS backups stay private and ignored.
 - Local TCP is not TLS. AP-only trusted local use is the tested baseline. Do not imply Internet/station/TLS support or firmware installation.
 - Desktop transfers stay in the worker with bounded jobs, direct cancellation, connection-generation checks and verified local previews. Never show invented file timestamps.
-- Keep BioSim, PixelForge and FileVault available in the registry; Neural Lab is activated in Phase 0.5; the other four planned applications remain explicitly unavailable. Firmware Hub installation remains out of scope until its authorized phase.
+- Keep BioSim, PixelForge and FileVault available in the registry; Neural Lab is activated in Phase 0.5; Image AI is activated in Phase 0.6; the other three planned applications remain explicitly unavailable. Firmware Hub installation remains out of scope until its authorized phase.
 
 - Restore previews must validate union entry limits, directory/file conflicts and conservative directory metadata space before mutation; firmware admission still rechecks actual free space. Budget warm radio-off memory from measured telemetry: network initialization can retain heap/tasks until restart.
 
@@ -87,3 +87,15 @@
 - Selecting/importing an integer-only model must clear unrelated FP32 training/calibration weights. Label reference results, raw scores and mathematically supported probabilities explicitly; verify captured model identity before physical tensor comparison.
 - Host request deadlines are 3 seconds on USB and 8 seconds on local TCP, with explicit caller overrides. Never automatically resend a timed-out mutation. Preserve device authentication, partial-frame/send/session deadlines.
 - New physical acceptance suites must record the exact firmware component hashes and use fresh output/fixture labels. Keep incomplete/failed evidence separate from selected final passes; distinguish native OS input, automated real-widget flows and host tests.
+
+## Phase 0.6 Image AI rules
+
+- Preserve data/phase01–05, prior reports/configuration/diagnostics, partitions and recovery images. New evidence uses fresh data/phase06 labels.
+- ESP32 owns bounded authoritative queue metadata; diffusion/workflows/prompts/full PNGs stay on the authorized host. No per-progress Flash writes or per-job embedded allocations.
+- Keep loopback-only backend origins, typed reviewed built-in workflows and bounded HTTP/output data. Imported workflows remain inert. No automatic custom nodes, model downloads, upgrades or backend startup.
+- Persist uncertainty before POST; never automatically resend timed-out submissions. Reconcile the same acknowledged UUID. Verify device reference before mutating/submitting a restored row; numeric IDs alone are unsafe after restart.
+- Cancel only owned backend UUIDs. Never send global interruption; disable running cancellation unless per-prompt semantics/source compatibility were verified.
+- Keep all device I/O in the existing worker and backend I/O off the Qt event loop. Retain finite deadlines, redaction, margins and independent USB access if backend unavailable.
+- Private owner capability/history/backups stay ignored. Prompt retention must be visible/configurable. Confirm local gallery deletion and preserve backend originals.
+- Label deterministic backend fixtures, host tests, native Windows interactions and actual diffusion separately. No claims of GPU peak allocation, literal cable/interpreter interruption, OOM or maximum coexistence without executed evidence.
+- START_ESP_OS.bat uses the existing venv from any cwd and never compiles/uploads/erases. Remote PC remains Phase 0.7; Firmware Hub Phase 0.8.

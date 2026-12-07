@@ -1,0 +1,395 @@
+{
+  "tests": [
+    {
+      "name": "SET_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "START_E_RESOURCE",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "rejection_preserves_world",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "SET_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "STOP_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "STOP_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "START_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "IA_BIND_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "START_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "IA_CAPS_E_AUTH",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "AUTH_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "IA_LIST_E_OWNER",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "IA_BIND_E_OWNER",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "IA_BIND_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "IA_BACKEND_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "IA_NEW_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "IA_NEW_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "IA_NEW_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "IA_NEW_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "IA_NEW_E_QUEUE_FULL",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "IA_STATUS_E_OWNER",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "IA_STATE_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "IA_CANCEL_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "IA_DROP_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "IA_CANCEL_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "IA_DROP_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "IA_CANCEL_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "IA_DROP_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "IA_BIND_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "IA_STATUS_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "TCP_disconnect_interrupted",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "IA_RECON_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "IA_STATE_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "IA_DROP_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "PC_network_restored",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "STOP_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "IA_LIST_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "IA_NEW_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RESTART_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "START_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "IA_BIND_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "IA_LIST_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "restart_epoch_and_empty_queue",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "STOP_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "targeted_cancel_source_verified",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "real_owned_cancellation",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "owned_connection_loss_observed",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "real_reconcile_without_resubmission",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "STOP_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "final_watchdog_and_heap",
+      "status": "passed",
+      "detail": null
+    }
+  ],
+  "tcp_ms": [
+    9.888600001431769,
+    20.322399999713525,
+    14.429400001972681,
+    23.477499998989515
+  ],
+  "build": {
+    "boot_app0.bin": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0",
+    "core.ino.bin": "e5330e74eae7f341a80f44d917d37b06af6a079b47a885454771d1c9529c2143",
+    "core.ino.bootloader.bin": "5ec0756f2ef2b3c921799e02d9df74613eb7a3ae37b4c7f668c13390e41433c1",
+    "core.ino.merged.bin": "f6f400d81aea3914ac13ab4845e7258c1fa70db3b8bb087aaaf2ddaa1a15363f",
+    "core.ino.partitions.bin": "f26d55c34a06f24ed917555cc4608a87f7c2300a6a71e20153d6dd43816e2f18"
+  },
+  "fixture_note": "TCP/restart job events are simulated fixtures; cancel and reconciliation sections use real owned ComfyUI prompts.",
+  "owner_ap_joined": true,
+  "original_network_restored": true,
+  "temporary_profile_removed": true,
+  "real_cancel": {
+    "version": 1,
+    "reference": "d55c622b04f04286b699c8be9d849263",
+    "state": "cancelled",
+    "created": 1796675970.506955,
+    "config": {
+      "checkpoint": "illustriousXL11_v11.safetensors",
+      "positive": "a small red robot with a green plant, simple illustration",
+      "negative": "text, watermark",
+      "width": 256,
+      "height": 256,
+      "steps": 100,
+      "cfg": 5.0,
+      "sampler": "euler",
+      "scheduler": "normal",
+      "batch": 1,
+      "seed": 44
+    },
+    "prompt_retention": true,
+    "backend_id": "2622ea68-f4c6-4e1f-9285-d0829aae18b0",
+    "outputs": [],
+    "device_id": 1,
+    "epoch": 61073325,
+    "submitted": 1796675970.5636065,
+    "backend_messages": [
+      {
+        "type": "execution_start",
+        "timestamp": 1796675970564
+      },
+      {
+        "type": "execution_cached",
+        "timestamp": 1796675970566
+      },
+      {
+        "type": "execution_interrupted",
+        "timestamp": 1796675973251
+      }
+    ],
+    "backend_event_elapsed_seconds": 2.687,
+    "elapsed_seconds": 3.444196699998429
+  },
+  "reconciled_real": {
+    "version": 1,
+    "reference": "4cb64342baaf4456a56a7a804a99c3b9",
+    "state": "completed",
+    "created": 1796675974.063147,
+    "config": {
+      "checkpoint": "illustriousXL11_v11.safetensors",
+      "positive": "a small red robot with a green plant, simple illustration",
+      "negative": "text, watermark",
+      "width": 256,
+      "height": 256,
+      "steps": 8,
+      "cfg": 5.0,
+      "sampler": "euler",
+      "scheduler": "normal",
+      "batch": 1,
+      "seed": 45
+    },
+    "prompt_retention": true,
+    "backend_id": "13202276-de4e-4808-b54b-7592b83a9485",
+    "outputs": [
+      {
+        "file": "4cb64342baaf4456a56a7a804a99c3b9.png",
+        "sha256": "ecd6190c6ab3019819763f1acb85cb68659d7a13b2ffbb8c6eafa72e5c3f10d5",
+        "width": 256,
+        "height": 256,
+        "bytes": 91987,
+        "retrieval_seconds": 0.03370999999970081
+      }
+    ],
+    "device_id": 2,
+    "epoch": 61073325,
+    "submitted": 1796675974.1198523,
+    "backend_messages": [
+      {
+        "type": "execution_start",
+        "timestamp": 1796675974120
+      },
+      {
+        "type": "execution_cached",
+        "timestamp": 1796675974121
+      },
+      {
+        "type": "execution_success",
+        "timestamp": 1796675978406
+      }
+    ],
+    "backend_event_elapsed_seconds": 4.286,
+    "elapsed_seconds": 3.811924600002385,
+    "finished": 1796675979.1003785
+  },
+  "final": {
+    "firmware": "0.6.0",
+    "protocol": 1,
+    "uptime_ms": 10337,
+    "boots": 74,
+    "cpu_mhz": 240,
+    "cores": 2,
+    "model": "ESP32-D0WD-V3",
+    "revision": 301,
+    "heap": 281224,
+    "minimum": 251464,
+    "largest": 110580,
+    "heap_total": 332096,
+    "heap_integrity": true,
+    "flash": 4194304,
+    "fs_total": 262144,
+    "fs_used": 139264,
+    "fs_ready": true,
+    "safe_mode": false,
+    "watchdog": true,
+    "reset_reason": 3,
+    "tasks": 7,
+    "loop_stack_highwater": 4796,
+    "wifi": false,
+    "bluetooth": false,
+    "owners": 24,
+    "event_pending": 0,
+    "label": "Phase02Persist",
+    "floor": 65536,
+    "block": 32768
+  },
+  "tcp_create_median_ms": 17.375900000843103
+}

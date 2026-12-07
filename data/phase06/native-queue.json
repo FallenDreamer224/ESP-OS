@@ -1,0 +1,15 @@
+{
+  "role": "Native Windows input: Add ESP32 job, select actual row, Cancel selected queued job; observed cancelled table and completion label. Host journal cross-check below.",
+  "reference": "01bdc1f8d3bd481ca8758326ff19e910",
+  "device_id": 4,
+  "tests": [
+    {
+      "name": "native_device_queue_creation_without_backend_submission",
+      "status": "passed"
+    },
+    {
+      "name": "native_selected_queued_cancellation",
+      "status": "passed"
+    }
+  ]
+}
