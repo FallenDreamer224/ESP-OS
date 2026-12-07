@@ -29,7 +29,7 @@ class SerialTransport:
 
 class TcpTransport:
     def __init__(self,address=('192.168.4.1',7341)):
-        self.io=socket.create_connection(address,timeout=2);self.io.settimeout(.1)
+        self.io=socket.create_connection(address,timeout=2);self.io.settimeout(.1);self.io.setsockopt(socket.IPPROTO_TCP,socket.TCP_NODELAY,1)
     def write(self,data):self.io.sendall(data)
     def read(self):
         try:
@@ -43,7 +43,7 @@ class Client:
     def __init__(self,transport,evidence=None):
         self.transport=transport;self.sequence=0;self.buffer=b'';self.evidence=evidence;self.handshake={}
     def request(self,command,timeout=3):
-        self.sequence+=1
+        self.sequence=self.sequence%0xffffffff+1
         payload=f'{self.sequence} {command}\n'.encode('ascii')
         if len(payload)-1>192:raise ProtocolError('E_FRAME','Request exceeds 192 bytes')
         if '\n' in command or '\r' in command:raise ProtocolError('E_INPUT','Only one request is allowed')

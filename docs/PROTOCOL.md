@@ -1,6 +1,36 @@
-# ESP OS protocol 1
+# Protocol 1 — Phase 0.3 extensions
 
-USB serial: 115200 baud, 8N1. Local TCP: WPA2 diagnostic AP, port 7341, one client. Both transports use the same dispatcher. USB is the bootstrap and recovery transport. The desktop protocol client accepts either transport; the desktop UI currently connects over USB only.
+Core commands and framing below remain supported. The production firmware version is 0.3.0. HELLO additionally advertises filevault, chunk64 and net_rotation. The parser's token buffers were redesigned within the unchanged 192-byte frame: up to 80 bytes in arg1 and 129 in arg2, subject to the total frame limit and strict command validation. Request IDs remain positive uint32 values; the host wraps only between completed requests. Responses remain capped at 4096 bytes.
+
+## FileVault commands
+
+| Command | arg1 | arg2 | Result |
+| --- | --- | --- | --- |
+| FV_STATUS | none | none | Actual quota/usage/entries, active transfer ID/offset/size and fixed buffer/chunk limits |
+| FV_LIST | encoded virtual path | zero-based cursor | Up to 8 actual entries, null timestamps, next cursor or -1 |
+| FV_STAT | path | none | Size/type and full device SHA-256 for files |
+| FV_MKDIR | path | none | Create directory; duplicates fail |
+| FV_DELETE | path | none | Delete a file or empty directory; root/system paths protected |
+| FV_RENAME | source path | destination path | No implicit replacement; validate moved subtree bounds |
+| FV_QUOTA | bytes | none | USB only; 4096–196608 and not below current user usage |
+| FV_PUT | destination path | size:sha256 | Admit one staged upload; return transfer ID and 64-byte chunk limit |
+| FV_CHUNK | id:offset:length:crc32 | hex payload | Exact ordered bytes (1–64), CRC-32 and ACK; no file-sized allocation |
+| FV_GET | source path | none | Begin download; return ID, size and SHA-256 |
+| FV_READ | id:offset | length | Ordered 1–64 bytes, explicit length, CRC-32 and hex data |
+| FV_END | transfer ID | sha256 | Verify full length/hash and commit upload, or close completed verified download |
+| FV_CANCEL | transfer ID | none | Session-owned cancellation and staged cleanup |
+
+Path rules and limits are in FILEVAULT.md. Paths use percent encoding for spaces; all commands still fit the total 192-byte input bound. CRC-32 uses the standard IEEE reflected polynomial and matches Python zlib.crc32. Hashes are lowercase SHA-256 hex. A single transfer belongs to an internal negotiated session and transport; guessing a numeric transfer ID does not confer ownership.
+
+Additional errors: E_SERVICE (FileVault not started), E_BUSY (conflicting operation/transfer), E_TRANSFER, E_ORDER, E_LENGTH, E_CRC, E_HASH, E_PATH, E_PROTECTED, E_SPACE, E_EXISTS, E_NOT_EMPTY and E_TYPE. Host backup/cancellation/capacity errors include E_BACKUP, E_CANCELLED, E_CONFIRM and E_SIZE. Permission checks and active-transfer guards can take precedence over a later command-specific check; a denied command never performs the requested mutation.
+
+## Wireless extensions
+
+NETINFO takes no arguments and returns actual AP mode/state/address/client count/port and tls:false. NETCONFIG <ssid> is USB-only while Wi-Fi is stopped; supported SSIDs are 1–32 ASCII letters/digits/dash/underscore. NETROTATE CONFIRM atomically replaces the persisted independent AP password/TCP token pair while Wi-Fi is off and no transfer is active. NETKEY remains USB-only but now provisions a separate 32-character AP password as well as the 32-character token. Ordinary logs/evidence redact secrets. Desktop UI exposes USB/TCP selection, masked provisioning, explicit clipboard copy with timeout, rotation and reconnection.
+
+## Framing and Core commands
+
+USB serial: 115200 baud, 8N1. Local TCP: owner-controlled WPA2 AP, port 7341, one client. Both transports use the same dispatcher. USB is the provisioning/recovery transport; the desktop supports both transports.
 
 Request: `<positive uint32 id> <COMMAND> [arg1] [arg2]\n`. ASCII only; 192 bytes maximum excluding newline. CR is ignored. IDs must be decimal and nonzero. Tokens cannot contain whitespace. Commands have strict argument counts; settings strings accept only letters/digits/underscore, up to 32 characters. Partial frames expire after 1500 ms; oversized frames are drained through newline. Invalid frames without a usable ID use response ID zero.
 
@@ -10,7 +40,7 @@ Response, one JSON line, maximum 4096 bytes:
 {"v":1,"id":42,"ok":true,"code":"OK","data":{}}
 ```
 
-Boot notification: `{"event":"boot","firmware":"0.2.0","protocol":1}`. SDK/ROM logs may appear outside JSON. The host bounds its receive buffer, ignores noise/foreign IDs, and detects a boot event as a restart. A request has a 3 second deadline by default; timeouts and I/O failures close the connection in the desktop worker, which retries every 2 seconds. Serial commands are serialized through one worker queue (32 entries). The GUI thread never waits on serial I/O.
+Boot notification: `{"event":"boot","firmware":"0.3.0","protocol":1}`. SDK/ROM logs may appear outside JSON. The host bounds its receive buffer, ignores noise/foreign IDs, and detects a boot event as a restart. A request has a 3 second deadline by default; timeouts and I/O failures close the connection in the desktop worker, which retries every 2 seconds. Serial commands are serialized through one worker queue (32 entries). The GUI thread never waits on serial I/O.
 
 Start each connection with `HELLO 1`. Unknown versions fail with E_VERSION. Successful HELLO returns the MAC-derived device ID, selected protocol, firmware version, frame limits, and capability list. No state-changing command can run before negotiation. The USB firmware session persists across host port closes; clients nevertheless always renegotiate on open. TCP requires AUTH before HELLO.
 
@@ -34,9 +64,9 @@ E_INPUT, E_FRAME, E_COMMAND, E_HANDSHAKE, E_VERSION, E_VALUE, E_NOT_FOUND, E_UNA
 
 ## Authenticated local Wi-Fi
 
-Wi-Fi is off until `START wifi` is admitted over USB. `NETKEY` provisions a random per-device 128-bit token stored in the core NVS namespace. The AP uses the first 16 hex characters as its WPA2 password; TCP authentication uses the full 32-character token, compared without early character mismatch exits. An unauthenticated client has 5 seconds and three receive attempts. An authenticated idle connection expires after 15 seconds. One client/socket and one fixed frame buffer are maintained. The caller cannot stop its own Wi-Fi transport through TCP.
+Wi-Fi is off until `START wifi` is admitted over USB. `NETKEY` provisions independent 32-hex-character AP password and bearer token, persisted as one NVS record. TCP authentication compares the full token without early mismatch exits. An unauthenticated client has 5 seconds and at most three failed complete requests. An authenticated idle connection expires after 15 seconds. Fragmented frames are accepted within the 1500 ms partial-frame timeout.
 
-Secrets are omitted from automated JSONL evidence. The AP offers no Internet routing, arbitrary file access, firmware installation, or computer-control endpoint. TCP itself is not TLS: WPA2 plus a local bearer token is the tested local foundation, not an Internet-exposed security architecture. Key rotation, TLS, multi-client support and network UI controls are future work. Never place this service directly on an untrusted network.
+One client/frame and one 256-byte TX batching buffer are maintained. Dispatch is limited to one complete TCP request per tick. Nonblocking socket output has a 200 ms deadline and a 4096-byte total limit; a stalled reader is disconnected and its transfer cleaned. The caller cannot stop its own Wi-Fi transport over TCP. See WIRELESS_SERVICES.md for provisioning, rotation and threat model. There is no TLS, station mode, multi-client support, firmware installer or host-control endpoint.
 
 ## Measured telemetry boundaries
 

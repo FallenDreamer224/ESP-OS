@@ -1,0 +1,139 @@
+{
+  "automated_groups": [
+    {
+      "name": "Host pytest",
+      "source": "host-tests.xml",
+      "counts": {
+        "passed": 31
+      }
+    },
+    {
+      "name": "Core regression",
+      "source": "core-regression/hardware.json",
+      "counts": {
+        "passed": 488
+      }
+    },
+    {
+      "name": "FileVault acceptance",
+      "source": "filevault.json",
+      "counts": {
+        "passed": 302
+      }
+    },
+    {
+      "name": "Final Wi-Fi/TCP",
+      "source": "wireless.json",
+      "counts": {
+        "passed": 76
+      }
+    },
+    {
+      "name": "Final USB",
+      "source": "final-usb.json",
+      "counts": {
+        "passed": 8
+      }
+    },
+    {
+      "name": "Live desktop worker",
+      "source": "desktop.json",
+      "counts": {
+        "passed": 11
+      }
+    },
+    {
+      "name": "Desktop TCP and reconnect",
+      "source": "desktop-wireless.json",
+      "counts": {
+        "passed": 13
+      }
+    },
+    {
+      "name": "Final backup/restore preflight",
+      "source": "final-backup.json",
+      "counts": {
+        "passed": 6
+      }
+    },
+    {
+      "name": "Physical filesystem inspection",
+      "source": "filesystem.json",
+      "counts": {
+        "passed": 2
+      }
+    },
+    {
+      "name": "Physical application verification",
+      "source": "flash-verification.json",
+      "counts": {
+        "passed": 1
+      }
+    },
+    {
+      "name": "Cold power loss",
+      "source": "power-cycle.json",
+      "counts": {
+        "passed": 2
+      }
+    },
+    {
+      "name": "Preservation audit",
+      "source": "preservation.json",
+      "counts": {
+        "passed": 3
+      }
+    },
+    {
+      "name": "Final connected readiness",
+      "source": "final-readiness.json",
+      "counts": {
+        "passed": 3
+      }
+    }
+  ],
+  "automated_counts": {
+    "passed": 946
+  },
+  "native_record_checks": [
+    {
+      "name": "native_upload_txt_known_sha256",
+      "status": "passed"
+    },
+    {
+      "name": "native_preview_txt_known_sha256",
+      "status": "passed"
+    },
+    {
+      "name": "native_upload_png_known_sha256",
+      "status": "passed"
+    },
+    {
+      "name": "native_preview_png_known_sha256",
+      "status": "passed"
+    },
+    {
+      "name": "native_folder_navigation_response",
+      "status": "passed"
+    }
+  ],
+  "optional_coverage": [
+    {
+      "name": "Reinstall Phase 0.1 Bluetooth/BLE/Classic RF matrix",
+      "status": "skipped",
+      "reason": "Production deliberately omits Bluetooth; original physical evidence, firmware and host regressions preserved. No new RF result claimed."
+    },
+    {
+      "name": "Optional station mode",
+      "status": "skipped",
+      "reason": "Deferred pending LAN credential provisioning/threat model/AP+USB coexistence validation."
+    },
+    {
+      "name": "TLS/application encryption",
+      "status": "skipped",
+      "reason": "Not implemented; requires certificate/pinning/handshake peak/stack and recovery measurements. Trusted local WPA2 AP only."
+    }
+  ],
+  "unresolved_failed": 0,
+  "unresolved_blocked": 0
+}

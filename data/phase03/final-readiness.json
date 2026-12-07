@@ -1,0 +1,61 @@
+{
+  "tests": [
+    {
+      "name": "connected_production_core",
+      "status": "passed"
+    },
+    {
+      "name": "filevault_active_idle",
+      "status": "passed"
+    },
+    {
+      "name": "normal_watchdog_filesystem",
+      "status": "passed"
+    }
+  ],
+  "transport": "COM5 \u00b7 b4bfe9e7f68c \u00b7 Core 0.3.0",
+  "status": {
+    "block": 32768,
+    "bluetooth": false,
+    "boots": 32,
+    "cores": 2,
+    "cpu_mhz": 240,
+    "event_pending": 0,
+    "firmware": "0.3.0",
+    "flash": 4194304,
+    "floor": 65536,
+    "fs_ready": true,
+    "fs_total": 262144,
+    "fs_used": 49152,
+    "heap": 263156,
+    "heap_integrity": true,
+    "heap_total": 333648,
+    "label": "Phase02Persist",
+    "largest": 110580,
+    "loop_stack_highwater": 3664,
+    "minimum": 181124,
+    "model": "ESP32-D0WD-V3",
+    "owners": 88,
+    "protocol": 1,
+    "reset_reason": 1,
+    "revision": 301,
+    "safe_mode": false,
+    "tasks": 10,
+    "uptime_ms": 605339,
+    "watchdog": true,
+    "wifi": false
+  },
+  "filevault": {
+    "active": true,
+    "buffer_bytes": 256,
+    "busy": false,
+    "chunk_bytes": 64,
+    "entries": 7,
+    "max_file": 98304,
+    "offset": 0,
+    "quota": 196608,
+    "size": 0,
+    "transfer_id": 0,
+    "user_bytes": 3567
+  }
+}

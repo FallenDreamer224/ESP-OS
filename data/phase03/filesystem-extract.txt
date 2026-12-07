@@ -1,0 +1,4 @@
+core-state.txt	 > ./files/core-state.txt	size: 14 Bytes
+diagnostic.txt	 > ./files/diagnostic.txt	size: 24 Bytes
+vault//accept/persistent.bin	 > ./files/vault/accept/persistent.bin	size: 1024 Bytes
+vault/gui-file.txt	 > ./files/vault/gui-file.txt	size: 2250 Bytes

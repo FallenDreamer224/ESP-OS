@@ -1,0 +1,12 @@
+{
+  "tests": [
+    {
+      "name": "physical_application_digest_matches_final_binary",
+      "status": "passed"
+    }
+  ],
+  "command": ".venv/Scripts/python.exe -m esptool --chip esp32 --port COM5 verify-flash 0x10000 builds/core/core.ino.bin",
+  "observed_output": "Verification successful (digest matched).",
+  "file_bytes": 1054448,
+  "sha256": "8b5474ddc2a6c84fb8acff3e4e62320ce65f6a8f6fc5a2384c8dfee51031e9e2"
+}

@@ -1,0 +1,1848 @@
+{
+  "tests": [
+    {
+      "name": "physical_core_connected",
+      "status": "passed"
+    },
+    {
+      "name": "live_file_listing",
+      "status": "passed"
+    },
+    {
+      "name": "gui_upload_complete",
+      "status": "passed"
+    },
+    {
+      "name": "gui_cancel_acknowledged",
+      "status": "passed"
+    },
+    {
+      "name": "gui_download_sha256",
+      "status": "passed"
+    },
+    {
+      "name": "gui_verified_backup",
+      "status": "passed"
+    },
+    {
+      "name": "progress_queue_updates",
+      "status": "passed"
+    },
+    {
+      "name": "offline_cards_clear",
+      "status": "passed"
+    },
+    {
+      "name": "gui_reconnected",
+      "status": "passed"
+    },
+    {
+      "name": "transport_change_cancels_transfer",
+      "status": "passed"
+    },
+    {
+      "name": "responsive_during_transfers",
+      "status": "passed"
+    }
+  ],
+  "responses": [
+    {
+      "command": "START filevault",
+      "response": {
+        "code": "E_STATE",
+        "data": {},
+        "id": 8,
+        "ok": false,
+        "v": 1
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "operation": "list",
+      "value": {
+        "path": "/",
+        "entries": [
+          {
+            "name": "accept",
+            "directory": true,
+            "size": 0,
+            "mtime": null
+          }
+        ],
+        "storage": {
+          "active": true,
+          "busy": false,
+          "transfer_id": 0,
+          "offset": 0,
+          "size": 0,
+          "quota": 196608,
+          "user_bytes": 1024,
+          "entries": 4,
+          "max_file": 98304,
+          "chunk_bytes": 64,
+          "buffer_bytes": 256
+        }
+      }
+    },
+    {
+      "operation": "upload",
+      "value": {
+        "path": "/gui-file.txt",
+        "size": 2250,
+        "sha256": "7725b6b1ee6205fe728429a9a47d6ddd49c17f4b0825096ace5e91af53f6e549",
+        "seconds": 1.151757899999211,
+        "bytes_per_second": 1953.533512356984
+      }
+    },
+    {
+      "operation": "list",
+      "value": {
+        "path": "/",
+        "entries": [
+          {
+            "name": "accept",
+            "directory": true,
+            "size": 0,
+            "mtime": null
+          },
+          {
+            "name": "gui-file.txt",
+            "directory": false,
+            "size": 2250,
+            "mtime": null
+          }
+        ],
+        "storage": {
+          "active": true,
+          "busy": false,
+          "transfer_id": 0,
+          "offset": 0,
+          "size": 0,
+          "quota": 196608,
+          "user_bytes": 3274,
+          "entries": 5,
+          "max_file": 98304,
+          "chunk_bytes": 64,
+          "buffer_bytes": 256
+        }
+      }
+    },
+    {
+      "operation": "download",
+      "value": {
+        "path": "/gui-file.txt",
+        "local": "C:\\Users\\yev\\Documents\\ESP-OS\\data\\phase03\\gui-download.txt",
+        "size": 2250,
+        "sha256": "7725b6b1ee6205fe728429a9a47d6ddd49c17f4b0825096ace5e91af53f6e549",
+        "seconds": 1.0750046000030125,
+        "bytes_per_second": 2093.0113791914728
+      }
+    },
+    {
+      "operation": "backup",
+      "value": {
+        "format": "esp-os-filevault",
+        "schema": 1,
+        "protocol": 1,
+        "device": "b4bfe9e7f68c",
+        "directories": [
+          "/accept",
+          "/accept/nested",
+          "/accept/nested/deep"
+        ],
+        "files": [
+          {
+            "path": "/accept/persistent.bin",
+            "size": 1024,
+            "sha256": "56449943d67692d1f639471a79675e5e501690a7f311c1848d407c44543b3082"
+          },
+          {
+            "path": "/gui-file.txt",
+            "size": 2250,
+            "sha256": "7725b6b1ee6205fe728429a9a47d6ddd49c17f4b0825096ace5e91af53f6e549"
+          }
+        ]
+      }
+    }
+  ],
+  "telemetry": [
+    {
+      "block": 32768,
+      "bluetooth": false,
+      "boots": 29,
+      "cores": 2,
+      "cpu_mhz": 240,
+      "event_pending": 0,
+      "firmware": "0.3.0",
+      "flash": 4194304,
+      "floor": 65536,
+      "fs_ready": true,
+      "fs_total": 262144,
+      "fs_used": 45056,
+      "heap": 282600,
+      "heap_integrity": true,
+      "heap_total": 333648,
+      "label": "Phase02Persist",
+      "largest": 110580,
+      "loop_stack_highwater": 3584,
+      "minimum": 253164,
+      "model": "ESP32-D0WD-V3",
+      "owners": 88,
+      "protocol": 1,
+      "reset_reason": 3,
+      "revision": 301,
+      "safe_mode": false,
+      "tasks": 7,
+      "uptime_ms": 188960,
+      "watchdog": true,
+      "wifi": false
+    },
+    {
+      "block": 32768,
+      "bluetooth": false,
+      "boots": 29,
+      "cores": 2,
+      "cpu_mhz": 240,
+      "event_pending": 0,
+      "firmware": "0.3.0",
+      "flash": 4194304,
+      "floor": 65536,
+      "fs_ready": true,
+      "fs_total": 262144,
+      "fs_used": 45056,
+      "heap": 282600,
+      "heap_integrity": true,
+      "heap_total": 333648,
+      "label": "Phase02Persist",
+      "largest": 110580,
+      "loop_stack_highwater": 3584,
+      "minimum": 253164,
+      "model": "ESP32-D0WD-V3",
+      "owners": 88,
+      "protocol": 1,
+      "reset_reason": 3,
+      "revision": 301,
+      "safe_mode": false,
+      "tasks": 7,
+      "uptime_ms": 189724,
+      "watchdog": true,
+      "wifi": false
+    },
+    {
+      "block": 32768,
+      "bluetooth": false,
+      "boots": 29,
+      "cores": 2,
+      "cpu_mhz": 240,
+      "event_pending": 0,
+      "firmware": "0.3.0",
+      "flash": 4194304,
+      "floor": 65536,
+      "fs_ready": true,
+      "fs_total": 262144,
+      "fs_used": 45056,
+      "heap": 282600,
+      "heap_integrity": true,
+      "heap_total": 333648,
+      "label": "Phase02Persist",
+      "largest": 110580,
+      "loop_stack_highwater": 3584,
+      "minimum": 253164,
+      "model": "ESP32-D0WD-V3",
+      "owners": 88,
+      "protocol": 1,
+      "reset_reason": 3,
+      "revision": 301,
+      "safe_mode": false,
+      "tasks": 7,
+      "uptime_ms": 190185,
+      "watchdog": true,
+      "wifi": false
+    },
+    {
+      "block": 32768,
+      "bluetooth": false,
+      "boots": 29,
+      "cores": 2,
+      "cpu_mhz": 240,
+      "event_pending": 0,
+      "firmware": "0.3.0",
+      "flash": 4194304,
+      "floor": 65536,
+      "fs_ready": true,
+      "fs_total": 262144,
+      "fs_used": 45056,
+      "heap": 276976,
+      "heap_integrity": true,
+      "heap_total": 333648,
+      "label": "Phase02Persist",
+      "largest": 110580,
+      "loop_stack_highwater": 3584,
+      "minimum": 253164,
+      "model": "ESP32-D0WD-V3",
+      "owners": 88,
+      "protocol": 1,
+      "reset_reason": 3,
+      "revision": 301,
+      "safe_mode": false,
+      "tasks": 7,
+      "uptime_ms": 190621,
+      "watchdog": true,
+      "wifi": false
+    },
+    {
+      "block": 32768,
+      "bluetooth": false,
+      "boots": 29,
+      "cores": 2,
+      "cpu_mhz": 240,
+      "event_pending": 0,
+      "firmware": "0.3.0",
+      "flash": 4194304,
+      "floor": 65536,
+      "fs_ready": true,
+      "fs_total": 262144,
+      "fs_used": 49152,
+      "heap": 282600,
+      "heap_integrity": true,
+      "heap_total": 333648,
+      "label": "Phase02Persist",
+      "largest": 110580,
+      "loop_stack_highwater": 3584,
+      "minimum": 253164,
+      "model": "ESP32-D0WD-V3",
+      "owners": 88,
+      "protocol": 1,
+      "reset_reason": 3,
+      "revision": 301,
+      "safe_mode": false,
+      "tasks": 7,
+      "uptime_ms": 191697,
+      "watchdog": true,
+      "wifi": false
+    },
+    {
+      "block": 32768,
+      "bluetooth": false,
+      "boots": 29,
+      "cores": 2,
+      "cpu_mhz": 240,
+      "event_pending": 0,
+      "firmware": "0.3.0",
+      "flash": 4194304,
+      "floor": 65536,
+      "fs_ready": true,
+      "fs_total": 262144,
+      "fs_used": 49152,
+      "heap": 282600,
+      "heap_integrity": true,
+      "heap_total": 333648,
+      "label": "Phase02Persist",
+      "largest": 110580,
+      "loop_stack_highwater": 3584,
+      "minimum": 253164,
+      "model": "ESP32-D0WD-V3",
+      "owners": 88,
+      "protocol": 1,
+      "reset_reason": 3,
+      "revision": 301,
+      "safe_mode": false,
+      "tasks": 7,
+      "uptime_ms": 192102,
+      "watchdog": true,
+      "wifi": false
+    },
+    {
+      "block": 32768,
+      "bluetooth": false,
+      "boots": 29,
+      "cores": 2,
+      "cpu_mhz": 240,
+      "event_pending": 0,
+      "firmware": "0.3.0",
+      "flash": 4194304,
+      "floor": 65536,
+      "fs_ready": true,
+      "fs_total": 262144,
+      "fs_used": 49152,
+      "heap": 276976,
+      "heap_integrity": true,
+      "heap_total": 333648,
+      "label": "Phase02Persist",
+      "largest": 110580,
+      "loop_stack_highwater": 3584,
+      "minimum": 253164,
+      "model": "ESP32-D0WD-V3",
+      "owners": 88,
+      "protocol": 1,
+      "reset_reason": 3,
+      "revision": 301,
+      "safe_mode": false,
+      "tasks": 7,
+      "uptime_ms": 192569,
+      "watchdog": true,
+      "wifi": false
+    },
+    {
+      "block": 32768,
+      "bluetooth": false,
+      "boots": 29,
+      "cores": 2,
+      "cpu_mhz": 240,
+      "event_pending": 0,
+      "firmware": "0.3.0",
+      "flash": 4194304,
+      "floor": 65536,
+      "fs_ready": true,
+      "fs_total": 262144,
+      "fs_used": 49152,
+      "heap": 282600,
+      "heap_integrity": true,
+      "heap_total": 333648,
+      "label": "Phase02Persist",
+      "largest": 110580,
+      "loop_stack_highwater": 3584,
+      "minimum": 253164,
+      "model": "ESP32-D0WD-V3",
+      "owners": 88,
+      "protocol": 1,
+      "reset_reason": 3,
+      "revision": 301,
+      "safe_mode": false,
+      "tasks": 7,
+      "uptime_ms": 192676,
+      "watchdog": true,
+      "wifi": false
+    },
+    {
+      "block": 32768,
+      "bluetooth": false,
+      "boots": 29,
+      "cores": 2,
+      "cpu_mhz": 240,
+      "event_pending": 0,
+      "firmware": "0.3.0",
+      "flash": 4194304,
+      "floor": 65536,
+      "fs_ready": true,
+      "fs_total": 262144,
+      "fs_used": 49152,
+      "heap": 276972,
+      "heap_integrity": true,
+      "heap_total": 333648,
+      "label": "Phase02Persist",
+      "largest": 110580,
+      "loop_stack_highwater": 3584,
+      "minimum": 253164,
+      "model": "ESP32-D0WD-V3",
+      "owners": 88,
+      "protocol": 1,
+      "reset_reason": 3,
+      "revision": 301,
+      "safe_mode": false,
+      "tasks": 7,
+      "uptime_ms": 193088,
+      "watchdog": true,
+      "wifi": false
+    },
+    {
+      "block": 32768,
+      "bluetooth": false,
+      "boots": 29,
+      "cores": 2,
+      "cpu_mhz": 240,
+      "event_pending": 0,
+      "firmware": "0.3.0",
+      "flash": 4194304,
+      "floor": 65536,
+      "fs_ready": true,
+      "fs_total": 262144,
+      "fs_used": 49152,
+      "heap": 282600,
+      "heap_integrity": true,
+      "heap_total": 333648,
+      "label": "Phase02Persist",
+      "largest": 110580,
+      "loop_stack_highwater": 3584,
+      "minimum": 253164,
+      "model": "ESP32-D0WD-V3",
+      "owners": 88,
+      "protocol": 1,
+      "reset_reason": 3,
+      "revision": 301,
+      "safe_mode": false,
+      "tasks": 7,
+      "uptime_ms": 194098,
+      "watchdog": true,
+      "wifi": false
+    },
+    {
+      "block": 32768,
+      "bluetooth": false,
+      "boots": 29,
+      "cores": 2,
+      "cpu_mhz": 240,
+      "event_pending": 0,
+      "firmware": "0.3.0",
+      "flash": 4194304,
+      "floor": 65536,
+      "fs_ready": true,
+      "fs_total": 262144,
+      "fs_used": 49152,
+      "heap": 276960,
+      "heap_integrity": true,
+      "heap_total": 333648,
+      "label": "Phase02Persist",
+      "largest": 110580,
+      "loop_stack_highwater": 3584,
+      "minimum": 253164,
+      "model": "ESP32-D0WD-V3",
+      "owners": 88,
+      "protocol": 1,
+      "reset_reason": 3,
+      "revision": 301,
+      "safe_mode": false,
+      "tasks": 7,
+      "uptime_ms": 194720,
+      "watchdog": true,
+      "wifi": false
+    },
+    {
+      "block": 32768,
+      "bluetooth": false,
+      "boots": 29,
+      "cores": 2,
+      "cpu_mhz": 240,
+      "event_pending": 0,
+      "firmware": "0.3.0",
+      "flash": 4194304,
+      "floor": 65536,
+      "fs_ready": true,
+      "fs_total": 262144,
+      "fs_used": 49152,
+      "heap": 276972,
+      "heap_integrity": true,
+      "heap_total": 333648,
+      "label": "Phase02Persist",
+      "largest": 110580,
+      "loop_stack_highwater": 3584,
+      "minimum": 253164,
+      "model": "ESP32-D0WD-V3",
+      "owners": 88,
+      "protocol": 1,
+      "reset_reason": 3,
+      "revision": 301,
+      "safe_mode": false,
+      "tasks": 7,
+      "uptime_ms": 195814,
+      "watchdog": true,
+      "wifi": false
+    },
+    {
+      "block": 32768,
+      "bluetooth": false,
+      "boots": 29,
+      "cores": 2,
+      "cpu_mhz": 240,
+      "event_pending": 0,
+      "firmware": "0.3.0",
+      "flash": 4194304,
+      "floor": 65536,
+      "fs_ready": true,
+      "fs_total": 262144,
+      "fs_used": 49152,
+      "heap": 282600,
+      "heap_integrity": true,
+      "heap_total": 333648,
+      "label": "Phase02Persist",
+      "largest": 110580,
+      "loop_stack_highwater": 3584,
+      "minimum": 253164,
+      "model": "ESP32-D0WD-V3",
+      "owners": 88,
+      "protocol": 1,
+      "reset_reason": 3,
+      "revision": 301,
+      "safe_mode": false,
+      "tasks": 7,
+      "uptime_ms": 196317,
+      "watchdog": true,
+      "wifi": false
+    },
+    {
+      "block": 32768,
+      "bluetooth": false,
+      "boots": 29,
+      "cores": 2,
+      "cpu_mhz": 240,
+      "event_pending": 0,
+      "firmware": "0.3.0",
+      "flash": 4194304,
+      "floor": 65536,
+      "fs_ready": true,
+      "fs_total": 262144,
+      "fs_used": 49152,
+      "heap": 276976,
+      "heap_integrity": true,
+      "heap_total": 333648,
+      "label": "Phase02Persist",
+      "largest": 110580,
+      "loop_stack_highwater": 3584,
+      "minimum": 253164,
+      "model": "ESP32-D0WD-V3",
+      "owners": 88,
+      "protocol": 1,
+      "reset_reason": 3,
+      "revision": 301,
+      "safe_mode": false,
+      "tasks": 7,
+      "uptime_ms": 196796,
+      "watchdog": true,
+      "wifi": false
+    },
+    {
+      "block": 32768,
+      "bluetooth": false,
+      "boots": 29,
+      "cores": 2,
+      "cpu_mhz": 240,
+      "event_pending": 0,
+      "firmware": "0.3.0",
+      "flash": 4194304,
+      "floor": 65536,
+      "fs_ready": true,
+      "fs_total": 262144,
+      "fs_used": 49152,
+      "heap": 282600,
+      "heap_integrity": true,
+      "heap_total": 333648,
+      "label": "Phase02Persist",
+      "largest": 110580,
+      "loop_stack_highwater": 3584,
+      "minimum": 253164,
+      "model": "ESP32-D0WD-V3",
+      "owners": 88,
+      "protocol": 1,
+      "reset_reason": 3,
+      "revision": 301,
+      "safe_mode": false,
+      "tasks": 7,
+      "uptime_ms": 196906,
+      "watchdog": true,
+      "wifi": false
+    },
+    {
+      "block": 32768,
+      "bluetooth": false,
+      "boots": 29,
+      "cores": 2,
+      "cpu_mhz": 240,
+      "event_pending": 0,
+      "firmware": "0.3.0",
+      "flash": 4194304,
+      "floor": 65536,
+      "fs_ready": true,
+      "fs_total": 262144,
+      "fs_used": 49152,
+      "heap": 282600,
+      "heap_integrity": true,
+      "heap_total": 333648,
+      "label": "Phase02Persist",
+      "largest": 110580,
+      "loop_stack_highwater": 3584,
+      "minimum": 253164,
+      "model": "ESP32-D0WD-V3",
+      "owners": 88,
+      "protocol": 1,
+      "reset_reason": 3,
+      "revision": 301,
+      "safe_mode": false,
+      "tasks": 7,
+      "uptime_ms": 197606,
+      "watchdog": true,
+      "wifi": false
+    },
+    {
+      "block": 32768,
+      "bluetooth": false,
+      "boots": 29,
+      "cores": 2,
+      "cpu_mhz": 240,
+      "event_pending": 0,
+      "firmware": "0.3.0",
+      "flash": 4194304,
+      "floor": 65536,
+      "fs_ready": true,
+      "fs_total": 262144,
+      "fs_used": 49152,
+      "heap": 282600,
+      "heap_integrity": true,
+      "heap_total": 333648,
+      "label": "Phase02Persist",
+      "largest": 110580,
+      "loop_stack_highwater": 3584,
+      "minimum": 253164,
+      "model": "ESP32-D0WD-V3",
+      "owners": 88,
+      "protocol": 1,
+      "reset_reason": 3,
+      "revision": 301,
+      "safe_mode": false,
+      "tasks": 7,
+      "uptime_ms": 198360,
+      "watchdog": true,
+      "wifi": false
+    }
+  ],
+  "timer_ms": [
+    99.48830000212183,
+    108.75010000017937,
+    110.7004000004963,
+    106.74699999799486,
+    109.01110000122571,
+    109.87960000056773,
+    116.32300000201212,
+    100.04769999795826,
+    120.41870000393828,
+    99.49499999493128,
+    120.15200000314508,
+    99.5217000017874,
+    109.5322999972268,
+    111.09140000189655,
+    106.401699995331,
+    113.5502000033739,
+    109.59179999917978,
+    110.34710000240011,
+    107.25649999949383,
+    105.998200000613,
+    109.50310000043828,
+    114.29439999483293,
+    109.42880000220612,
+    111.44059999787714,
+    101.71030000492465,
+    116.02789999597007,
+    104.4672999996692,
+    114.91879999812227,
+    104.73270000511548,
+    113.22559999825899,
+    106.88929999741958,
+    106.06990000087535,
+    113.8310000023921,
+    108.75559999840334,
+    108.46719999972265,
+    108.55230000015581,
+    110.25189999782015,
+    111.71630000171717,
+    105.40079999918817,
+    107.26029999932507,
+    116.20750000292901,
+    102.99939999822527,
+    117.20659999991767,
+    103.45770000276389,
+    111.40409999643452,
+    104.5903000049293,
+    109.68229999707546,
+    113.87829999875976,
+    106.64060000272002,
+    113.7388999995892,
+    115.8316000000923,
+    104.42709999915678,
+    106.67539999849396,
+    112.6460000014049,
+    106.96540000208188,
+    107.80220000015106,
+    105.68999999668449,
+    108.76030000508763,
+    110.97049999807496,
+    114.34310000186088,
+    106.16689999733353,
+    112.32590000145137,
+    107.54009999800473,
+    106.81029999977909,
+    108.0223000026308,
+    111.99749999650521,
+    109.15000000386499,
+    109.91369999828748,
+    110.40749999665422,
+    105.7520000031218,
+    117.93919999763602,
+    100.36580000451067,
+    119.52779999410268,
+    99.39210000447929,
+    113.06830000103218,
+    106.79749999690102,
+    120.69809999957215,
+    99.59800000069663,
+    106.31309999735095,
+    114.08990000199992,
+    108.76460000145016,
+    110.9026999984053,
+    104.69629999715835,
+    115.31310000282247,
+    106.05519999808166,
+    113.91680000087945,
+    106.19710000173654,
+    111.06270000163931,
+    102.75719999481225,
+    114.31760000414215,
+    106.51109999889741,
+    109.96180000074673,
+    109.17380000319099,
+    106.92529999505496,
+    110.62500000116415,
+    109.36989999754587,
+    112.90790000202833,
+    108.3855000033509,
+    111.70509999647038
+  ],
+  "progress": [
+    {
+      "bytes_per_second": 846.6593995632677,
+      "direction": "upload",
+      "done": 64,
+      "job": 2,
+      "path": "/gui-file.txt",
+      "total": 2250
+    },
+    {
+      "bytes_per_second": 678.7537868574697,
+      "direction": "upload",
+      "done": 128,
+      "job": 2,
+      "path": "/gui-file.txt",
+      "total": 2250
+    },
+    {
+      "bytes_per_second": 907.3852654119826,
+      "direction": "upload",
+      "done": 192,
+      "job": 2,
+      "path": "/gui-file.txt",
+      "total": 2250
+    },
+    {
+      "bytes_per_second": 1091.846931614228,
+      "direction": "upload",
+      "done": 256,
+      "job": 2,
+      "path": "/gui-file.txt",
+      "total": 2250
+    },
+    {
+      "bytes_per_second": 1242.833800886647,
+      "direction": "upload",
+      "done": 320,
+      "job": 2,
+      "path": "/gui-file.txt",
+      "total": 2250
+    },
+    {
+      "bytes_per_second": 1368.760466204276,
+      "direction": "upload",
+      "done": 384,
+      "job": 2,
+      "path": "/gui-file.txt",
+      "total": 2250
+    },
+    {
+      "bytes_per_second": 1475.9116719800131,
+      "direction": "upload",
+      "done": 448,
+      "job": 2,
+      "path": "/gui-file.txt",
+      "total": 2250
+    },
+    {
+      "bytes_per_second": 1567.7153519015437,
+      "direction": "upload",
+      "done": 512,
+      "job": 2,
+      "path": "/gui-file.txt",
+      "total": 2250
+    },
+    {
+      "bytes_per_second": 1648.268631187404,
+      "direction": "upload",
+      "done": 576,
+      "job": 2,
+      "path": "/gui-file.txt",
+      "total": 2250
+    },
+    {
+      "bytes_per_second": 1718.2098294125728,
+      "direction": "upload",
+      "done": 640,
+      "job": 2,
+      "path": "/gui-file.txt",
+      "total": 2250
+    },
+    {
+      "bytes_per_second": 1779.6635020351239,
+      "direction": "upload",
+      "done": 704,
+      "job": 2,
+      "path": "/gui-file.txt",
+      "total": 2250
+    },
+    {
+      "bytes_per_second": 1835.104400236546,
+      "direction": "upload",
+      "done": 768,
+      "job": 2,
+      "path": "/gui-file.txt",
+      "total": 2250
+    },
+    {
+      "bytes_per_second": 1884.5402016520488,
+      "direction": "upload",
+      "done": 832,
+      "job": 2,
+      "path": "/gui-file.txt",
+      "total": 2250
+    },
+    {
+      "bytes_per_second": 1928.3651101321343,
+      "direction": "upload",
+      "done": 896,
+      "job": 2,
+      "path": "/gui-file.txt",
+      "total": 2250
+    },
+    {
+      "bytes_per_second": 1968.8281186467939,
+      "direction": "upload",
+      "done": 960,
+      "job": 2,
+      "path": "/gui-file.txt",
+      "total": 2250
+    },
+    {
+      "bytes_per_second": 2010.7666342545904,
+      "direction": "upload",
+      "done": 1024,
+      "job": 2,
+      "path": "/gui-file.txt",
+      "total": 2250
+    },
+    {
+      "bytes_per_second": 2048.2405839378043,
+      "direction": "upload",
+      "done": 1088,
+      "job": 2,
+      "path": "/gui-file.txt",
+      "total": 2250
+    },
+    {
+      "bytes_per_second": 2081.438447421874,
+      "direction": "upload",
+      "done": 1152,
+      "job": 2,
+      "path": "/gui-file.txt",
+      "total": 2250
+    },
+    {
+      "bytes_per_second": 2113.294114595027,
+      "direction": "upload",
+      "done": 1216,
+      "job": 2,
+      "path": "/gui-file.txt",
+      "total": 2250
+    },
+    {
+      "bytes_per_second": 2142.8404019180048,
+      "direction": "upload",
+      "done": 1280,
+      "job": 2,
+      "path": "/gui-file.txt",
+      "total": 2250
+    },
+    {
+      "bytes_per_second": 2169.7139254881818,
+      "direction": "upload",
+      "done": 1344,
+      "job": 2,
+      "path": "/gui-file.txt",
+      "total": 2250
+    },
+    {
+      "bytes_per_second": 2195.9327208766754,
+      "direction": "upload",
+      "done": 1408,
+      "job": 2,
+      "path": "/gui-file.txt",
+      "total": 2250
+    },
+    {
+      "bytes_per_second": 2220.1174007888485,
+      "direction": "upload",
+      "done": 1472,
+      "job": 2,
+      "path": "/gui-file.txt",
+      "total": 2250
+    },
+    {
+      "bytes_per_second": 2240.288437140881,
+      "direction": "upload",
+      "done": 1536,
+      "job": 2,
+      "path": "/gui-file.txt",
+      "total": 2250
+    },
+    {
+      "bytes_per_second": 2260.9695885447422,
+      "direction": "upload",
+      "done": 1600,
+      "job": 2,
+      "path": "/gui-file.txt",
+      "total": 2250
+    },
+    {
+      "bytes_per_second": 2281.288961182403,
+      "direction": "upload",
+      "done": 1664,
+      "job": 2,
+      "path": "/gui-file.txt",
+      "total": 2250
+    },
+    {
+      "bytes_per_second": 2299.9937176279245,
+      "direction": "upload",
+      "done": 1728,
+      "job": 2,
+      "path": "/gui-file.txt",
+      "total": 2250
+    },
+    {
+      "bytes_per_second": 2316.5075856069598,
+      "direction": "upload",
+      "done": 1792,
+      "job": 2,
+      "path": "/gui-file.txt",
+      "total": 2250
+    },
+    {
+      "bytes_per_second": 2334.0618473689015,
+      "direction": "upload",
+      "done": 1856,
+      "job": 2,
+      "path": "/gui-file.txt",
+      "total": 2250
+    },
+    {
+      "bytes_per_second": 2349.192832037345,
+      "direction": "upload",
+      "done": 1920,
+      "job": 2,
+      "path": "/gui-file.txt",
+      "total": 2250
+    },
+    {
+      "bytes_per_second": 2363.75890564711,
+      "direction": "upload",
+      "done": 1984,
+      "job": 2,
+      "path": "/gui-file.txt",
+      "total": 2250
+    },
+    {
+      "bytes_per_second": 2377.5106070939223,
+      "direction": "upload",
+      "done": 2048,
+      "job": 2,
+      "path": "/gui-file.txt",
+      "total": 2250
+    },
+    {
+      "bytes_per_second": 2390.4734201350307,
+      "direction": "upload",
+      "done": 2112,
+      "job": 2,
+      "path": "/gui-file.txt",
+      "total": 2250
+    },
+    {
+      "bytes_per_second": 2402.8844330735133,
+      "direction": "upload",
+      "done": 2176,
+      "job": 2,
+      "path": "/gui-file.txt",
+      "total": 2250
+    },
+    {
+      "bytes_per_second": 2416.1285207934966,
+      "direction": "upload",
+      "done": 2240,
+      "job": 2,
+      "path": "/gui-file.txt",
+      "total": 2250
+    },
+    {
+      "bytes_per_second": 2391.877057945631,
+      "direction": "upload",
+      "done": 2250,
+      "job": 2,
+      "path": "/gui-file.txt",
+      "total": 2250
+    },
+    {
+      "bytes_per_second": 807.4446396272305,
+      "direction": "upload",
+      "done": 64,
+      "job": 4,
+      "path": "/gui-file.txt",
+      "total": 32768
+    },
+    {
+      "bytes_per_second": 974.0328918324387,
+      "direction": "download",
+      "done": 64,
+      "job": 5,
+      "path": "/gui-file.txt",
+      "total": 2250
+    },
+    {
+      "bytes_per_second": 703.1831121824068,
+      "direction": "download",
+      "done": 128,
+      "job": 5,
+      "path": "/gui-file.txt",
+      "total": 2250
+    },
+    {
+      "bytes_per_second": 923.6750915182246,
+      "direction": "download",
+      "done": 192,
+      "job": 5,
+      "path": "/gui-file.txt",
+      "total": 2250
+    },
+    {
+      "bytes_per_second": 1095.4538238271928,
+      "direction": "download",
+      "done": 256,
+      "job": 5,
+      "path": "/gui-file.txt",
+      "total": 2250
+    },
+    {
+      "bytes_per_second": 1231.2773694686753,
+      "direction": "download",
+      "done": 320,
+      "job": 5,
+      "path": "/gui-file.txt",
+      "total": 2250
+    },
+    {
+      "bytes_per_second": 1343.5372186052805,
+      "direction": "download",
+      "done": 384,
+      "job": 5,
+      "path": "/gui-file.txt",
+      "total": 2250
+    },
+    {
+      "bytes_per_second": 1436.320505958638,
+      "direction": "download",
+      "done": 448,
+      "job": 5,
+      "path": "/gui-file.txt",
+      "total": 2250
+    },
+    {
+      "bytes_per_second": 1515.177969799931,
+      "direction": "download",
+      "done": 512,
+      "job": 5,
+      "path": "/gui-file.txt",
+      "total": 2250
+    },
+    {
+      "bytes_per_second": 1583.365426716243,
+      "direction": "download",
+      "done": 576,
+      "job": 5,
+      "path": "/gui-file.txt",
+      "total": 2250
+    },
+    {
+      "bytes_per_second": 1641.7189515810744,
+      "direction": "download",
+      "done": 640,
+      "job": 5,
+      "path": "/gui-file.txt",
+      "total": 2250
+    },
+    {
+      "bytes_per_second": 1692.6193621382095,
+      "direction": "download",
+      "done": 704,
+      "job": 5,
+      "path": "/gui-file.txt",
+      "total": 2250
+    },
+    {
+      "bytes_per_second": 1736.9973422498758,
+      "direction": "download",
+      "done": 768,
+      "job": 5,
+      "path": "/gui-file.txt",
+      "total": 2250
+    },
+    {
+      "bytes_per_second": 1777.981789793451,
+      "direction": "download",
+      "done": 832,
+      "job": 5,
+      "path": "/gui-file.txt",
+      "total": 2250
+    },
+    {
+      "bytes_per_second": 1814.0347168987814,
+      "direction": "download",
+      "done": 896,
+      "job": 5,
+      "path": "/gui-file.txt",
+      "total": 2250
+    },
+    {
+      "bytes_per_second": 1846.0157499686547,
+      "direction": "download",
+      "done": 960,
+      "job": 5,
+      "path": "/gui-file.txt",
+      "total": 2250
+    },
+    {
+      "bytes_per_second": 1875.2737826374355,
+      "direction": "download",
+      "done": 1024,
+      "job": 5,
+      "path": "/gui-file.txt",
+      "total": 2250
+    },
+    {
+      "bytes_per_second": 1901.4486836826966,
+      "direction": "download",
+      "done": 1088,
+      "job": 5,
+      "path": "/gui-file.txt",
+      "total": 2250
+    },
+    {
+      "bytes_per_second": 1926.0935178527607,
+      "direction": "download",
+      "done": 1152,
+      "job": 5,
+      "path": "/gui-file.txt",
+      "total": 2250
+    },
+    {
+      "bytes_per_second": 1948.0635991540194,
+      "direction": "download",
+      "done": 1216,
+      "job": 5,
+      "path": "/gui-file.txt",
+      "total": 2250
+    },
+    {
+      "bytes_per_second": 1968.909079770522,
+      "direction": "download",
+      "done": 1280,
+      "job": 5,
+      "path": "/gui-file.txt",
+      "total": 2250
+    },
+    {
+      "bytes_per_second": 1987.6625901345974,
+      "direction": "download",
+      "done": 1344,
+      "job": 5,
+      "path": "/gui-file.txt",
+      "total": 2250
+    },
+    {
+      "bytes_per_second": 2005.6540070250874,
+      "direction": "download",
+      "done": 1408,
+      "job": 5,
+      "path": "/gui-file.txt",
+      "total": 2250
+    },
+    {
+      "bytes_per_second": 2020.6876130905575,
+      "direction": "download",
+      "done": 1472,
+      "job": 5,
+      "path": "/gui-file.txt",
+      "total": 2250
+    },
+    {
+      "bytes_per_second": 2036.835426079053,
+      "direction": "download",
+      "done": 1536,
+      "job": 5,
+      "path": "/gui-file.txt",
+      "total": 2250
+    },
+    {
+      "bytes_per_second": 2050.764364741095,
+      "direction": "download",
+      "done": 1600,
+      "job": 5,
+      "path": "/gui-file.txt",
+      "total": 2250
+    },
+    {
+      "bytes_per_second": 2064.0546617216746,
+      "direction": "download",
+      "done": 1664,
+      "job": 5,
+      "path": "/gui-file.txt",
+      "total": 2250
+    },
+    {
+      "bytes_per_second": 2076.8746498051187,
+      "direction": "download",
+      "done": 1728,
+      "job": 5,
+      "path": "/gui-file.txt",
+      "total": 2250
+    },
+    {
+      "bytes_per_second": 2088.5130963879237,
+      "direction": "download",
+      "done": 1792,
+      "job": 5,
+      "path": "/gui-file.txt",
+      "total": 2250
+    },
+    {
+      "bytes_per_second": 2099.7757787891196,
+      "direction": "download",
+      "done": 1856,
+      "job": 5,
+      "path": "/gui-file.txt",
+      "total": 2250
+    },
+    {
+      "bytes_per_second": 2109.5885082864843,
+      "direction": "download",
+      "done": 1920,
+      "job": 5,
+      "path": "/gui-file.txt",
+      "total": 2250
+    },
+    {
+      "bytes_per_second": 2119.662875311837,
+      "direction": "download",
+      "done": 1984,
+      "job": 5,
+      "path": "/gui-file.txt",
+      "total": 2250
+    },
+    {
+      "bytes_per_second": 2127.891472544262,
+      "direction": "download",
+      "done": 2048,
+      "job": 5,
+      "path": "/gui-file.txt",
+      "total": 2250
+    },
+    {
+      "bytes_per_second": 2137.3690747520304,
+      "direction": "download",
+      "done": 2112,
+      "job": 5,
+      "path": "/gui-file.txt",
+      "total": 2250
+    },
+    {
+      "bytes_per_second": 2145.637512682282,
+      "direction": "download",
+      "done": 2176,
+      "job": 5,
+      "path": "/gui-file.txt",
+      "total": 2250
+    },
+    {
+      "bytes_per_second": 2152.9816489048712,
+      "direction": "download",
+      "done": 2240,
+      "job": 5,
+      "path": "/gui-file.txt",
+      "total": 2250
+    },
+    {
+      "bytes_per_second": 2129.244779582342,
+      "direction": "download",
+      "done": 2250,
+      "job": 5,
+      "path": "/gui-file.txt",
+      "total": 2250
+    },
+    {
+      "bytes_per_second": 935.7860676246412,
+      "direction": "download",
+      "done": 64,
+      "job": 6,
+      "path": "/accept/persistent.bin",
+      "total": 1024
+    },
+    {
+      "bytes_per_second": 690.9245974627605,
+      "direction": "download",
+      "done": 128,
+      "job": 6,
+      "path": "/accept/persistent.bin",
+      "total": 1024
+    },
+    {
+      "bytes_per_second": 909.0121452586848,
+      "direction": "download",
+      "done": 192,
+      "job": 6,
+      "path": "/accept/persistent.bin",
+      "total": 1024
+    },
+    {
+      "bytes_per_second": 1078.76274343121,
+      "direction": "download",
+      "done": 256,
+      "job": 6,
+      "path": "/accept/persistent.bin",
+      "total": 1024
+    },
+    {
+      "bytes_per_second": 1215.0972799386318,
+      "direction": "download",
+      "done": 320,
+      "job": 6,
+      "path": "/accept/persistent.bin",
+      "total": 1024
+    },
+    {
+      "bytes_per_second": 1327.7806285271179,
+      "direction": "download",
+      "done": 384,
+      "job": 6,
+      "path": "/accept/persistent.bin",
+      "total": 1024
+    },
+    {
+      "bytes_per_second": 1421.2548665389263,
+      "direction": "download",
+      "done": 448,
+      "job": 6,
+      "path": "/accept/persistent.bin",
+      "total": 1024
+    },
+    {
+      "bytes_per_second": 1499.5985937905589,
+      "direction": "download",
+      "done": 512,
+      "job": 6,
+      "path": "/accept/persistent.bin",
+      "total": 1024
+    },
+    {
+      "bytes_per_second": 1567.0314004959378,
+      "direction": "download",
+      "done": 576,
+      "job": 6,
+      "path": "/accept/persistent.bin",
+      "total": 1024
+    },
+    {
+      "bytes_per_second": 1628.1109639190474,
+      "direction": "download",
+      "done": 640,
+      "job": 6,
+      "path": "/accept/persistent.bin",
+      "total": 1024
+    },
+    {
+      "bytes_per_second": 1678.1683174296215,
+      "direction": "download",
+      "done": 704,
+      "job": 6,
+      "path": "/accept/persistent.bin",
+      "total": 1024
+    },
+    {
+      "bytes_per_second": 1724.3620702359349,
+      "direction": "download",
+      "done": 768,
+      "job": 6,
+      "path": "/accept/persistent.bin",
+      "total": 1024
+    },
+    {
+      "bytes_per_second": 1765.5539574068118,
+      "direction": "download",
+      "done": 832,
+      "job": 6,
+      "path": "/accept/persistent.bin",
+      "total": 1024
+    },
+    {
+      "bytes_per_second": 1801.4214341180195,
+      "direction": "download",
+      "done": 896,
+      "job": 6,
+      "path": "/accept/persistent.bin",
+      "total": 1024
+    },
+    {
+      "bytes_per_second": 1834.1798264239515,
+      "direction": "download",
+      "done": 960,
+      "job": 6,
+      "path": "/accept/persistent.bin",
+      "total": 1024
+    },
+    {
+      "bytes_per_second": 1864.1035728051936,
+      "direction": "download",
+      "done": 1024,
+      "job": 6,
+      "path": "/accept/persistent.bin",
+      "total": 1024
+    },
+    {
+      "bytes_per_second": 953.8855933725469,
+      "direction": "download",
+      "done": 64,
+      "job": 6,
+      "path": "/gui-file.txt",
+      "total": 2250
+    },
+    {
+      "bytes_per_second": 1372.5555375916074,
+      "direction": "download",
+      "done": 128,
+      "job": 6,
+      "path": "/gui-file.txt",
+      "total": 2250
+    },
+    {
+      "bytes_per_second": 1598.99130302685,
+      "direction": "download",
+      "done": 192,
+      "job": 6,
+      "path": "/gui-file.txt",
+      "total": 2250
+    },
+    {
+      "bytes_per_second": 1747.9461632599769,
+      "direction": "download",
+      "done": 256,
+      "job": 6,
+      "path": "/gui-file.txt",
+      "total": 2250
+    },
+    {
+      "bytes_per_second": 1853.2675423436472,
+      "direction": "download",
+      "done": 320,
+      "job": 6,
+      "path": "/gui-file.txt",
+      "total": 2250
+    },
+    {
+      "bytes_per_second": 1939.0560735879305,
+      "direction": "download",
+      "done": 384,
+      "job": 6,
+      "path": "/gui-file.txt",
+      "total": 2250
+    },
+    {
+      "bytes_per_second": 1997.879928306164,
+      "direction": "download",
+      "done": 448,
+      "job": 6,
+      "path": "/gui-file.txt",
+      "total": 2250
+    },
+    {
+      "bytes_per_second": 2044.9236169345386,
+      "direction": "download",
+      "done": 512,
+      "job": 6,
+      "path": "/gui-file.txt",
+      "total": 2250
+    },
+    {
+      "bytes_per_second": 2085.108632003734,
+      "direction": "download",
+      "done": 576,
+      "job": 6,
+      "path": "/gui-file.txt",
+      "total": 2250
+    },
+    {
+      "bytes_per_second": 2115.270334884657,
+      "direction": "download",
+      "done": 640,
+      "job": 6,
+      "path": "/gui-file.txt",
+      "total": 2250
+    },
+    {
+      "bytes_per_second": 2145.149205184222,
+      "direction": "download",
+      "done": 704,
+      "job": 6,
+      "path": "/gui-file.txt",
+      "total": 2250
+    },
+    {
+      "bytes_per_second": 2168.8329109359474,
+      "direction": "download",
+      "done": 768,
+      "job": 6,
+      "path": "/gui-file.txt",
+      "total": 2250
+    },
+    {
+      "bytes_per_second": 2187.442816254558,
+      "direction": "download",
+      "done": 832,
+      "job": 6,
+      "path": "/gui-file.txt",
+      "total": 2250
+    },
+    {
+      "bytes_per_second": 2204.3978721663716,
+      "direction": "download",
+      "done": 896,
+      "job": 6,
+      "path": "/gui-file.txt",
+      "total": 2250
+    },
+    {
+      "bytes_per_second": 2221.656008491465,
+      "direction": "download",
+      "done": 960,
+      "job": 6,
+      "path": "/gui-file.txt",
+      "total": 2250
+    },
+    {
+      "bytes_per_second": 2234.0089465153796,
+      "direction": "download",
+      "done": 1024,
+      "job": 6,
+      "path": "/gui-file.txt",
+      "total": 2250
+    },
+    {
+      "bytes_per_second": 2245.679389222721,
+      "direction": "download",
+      "done": 1088,
+      "job": 6,
+      "path": "/gui-file.txt",
+      "total": 2250
+    },
+    {
+      "bytes_per_second": 2256.993152216093,
+      "direction": "download",
+      "done": 1152,
+      "job": 6,
+      "path": "/gui-file.txt",
+      "total": 2250
+    },
+    {
+      "bytes_per_second": 2267.0972411370426,
+      "direction": "download",
+      "done": 1216,
+      "job": 6,
+      "path": "/gui-file.txt",
+      "total": 2250
+    },
+    {
+      "bytes_per_second": 2273.3307225517424,
+      "direction": "download",
+      "done": 1280,
+      "job": 6,
+      "path": "/gui-file.txt",
+      "total": 2250
+    },
+    {
+      "bytes_per_second": 2276.426234384274,
+      "direction": "download",
+      "done": 1344,
+      "job": 6,
+      "path": "/gui-file.txt",
+      "total": 2250
+    },
+    {
+      "bytes_per_second": 1982.1918085965683,
+      "direction": "download",
+      "done": 1408,
+      "job": 6,
+      "path": "/gui-file.txt",
+      "total": 2250
+    },
+    {
+      "bytes_per_second": 1996.6499144309396,
+      "direction": "download",
+      "done": 1472,
+      "job": 6,
+      "path": "/gui-file.txt",
+      "total": 2250
+    },
+    {
+      "bytes_per_second": 2012.4277897405304,
+      "direction": "download",
+      "done": 1536,
+      "job": 6,
+      "path": "/gui-file.txt",
+      "total": 2250
+    },
+    {
+      "bytes_per_second": 2027.0283966431157,
+      "direction": "download",
+      "done": 1600,
+      "job": 6,
+      "path": "/gui-file.txt",
+      "total": 2250
+    },
+    {
+      "bytes_per_second": 2040.9126951801043,
+      "direction": "download",
+      "done": 1664,
+      "job": 6,
+      "path": "/gui-file.txt",
+      "total": 2250
+    },
+    {
+      "bytes_per_second": 2054.2383109117654,
+      "direction": "download",
+      "done": 1728,
+      "job": 6,
+      "path": "/gui-file.txt",
+      "total": 2250
+    },
+    {
+      "bytes_per_second": 2066.5174130686078,
+      "direction": "download",
+      "done": 1792,
+      "job": 6,
+      "path": "/gui-file.txt",
+      "total": 2250
+    },
+    {
+      "bytes_per_second": 2077.760407141299,
+      "direction": "download",
+      "done": 1856,
+      "job": 6,
+      "path": "/gui-file.txt",
+      "total": 2250
+    },
+    {
+      "bytes_per_second": 2088.477478170284,
+      "direction": "download",
+      "done": 1920,
+      "job": 6,
+      "path": "/gui-file.txt",
+      "total": 2250
+    },
+    {
+      "bytes_per_second": 2098.846131844512,
+      "direction": "download",
+      "done": 1984,
+      "job": 6,
+      "path": "/gui-file.txt",
+      "total": 2250
+    },
+    {
+      "bytes_per_second": 2107.6238352474466,
+      "direction": "download",
+      "done": 2048,
+      "job": 6,
+      "path": "/gui-file.txt",
+      "total": 2250
+    },
+    {
+      "bytes_per_second": 2117.8091505094985,
+      "direction": "download",
+      "done": 2112,
+      "job": 6,
+      "path": "/gui-file.txt",
+      "total": 2250
+    },
+    {
+      "bytes_per_second": 2126.686603705245,
+      "direction": "download",
+      "done": 2176,
+      "job": 6,
+      "path": "/gui-file.txt",
+      "total": 2250
+    },
+    {
+      "bytes_per_second": 2134.436125336474,
+      "direction": "download",
+      "done": 2240,
+      "job": 6,
+      "path": "/gui-file.txt",
+      "total": 2250
+    },
+    {
+      "bytes_per_second": 2110.223045887694,
+      "direction": "download",
+      "done": 2250,
+      "job": 6,
+      "path": "/gui-file.txt",
+      "total": 2250
+    },
+    {
+      "bytes_per_second": 723.5669135382043,
+      "direction": "upload",
+      "done": 64,
+      "job": 7,
+      "path": "/gui-file.txt",
+      "total": 32768
+    }
+  ],
+  "completed": [
+    {
+      "job": 1,
+      "operation": "list",
+      "status": "Complete"
+    },
+    {
+      "job": 2,
+      "operation": "upload",
+      "status": "Complete"
+    },
+    {
+      "job": 3,
+      "operation": "list",
+      "status": "Complete"
+    },
+    {
+      "job": 4,
+      "operation": "upload",
+      "status": "E_CANCELLED: Transfer cancelled"
+    },
+    {
+      "job": 5,
+      "operation": "download",
+      "status": "Complete"
+    },
+    {
+      "job": 6,
+      "operation": "backup",
+      "status": "Complete"
+    },
+    {
+      "job": 7,
+      "operation": "upload",
+      "status": "E_CANCELLED: Transfer cancelled"
+    }
+  ],
+  "heartbeat_ticks": 542,
+  "duration": 10.820589900002233
+}

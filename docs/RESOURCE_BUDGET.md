@@ -1,32 +1,37 @@
-# Resource budget and partition decision
+# Current resource budget - Phase 0.3
 
-## Existing measured constraints
+Measured on the physical ESP32-D0WD-V3 rev 3.1 at 240 MHz, 4 MiB Flash, no PSRAM. Existing Core 4.0.0 and dependencies are unchanged. Source/binary hashes: data/phase03/artifacts.json. Earlier measurements remain in PHASE_0.1_REPORT.md and PHASE_0.2_REPORT.md.
 
-Phase 0.1: 248,820-byte runtime heap pool, about 201,112 free idle bytes, 146,880 after Wi-Fi initialization, about 53,668 with BTDM/Bluedroid, historical minimum 48,876 and smallest observed largest block 30,708. Its linked application was 1,708,964 bytes. These are actual measurements from that diagnostic build, not nominal SRAM capacities or production guarantees.
+| Measurement | Phase 0.2 baseline | Final Phase 0.3 |
+| --- | ---: | ---: |
+| Linked firmware | 1,039,364 B | 1,054,288 B (+14,924) |
+| Static globals | 53,440 B | 54,280 B (+840) |
+| Remaining linked app budget | 861,180 B | 846,256 B |
+| Runtime heap pool | 334,624 B | 333,648 B |
+| Idle free heap | 284,092 B | 282,924 B |
+| FileVault active, warm | unavailable | 282,600 B |
+| Wi-Fi AP + FileVault, no TCP client | approximately 226,724 B (Wi-Fi only) | 225,752 B |
+| USB transfer sampled free-heap minimum | unavailable | 276,964 B |
+| Wi-Fi transfer sampled free-heap minimum | unavailable | 213,500 B |
+| Historical minimum after TCP slow-reader/stress | unavailable | 164,600 B |
+| Smallest sampled largest free block | 110,580 B | 110,580 B |
+| Smallest loop stack watermark in final USB/TCP tests | unavailable | 3,568 B |
 
-## Production optimization
+The runtime pool is not the nominal 520 KiB SRAM. Linker RAM, available heap, historical minimum and largest block are different measurements. The lower TCP historical minimum includes network/slow-reader allocation peaks, not only file buffers. After Wi-Fi shutdown this run retained approximately 19 KiB and three additional network-related tasks while the radio was off; this persisted beyond the immediate stop interval. A cold restart returned to the fresh idle baseline. Budget future modules against actual warm telemetry, not an assumption of full radio-off reclamation. Repeated transfer checks show stable heap and valid allocator state, not a lifetime leak guarantee.
 
-Production omits Bluetooth/Classic/BLE host/controller usage and diagnostic CPU/scan/probe commands. It retains Wi-Fi only for explicit local authenticated activation, LittleFS, Preferences and Core services. Core 4.0.0 can reclaim unused Bluetooth mode reservations in this build. The diagnostic target and its source configuration remain unchanged. No installed package/core upgrade is required.
+FileVault declares 2,048 B admission budget and owns Vault=64. No extra FileVault task is created. Embedded file/hash scratch is 256 B; TCP TX batching is separately 256 B; payload chunks are 64 B, encoded at 128 hex characters. Files/crypto/Core objects allocate additional bounded memory; the buffers are not the whole subsystem cost. Ten warm post-transfer samples were identical at 282,600 B. Final connected Core has 10 tasks.
 
-The first production acceptance build linked at 1,038,916 bytes with 53,440 bytes of static globals; its physical idle heap was 284,092 bytes with a 334,624-byte heap pool. Consult PHASE_0.2_REPORT.md and data/phase02 for final-build measurements, active states, largest blocks and cleanup results. Do not equate linker remaining data RAM with runtime heap, or sum Wi-Fi and Bluetooth measurements from different builds.
+Admission margins remain: 65,536 B free floor, 32,768 B largest-block minimum, plus 6,144 B allocator/task allowance. Pulse reserves 4 KiB, Counter 8 KiB with 3 KiB stacks; Wi-Fi declares 60 KiB, FileVault 2 KiB. These are conservative admission estimates for trusted static modules, not MPU isolation or hard allocator quotas. Bluetooth remains omitted. Future model arenas must fit both the measured remaining heap and contiguous-block budget with radio activity; do not spend all current headroom.
 
-Default admission margins: 65,536 free bytes after requested allocation plus 6,144 bytes allowance, and at least 32,768 bytes for the largest block. Pulse requests a 4 KB arena, Counter 8 KB, with 3 KB task stacks; Wi-Fi declares a conservative 60 KB initialization budget. These are admission reservations/estimates validated against physical before/after readings, not hard allocator quotas. Task-backed apps are trusted static modules. Bluetooth is unavailable in production and can be tested using the diagnostic target.
+## Partition layout - retained
 
-## Evaluated partition alternatives — none migrated
+| Region | Offset | Bytes |
+| --- | --- | ---: |
+| NVS | 0x9000 | 20,480 |
+| OTA metadata | 0xe000 | 8,192 |
+| app0 | 0x10000 | 1,900,544 |
+| app1 | 0x1e0000 | 1,900,544 |
+| LittleFS (legacy spiffs label) | 0x3b0000 | 262,144 |
+| Core dump | 0x3f0000 | 65,536 |
 
-All options retain bootloader/table/NVS/OTA metadata below 0x10000 and the 64 KB core-dump region at 0x3f0000. Sizes below are application/filesystem regions only.
-
-| Layout | App regions | LittleFS offset / size | Consequence |
-| --- | --- | --- | --- |
-| Current, retained | 2 × 0x1d0000 (1,900,544 B) | 0x3b0000 / 0x40000 (256 KB) | No data migration; production fits with substantial app headroom |
-| Balanced future two-slot | 2 × 0x180000 (1.5 MB) | 0x310000 / 0xe0000 (896 KB) | More file space, smaller future firmware ceiling, data must move |
-| Single 2 MB app | 1 × 0x200000 | 0x210000 / 0x1e0000 (1,920 KB) | Large storage, no second app slot; filesystem migration required |
-| Single 3 MB app | 1 × 0x300000 | 0x310000 / 0xe0000 (896 KB) | Large application budget, no second app slot; migration required |
-
-The second slot is not being retained as a claim of implemented OTA. The immediate reason to retain this layout is that optimization removes Phase 0.1's space pressure, while avoiding any storage movement or unnecessary Flash writes. Reevaluate the balanced or single-slot alternatives when FileVault or model assets actually need more space.
-
-Before a future migration: close serial clients; back up the physical Flash and independently export/verify NVS and LittleFS files; record old partition table and artifact hashes; confirm the bootloader restore path; generate the new filesystem image; verify data and recovery after migration. Copying a filesystem partition image to a differently sized region is not automatically a safe migration. No Phase 0.2 script performs this operation.
-
-## Limits
-
-No PSRAM is present. Allocation policies must consider the largest block, not just total free bytes. Current radio lifecycle tests cover production Wi-Fi only; Bluetooth lifecycle remains in Phase 0.1 diagnostics. No CPU utilization percentage, wireless throughput claim, OTA rollback, or application process isolation is inferred from this phase.
+No migration, autoformat or whole-chip erase. A second slot does not imply implemented OTA/rollback/recovery firmware. See STORAGE_DECISION_0.3.md for balanced 2x1.5 MiB/896 KiB FS, single 2 MiB/1,920 KiB FS, and single 3 MiB/896 KiB FS alternatives and migration prerequisites. Current limits are 96 KiB/file, up to 192 KiB logical quota, 64 entries and 24 KiB actual-free staging reserve. Physical near-full usage reached 233,472/262,144 B and rejected further writes safely.

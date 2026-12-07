@@ -1,10 +1,10 @@
-# ESP OS — Core and Windows desktop
+# ESP OS — FileVault and wireless services 0.3
 
-ESP OS is a lightweight modular environment on FreeRTOS for an ESP32 DevKit V1, managed by a native PySide6 Windows application. Phase 0.2 adds a production core, static application framework, resource admission, USB protocol, safe startup, watchdog integration and optional authenticated local Wi-Fi. Future applications remain explicitly unavailable. No extra hardware or paid services are required.
+ESP OS is a modular ESP32 environment on FreeRTOS with a native Windows PySide6 management application. FileVault is its first functional end-user application: protected internal-Flash file storage, USB/authenticated local TCP transfers, a native browser, verified backups/restores and local previews. Only the ESP32, a USB data cable and a computer are required.
 
-## Run the production system
+## Run
 
-Use the existing Python 3.13.7 `.venv`, Arduino CLI 1.5.1 and Arduino ESP32 Core 4.0.0. From this directory:
+Use the existing Python 3.13.7 virtual environment, Arduino CLI 1.5.1 and Arduino ESP32 Core 4.0.0. No package upgrades are required.
 
 ```powershell
 .\scripts\build-core.ps1
@@ -14,45 +14,62 @@ Use the existing Python 3.13.7 `.venv`, Arduino CLI 1.5.1 and Arduino ESP32 Core
 .\.venv\Scripts\python.exe -m desktop.main
 ```
 
-Select Auto-detect and Connect device. Only one CH340 adapter may be selected automatically; an explicit port can be chosen when multiple adapters are connected. The current validated port is COM5. All connected dashboard values come from the ESP32. Disconnection clears the live cards; the worker retries when a connection is requested. Use Auto-detect to follow a changed port number.
+Select Auto-detect and Connect device. CH340 port detection refuses ambiguous adapters; select an explicit port when needed. COM5 was physically validated. Open FileVault, Start FileVault, then Refresh. The dashboard, file metadata, transfer progress and service state come from the device. Unavailable timestamps and CPU utilization are labelled unavailable.
 
-The dark desktop includes overview, live heap plot, hardware information, application controls, system logs, USB terminal, settings and diagnostics. Available demonstrations: Pulse, Counter, Contained Failure, Admission Rejection and authenticated Wi-Fi. The last two are validation tools: failure/rejection is expected behavior, not an implemented end-user application. Neural Lab, BioSim, PixelForge, Image AI, FileVault, Remote PC, Firmware Hub and System Center application pages are marked planned/not implemented.
+FileVault supports folders, multiple-file selection, drag-and-drop uploads, create/rename/delete, filtering, verified downloads, cancellation, transfer queue, text/image previews, backup manifests and confirmed restore previews. Limits: 96 KiB/file, configurable quota up to 192 KiB, 64 entries, four path components, 63 decoded/80 encoded path characters, 32 characters/component, ASCII names and a 24 KiB actual-free staging reserve. Atomic replacement requires space for both the old and staged new file. See docs/FILEVAULT.md.
 
-## Hardware validation and host tests
+The desktop also includes live heap/hardware information, application lifecycle controls, logs/export, command terminal, NVS settings and diagnostics. Pulse, Counter, Contained Failure and Admission Rejection remain explicit framework demonstrations. Neural Lab, BioSim, PixelForge, Image AI, Remote PC, Firmware Hub and System Center remain planned applications.
 
-Close the desktop and other serial clients before exclusive hardware tests:
+## Wireless
+
+Provision independent AP password/TCP token over trusted USB using Wireless services. Start Wi-Fi, join the ESP32 AP through Windows, then connect to 192.168.4.1:7341 through the desktop. Secrets stay in masked volatile controls; explicit password copy clears an unchanged clipboard after 60 seconds. Rotate credentials over USB with Wi-Fi off. Both transports reconnect automatically when available; a reboot deliberately leaves Wi-Fi off, requiring USB activation again.
+
+Use only trusted local AP networks. TCP is not TLS; NVS credentials are not encrypted. No station mode, Internet routing, public exposure or remote computer control is implemented. See docs/WIRELESS_SERVICES.md for the threat model and deferred station/TLS evaluation.
+
+## Backup and restore
+
+Use FileVault Back up / Restore for verified archives and replacement confirmation, or the CLI:
 
 ```powershell
-.\.venv\Scripts\python.exe -m pytest tests -q --junitxml=data/phase02/host-tests.xml
-.\.venv\Scripts\python.exe tools/validate_core.py --cycles 30 --soak 180
-.\.venv\Scripts\python.exe tools/validate_core_wifi.py
-.\.venv\Scripts\python.exe tools/validate_desktop_live.py
+.\.venv\Scripts\python.exe tools/filevault_cli.py list /
+.\.venv\Scripts\python.exe tools/filevault_cli.py backup my-backup.zip
+.\.venv\Scripts\python.exe tools/filevault_cli.py preview-restore my-backup.zip
+# Review the preview before explicit replacement:
+.\.venv\Scripts\python.exe tools/filevault_cli.py restore my-backup.zip --confirm-replace
 ```
 
-`validate_core.py` deliberately triggers a real watchdog reset, verifies safe startup, then clears safe mode. It also changes the test label/margins in NVS. Do not use this test as an unattended production monitoring command. `validate_core_wifi.py` briefly switches the computer to the device AP, tests authentication and TCP commands, then restores its original saved network. No user Wi-Fi password is read. Secrets are redacted from evidence. The native live test opens a real window and talks to physical hardware; separate widget tests use a labelled test worker.
+Archives contain user files, SHA-256 sizes/digests and compatibility metadata, never device credentials or physical system files. Restore prevalidates the archive; each file commits atomically, but a multi-file restore is not a whole-batch transaction. Raw NVS backups contain secrets and remain ignored/local.
 
-See `docs/PHASE_0.2_REPORT.md` for actual results, memory/performance data and any pending physical power-cycle check. Raw results and serial evidence are under `data/phase02/`; all Phase 0.1 evidence remains under `data/phase01/`.
+## Validation
 
-## Recovery and diagnostic target
-
-Production keeps the exact Phase 0.1 partition layout and never autoformats LittleFS. No migration or whole-chip erase is performed. To reinstall Core, close serial clients and run `upload-core.ps1`. If automatic reset fails, hold BOOT during Connecting and release when writing begins; press EN afterward if needed.
-
-The original diagnostic target remains reproducible:
+Close the desktop and other serial clients before exclusive tests. Tests use deterministic named fixtures; preserve/review preexisting acceptance namespaces before rerunning.
 
 ```powershell
+.\.venv\Scripts\python.exe -m pytest tests -q --junitxml=data/phase03/host-tests.xml
+.\.venv\Scripts\python.exe tools/regress_core03.py --cycles 30 --soak 180
+.\.venv\Scripts\python.exe tools/validate_filevault.py
+.\.venv\Scripts\python.exe tools/validate_vault_wifi.py
+.\.venv\Scripts\python.exe tools/validate_vault_desktop.py
+.\.venv\Scripts\python.exe tools/validate_desktop_wireless.py
+# Stage-selecting wrapper (host by default):
+.\scripts\validate-phase03.ps1 -Stage host
+```
+
+The Core regression deliberately triggers a physical watchdog reset and changes test settings. The Wi-Fi test temporarily joins the device AP and restores the computer's original saved network; credentials are redacted from evidence. New evidence belongs in data/phase03; data/phase01 and data/phase02 remain historical. See docs/PHASE_0.3_REPORT.md for passed/failed/skipped/blocked coverage, exact build provenance, measurements and limitations.
+
+## Recovery
+
+The original partition layout is unchanged. No migration, autoformat, whole-chip erase, eFuse, secure-boot or Flash-encryption change is performed. Close serial clients and upload Core to recover. If automatic reset fails, hold BOOT during Connecting and release when writing starts; press EN afterward if needed.
+
+```powershell
+# Separate preserved diagnostic target:
 .\scripts\build.ps1
 .\scripts\upload.ps1
 .\.venv\Scripts\python.exe tools/hardware_diagnostic.py --cycles 6 --soak-seconds 180
-# Return to production afterward:
+# Return to production:
 .\scripts\upload-core.ps1
 ```
 
-Validated Phase 0.1 images/checksums are preserved in `recovery/phase01/`. The filesystem initialization script is **first-install only** and replaces LittleFS data; do not rerun it on this installed board. `tools/check_recovery.py` is a Phase 0.1 diagnostic recovery test and intentionally reinstalls the diagnostic target. There is no OTA updater, independent second-slot recovery application or guaranteed OTA rollback. ROM USB recovery remains the fallback.
+Preserved images/checksums are in recovery/phase01 and recovery/phase02. The filesystem initialization script is first-install only and overwrites storage; never run it on this data-bearing board. USB ROM recovery remains available. No OTA updater, independently bootable recovery app, rollback guarantee or unrestricted firmware installer is claimed; installation belongs to Firmware Hub in Phase 0.8.
 
-## Architecture and limitations
-
-Read `docs/CORE_ARCHITECTURE.md`, `docs/PROTOCOL.md`, `docs/RESOURCE_BUDGET.md`, `docs/ROADMAP.md` and `AGENTS.md`. `docs/ARCHITECTURE.md` preserves the diagnostic architecture and points to the production design.
-
-The core uses bounded static registries/queues/logs and managed application allocations/tasks. It rejects unavailable/incompatible/resource-heavy applications before activation. Radios are off by default; Bluetooth is omitted from production and remains available in diagnostics. The local Wi-Fi service uses WPA2 plus a random bearer token provisioned over USB. It exposes no arbitrary files, firmware installer or computer-control endpoint. TCP is local and not TLS.
-
-The system does not replace FreeRTOS and does not isolate arbitrary native code in separate memory protection domains. Cooperative failures can be cleaned up; a native crash/hang may require watchdog reset and safe startup. CPU utilization is unavailable and never fabricated. No installed dependency upgrades or eFuse/security setting changes are part of this phase.
+Read AGENTS.md, docs/CORE_ARCHITECTURE.md, PROTOCOL.md, RESOURCE_BUDGET.md, STORAGE_DECISION_0.3.md and ROADMAP.md before changes. Bluetooth remains omitted from production and available in diagnostics. No PSRAM or arbitrary native-code isolation exists; admission estimates are not hard allocation quotas. Preserve measured memory margins for future applications.

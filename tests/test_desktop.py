@@ -16,7 +16,7 @@ def test_offline_dashboard_and_planned_navigation(qtbot):
     assert all(label.text()=='—' for label in w.values.values())
     assert not w.start_button.isEnabled()
     w.nav.setCurrentRow(10)
-    assert w.pages.currentIndex()==6 and w.future_title.text()=='FileVault'
+    assert w.pages.currentIndex()==7 and w.heading.text()=='FileVault'
 
 def test_settings_enqueues_work_without_blocking(qtbot):
     worker=TestWorker();w=Window(worker);qtbot.addWidget(w);w.online=True;w.label.setText('TestLabel');w.save_settings()

@@ -1,0 +1,265 @@
+{
+  "jobs": [
+    {
+      "operation": "list",
+      "args": {
+        "path": "/"
+      },
+      "value": {
+        "path": "/",
+        "entries": [
+          {
+            "name": "accept",
+            "directory": true,
+            "size": 0,
+            "mtime": null
+          },
+          {
+            "name": "gui-file.txt",
+            "directory": false,
+            "size": 2250,
+            "mtime": null
+          }
+        ],
+        "storage": {
+          "active": true,
+          "busy": false,
+          "transfer_id": 0,
+          "offset": 0,
+          "size": 0,
+          "quota": 196608,
+          "user_bytes": 3274,
+          "entries": 5,
+          "max_file": 98304,
+          "chunk_bytes": 64,
+          "buffer_bytes": 256
+        }
+      }
+    },
+    {
+      "operation": "upload",
+      "args": {
+        "local": "C:/Users/yev/Documents/ESP-OS/data/phase03/native-preview.txt",
+        "path": "/native-preview.txt",
+        "replace": false
+      },
+      "value": {
+        "path": "/native-preview.txt",
+        "size": 87,
+        "sha256": "b1e987b4ae293c6f56fd6d5462cbfeb0aba4b678312a35ab8c8a892d19c300fe",
+        "seconds": 0.4706164000017452,
+        "bytes_per_second": 184.86350379973976
+      }
+    },
+    {
+      "operation": "upload",
+      "args": {
+        "local": "C:/Users/yev/Documents/ESP-OS/data/phase03/native-preview.png",
+        "path": "/native-preview.png",
+        "replace": false
+      },
+      "value": {
+        "path": "/native-preview.png",
+        "size": 206,
+        "sha256": "346ef12a9fbd2245551cbcf4bb688a41c0ef7c26e12e882d4665af244215023f",
+        "seconds": 0.5940139000013005,
+        "bytes_per_second": 346.79288131937494
+      }
+    },
+    {
+      "operation": "list",
+      "args": {
+        "path": "/"
+      },
+      "value": {
+        "path": "/",
+        "entries": [
+          {
+            "name": "accept",
+            "directory": true,
+            "size": 0,
+            "mtime": null
+          },
+          {
+            "name": "gui-file.txt",
+            "directory": false,
+            "size": 2250,
+            "mtime": null
+          },
+          {
+            "name": "native-preview.png",
+            "directory": false,
+            "size": 206,
+            "mtime": null
+          },
+          {
+            "name": "native-preview.txt",
+            "directory": false,
+            "size": 87,
+            "mtime": null
+          }
+        ],
+        "storage": {
+          "active": true,
+          "busy": false,
+          "transfer_id": 0,
+          "offset": 0,
+          "size": 0,
+          "quota": 196608,
+          "user_bytes": 3567,
+          "entries": 7,
+          "max_file": 98304,
+          "chunk_bytes": 64,
+          "buffer_bytes": 256
+        }
+      }
+    },
+    {
+      "operation": "list",
+      "args": {
+        "path": "/"
+      },
+      "value": {
+        "path": "/",
+        "entries": [
+          {
+            "name": "accept",
+            "directory": true,
+            "size": 0,
+            "mtime": null
+          },
+          {
+            "name": "gui-file.txt",
+            "directory": false,
+            "size": 2250,
+            "mtime": null
+          },
+          {
+            "name": "native-preview.png",
+            "directory": false,
+            "size": 206,
+            "mtime": null
+          },
+          {
+            "name": "native-preview.txt",
+            "directory": false,
+            "size": 87,
+            "mtime": null
+          }
+        ],
+        "storage": {
+          "active": true,
+          "busy": false,
+          "transfer_id": 0,
+          "offset": 0,
+          "size": 0,
+          "quota": 196608,
+          "user_bytes": 3567,
+          "entries": 7,
+          "max_file": 98304,
+          "chunk_bytes": 64,
+          "buffer_bytes": 256
+        }
+      }
+    },
+    {
+      "operation": "preview",
+      "args": {
+        "path": "/native-preview.txt",
+        "local": "C:\\Users\\yev\\AppData\\Local\\Temp\\esp-preview-zhe0mcsu\\native-preview.txt",
+        "replace": true
+      },
+      "value": {
+        "path": "/native-preview.txt",
+        "local": "C:\\Users\\yev\\AppData\\Local\\Temp\\esp-preview-zhe0mcsu\\native-preview.txt",
+        "size": 87,
+        "sha256": "b1e987b4ae293c6f56fd6d5462cbfeb0aba4b678312a35ab8c8a892d19c300fe",
+        "seconds": 0.21019430000160355,
+        "bytes_per_second": 413.89901434645924
+      }
+    },
+    {
+      "operation": "preview",
+      "args": {
+        "path": "/native-preview.png",
+        "local": "C:\\Users\\yev\\AppData\\Local\\Temp\\esp-preview-zhe0mcsu\\native-preview.png",
+        "replace": true
+      },
+      "value": {
+        "path": "/native-preview.png",
+        "local": "C:\\Users\\yev\\AppData\\Local\\Temp\\esp-preview-zhe0mcsu\\native-preview.png",
+        "size": 206,
+        "sha256": "346ef12a9fbd2245551cbcf4bb688a41c0ef7c26e12e882d4665af244215023f",
+        "seconds": 0.2602478999979212,
+        "bytes_per_second": 791.5499354709184
+      }
+    },
+    {
+      "operation": "list",
+      "args": {
+        "path": "/accept"
+      },
+      "value": {
+        "path": "/accept",
+        "entries": [
+          {
+            "name": "nested",
+            "directory": true,
+            "size": 0,
+            "mtime": null
+          },
+          {
+            "name": "persistent.bin",
+            "directory": false,
+            "size": 1024,
+            "mtime": null
+          }
+        ],
+        "storage": {
+          "active": true,
+          "busy": false,
+          "transfer_id": 0,
+          "offset": 0,
+          "size": 0,
+          "quota": 196608,
+          "user_bytes": 3567,
+          "entries": 7,
+          "max_file": 98304,
+          "chunk_bytes": 64,
+          "buffer_bytes": 256
+        }
+      }
+    }
+  ],
+  "latest_status": {
+    "block": 32768,
+    "bluetooth": false,
+    "boots": 31,
+    "cores": 2,
+    "cpu_mhz": 240,
+    "event_pending": 0,
+    "firmware": "0.3.0",
+    "flash": 4194304,
+    "floor": 65536,
+    "fs_ready": true,
+    "fs_total": 262144,
+    "fs_used": 49152,
+    "heap": 282600,
+    "heap_integrity": true,
+    "heap_total": 333648,
+    "label": "Phase02Persist",
+    "largest": 110580,
+    "loop_stack_highwater": 3744,
+    "minimum": 253164,
+    "model": "ESP32-D0WD-V3",
+    "owners": 88,
+    "protocol": 1,
+    "reset_reason": 1,
+    "revision": 301,
+    "safe_mode": false,
+    "tasks": 7,
+    "uptime_ms": 214636,
+    "watchdog": true,
+    "wifi": false
+  }
+}

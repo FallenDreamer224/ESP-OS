@@ -21,8 +21,15 @@ def main():
     if args.action=='build':
         versions=json.loads(subprocess.check_output([str(cli),'core','list','--format','json'],text=True))
         assert any(v['id']=='esp32:esp32' and v.get('installed_version')=='4.0.0' for v in versions['platforms'])
-        temporary=Path(tempfile.mkdtemp(prefix='esp-os-core-'))
+        cache=build/'compiler-cache.json'
+        try:
+            temporary=Path(json.loads(cache.read_text())['path'])
+            assert temporary.parent.resolve()==Path(tempfile.gettempdir()).resolve() and temporary.name.startswith('esp-os-core-')
+        except (OSError,ValueError,KeyError,AssertionError):
+            temporary=Path(tempfile.mkdtemp(prefix='esp-os-core-'))
+        temporary.mkdir(exist_ok=True)
         build.mkdir(parents=True,exist_ok=True)
+        cache.write_text(json.dumps({'path':str(temporary)}))
         run([cli,'compile','--fqbn',config['fqbn'],'--build-property',f"upload.maximum_size={config['application_max_bytes']}",'--build-path',temporary,sketch],'core-compile.txt')
         for f in temporary.iterdir():
             if f.is_file():shutil.copy2(f,build/f.name)

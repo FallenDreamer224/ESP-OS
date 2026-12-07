@@ -1,0 +1,2 @@
+ESP OS FileVault native preview validation.
+USB streaming, SHA-256 verified content.

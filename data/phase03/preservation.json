@@ -1,0 +1,29 @@
+{
+  "baseline": "039cf8e",
+  "protected_paths": [
+    "data/phase01",
+    "data/phase02",
+    "firmware/diagnostic",
+    "recovery/phase01",
+    "docs/PHASE_0.1_REPORT.md",
+    "docs/PHASE_0.2_REPORT.md",
+    "requirements-lock.txt",
+    "configs/hardware.conf",
+    "configs/diagnostic.json"
+  ],
+  "changed": [],
+  "tests": [
+    {
+      "name": "historical_evidence_diagnostics_configuration_unchanged",
+      "status": "passed"
+    },
+    {
+      "name": "preserved_phase02_components_match_recorded_hashes",
+      "status": "passed"
+    },
+    {
+      "name": "production_partition_csv_unchanged",
+      "status": "passed"
+    }
+  ]
+}

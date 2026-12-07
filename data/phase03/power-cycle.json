@@ -1,0 +1,93 @@
+{
+  "state": "complete",
+  "tests": [
+    {
+      "name": "cold_power_loss_preserves_original_and_cleans_stage",
+      "status": "passed"
+    },
+    {
+      "name": "cold_credentials_settings_persist",
+      "status": "passed"
+    }
+  ],
+  "before": {
+    "block": 32768,
+    "bluetooth": false,
+    "boots": 30,
+    "cores": 2,
+    "cpu_mhz": 240,
+    "event_pending": 0,
+    "firmware": "0.3.0",
+    "flash": 4194304,
+    "floor": 65536,
+    "fs_ready": true,
+    "fs_total": 262144,
+    "fs_used": 49152,
+    "heap": 263264,
+    "heap_integrity": true,
+    "heap_total": 333648,
+    "label": "Phase02Persist",
+    "largest": 110580,
+    "loop_stack_highwater": 4336,
+    "minimum": 216960,
+    "model": "ESP32-D0WD-V3",
+    "owners": 88,
+    "protocol": 1,
+    "reset_reason": 1,
+    "revision": 301,
+    "safe_mode": false,
+    "tasks": 10,
+    "uptime_ms": 50451,
+    "watchdog": true,
+    "wifi": false
+  },
+  "credential_digest_before": "edd501548394ff3ac28fd5cb01be7d1f66d28240b6da4a2ac52e9c33d935cf6e",
+  "original": {
+    "directory": false,
+    "id": 0,
+    "mtime": null,
+    "sha256": "56449943d67692d1f639471a79675e5e501690a7f311c1848d407c44543b3082",
+    "size": 1024
+  },
+  "after": {
+    "block": 32768,
+    "bluetooth": false,
+    "boots": 31,
+    "cores": 2,
+    "cpu_mhz": 240,
+    "event_pending": 0,
+    "firmware": "0.3.0",
+    "flash": 4194304,
+    "floor": 65536,
+    "fs_ready": true,
+    "fs_total": 262144,
+    "fs_used": 49152,
+    "heap": 282924,
+    "heap_integrity": true,
+    "heap_total": 333648,
+    "label": "Phase02Persist",
+    "largest": 110580,
+    "loop_stack_highwater": 5648,
+    "minimum": 253164,
+    "model": "ESP32-D0WD-V3",
+    "owners": 24,
+    "protocol": 1,
+    "reset_reason": 1,
+    "revision": 301,
+    "safe_mode": false,
+    "tasks": 7,
+    "uptime_ms": 1280,
+    "watchdog": true,
+    "wifi": false
+  },
+  "verified_file": {
+    "directory": false,
+    "id": 0,
+    "mtime": null,
+    "sha256": "56449943d67692d1f639471a79675e5e501690a7f311c1848d407c44543b3082",
+    "size": 1024
+  },
+  "port_absence_observed": true,
+  "staged_bytes_before_loss": 320,
+  "disconnect_seconds": 68.0208855000019
+}

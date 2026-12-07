@@ -1,4 +1,16 @@
-# ESP OS Core 0.2 architecture
+# Phase 0.3 architecture additions
+
+FileVault adds vault.cpp/vault.h as a managed service adapter with Vault=64 ownership, a bounded global transfer, protected virtual paths, streaming SHA-256/CRC checks, staged commits and boot/disconnect cleanup. The physical filesystem remains Core-owned; FileVault borrows access only inside /vault. No task is allocated for this service; it runs bounded operations in the Core loop and feeds/yields during streaming hash reads. Its manifest declares a 2 KB service budget; actual allocations are measured separately.
+
+wireless.cpp/wireless.h add AP configuration/info and USB-only independent credential rotation. network.cpp binds one authenticated client to the shared dispatcher and cleans its transfer before replacing a session. Bluetooth remains omitted.
+
+The desktop adds filevault.py (streaming transfers and verified archive workflow), services_worker.py (USB/TCP management, bounded jobs, connection generations and direct cancellation), vault_page.py (native file browser/queue/previews) and wireless_page.py (provisioning/configuration/rotation). The original worker API remains compatible. Completed UI job history is bounded; queued work is rejected if full, and stale connection-generation work cannot affect a new connection.
+
+See FILEVAULT.md, WIRELESS_SERVICES.md, STORAGE_DECISION_0.3.md and the current PROTOCOL.md for exact policies. The Core foundation below remains part of the current implementation.
+
+---
+
+## Core foundation
 
 ESP OS runs on the Arduino ESP32 Core's FreeRTOS kernel. It does not replace the scheduler or provide process isolation.
 
@@ -19,7 +31,7 @@ States are stopped → starting → running → stopping → stopped, with faile
 
 ## Resource policy
 
-Bit assignments: Compute=1, WiFi=2, Bluetooth=4, Filesystem=8, USB=16, Network=32. The core owns Filesystem and USB. Applications cannot claim these exclusively or close the primary recovery channel. Compute demos share an exclusive Compute claim; Wi-Fi owns Wifi/Network. Bluetooth requests are rejected in production because the stack is omitted. The separate diagnostic target retains physical Bluetooth diagnostics.
+Bit assignments: Compute=1, WiFi=2, Bluetooth=4, Filesystem=8, USB=16, Network=32, Vault=64. The core owns Filesystem and USB. Applications cannot claim these exclusively or close the primary recovery channel. Compute demos share an exclusive Compute claim; Wi-Fi owns Wifi/Network. Bluetooth requests are rejected in production because the stack is omitted. The separate diagnostic target retains physical Bluetooth diagnostics.
 
 Before initialization, admission checks ownership, current free heap minus requested budget and 6144 bytes of task/allocator allowance, configured free-heap floor, and largest contiguous block. Defaults are 64 KB free and 32 KB contiguous. Resource masks provide declared capability ownership, not a security sandbox. Trusted static modules must use the manager and honor their budgets.
 
@@ -41,6 +53,6 @@ The UI clears live cards when disconnected. Widget unit tests use a labelled tes
 
 ## Partition and recovery policy
 
-Read RESOURCE_BUDGET.md before considering a migration. Phase 0.2 keeps the exact original CSV and data offsets because optimization provides sufficient measured headroom. No format or migration is performed. Diagnostic sources and artifacts remain a separate recovery/testing target. There is no OTA updater, rollback guarantee, or independently bootable recovery slot. ROM serial upload is the recovery mechanism.
+Read RESOURCE_BUDGET.md before considering a migration. Phase 0.3 keeps the exact original CSV and data offsets because optimization provides sufficient measured headroom. No format or migration is performed. Diagnostic sources and artifacts remain a separate recovery/testing target. There is no OTA updater, rollback guarantee, or independently bootable recovery slot. ROM serial upload is the recovery mechanism.
 
 Reference: [ESP-IDF task watchdog](https://docs.espressif.com/projects/esp-idf/en/stable/esp32/api-reference/system/wdts.html). Physical watchdog evidence, rather than the reference documentation alone, determines the report's result.

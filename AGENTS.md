@@ -1,7 +1,7 @@
 # ESP OS development rules
 
 - Use English for code, identifiers, and technical documentation.
-- Work in phases. Phase 0.2 implements the production Core/desktop foundation; consult docs/ROADMAP.md before expanding scope. Preserve Phase 0.1 diagnostics as a separate target.
+- Work in phases. Phase 0.3 implements FileVault and local wireless services; consult docs/ROADMAP.md before expanding scope. Preserve Phase 0.1 diagnostics as a separate target.
 - Hardware baseline: ESP32 DevKit V1, ESP32-D0WD-V3 rev 3.1, 240 MHz, 4 MB Flash, CH340 USB serial. Do not assume a fixed serial port; auto-detect and refuse ambiguous matches.
 - Require no external modules, sensors, screens, SD cards, paid services, or cloud services.
 - Use the existing `.venv/Scripts/python.exe`. Preserve requirements-lock.txt, configs/hardware.conf, and existing working settings. Add only necessary dependencies with an explicit rationale.
@@ -41,3 +41,21 @@
 - Keep static apps trusted and bounded; admission estimates are not memory protection. Never free live task resources after a failed stop.
 - Validate task cleanup, resource rejection, safe mode, settings/filesystem persistence, watchdog and GUI communication on actual hardware. WDT_TEST CONFIRM deliberately resets the board; do not run it during ordinary desktop use.
 - Run host regressions and applicable physical acceptance tests, report passed/failed/skipped/blocked separately, and commit only after validation.
+
+## FileVault and wireless rules
+
+- Preserve all data/phase01 and data/phase02 evidence and reports. New acceptance outputs belong under data/phase03.
+- Read docs/FILEVAULT.md, WIRELESS_SERVICES.md, STORAGE_DECISION_0.3.md and PHASE_0.3_REPORT.md before storage/wireless changes.
+- Never expose physical filesystem paths through ordinary FileVault operations. Keep the virtual / namespace inside /vault and protect system/stage files.
+- Preserve 192-byte input/4096-byte output bounds. Transfer chunks are at most 64 bytes, ordered/session-owned, CRC checked and individually acknowledged.
+- Upload into the dedicated stage, verify full length and SHA-256 by readback, then rename atomically. Never truncate/delete a valid destination before verification. Downloads use verified local temporary files.
+- Enforce quota, max-file/path/depth/entry limits and actual free-space reserve. Metadata costs are real; derive near-full test payloads from measured filesystem allocation.
+- Do not free transfer resources unsafely or stop FileVault/Wi-Fi during a transfer. Cancel/timeout/disconnect/boot cleanup must preserve prior valid files.
+- Backups require manifests, compatible schema, strict paths/duplicates/size limits and SHA-256 verification before any restore. Preview replacements and require explicit user confirmation.
+- Keep progress/logs/telemetry in RAM. No per-chunk NVS writes. Document payload-write budget without inventing Flash erase-cycle counts.
+- AP password and TCP token are independent and rotate as one NVS record over USB while Wi-Fi is stopped. Never log credentials; raw NVS backups stay private and ignored.
+- Local TCP is not TLS. AP-only trusted local use is the tested baseline. Do not imply Internet/station/TLS support or firmware installation.
+- Desktop transfers stay in the worker with bounded jobs, direct cancellation, connection-generation checks and verified local previews. Never show invented file timestamps.
+- Keep FileVault available in the static registry and all seven other planned applications explicitly unavailable. Firmware Hub installation remains out of scope until its authorized phase.
+
+- Restore previews must validate union entry limits, directory/file conflicts and conservative directory metadata space before mutation; firmware admission still rechecks actual free space. Budget warm radio-off memory from measured telemetry: network initialization can retain heap/tasks until restart.

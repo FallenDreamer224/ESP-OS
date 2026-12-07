@@ -1,0 +1,31 @@
+{
+  "tests": [
+    {
+      "name": "native_upload_txt_known_sha256",
+      "status": "passed"
+    },
+    {
+      "name": "native_preview_txt_known_sha256",
+      "status": "passed"
+    },
+    {
+      "name": "native_upload_png_known_sha256",
+      "status": "passed"
+    },
+    {
+      "name": "native_preview_png_known_sha256",
+      "status": "passed"
+    },
+    {
+      "name": "native_folder_navigation_response",
+      "status": "passed"
+    }
+  ],
+  "observed_actions": [
+    "Opened native Windows multi-file dialog and uploaded deterministic text/image fixtures to the physical ESP32.",
+    "Double-clicked text file; read the expected two-line local preview.",
+    "Double-clicked PNG; observed the expected deterministic gradient.",
+    "Double-clicked accept folder; breadcrumb and physical child listing updated."
+  ],
+  "method": "Computer Use skill, native Windows input and screenshots; verified worker job records in native-session.json. GUI delete/credential dialogs were not exercised through Computer Use."
+}

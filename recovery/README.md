@@ -13,3 +13,10 @@ Keep the partition layout unchanged. Do not rerun `initialize-filesystem.ps1` du
 ## Phase 0.2 production and preserved diagnostics
 
 Use scripts/build-core.ps1 and scripts/upload-core.ps1 for production, scripts/build.ps1 and scripts/upload.ps1 for diagnostics. Both retain the identical partition layout. Validated diagnostic application, bootloader, partition table and boot_app0 images with matching checksums are in recovery/phase01. Rebuild diagnostics normally, or copy these component images into builds/diagnostic before the diagnostic uploader; the installed Core 4.0.0 supplies upload tooling. Do not use a merged whole-Flash image or rerun filesystem initialization for routine recovery. After diagnostic tests, upload Core again. No OTA rollback or independently bootable recovery image is implemented.
+
+
+## Phase 0.2 components retained during Phase 0.3
+
+phase02/ preserves the previous production app, bootloader, partition table and boot_app0 with hashes verified against data/phase02/artifacts.json. The installed Phase 0.3 firmware is separately verified and packaged with its component hashes. No rollback to 0.2 was executed during Phase 0.3; these are preserved recovery inputs, not a newly tested rollback claim.
+
+Use trusted USB ROM recovery with serial clients closed. Verify all component hashes and the unchanged partition CSV before writing only the intended component offsets. Do not write merged full-chip images over user storage or restore a raw NVS image casually; it contains credentials. Never erase the whole chip or autoformat LittleFS for an ordinary mount failure. The Phase 0.2 legacy network key remains for downgrade compatibility, but credentials may differ after downgrade: reconnect over USB and provision before enabling Wi-Fi. FileVault data stays under /vault, outside the old Core filesystem probe.

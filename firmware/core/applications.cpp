@@ -1,4 +1,5 @@
 #include "os.h"
+#include "vault.h"
 #include <esp_task_wdt.h>
 #include <esp_heap_caps.h>
 namespace os {
@@ -11,7 +12,7 @@ App apps[]={
   {{"wifi","Local authenticated Wi-Fi",60000,Wifi|Network,true}},
   {{"neural-lab","Neural Lab",0,Compute,false}}, {{"biosim","BioSim",0,Compute,false}},
   {{"pixelforge","PixelForge",0,Compute,false}}, {{"image-ai","Image AI",0,Network,false}},
-  {{"filevault","FileVault",0,Filesystem,false}}, {{"remote-pc","Remote PC",0,Network,false}},
+  {{"filevault","FileVault",2048,Vault,true}}, {{"remote-pc","Remote PC",0,Network,false}},
   {{"firmware-hub","Firmware Hub",0,Filesystem,false}}, {{"system-center","System Center",0,Usb,false}}
 };
 const unsigned appCount=sizeof(apps)/sizeof(apps[0]);
@@ -35,8 +36,10 @@ static void worker(void *arg) {
 }
 const char *stop(App &a) {
   if(strcmp(a.state,"running"))return "E_STATE";
+  if(vaultBusy() && (a.manifest.resources&(Vault|Wifi)))return "E_BUSY";
   a.state="stopping";
-  if(a.manifest.resources&Wifi)wifiStop();
+  if(a.manifest.resources&Vault)vaultStop();
+  else if(a.manifest.resources&Wifi)wifiStop();
   else {
     a.stop=true;
     if(xSemaphoreTake(a.done,pdMS_TO_TICKS(1000))!=pdTRUE) {a.state="failed";a.error="E_TASK_TIMEOUT";safeMode=true;log("task_stop_timeout_restart_required");return a.error;}
@@ -54,7 +57,8 @@ const char *start(App &a) {
   a.before=ESP.getFreeHeap(); a.state="starting"; a.error="OK"; a.stop=false;a.fault=false;a.ticks=0;
   owners|=a.manifest.resources;
   bool ok=false;
-  if(a.manifest.resources&Wifi)ok=wifiStart();
+  if(a.manifest.resources&Vault)ok=vaultStart();
+  else if(a.manifest.resources&Wifi)ok=wifiStart();
   else {
     a.arena=heap_caps_malloc(a.manifest.bytes,MALLOC_CAP_8BIT);
     a.done=xSemaphoreCreateBinary();

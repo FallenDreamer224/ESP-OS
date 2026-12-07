@@ -8,3 +8,6 @@
 *.json text eol=lf
 *.jsonl text eol=lf
 *.csv text eol=lf
+
+# Preserve raw tool progress whitespace in Phase 0.3 evidence.
+data/phase03/*.txt -whitespace

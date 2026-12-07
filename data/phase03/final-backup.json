@@ -1,0 +1,109 @@
+{
+  "tests": [
+    {
+      "name": "only_task_owned_fixtures_restored",
+      "status": "passed"
+    },
+    {
+      "name": "final_backup_verified",
+      "status": "passed"
+    },
+    {
+      "name": "entry_metadata_capacity_preflight",
+      "status": "passed"
+    },
+    {
+      "name": "all_replacements_previewed",
+      "status": "passed"
+    },
+    {
+      "name": "physical_restore_hashes_preserved",
+      "status": "passed"
+    },
+    {
+      "name": "post_restore_allocator_integrity",
+      "status": "passed"
+    }
+  ],
+  "preview": {
+    "manifest": {
+      "format": "esp-os-filevault",
+      "schema": 1,
+      "protocol": 1,
+      "device": "b4bfe9e7f68c",
+      "directories": [
+        "/accept",
+        "/accept/nested",
+        "/accept/nested/deep"
+      ],
+      "files": [
+        {
+          "path": "/accept/persistent.bin",
+          "size": 1024,
+          "sha256": "56449943d67692d1f639471a79675e5e501690a7f311c1848d407c44543b3082"
+        },
+        {
+          "path": "/gui-file.txt",
+          "size": 2250,
+          "sha256": "7725b6b1ee6205fe728429a9a47d6ddd49c17f4b0825096ace5e91af53f6e549"
+        },
+        {
+          "path": "/native-preview.png",
+          "size": 206,
+          "sha256": "346ef12a9fbd2245551cbcf4bb688a41c0ef7c26e12e882d4665af244215023f"
+        },
+        {
+          "path": "/native-preview.txt",
+          "size": 87,
+          "sha256": "b1e987b4ae293c6f56fd6d5462cbfeb0aba4b678312a35ab8c8a892d19c300fe"
+        }
+      ]
+    },
+    "replacements": [
+      "/accept/persistent.bin",
+      "/gui-file.txt",
+      "/native-preview.png",
+      "/native-preview.txt"
+    ],
+    "new_bytes": 0,
+    "entries_after": 7,
+    "fits": true
+  },
+  "sha256": {
+    "/accept/persistent.bin": "56449943d67692d1f639471a79675e5e501690a7f311c1848d407c44543b3082",
+    "/gui-file.txt": "7725b6b1ee6205fe728429a9a47d6ddd49c17f4b0825096ace5e91af53f6e549",
+    "/native-preview.png": "346ef12a9fbd2245551cbcf4bb688a41c0ef7c26e12e882d4665af244215023f",
+    "/native-preview.txt": "b1e987b4ae293c6f56fd6d5462cbfeb0aba4b678312a35ab8c8a892d19c300fe"
+  },
+  "status": {
+    "firmware": "0.3.0",
+    "protocol": 1,
+    "uptime_ms": 572394,
+    "boots": 32,
+    "cpu_mhz": 240,
+    "cores": 2,
+    "model": "ESP32-D0WD-V3",
+    "revision": 301,
+    "heap": 263156,
+    "minimum": 181124,
+    "largest": 110580,
+    "heap_total": 333648,
+    "heap_integrity": true,
+    "flash": 4194304,
+    "fs_total": 262144,
+    "fs_used": 49152,
+    "fs_ready": true,
+    "safe_mode": false,
+    "watchdog": true,
+    "reset_reason": 1,
+    "tasks": 10,
+    "loop_stack_highwater": 3664,
+    "wifi": false,
+    "bluetooth": false,
+    "owners": 88,
+    "event_pending": 0,
+    "label": "Phase02Persist",
+    "floor": 65536,
+    "block": 32768
+  }
+}
