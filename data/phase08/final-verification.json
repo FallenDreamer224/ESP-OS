@@ -1,0 +1,119 @@
+{
+  "components": [
+    {
+      "name": "core.ino.bin",
+      "offset": "0x10000",
+      "bytes": 1155904,
+      "sha256": "1cee54a5e754522232bc8c94ab619b7262125a138041fc9858a3eb35fcfa2705",
+      "evidence": "rom08c-restoration.json; actual verify-flash in rom-restoration-esptool.txt"
+    },
+    {
+      "name": "core.ino.bootloader.bin",
+      "offset": "0x1000",
+      "bytes": 23584,
+      "sha256": "5ec0756f2ef2b3c921799e02d9df74613eb7a3ae37b4c7f668c13390e41433c1",
+      "evidence": "rom08c-restoration.json; actual verify-flash in rom-restoration-esptool.txt"
+    },
+    {
+      "name": "core.ino.partitions.bin",
+      "offset": "0x8000",
+      "bytes": 3072,
+      "sha256": "f26d55c34a06f24ed917555cc4608a87f7c2300a6a71e20153d6dd43816e2f18",
+      "evidence": "rom08c-restoration.json; actual verify-flash in rom-restoration-esptool.txt"
+    },
+    {
+      "name": "boot_app0.bin",
+      "offset": "0xe000",
+      "bytes": 8192,
+      "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0",
+      "evidence": "rom08c-restoration.json; actual verify-flash in rom-restoration-esptool.txt"
+    }
+  ],
+  "after": {
+    "block": 32768,
+    "bluetooth": false,
+    "boots": 125,
+    "cores": 2,
+    "cpu_mhz": 240,
+    "event_pending": 0,
+    "firmware": "0.7.1",
+    "flash": 4194304,
+    "floor": 65536,
+    "fs_ready": true,
+    "fs_total": 262144,
+    "fs_used": 155648,
+    "heap": 260648,
+    "heap_integrity": true,
+    "heap_total": 331180,
+    "label": "Phase02Persist",
+    "largest": 110580,
+    "loop_stack_highwater": 2816,
+    "minimum": 210828,
+    "model": "ESP32-D0WD-V3",
+    "owners": 24,
+    "protocol": 1,
+    "reset_reason": 1,
+    "revision": 301,
+    "safe_mode": false,
+    "tasks": 10,
+    "uptime_ms": 322287,
+    "watchdog": true,
+    "wifi": false
+  },
+  "role": "All4 physically verified after actual ROM restore; final connected native snapshot",
+  "native_source": "final08-snapshot.jsonl",
+  "tests": [
+    {
+      "name": "private_backup_hash_app0.bin",
+      "status": "passed"
+    },
+    {
+      "name": "private_backup_hash_nvs.bin",
+      "status": "passed"
+    },
+    {
+      "name": "private_backup_hash_littlefs.bin",
+      "status": "passed"
+    },
+    {
+      "name": "private_backup_hash_boot.bin",
+      "status": "passed"
+    },
+    {
+      "name": "private_backup_hash_ota.bin",
+      "status": "passed"
+    },
+    {
+      "name": "fault_preserved_littlefs.bin",
+      "status": "passed"
+    },
+    {
+      "name": "fault_preserved_boot.bin",
+      "status": "passed"
+    },
+    {
+      "name": "fault_preserved_ota.bin",
+      "status": "passed"
+    },
+    {
+      "name": "physical_private_ROM_restore",
+      "status": "passed"
+    },
+    {
+      "name": "restored_approved_core.ino.bin",
+      "status": "passed"
+    },
+    {
+      "name": "restored_approved_core.ino.bootloader.bin",
+      "status": "passed"
+    },
+    {
+      "name": "restored_approved_core.ino.partitions.bin",
+      "status": "passed"
+    },
+    {
+      "name": "restored_approved_boot_app0.bin",
+      "status": "passed"
+    }
+  ]
+}

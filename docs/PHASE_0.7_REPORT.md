@@ -1,5 +1,9 @@
 # ESP OS — Phase 0.7 validation report
 
+## Owner-authorized Phase 0.8 continuation — December10,2026
+
+The owner explicitly authorized Firmware Hub despite remaining Phase0.7 coverage. Earlier text prohibiting0.8 is historical and superseded for development scope only. Phase0.7/0.7.1 release gates remain unchanged and formally incomplete. The five-minute grant/73 measured actions and passed guard remain actual evidence; missing100-action/category and separate physical disconnect/release/fresh-consent records are tracked for Phase1.0. No success evidence/package is invented. Firmware Hub has separate compact physical acceptance in PHASE_0.8_REPORT.md. Development checkpoints do not certify Phase0.7 closure.
+
 ## Formal closure verification — December 9, 2026
 
 **Phase0.7 and Phase0.7.1 are not formally closed in this checkout; Phase0.8 must not begin.** The owner confirms Final Acceptance has already been completed. This statement is recorded as owner confirmation, separately from the available instrumented records; it does not establish a missing measured action count or a release artifact.

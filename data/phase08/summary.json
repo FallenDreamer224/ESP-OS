@@ -1,22 +1,138 @@
 {
   "phase": "0.8",
-  "complete": false,
-  "firmware_unchanged": "repair071b0.7.1",
-  "physical_detection": "passed",
-  "private_backup_physical_verification": "passed",
-  "private_backup_local_SHA_recheck": "passed",
-  "backup_component_bytes": 2224128,
-  "native_busy_samples": 90,
-  "native_busy_RSS_min_bytes": 196608000,
-  "native_busy_RSS_max_bytes": 210014208,
-  "native_busy_frames_first": 946,
-  "native_busy_frames_last": 8297,
-  "host_new_manifest_tests_passed": 11,
-  "focused_widget_and_manifest_passed": 13,
-  "physical_install": "pending local confirmation",
-  "ROM_restore": "pending physical acceptance",
-  "interrupted_install": "pending controlled acceptance",
-  "smoke_regressions": "pending after install",
-  "phase07_release_gate": "unchanged; outstanding coverage tracked for1.0",
-  "checkpoint": "development only; not successful phase release"
+  "complete": true,
+  "scope": "Compact Firmware Hub acceptance completed under explicit owner exception for Phase0.7 debt",
+  "firmware": "repair071b0.7.1",
+  "image_sha256": "1cee54a5e754522232bc8c94ab619b7262125a138041fc9858a3eb35fcfa2705",
+  "readiness": [
+    {
+      "name": "device_and_private_backup",
+      "status": "passed",
+      "required": true,
+      "evidence": "native2.jsonl; verified private5-region backup2224128B"
+    },
+    {
+      "name": "local_confirmed_native_install",
+      "status": "passed",
+      "required": true,
+      "evidence": "native2.jsonl; local owner Yes; app0/NVS/LittleFS verified"
+    },
+    {
+      "name": "physical_ROM_and_actual_interruption",
+      "status": "passed",
+      "required": true,
+      "evidence": "rom08c-interrupted.json; first3 checks and actual digest mismatch"
+    },
+    {
+      "name": "private_ROM_restore_and_components",
+      "status": "passed",
+      "required": true,
+      "evidence": "rom08c-restoration.json;13 passed, four approved components verified"
+    },
+    {
+      "name": "NVS_configuration_credentials_and_files",
+      "status": "passed",
+      "required": true,
+      "evidence": "nvs-policy-verification.json; semantic-preservation.json;16 files"
+    },
+    {
+      "name": "USB_exclusive_and_responsive_GUI",
+      "status": "passed",
+      "required": true,
+      "evidence": "rom08c concurrent serial rejection; native2 heartbeat during jobs; final08 reconnection/history"
+    },
+    {
+      "name": "focused_application_smoke",
+      "status": "passed",
+      "required": true,
+      "evidence": "after-install.json and afterRecovery.json;9 passed per stage"
+    },
+    {
+      "name": "host_validation_and_library",
+      "status": "passed",
+      "required": true,
+      "evidence": "host-history.xml14; host-nvs-policy.xml6; library-preflight.json5"
+    },
+    {
+      "name": "preservation_source_and_credentials",
+      "status": "passed",
+      "required": true,
+      "evidence": "preservation.json1776 checks/1743 protected; final08-evidence-scan.json"
+    },
+    {
+      "name": "final_native_connected_control_OFF",
+      "status": "passed",
+      "required": true,
+      "evidence": "final-readiness.json"
+    }
+  ],
+  "phase07_closed": false,
+  "phase07_release_gate": "unchanged, incomplete; outstanding physical/input coverage carried to Phase1.0",
+  "checkpoint": "0afbf97 initial development; follow-up checkpoint records final evidence, not a Phase0.7 release",
+  "retained_nonpassing_attempts": [
+    "native.jsonl original ROM command unsupported; corrected",
+    "host-all.xml two old widget-fixture contract errors; corrected focused tests pass",
+    "rom08a/rom08b no-reset connection attempts received no ROM data; neither wrote Flash",
+    "rom08c raw NVS equality stopped on boots124\u2192125; original record retained; strict offline comparison and subsequent restore prove user entries preserved"
+  ],
+  "private_backups_included": false,
+  "no_laptop_network_change": true,
+  "no_whole_chip_erase_or_format": true,
+  "host_counts": {
+    "host-history.xml": 14,
+    "host-nvs-policy.xml": 6,
+    "host-worker-ownership.xml": 1
+  },
+  "final_status": {
+    "block": 32768,
+    "bluetooth": false,
+    "boots": 125,
+    "cores": 2,
+    "cpu_mhz": 240,
+    "event_pending": 0,
+    "firmware": "0.7.1",
+    "flash": 4194304,
+    "floor": 65536,
+    "fs_ready": true,
+    "fs_total": 262144,
+    "fs_used": 155648,
+    "heap": 260648,
+    "heap_integrity": true,
+    "heap_total": 331180,
+    "label": "Phase02Persist",
+    "largest": 110580,
+    "loop_stack_highwater": 2816,
+    "minimum": 210828,
+    "model": "ESP32-D0WD-V3",
+    "owners": 24,
+    "protocol": 1,
+    "reset_reason": 1,
+    "revision": 301,
+    "safe_mode": false,
+    "tasks": 10,
+    "uptime_ms": 420191,
+    "watchdog": true,
+    "wifi": false
+  },
+  "limits": [
+    "Only reviewed original4MB ESP32 layout/app0 installations; no partition migration",
+    "No third-party external image physically flashed; compatible metadata-driven import is implemented",
+    "No literal power removal at arbitrary write stages; actual esptool-process interruption tested",
+    "No OTA/rollback; unused second slot is not a recovery guarantee",
+    "CPU/RSS samples are finite whole-desktop measurements, not installer peak or isolated agent",
+    "Phase0.7/0.7.1 release remains gated; no Phase1.0 work begun"
+  ],
+  "phase07_release_gate_evidence": "prior-phase-release-safeguard.json",
+  "final_native_capture": "final08-snapshot.jsonl",
+  "audits": {
+    "preservation_assertions": 1776,
+    "protected_baseline_files": 1743,
+    "known_field_credential_scan": {
+      "source": "final08-report-evidence-scan.json",
+      "files_checked": 26,
+      "findings": 0,
+      "parse_errors": 0,
+      "scope": "Snapshot of Phase08 JSON/JSONL selected by --phase08; not universal secret detection"
+    }
+  }
 }

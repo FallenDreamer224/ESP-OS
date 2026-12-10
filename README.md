@@ -1,6 +1,12 @@
-# ESP OS — Remote PC 0.7
+# ESP OS — Firmware Hub 0.8
 
 ESP OS is a modular ESP32 environment on FreeRTOS with a native Windows PySide6 application. BioSim runs artificial life, inheritance, mutation and resource competition on the ESP32. PixelForge runs 33 deterministic indexed pixel-art algorithms on the ESP32. Windows visualizes and exports their results. FileVault stores small files in internal Flash and supports verified USB/authenticated local TCP transfers. Only the ESP32, a USB data cable and a computer are required.
+
+## Firmware Hub
+
+Open START_ESP_OS.bat → Firmware Hub for local USB firmware management. Import the reviewed recovery/phase08/manifest.json or an explicitly compatible component manifest. Detect the device, review offsets/hashes and confirm locally. Verified private affected-region/NVS/LittleFS backups precede writes. Reconnect after completion; Remote PC stays OFF. ROM recovery and actual interrupted-app0 restoration were physically validated. See [FIRMWARE_HUB.md](docs/FIRMWARE_HUB.md) and [PHASE_0.8_REPORT.md](docs/PHASE_0.8_REPORT.md).
+
+The MCU still runs repair071b0.7.1. Phase0.8 was owner-authorized despite Phase0.7 acceptance debt, tracked for1.0; its original release gate remains unchanged. No Phase0.7 closure is claimed.
 
 ## Remote PC
 
@@ -83,7 +89,7 @@ The original partition CSV and Flash data offsets are unchanged. No migration, a
 .\scripts\upload-core.ps1
 ```
 
-Preserved component images/checksums are in recovery/phase01–06. Never rerun filesystem initialization on this data-bearing device. USB ROM upload is the recovery route; no OTA updater, independent recovery app or rollback guarantee is implemented. Firmware Hub installation remains Phase 0.8.
+Preserved component images/checksums are in recovery/phase01–06. Never rerun filesystem initialization on this data-bearing device. USB ROM upload is the recovery route; no OTA updater, independent recovery app or rollback guarantee is implemented. Firmware Hub installation is available through the native USB page; see FIRMWARE_HUB.md.
 
 The desktop retains dashboard, lifecycle controls, resource graphs, logs, terminal, NVS settings and diagnostics. Pulse/Counter/Contained Failure/Admission Rejection remain framework demonstrations. All eight planned app identities remain registered: FileVault, BioSim, PixelForge, Neural Lab, Image AI and Remote PC work; Firmware Hub and System Center remain explicitly unavailable as standalone apps. Bluetooth stays in the separate diagnostic target. No PSRAM or native-code isolation is assumed.
 

@@ -10,7 +10,7 @@ class FirmwareHubPage(QWidget):
   layout=QVBoxLayout(self);layout.addWidget(QLabel('Firmware Hub · USB only · 4 MiB ESP32 · preserved ESP OS layout'))
   layout.addWidget(QLabel('External firmware can replace ESP OS. No imported code/scripts are executed.\nEvery write needs a preview, local confirmation and verified private backup.'))
   self.library=QListWidget();layout.addWidget(self.library);self.buttons=[]
-  for name,fn in [('Import manifest…',self.import_package),('Export selected…',self.export_package),('Detect device / ROM recovery',lambda:self.start('detect')),('Verified private backup',lambda:self.start('backup')),('Preview and install selected',self.install),('Restore private backup…',self.restore)]:
+  for name,fn in [('Import manifest…',self.import_package),('Export selected…',self.export_package),('Detect device / ROM recovery',lambda:self.start('detect')),('Verified private backup',lambda:self.start('backup')),('Preview and install selected',self.install),('Restore private backup…',self.restore),('View installation history',self.history),('View diagnostic log',self.diagnostics)]:
    b=QPushButton(name);b.clicked.connect(fn);layout.addWidget(b);self.buttons.append(b)
   cancel=QPushButton('Cancel before writing (writes finish verification)');cancel.clicked.connect(worker.firmware_cancel.set);layout.addWidget(cancel)
   self.info=QLabel('Not detected. Existing ESP OS version appears after USB reconnect.');self.info.setWordWrap(True);layout.addWidget(self.info)
@@ -19,6 +19,22 @@ class FirmwareHubPage(QWidget):
  def refresh(self):
   self.library.clear()
   for p in sorted((ROOT/'userdata/firmware-hub/library').glob('*/manifest.json')):self.library.addItem(str(p))
+ def history(self):
+  try:
+   paths=sorted((ROOT/'userdata/firmware-hub').glob('*-history.json'),key=lambda p:p.stat().st_mtime,reverse=True)[:100]
+   self.log.clear()
+   for p in reversed(paths):
+    if p.stat().st_size>65536:continue
+    row=json.loads(p.read_text(encoding='utf-8'))
+    self.log.appendPlainText(json.dumps({k:row.get(k) for k in ['time','operation','status']}))
+   if not paths:self.log.appendPlainText('No installation history yet.')
+  except Exception as e:self.problem(e)
+ def diagnostics(self):
+  try:
+   with (ROOT/'userdata/firmware-hub/diagnostic.log').open('rb') as f:
+    f.seek(0,2);length=f.tell();f.seek(max(0,length-65536));data=f.read(65536)
+   self.log.setPlainText(data.decode('utf-8',errors='replace'))
+  except Exception as e:self.problem(e)
  def selected(self):
   item=self.library.currentItem()
   if not item:raise ValueError('Select an imported package')

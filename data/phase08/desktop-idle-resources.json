@@ -1,0 +1,32 @@
+{
+  "scope": "Actual whole native desktop process after recovery,3s idle sampling. Venv launcher excluded. CPU is raw psutil process percent, not isolated Hub or installer peak.",
+  "samples": [
+    {
+      "CPU_percent": 18.7,
+      "RSS_bytes": 194736128
+    },
+    {
+      "CPU_percent": 3.1,
+      "RSS_bytes": 194736128
+    },
+    {
+      "CPU_percent": 6.2,
+      "RSS_bytes": 194756608
+    },
+    {
+      "CPU_percent": 25.0,
+      "RSS_bytes": 194740224
+    },
+    {
+      "CPU_percent": 6.2,
+      "RSS_bytes": 194740224
+    },
+    {
+      "CPU_percent": 3.1,
+      "RSS_bytes": 194760704
+    }
+  ],
+  "CPU_median_percent": 6.2,
+  "RSS_min_bytes": 194736128,
+  "RSS_max_bytes": 194760704
+}

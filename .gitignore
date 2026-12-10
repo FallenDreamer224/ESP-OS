@@ -11,3 +11,6 @@ userdata/
 
 # Local experimental iteration images; public recovery/phase06 remains tracked.
 recovery/phase07-candidate*/
+
+# Active bounded validation capture; frozen public snapshot is committed.
+data/phase08/final08.jsonl

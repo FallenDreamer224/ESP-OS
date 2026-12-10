@@ -35,3 +35,31 @@ def test_duplicate_sector(package):
 def test_corrupt_binary(package):
  m=json.loads(package.read_text());p=package.parent/m['components'][0]['file'];b=bytearray(p.read_bytes());b[100]^=1;p.write_bytes(b)
  with pytest.raises(ValueError,match='hash'):inspect_manifest(package)
+
+
+def test_persistent_history_and_bounded_diagnostics(qtbot,tmp_path,monkeypatch):
+ import threading
+ from types import SimpleNamespace
+ from PySide6.QtCore import QObject,Signal
+ import desktop.firmware_hub_page as page
+ class Worker(QObject):
+  firmware_progress=Signal(str);firmware_done=Signal(dict)
+  firmware_cancel=threading.Event()
+ monkeypatch.setattr(page,'ROOT',tmp_path)
+ folder=tmp_path/'userdata/firmware-hub';folder.mkdir(parents=True)
+ (folder/'one-history.json').write_text(json.dumps({'time':1,'operation':'install','status':'verified','backup':'private-owner-path'}))
+ (folder/'diagnostic.log').write_text('old-data\n'*10000+'recent-command-result')
+ worker=Worker();widget=page.FirmwareHubPage(worker,SimpleNamespace(disable=lambda reason:None),lambda:{})
+ qtbot.addWidget(widget);widget.history();text=widget.log.toPlainText()
+ assert 'verified' in text and 'private-owner-path' not in text
+ widget.diagnostics();text=widget.log.toPlainText()
+ assert text.endswith('recent-command-result') and len(text)<=65536
+
+
+def test_exclusive_firmware_worker_refuses_competing_commands(qtbot):
+ from desktop.services_worker import ServicesWorker
+ worker=ServicesWorker();worker.firmware_busy=True
+ assert worker.submit(('connect','COM5')) is False
+ assert worker.submit(('request','STATUS')) is False
+ assert worker.commands.empty()
+ assert worker.generation==0

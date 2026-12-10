@@ -1,0 +1,10 @@
+{
+  "before_entries": 27,
+  "after_entries": 27,
+  "changed_entries": 1,
+  "user_entries_equal": true,
+  "boot_metadata_changed": [
+    "boots"
+  ],
+  "scope": "Strict corrected comparator applied offline to the actual physical interruption snapshots; no repeated destructive write"
+}

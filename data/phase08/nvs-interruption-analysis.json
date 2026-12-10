@@ -1,0 +1,20 @@
+{
+  "scope": "Offline written-entry NVS comparison using entry-state bitmap, page order, spans and CRC32; no credentials exported",
+  "source_format": "https://docs.espressif.com/projects/esp-idf/en/v5.1.3/esp32/api-reference/storage/nvs_flash.html",
+  "before_entries": 27,
+  "after_entries": 27,
+  "CRC_checked_before": 27,
+  "CRC_checked_after": 27,
+  "CRC_modes": [
+    "zlibFF"
+  ],
+  "changed_entry_count": 1,
+  "only_boot_metadata_changed": true,
+  "boot_metadata": [
+    {
+      "key": "boots",
+      "before": 124,
+      "after": 125
+    }
+  ]
+}

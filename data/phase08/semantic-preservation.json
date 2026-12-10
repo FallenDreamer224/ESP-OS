@@ -1,0 +1,23 @@
+{
+  "scope": "Before/after actual ROM recovery semantic comparison; credentials/file names stay private",
+  "file_count": 16,
+  "tests": [
+    {
+      "name": "NVS_owner_configuration_preserved",
+      "status": "passed"
+    },
+    {
+      "name": "NVS_network_credentials_preserved_without_export",
+      "status": "passed"
+    },
+    {
+      "name": "existing_FileVault_path_set_preserved",
+      "status": "passed"
+    },
+    {
+      "name": "existing_FileVault_sizes_and_hashes_preserved",
+      "status": "passed"
+    }
+  ],
+  "boot_counters": "Normal boot bookkeeping is allowed to change; configuration/credentials/files are compared separately"
+}

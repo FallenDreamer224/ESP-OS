@@ -1,0 +1,67 @@
+{
+  "scope": "Actual restoration after controlled app0 interruption; NVS raw comparison mismatch retained separately",
+  "tests": [
+    {
+      "name": "private_backup_hash_app0.bin",
+      "status": "passed"
+    },
+    {
+      "name": "private_backup_hash_nvs.bin",
+      "status": "passed"
+    },
+    {
+      "name": "private_backup_hash_littlefs.bin",
+      "status": "passed"
+    },
+    {
+      "name": "private_backup_hash_boot.bin",
+      "status": "passed"
+    },
+    {
+      "name": "private_backup_hash_ota.bin",
+      "status": "passed"
+    },
+    {
+      "name": "fault_preserved_littlefs.bin",
+      "status": "passed"
+    },
+    {
+      "name": "fault_preserved_boot.bin",
+      "status": "passed"
+    },
+    {
+      "name": "fault_preserved_ota.bin",
+      "status": "passed"
+    },
+    {
+      "name": "physical_private_ROM_restore",
+      "status": "passed"
+    },
+    {
+      "name": "restored_approved_core.ino.bin",
+      "status": "passed"
+    },
+    {
+      "name": "restored_approved_core.ino.bootloader.bin",
+      "status": "passed"
+    },
+    {
+      "name": "restored_approved_core.ino.partitions.bin",
+      "status": "passed"
+    },
+    {
+      "name": "restored_approved_boot_app0.bin",
+      "status": "passed"
+    }
+  ],
+  "started": 1796911329.331786,
+  "restoration": {
+    "operation": "restore",
+    "backup": "C:\\Users\\yev\\Documents\\ESP-OS\\backups\\firmware-hub\\e49d272cfb8b4deab59dfd04790c92ef\\backup.json",
+    "pre_restore_backup": "C:\\Users\\yev\\Documents\\ESP-OS\\backups\\firmware-hub\\ac1246ddead7426787dc34a86380561f\\backup.json",
+    "status": "verified",
+    "time": 1796911476.5176885
+  },
+  "finished": 1796911493.0973969,
+  "state": "repair071b restored; healthy-boot and semantic checks follow"
+}

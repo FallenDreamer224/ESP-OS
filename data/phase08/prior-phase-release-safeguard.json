@@ -1,0 +1,7 @@
+{
+  "phase07_complete": false,
+  "gate_source_unchanged_since_checkpoint": true,
+  "gate_rejected_incomplete_summary": true,
+  "reason": "Phase 0.7 is incomplete; retain the validation report without a release",
+  "owner_scope_exception": "Only Phase0.8 development/acceptance authorized; no bypass of Phase0.7 release"
+}

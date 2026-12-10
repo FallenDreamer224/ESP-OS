@@ -1,0 +1,27 @@
+{
+  "scope": "New library import/export and no-write preflight checks; no serial access.",
+  "tests": [
+    {
+      "name": "imported_manifest_revalidated",
+      "status": "passed"
+    },
+    {
+      "name": "export_hashes_equal_import",
+      "status": "passed"
+    },
+    {
+      "name": "incompatible_chip_rejected_before_serial_access",
+      "status": "passed"
+    },
+    {
+      "name": "unknown_layout_rejected_before_serial_access",
+      "status": "passed"
+    },
+    {
+      "name": "corrupt_hash_rejected_before_serial_access",
+      "status": "passed"
+    }
+  ],
+  "serial_calls": 0,
+  "source_image_sha256": "1cee54a5e754522232bc8c94ab619b7262125a138041fc9858a3eb35fcfa2705"
+}

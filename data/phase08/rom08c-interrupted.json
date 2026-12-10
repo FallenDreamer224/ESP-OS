@@ -1,0 +1,27 @@
+{
+  "role": "Physical ROM/no-reset check and controlled actual app0 write interruption; no whole-chip erase or eFuse changes",
+  "tests": [
+    {
+      "name": "owner_entered_ROM_without_automatic_reset",
+      "status": "passed"
+    },
+    {
+      "name": "actual_write_interrupted_after_nonzero_progress",
+      "status": "passed"
+    },
+    {
+      "name": "partial_application_digest_mismatch_observed",
+      "status": "passed"
+    }
+  ],
+  "ROM_identity": {
+    "chip": "ESP32",
+    "revision": 301,
+    "mac": "b4:bf:e9:e7:f6:8c"
+  },
+  "concurrent_serial_open_rejected": true,
+  "private_pre_fault_backup": "C:\\Users\\yev\\Documents\\ESP-OS\\backups\\firmware-hub\\e49d272cfb8b4deab59dfd04790c92ef\\backup.json",
+  "interrupted_progress_address": "0x0001bb98",
+  "process_exit_code": 1,
+  "error": "esptool failed; see private diagnostic log. ROM recovery may be required."
+}

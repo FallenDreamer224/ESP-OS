@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "name": "ESP OS repair071b",
+  "version": "0.7.1",
+  "chip": "esp32",
+  "flash_bytes": 4194304,
+  "layout": "esp-os-4m-v1",
+  "kind": "esp-os",
+  "components": [
+    {
+      "file": "core.ino.bin",
+      "offset": 65536,
+      "size": 1155904,
+      "sha256": "1cee54a5e754522232bc8c94ab619b7262125a138041fc9858a3eb35fcfa2705"
+    },
+    {
+      "file": "core.ino.bootloader.bin",
+      "offset": 4096,
+      "size": 23584,
+      "sha256": "5ec0756f2ef2b3c921799e02d9df74613eb7a3ae37b4c7f668c13390e41433c1"
+    },
+    {
+      "file": "core.ino.partitions.bin",
+      "offset": 32768,
+      "size": 3072,
+      "sha256": "f26d55c34a06f24ed917555cc4608a87f7c2300a6a71e20153d6dd43816e2f18"
+    },
+    {
+      "file": "boot_app0.bin",
+      "offset": 57344,
+      "size": 8192,
+      "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "post_recovery": {
+    "firmware": "0.7.1",
+    "protocol": 1,
+    "uptime_ms": 35053,
+    "boots": 125,
+    "cpu_mhz": 240,
+    "cores": 2,
+    "model": "ESP32-D0WD-V3",
+    "revision": 301,
+    "heap": 260648,
+    "minimum": 210828,
+    "largest": 110580,
+    "heap_total": 331180,
+    "heap_integrity": true,
+    "flash": 4194304,
+    "fs_total": 262144,
+    "fs_used": 155648,
+    "fs_ready": true,
+    "safe_mode": false,
+    "watchdog": true,
+    "reset_reason": 1,
+    "tasks": 10,
+    "loop_stack_highwater": 2816,
+    "wifi": false,
+    "bluetooth": false,
+    "owners": 24,
+    "event_pending": 0,
+    "label": "Phase02Persist",
+    "floor": 65536,
+    "block": 32768
+  },
+  "native_busy_samples": 207,
+  "native_busy_RSS_min_bytes": 194187264,
+  "native_busy_RSS_max_bytes": 210014208,
+  "whole_desktop_post_recovery_idle": {
+    "scope": "Actual whole native desktop process after recovery,3s idle sampling. Venv launcher excluded. CPU is raw psutil process percent, not isolated Hub or installer peak.",
+    "samples": [
+      {
+        "CPU_percent": 18.7,
+        "RSS_bytes": 194736128
+      },
+      {
+        "CPU_percent": 3.1,
+        "RSS_bytes": 194736128
+      },
+      {
+        "CPU_percent": 6.2,
+        "RSS_bytes": 194756608
+      },
+      {
+        "CPU_percent": 25.0,
+        "RSS_bytes": 194740224
+      },
+      {
+        "CPU_percent": 6.2,
+        "RSS_bytes": 194740224
+      },
+      {
+        "CPU_percent": 3.1,
+        "RSS_bytes": 194760704
+      }
+    ],
+    "CPU_median_percent": 6.2,
+    "RSS_min_bytes": 194736128,
+    "RSS_max_bytes": 194760704
+  },
+  "image_sha256": "1cee54a5e754522232bc8c94ab619b7262125a138041fc9858a3eb35fcfa2705",
+  "linked_firmware_bytes": 1155752,
+  "image_bytes": 1155904,
+  "static_globals_bytes": 56616,
+  "firmware_changed": false
+}

@@ -139,3 +139,10 @@
 ## Phase 0.8 owner authorization
 
 The owner explicitly authorizes Firmware Hub development despite remaining Phase0.7 acceptance coverage. The older prohibition on beginning0.8 is superseded by this instruction. Keep Phase0.7/0.7.1 formally OPEN and their release gate unchanged. Carry outstanding100-action/category, physical Wi-Fi/USB/STOP/release/fresh-consent coverage to Phase1.0. No fabricated completion commit or successful Phase0.7 package. Preserve repair071b and the existing partition map; Firmware Hub is a host USB application, with no network flashing endpoints.
+
+## Phase 0.8 validated scope and Phase1.0 debt
+
+- Owner explicitly authorized0.8 despite incomplete0.7 evidence. Preserve the Phase0.7 release gate and outstanding physical/input coverage for Phase1.0; development checkpoints never certify it.
+- Firmware Hub is a desktop USB/ROM tool; no network endpoint, startup flashing, imported script execution, arbitrary layout migration, erase-chip, autoformat or security/eFuse changes. Keep repair071b0.7.1 and the existing partition map.
+- Require exact component metadata/hashes and explicit local preview/consent. Normal install writes app0 only after verified private snapshots and unchanged protected-component checks. Restore is explicit, same-device and backed up first; cancellation during writes is deferred through verification, not atomic rollback.
+- Preserve actual failed attempts. NVS user entries must match; only typed boots/booting in esp-os-core may differ across boot transitions. Never relabel missing credentials/file comparisons as preserved data.

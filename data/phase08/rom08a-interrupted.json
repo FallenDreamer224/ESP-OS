@@ -1,0 +1,5 @@
+{
+  "role": "Physical ROM/no-reset check and controlled actual app0 write interruption; no whole-chip erase or eFuse changes",
+  "tests": [],
+  "error": "Failed to connect to Espressif device: No serial data received.\nFor troubleshooting steps visit: https://docs.espressif.com/projects/esptool/en/latest/troubleshooting.html"
+}
