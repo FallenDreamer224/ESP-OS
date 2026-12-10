@@ -1,0 +1,43 @@
+{
+  "status": "sources installed; not yet physically validated",
+  "previous_binary": {
+    "boot_app0.bin": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0",
+    "core.ino.bin": "c6189d2f415d8e461a2d7b9686868869ab795c08757a418bbe76365feb29442c",
+    "core.ino.bootloader.bin": "5ec0756f2ef2b3c921799e02d9df74613eb7a3ae37b4c7f668c13390e41433c1",
+    "core.ino.merged.bin": "c26d1865e79379eed7a509f236a60eda02a0e12c173511c8b3af4bde32ed219f",
+    "core.ino.partitions.bin": "f26d55c34a06f24ed917555cc4608a87f7c2300a6a71e20153d6dd43816e2f18"
+  },
+  "previous_sources": {
+    "desktop/remote_agent.py": "1f214b5a3b0f9b4242c82f1714bf3d7e07d49f7f665f7f2a7e5abd5755cb0b6f",
+    "desktop/remote_guard_link.py": "35c80ed05c9a57a532165e3680b5ae34fd43c7797653a6c863977c5b47cc77df",
+    "desktop/remote_windows.py": "a16c3d16c588ea4282fc18496b514c77f663add80b32d61f09c2fd00f565d4d1",
+    "firmware/core/remote_pc.cpp": "179d487440b99ef091a150e9a9386b80ad9522e3122608a2c504469166c68b53",
+    "firmware/core/remote_pc.h": "903e5cfac59ed6ea248b0a271a2176d409e6b119b4a56a102e71bcff1d079fd4",
+    "firmware/core/remote_http.cpp": "59bf664bdb0cd3723d3c25752a106e27ee3ed540d150a01857e1e0a3cc92a449",
+    "firmware/core/remote_stream.cpp": "1a76905e1693d207594a131d23998e4bef9eadbf568709afc0aa2dd555de465a",
+    "firmware/core/protocol.cpp": "aad2d0ac2307e1c10428fefd4518470410353082a830cf60f2d0911458651fa7",
+    "firmware/core/system.cpp": "5ec244ec7fe9471b9d7208d8f006e6de6fbd1fab03eedd00c8795559ae3982c8",
+    "firmware/core/remote_web/controller.js": "f7f8732a9698cca3167bb16bb637b54df1e3186c6dd0e68293db81eb3d5860ce",
+    "firmware/core/remote_web/controller.html": "7bb977b6c93ca9fce283c14086227799d788e9cce730105483a66bf889dd62c1"
+  },
+  "installed_sources": {
+    "desktop/remote_agent.py": "6a10beb6346aa027a4a117760ec8090f26685df7d61aee92175d8cf03ac71c73",
+    "desktop/remote_diagnostics.py": "65119c54d488979160f1e75c812b5fed884d3bb2878ee4c8288e76a5eb6d51b9",
+    "desktop/remote_guard_link.py": "daae0145e2af00ea433b3acf40879c961bd55237747c05cc738efc43564145c7",
+    "desktop/remote_windows.py": "92afcfef4174143b351c63fe3512077b0776be75a1d9833835f9eee9eee526ef",
+    "firmware/core/remote_diagnostics.h": "81139d1317bc0b9bcd33edaf1ba65d77d7ade1473baf71eed6281ca87c6ab4f6",
+    "firmware/core/remote_pc.cpp": "ea3c6f302d49f1df76dce07f9e77a879b3d37572463d63be5c6e7ba7b4ce369e",
+    "firmware/core/remote_pc.h": "19ba43ac46321e7b438e503c1141a4313c9dde6b6b0dfbe6e79d25a645d197d2",
+    "firmware/core/remote_http.cpp": "3e117786b6f9ea13d88503e979f5913899c2410702ed14b74c97838b43c74802",
+    "firmware/core/remote_stream.cpp": "e491c27b47470648feac1ea1ca53e322ddb6661fb2fd44cbc6965d8c04f16eeb",
+    "firmware/core/protocol.cpp": "20315af791a61237dd995897296849a2a46304bb6c7bbfd91d297651935ce8ff",
+    "firmware/core/system.cpp": "5678464951293601924639defc3f15e6a65a8a6a8d0ba6509d7cc963faf27375",
+    "firmware/core/remote_web/controller.js": "c5ac2becda3e8da42d5c70dadf5b92ee22b7f758eea5beb5c1549efd148b427c",
+    "firmware/core/remote_web/controller.html": "463f9de9bf23f0a39ab4e272353475b0ec39ecd502ee5d436cef086d1896d1d7",
+    "tests/test_remote071.py": "9d54ed0193cb584e71efe5699d0583d74fa23640a3a618a9b85214ebac867f13",
+    "tests/test_remote071_diagnostics.py": "d604b8ef6aa1ced632df7aa430195951d5ed41bf6a453171e5ae10fe56fa06f3"
+  },
+  "network_changes": false,
+  "safety_deadline_changes": false,
+  "recovery": "C:\\Users\\yev\\Documents\\ESP-OS\\recovery\\phase07-candidate11ap20"
+}

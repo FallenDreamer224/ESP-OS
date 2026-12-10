@@ -1,0 +1,111 @@
+{
+  "tests": [
+    {
+      "name": "physical_0.7.1_negotiation",
+      "status": "passed"
+    },
+    {
+      "name": "healthy_default_OFF_boot",
+      "status": "passed"
+    },
+    {
+      "name": "bounded_diagnostic_state_and_default_OFF",
+      "status": "passed"
+    },
+    {
+      "name": "diagnostic_arity_enforced",
+      "status": "passed"
+    }
+  ],
+  "role": "Actual physical ESP32 USB smoke of installed repair; no Windows input or laptop network changes",
+  "firmware": "0.7.1",
+  "boot": {
+    "firmware": "0.7.1",
+    "protocol": 1,
+    "uptime_ms": 92239,
+    "boots": 112,
+    "cpu_mhz": 240,
+    "cores": 2,
+    "model": "ESP32-D0WD-V3",
+    "revision": 301,
+    "heap": 280308,
+    "minimum": 250620,
+    "largest": 110580,
+    "heap_total": 331180,
+    "heap_integrity": true,
+    "flash": 4194304,
+    "fs_total": 262144,
+    "fs_used": 155648,
+    "fs_ready": true,
+    "safe_mode": false,
+    "watchdog": true,
+    "reset_reason": 1,
+    "tasks": 7,
+    "loop_stack_highwater": 4796,
+    "wifi": false,
+    "bluetooth": false,
+    "owners": 24,
+    "event_pending": 0,
+    "label": "Phase02Persist",
+    "floor": 65536,
+    "block": 32768
+  },
+  "idle_remote": {
+    "enabled": false,
+    "active": false,
+    "pending": 0,
+    "session": 0,
+    "permissions": 0,
+    "host_online": false,
+    "controller_online": false,
+    "queued": 0,
+    "capacity": 8,
+    "queue_bytes": 2144,
+    "accepted": 0,
+    "aggregated": 0,
+    "dropped": 0,
+    "acked": 0,
+    "last_ack": 0,
+    "reason": "USB_session_changed",
+    "heap": 211408,
+    "minimum": 210872,
+    "largest": 110580,
+    "stack": 3452,
+    "grant_remaining_ms": 0,
+    "controller_age_ms": 92749,
+    "host_age_ms": 92749
+  },
+  "diagnostics": {
+    "schema": 1,
+    "clock_ms": 92770,
+    "session": 0,
+    "count": 0,
+    "overwritten": 0,
+    "queue_high": 0,
+    "queue_max_ms": 0,
+    "ack_max_ms": 0,
+    "handler_max_us": 0,
+    "receive_max_ms": 0,
+    "send_max_ms": 0,
+    "tick_gap_max_ms": 38,
+    "controller_gap_max_ms": 0,
+    "browser_reported": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "samples": []
+  }
+}

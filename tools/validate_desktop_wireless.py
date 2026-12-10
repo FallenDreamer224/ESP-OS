@@ -1,4 +1,9 @@
 """Physical desktop USB-to-TCP transfer and automatic reconnection acceptance."""
+
+if __name__ == '__main__':
+    from network_policy import block_laptop_wifi_changes
+    block_laptop_wifi_changes()
+
 import hashlib,json,re,subprocess,sys,tempfile,threading,time
 from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]))

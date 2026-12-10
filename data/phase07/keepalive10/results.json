@@ -1,0 +1,241 @@
+{
+  "role": "Actual ESP32 AP/USB persistent HTTP and competing idle socket probe; no authorization/OS input",
+  "build": {
+    "boot_app0.bin": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0",
+    "core.ino.bin": "3bbfd4a94291aa50062944d3f77339ee7e6c62b5e31f88f2bea5888d7b478518",
+    "core.ino.bootloader.bin": "5ec0756f2ef2b3c921799e02d9df74613eb7a3ae37b4c7f668c13390e41433c1",
+    "core.ino.merged.bin": "2a20e72484f6a21b9d0336dcdf0ba65f485b825d85726e57b667b9ff3e209290",
+    "core.ino.partitions.bin": "f26d55c34a06f24ed917555cc4608a87f7c2300a6a71e20153d6dd43816e2f18"
+  },
+  "tests": [
+    {
+      "name": "start_wifi",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "start_remote-pc",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "persistent_response_0",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "explicit_response_length_0",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "response_reuses_connection_0",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "persistent_response_1",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "explicit_response_length_1",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "response_reuses_connection_1",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "persistent_response_2",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "explicit_response_length_2",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "response_reuses_connection_2",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "persistent_response_3",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "explicit_response_length_3",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "response_reuses_connection_3",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "persistent_response_4",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "explicit_response_length_4",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "response_reuses_connection_4",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "persistent_response_5",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "explicit_response_length_5",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "response_reuses_connection_5",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "persistent_response_6",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "explicit_response_length_6",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "response_reuses_connection_6",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "persistent_response_7",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "explicit_response_length_7",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "response_reuses_connection_7",
+      "status": "passed",
+      "detail": null
+    }
+  ],
+  "latencies_ms": [
+    268.6070000054315,
+    1029.6549000049708,
+    401.2914000049932,
+    116.36909999651834,
+    170.05349999817554,
+    2086.8000000045868,
+    277.0621000090614,
+    2565.239499992458
+  ],
+  "http_before": {
+    "accepted": 0,
+    "idle_expired": 0,
+    "partial_expired": 0,
+    "requests": 0,
+    "rejected": 0,
+    "send_failed": 0,
+    "last_wait_ms": 0,
+    "last_handler_us": 0,
+    "max_handler_us": 0,
+    "last_status": 0,
+    "last_endpoint": 0,
+    "sockets": 0,
+    "max_sockets": 0,
+    "socket_limit": 4,
+    "waiting_expired": 0,
+    "active_idle_expired": 0
+  },
+  "scan_request_code": 0,
+  "join_wait_seconds": 0.7428300000028685,
+  "post_join_settle_seconds": 8,
+  "owner_ap_joined": true,
+  "AP": {
+    "ssid": "ESP-OS-Core",
+    "active": true,
+    "ip": "192.168.4.1",
+    "clients": 1,
+    "port": 7341,
+    "mode": "access_point",
+    "tls": false
+  },
+  "AP_ping": {
+    "returncode": 0,
+    "output": "\nPinging 192.168.4.1 with 32 bytes of data:\nReply from 192.168.4.1: bytes=32 time=26ms TTL=64\nReply from 192.168.4.1: bytes=32 time=247ms TTL=64\nReply from 192.168.4.1: bytes=32 time=257ms TTL=64\nReply from 192.168.4.1: bytes=32 time=189ms TTL=64\n\nPing statistics for 192.168.4.1:\n    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),\nApproximate round trip times in milli-seconds:\n    Minimum = 26ms, Maximum = 257ms, Average = 179ms\n"
+  },
+  "TCP_connect_ms": 1548.1372000067495,
+  "original_network_restored": true,
+  "restore_wait_seconds": 0.6299165999953402,
+  "temporary_profile_removed": true,
+  "error": "TimeoutError('timed out')",
+  "failure_http": {
+    "accepted": 1,
+    "idle_expired": 1,
+    "partial_expired": 0,
+    "requests": 9,
+    "rejected": 0,
+    "send_failed": 0,
+    "last_wait_ms": 2680,
+    "last_handler_us": 2657,
+    "max_handler_us": 3844,
+    "last_status": 200,
+    "last_endpoint": 4,
+    "sockets": 0,
+    "max_sockets": 1,
+    "socket_limit": 4,
+    "waiting_expired": 0,
+    "active_idle_expired": 1
+  },
+  "failure_hardware": {
+    "firmware": "0.7.0",
+    "protocol": 1,
+    "uptime_ms": 40238,
+    "boots": 100,
+    "cpu_mhz": 240,
+    "cores": 2,
+    "model": "ESP32-D0WD-V3",
+    "revision": 301,
+    "heap": 207720,
+    "minimum": 195312,
+    "largest": 110580,
+    "heap_total": 331500,
+    "heap_integrity": true,
+    "flash": 4194304,
+    "fs_total": 262144,
+    "fs_used": 155648,
+    "fs_ready": true,
+    "safe_mode": false,
+    "watchdog": true,
+    "reset_reason": 1,
+    "tasks": 12,
+    "loop_stack_highwater": 4796,
+    "wifi": true,
+    "bluetooth": false,
+    "owners": 2106,
+    "event_pending": 0,
+    "label": "Phase02Persist",
+    "floor": 65536,
+    "block": 32768
+  }
+}

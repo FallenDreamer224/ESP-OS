@@ -1,0 +1,14 @@
+✔ continuous pointer input has one coalesced unsent movement and stops at release (4.9358ms)
+✔ queued clicks are bounded and never execute after their local deadline (1.4177ms)
+✔ uncertain action failure stops the channel without resending (2.0168ms)
+✔ idle controller sends a lightweight heartbeat (0.7637ms)
+✔ an unsent Down followed by Up is cancelled locally (0.779ms)
+✔ release is admitted even when ordinary action slots are full (0.3697ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 82.1801

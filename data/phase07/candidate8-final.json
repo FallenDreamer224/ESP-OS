@@ -1,0 +1,92 @@
+{
+  "tests": [
+    {
+      "name": "physical_boot_app0.bin_matches",
+      "status": "passed"
+    },
+    {
+      "name": "physical_core.ino.bin_matches",
+      "status": "passed"
+    },
+    {
+      "name": "physical_core.ino.partitions.bin_matches",
+      "status": "passed"
+    },
+    {
+      "name": "physical_core.ino.bootloader.bin_matches",
+      "status": "passed"
+    },
+    {
+      "name": "verified_binary_boots_healthy",
+      "status": "passed"
+    }
+  ],
+  "components": [
+    {
+      "name": "boot_app0.bin",
+      "offset": "0xe000",
+      "bytes": 8192,
+      "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0",
+      "log": "phase07-candidate8-final-components.txt"
+    },
+    {
+      "name": "core.ino.bin",
+      "offset": "0x10000",
+      "bytes": 1130816,
+      "sha256": "3bbfd4a94291aa50062944d3f77339ee7e6c62b5e31f88f2bea5888d7b478518",
+      "log": "phase07-candidate8-final-components.txt"
+    },
+    {
+      "name": "core.ino.partitions.bin",
+      "offset": "0x8000",
+      "bytes": 3072,
+      "sha256": "f26d55c34a06f24ed917555cc4608a87f7c2300a6a71e20153d6dd43816e2f18",
+      "log": "phase07-candidate8-final-components.txt"
+    },
+    {
+      "name": "core.ino.bootloader.bin",
+      "offset": "0x1000",
+      "bytes": 23584,
+      "sha256": "5ec0756f2ef2b3c921799e02d9df74613eb7a3ae37b4c7f668c13390e41433c1",
+      "log": "phase07-candidate8-final-components.txt"
+    }
+  ],
+  "build": {
+    "boot_app0.bin": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0",
+    "core.ino.bin": "3bbfd4a94291aa50062944d3f77339ee7e6c62b5e31f88f2bea5888d7b478518",
+    "core.ino.bootloader.bin": "5ec0756f2ef2b3c921799e02d9df74613eb7a3ae37b4c7f668c13390e41433c1",
+    "core.ino.merged.bin": "2a20e72484f6a21b9d0336dcdf0ba65f485b825d85726e57b667b9ff3e209290",
+    "core.ino.partitions.bin": "f26d55c34a06f24ed917555cc4608a87f7c2300a6a71e20153d6dd43816e2f18"
+  },
+  "after": {
+    "firmware": "0.7.0",
+    "protocol": 1,
+    "uptime_ms": 629,
+    "boots": 104,
+    "cpu_mhz": 240,
+    "cores": 2,
+    "model": "ESP32-D0WD-V3",
+    "revision": 301,
+    "heap": 280628,
+    "minimum": 250940,
+    "largest": 110580,
+    "heap_total": 331500,
+    "heap_integrity": true,
+    "flash": 4194304,
+    "fs_total": 262144,
+    "fs_used": 155648,
+    "fs_ready": true,
+    "safe_mode": false,
+    "watchdog": true,
+    "reset_reason": 1,
+    "tasks": 7,
+    "loop_stack_highwater": 4796,
+    "wifi": false,
+    "bluetooth": false,
+    "owners": 24,
+    "event_pending": 0,
+    "label": "Phase02Persist",
+    "floor": 65536,
+    "block": 32768
+  }
+}

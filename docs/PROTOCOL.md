@@ -1,4 +1,4 @@
-# Protocol 1 — Phase 0.5 extensions
+# Protocol 1 — Core and application extensions
 
 Core commands and framing below remain supported. The production firmware version is 0.5.0. HELLO additionally advertises filevault, chunk64 and net_rotation. The parser's token buffers were redesigned within the unchanged 192-byte frame: up to 80 bytes in arg1 and 129 in arg2, subject to the total frame limit and strict command validation. Request IDs remain positive uint32 values; the host wraps only between completed requests. Responses remain capped at 4096 bytes.
 
@@ -146,3 +146,61 @@ Firmware 0.6.0 advertises image_ai within Protocol 1. Existing 192-byte requests
 Embedded bounds: dimensions64–1024 multiples8, steps1–100, batch1–2, uint32seed, TTL10–600 seconds. The conservative host preset further limits each dimension512 and batch1. Full queue returns E_QUEUE_FULL; duplicate reference E_EXISTS; bad transitions E_STATE; owner/session mismatch E_OWNER; unsafe memory E_RESOURCE. Submitted requires backend ON. No full prompts/workflows/images travel to the device. Terminal completion carries an output SHA.
 
 Valid paths are queued→submitted→running→completed, queued→cancelled, submitted/running→cancelled only after cancel request/ack, nonterminal→failed/interrupted and interrupted→submitted only through matching IA_RECON. Direct submitted→completed is permitted when cache/history completes before a running event. Repeated submitted is rejected. HELLO/disconnect interrupts live records/unbinds; service restart clears queue and changes epoch. Stable host references prevent numeric-ID reuse from mutating a different job. Host state is reconciliation evidence, not a substitute for the physical queue.
+
+## Remote PC extension (firmware 0.7.0)
+
+Protocol 1 retains its 192-byte requests, 4,096-byte responses, IDs and finite deadlines. Generic TCP credentials never authorize PC control. These RP commands are **USB only**. Host-owned operations require the same serial session and independent 32-lowercase-hex host capability. RP_STATUS/RP_HTTP contain no credentials. Never automatically retry an uncertain RP mutation.
+
+| Command | Arguments / semantics |
+| --- | --- |
+| RP_STATUS | No arguments; state, nonsecret IDs, mask/liveness, queue counters, reason and memory/stack |
+| RP_ENABLE | `hostKey mask,ttlSeconds`; mask1–63, ttl60–900, AP active; clears old grant/catalog; returns single-use code with fixed60s life |
+| RP_POLL | `hostKey`; host heartbeat and at most one pending action delivered once |
+| RP_TICK | Negotiated `remote_tick`: `hostKey -` or `hostKey actionId,result`; ACK before next delivery, heartbeat, compact result |
+| RP_DIAG | Negotiated `remote_diag`; no arguments; USB-only bounded schema1 numeric pipeline diagnostics |
+| RP_HTTP | No arguments; bounded parser/socket/send/timing counters, nested `stream` and read-only `radio` |
+| RP_ALLOW | `hostKey pendingId,mask,ttlSeconds`; matching local approval, enabled subset, ttl30–900; returns session/lifetime |
+| RP_REVOKE | `hostKey`; release/discard authorization; Windows also releases locally |
+| RP_ACK | `hostKey actionId,result`; OK/E_PERMISSION/E_INPUT/E_TARGET/E_FAILSAFE/E_CANCELLED/E_EXEC/E_EXPIRED; failed input revokes |
+| RP_APP | `hostKey id8hex:label`; max8, label1–32 ASCII alnum/underscore/hyphen; no path/arguments |
+| RP_TELEM | `hostKey` then12 signed numeric CSV values; negative means unavailable |
+
+Telemetry indices: CPU tenth-percent, RAM usedMiB, RAM availableMiB, system-drive used tenth-percent, uptimeSeconds, batteryPercent, GPU utilizationPercent, GPU usedMiB, GPU totalMiB, actual volumePercent, whole ESP OS process CPU tenth-percent and RSSMiB. No private titles/paths or playback metadata are sent.
+
+`RP_TICK` data has exactly `{f,p,s,c,r,t,q,x,v}`: flags(enabled bit1/active bit2), pending ID, session, capability mask, safe reason, grant ms remaining, queue count, last ACK and next action. `v` is null or `[id,session,payload,age_ms]`. The desktop validates all fields and redacts `v[2]` in evidence. A syntactically valid late ACK after revocation may be discarded without incrementing ACK counters so the host sees OFF. Duplicate ACK while enabled returns E_STATE. Negotiate before enable; no uncertain fallback/resend.
+
+### HTTP pairing and shared coordinator
+
+AP port7342 requires exact Host `192.168.4.1:7342`; POST Origin exactly `http://192.168.4.1:7342`. GET `/`, `/style.css`, `/app.js` serve public program-Flash assets without secrets. POST `/hello` returns state/tlsfalse. `/pair` body `code nonce32hex` creates an IP/nonce-owned pending request; `/claim` body nonce returns waiting until matching local approval, then one volatile token once. Wrong/expired/used codes have three-attempt bounds. The generic TCP token is unrelated.
+
+Authenticated POST `/beat`, `/status`, `/action`, `/cancel`, `/disconnect` use `Authorization: Bearer token32hex` and body `exactNextSequence [payload]`. Sequence starts1 and increases exactly. `/beat` has no payload and returns `ok`/grant milliseconds remaining. `/status` returns permitted numeric telemetry, sample age, grant/heartbeat ages and catalog IDs/labels. `/action` uses independently checked grammar, returns action ID or error. `/cancel` accepts a pending ID; delivered OS effects cannot be undone. `/disconnect` revokes. No URL credentials or CORS are supported.
+
+### Active WebSocket profile
+
+After claim, the current controller opens `ws://192.168.4.1:7342/stream`. Upgrade requires exact Host/Origin, version13, valid16-byte base64 key and protocols `esp-os-remote-v1, auth.<token32hex>`. The live granted token must match IP. The server echoes **only** `esp-os-remote-v1`. Pair/claim remain HTTP; the stream does not grant consent or resume a previous session.
+
+Client application frames are masked, unfragmented FIN text with RSV0 and at most160 ASCII bytes. Grammar is `sequence route [payload]`, with positive uint32 sequence and the same five authenticated routes. Example without credentials: `1 /action move:1,-1`. Payload validation, ownership, exact sequence and capabilities use the same coordinator as HTTP. Text payload characters are hex encoded by the action grammar. Server text is `{ "n": sequence, "data": <coordinator reply> }`; replies remain ordered/correlated. At most two browser replies are pending, allowing an independent beat while one main response waits. There is no reconnect, HTTP fallback or action replay.
+
+The single stream shares the four-socket total. Fixed RX169 bytes; masked controls<=125 bytes; only text/close/ping/pong accepted. Binary/fragmented/reserved/nonminimal/oversized/invalid frames fail closed. Close status/reason UTF-8 is validated. Incoming frame rate is at most64/s; action rate independently24/s. Shared HTTP arena TX<=2048 bytes, nonblocking drain<=512 bytes,500ms TX lifetime; partial RX800ms. Browser stream open/reply/receive watchdogs remain2000ms. CSP permits the exact local WS origin. No TLS/compression/extensions or complete general-purpose WebSocket-server compatibility is claimed.
+
+`RP_HTTP.stream` reports active/opened/frames/rejected/send_failed/partial_expired/closed/pending_bytes. `radio` reports channel, bandwidth enum(1=20MHz/2=40MHz), max TX-power setting in quarter-dBm, station-power-save enum, client count and RSSI or null. It excludes MACs/passwords. Station power-save is not evidence of AP sleeping, and a power setting is not a measured RF emission.
+
+### Bounds and errors
+
+Masks: Mouse1/Keyboard2/Media4/Presentation8/Launcher16/Telemetry32. Queue8; individual movement±128/adjacent aggregation±256; scroll±5; text1–48 UTF-8 bytes encoded as hex; local launcher IDs only. Main browser actions<=20/s, one coalesced unsent movement and four unsent discrete actions; stale motion250ms/action500ms are discarded. See REMOTE_PC.md for supported input profiles.
+
+Host heartbeat1.5s/controller2.5s/action-or-ACK1s, independent Windows lease1.2s, pairing60s/pending30s. Grants30–900s; desktop300s. Held modifier750ms/button2s with independent visible release guard. Storage mutation revokes before writing. Expiry reasons include `grant_expired`, `controller_timeout`, `host_heartbeat_expired`, `queued_action_expired`, `ack_expired`; transport failure also revokes. None of these limits was expanded by the transport repair.
+
+Errors include E_USB_ONLY, E_SERVICE, E_BUSY, E_OWNER, E_EXPIRED, E_VALUE/E_INPUT, E_DISABLED, E_PAIR, E_REPLAY, E_AUTH, E_ACTION, E_PERMISSION, E_RATE, E_QUEUE_FULL and E_STATE. HTTP framing/origin rejection uses non200/E_HTTP. A returned action ID means admission; an embedded ACK records the host result, not proof of an external application's semantic outcome.
+
+The owner topology prohibits laptop/AP switching; all laptop communication for current validation uses USB and actual AP control uses the phone. See REMOTE_PC_SECURITY.md and PHASE_0.7_REPORT.md.
+
+### Phase 0.7.1 pipeline diagnostics
+
+HELLO advertises `remote_diag`. RP_DIAG is USB-only and accepts no arguments. Its strict schema1 fields are `schema,clock_ms,session,count,overwritten,queue_high,queue_max_ms,ack_max_ms,handler_max_us,receive_max_ms,send_max_ms,tick_gap_max_ms,controller_gap_max_ms,browser_reported,samples`. All counters/clocks are uint32; count is cumulative since enable and the retained sample count is min(count,8). Samples are at most eight rows `[seq,route,rx_ms,action_id,queue_ms,delivered_ms,acked_ms,handler_us,tx_ms,flags]`; routes0beat/1action/2status/3cancel/4disconnect; flags1admitted/2delivered/4acked/8replyqueued/16sent. When sent flag16 is set, tx_ms is elapsed queue-to-drain time; before that flag it is the device queue clock. It is not a network-delivery confirmation. Overwrite counters expose bounded history loss. RP_TICK stays unchanged.
+
+Authenticated presence frames optionally include a fixed15-uint32 CSV metric vector; claim advertises diagnostics1. `browser_reported` order: lastReplySeq; lifetimeReplySamples; RTTmedianUs,p95Us,maxUs; exactAckObservations; requestStartToObservedAckMedianUs,p95Us,maxUs; eventLoopMaxDelayMs; localQueueHigh; coalesced; localDroppedStale; unobservedAckSamples; pendingReplyHigh. Replies expose `last_ack`. Browser latency quantiles cover only the retained last256 samples (median middle average, nearest-rank p95), not the full lifetime count. Exact ACK observations must match the ID actually reported; older/cancelled IDs are not counted as executed. The fields are diagnostic, not authorization. No clock synchronization is claimed: compare durations within a clock and correlate IDs, never subtract host/browser/device timestamps.
+
+## Phase 0.8 Firmware Hub
+
+Native Firmware Hub is implemented in desktop/firmware_hub.py and firmware_hub_page.py with serialized ServicesWorker ownership. No network firmware command or embedded resource allocation was added; repair071b/Protocol1 and partition map remain unchanged. Read docs/FIRMWARE_HUB.md (or FIRMWARE_HUB.md from docs) and PHASE_0.8_REPORT.md for the current IN PROGRESS physical acceptance status. Owner authorizes this phase despite outstanding Remote PC coverage tracked for Phase1.0; existing Phase0.7 release gates remain enforced.

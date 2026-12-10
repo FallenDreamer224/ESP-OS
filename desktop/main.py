@@ -1,4 +1,6 @@
 from .image_ai_page import ImageAIPage
+from .remote_page import RemotePage
+from .firmware_hub_page import FirmwareHubPage
 """Native PySide6 ESP OS management foundation. Live hardware only; no mock feed."""
 from collections import deque
 import json
@@ -61,8 +63,8 @@ class Window(QMainWindow):
         self.worker=worker or DeviceWorker()
         self.setStyleSheet(STYLE)
         shell=QWidget();self.setCentralWidget(shell);layout=QHBoxLayout(shell);layout.setContentsMargins(0,0,0,0);layout.setSpacing(0)
-        side=QWidget();side.setFixedWidth(220);sl=QVBoxLayout(side);brand=QLabel('◈  ESP OS');brand.setObjectName('brand');sl.addWidget(brand);sl.addWidget(QLabel('CORE 0.6  /  LOCAL FIRST'))
-        self.nav=QListWidget();names=['Overview','Applications','System logs','Serial terminal','Settings','Diagnostics','Neural Lab','BioSim','PixelForge','Image AI','FileVault','Remote PC · planned','Firmware Hub · planned','System Center · planned','Wireless services'];self.nav.addItems(names);sl.addWidget(self.nav);sl.addWidget(QLabel('FreeRTOS foundation\nUSB recovery available'));layout.addWidget(side)
+        side=QWidget();side.setFixedWidth(220);sl=QVBoxLayout(side);brand=QLabel('◈  ESP OS');brand.setObjectName('brand');sl.addWidget(brand);sl.addWidget(QLabel('CORE 0.7  /  LOCAL FIRST'))
+        self.nav=QListWidget();names=['Overview','Applications','System logs','Serial terminal','Settings','Diagnostics','Neural Lab','BioSim','PixelForge','Image AI','FileVault','Remote PC','Firmware Hub','System Center · planned','Wireless services'];self.nav.addItems(names);sl.addWidget(self.nav);sl.addWidget(QLabel('FreeRTOS foundation\nUSB recovery available'));layout.addWidget(side)
         body=QWidget();bl=QVBoxLayout(body);bl.setContentsMargins(26,22,26,22);bl.setSpacing(16);layout.addWidget(body)
         header=QHBoxLayout();self.heading=QLabel('System overview');self.heading.setObjectName('title');header.addWidget(self.heading);header.addStretch();self.link=QLabel('●  DISCONNECTED');header.addWidget(self.link);bl.addLayout(header)
         connect=QHBoxLayout();self.port=QComboBox();self.port.setMinimumWidth(155);self.port.addItem('Auto-detect',None);connect.addWidget(self.port)
@@ -81,12 +83,14 @@ class Window(QMainWindow):
         for text,cmd in [('Check LittleFS read/write','FS_CHECK'),('Refresh telemetry','STATUS'),('Enter safe mode','SAFE ON'),('Clear safe mode','SAFE CLEAR')]:
             button=QPushButton(text);button.clicked.connect(lambda checked=False,c=cmd:self.request(c));dl.addWidget(button)
         self.pages.addWidget(diagnostic)
-        future=QWidget();fl=QVBoxLayout(future);self.future_title=QLabel();self.future_title.setObjectName('title');fl.addStretch();fl.addWidget(self.future_title);fl.addWidget(QLabel('Planned application · not implemented in Phase 0.6\nNo service or resource allocation is activated by this page.'));fl.addStretch();self.pages.addWidget(future)
+        future=QWidget();fl=QVBoxLayout(future);self.future_title=QLabel();self.future_title.setObjectName('title');fl.addStretch();fl.addWidget(self.future_title);fl.addWidget(QLabel('Planned application · not implemented in Phase 0.7\nNo service or resource allocation is activated by this page.'));fl.addStretch();self.pages.addWidget(future)
         self.vault_page=VaultPage(self.worker,self.request,lambda:self.online);self.pages.addWidget(self.vault_page);self.wireless_page=WirelessPage(self.worker,self.request);self.pages.addWidget(self.wireless_page)
         self.bio_page=BioSimPage(self.worker,self.request,lambda:self.online);self.pages.addWidget(self.bio_page)
         self.pixel_page=PixelForgePage(self.worker,self.request,lambda:self.online);self.pages.addWidget(self.pixel_page)
         self.neural_page=NeuralLabPage(self.worker,lambda:self.online);self.pages.addWidget(self.neural_page)
         self.image_page=ImageAIPage(self.worker,lambda:self.online);self.pages.addWidget(self.image_page)
+        self.remote_page=RemotePage(self.worker);self.pages.addWidget(self.remote_page)
+        self.firmware_page=FirmwareHubPage(self.worker,self.remote_page.agent,lambda:self.current_status);self.pages.addWidget(self.firmware_page)
         self.notice=QLabel('Ready · select Connect device');self.notice.setObjectName('muted');self.notice.setWordWrap(True);bl.addWidget(self.notice)
         self.nav.currentRowChanged.connect(self.navigate);self.nav.setCurrentRow(0)
         self.worker.connection.connect(self.connection);self.worker.status.connect(self.update_status);self.worker.applications.connect(self.update_apps);self.worker.logs.connect(self.update_logs);self.worker.response.connect(self.response);self.worker.error.connect(self.show_error);self.worker.inventory.connect(self.inventory)
@@ -95,14 +99,15 @@ class Window(QMainWindow):
         self.heartbeat=QTimer(self);self.heartbeat.timeout.connect(self.heartbeat_tick);self.heartbeat.start(20);self.connection(False,'Disconnected');self.worker.start()
     def heartbeat_tick(self):self.frames+=1
     def navigate(self,row):
-        self.pages.setCurrentIndex(12 if row==9 else 11 if row==6 else 9 if row==7 else 10 if row==8 else 7 if row==10 else 8 if row==14 else row if row<6 else 6);self.heading.setText(['System overview','Application manager','System logs','USB command terminal','Device settings','Diagnostics'][row] if row<6 else self.nav.item(row).text().split(' ·')[0]);self.future_title.setText(self.heading.text())
+        if row==2 and self.online and self.remote_page.agent.enabled:self.worker.submit(('request','LOGS'))
+        self.pages.setCurrentIndex(14 if row==12 else 13 if row==11 else 12 if row==9 else 11 if row==6 else 9 if row==7 else 10 if row==8 else 7 if row==10 else 8 if row==14 else row if row<6 else 6);self.heading.setText(['System overview','Application manager','System logs','USB command terminal','Device settings','Diagnostics'][row] if row<6 else self.nav.item(row).text().split(' ·')[0]);self.future_title.setText(self.heading.text())
     def inventory(self,ports):
         previous=self.port.currentData();self.port.clear();self.port.addItem('Auto-detect',None)
         for p in ports:self.port.addItem(p,p)
         index=self.port.findData(previous)
         if index>=0:self.port.setCurrentIndex(index)
     def connection(self,online,detail):
-        self.image_page.set_online(online);self.neural_page.set_online(online);self.vault_page.setEnabled(online);self.bio_page.set_online(online);self.pixel_page.set_online(online);self.online=online;self.link.setText('●  CONNECTED' if online else '○  OFFLINE');self.link.setStyleSheet('color:#62e6bd' if online else 'color:#efb96b');self.device.setText(detail);self.connect_button.setEnabled(not online);self.disconnect_button.setEnabled(True)
+        self.remote_page.set_connection(online,detail);self.image_page.set_online(online);self.neural_page.set_online(online);self.vault_page.setEnabled(online);self.bio_page.set_online(online);self.pixel_page.set_online(online);self.online=online;self.link.setText('●  CONNECTED' if online else '○  OFFLINE');self.link.setStyleSheet('color:#62e6bd' if online else 'color:#efb96b');self.device.setText(detail);self.connect_button.setEnabled(not online);self.disconnect_button.setEnabled(True)
         if not online:
             for label in self.values.values():label.setText('—')
             self.service_label.setText('Services offline · no live transfer data');self.current_status={};self.hardware.setText('Live telemetry unavailable · connect or wait for reconnection');self.chart.samples.clear();self.chart.update()
@@ -141,7 +146,7 @@ class Window(QMainWindow):
         for text in [f'SET label {self.label.text()}',f'SET floor {self.floor.value()}',f'SET block {self.block.value()}']:self.request(text)
         self.label.setModified(False)
     def response(self,text,data):
-        if text.startswith('AUTH '):text='AUTH <redacted>'
+        if text.startswith(('AUTH ','RP_')):text=text.split()[0]+' <redacted>';data={**data,'data':'<redacted>'}
         if text=='NETKEY':data={**data,'data':'<redacted>'}
         if text.startswith(('FV_MKDIR ','FV_RENAME ','FV_DELETE ','FV_QUOTA ')) and data['ok']:self.vault_page.refresh()
         rendered=json.dumps(data,ensure_ascii=True);self.terminal.appendPlainText('> '+text+'\n'+rendered);self.notice.setText(text+' · '+data['code']);self.diagnostics.appendPlainText(text+' · '+rendered)
@@ -153,9 +158,11 @@ class Window(QMainWindow):
             from pathlib import Path
             Path(path).write_text(self.logview.toPlainText(),encoding='utf-8')
     def closeEvent(self,event):
+        if self.firmware_page.busy:event.ignore();self.notice.setText("Wait for firmware verification; do not interrupt a write");return
+        self.remote_page.agent.disable("Desktop close requested")
         if not self.image_page.shutdown():event.ignore();return
         if not self.neural_page.shutdown():event.ignore();self.notice.setText("Waiting for local training worker to stop");return
-        self.worker.shutdown()
+        self.remote_page.shutdown();self.worker.shutdown()
         if not self.worker.wait(5000):event.ignore();self.notice.setText('Waiting for the communication worker to stop');return
         event.accept()
 

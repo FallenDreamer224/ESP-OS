@@ -1,0 +1,113 @@
+{
+  "role": "Actual ESP32 AP/USB persistent HTTP and competing idle socket probe; no authorization/OS input",
+  "tests": [
+    {
+      "name": "start_wifi",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "start_remote-pc",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "persistent_response_0",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "explicit_response_length_0",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "response_reuses_connection_0",
+      "status": "passed",
+      "detail": null
+    }
+  ],
+  "latencies_ms": [
+    4869.852700008778
+  ],
+  "http_before": {
+    "accepted": 0,
+    "idle_expired": 0,
+    "partial_expired": 0,
+    "requests": 0,
+    "rejected": 0,
+    "send_failed": 0,
+    "last_wait_ms": 0,
+    "last_handler_us": 0,
+    "max_handler_us": 0,
+    "last_status": 0,
+    "last_endpoint": 0,
+    "sockets": 0,
+    "max_sockets": 0,
+    "socket_limit": 4
+  },
+  "scan_request_code": 0,
+  "join_wait_seconds": 0.6605521000019507,
+  "owner_ap_joined": true,
+  "AP": {
+    "ssid": "ESP-OS-Core",
+    "active": true,
+    "ip": "192.168.4.1",
+    "clients": 1,
+    "port": 7341,
+    "mode": "access_point",
+    "tls": false
+  },
+  "TCP_connect_ms": 2395.1885999995284,
+  "original_network_restored": true,
+  "restore_wait_seconds": 0.5740851999871666,
+  "temporary_profile_removed": true,
+  "error": "RemoteDisconnected('Remote end closed connection without response')",
+  "failure_http": {
+    "accepted": 1,
+    "idle_expired": 1,
+    "partial_expired": 0,
+    "requests": 1,
+    "rejected": 0,
+    "send_failed": 0,
+    "last_wait_ms": 168,
+    "last_handler_us": 3353,
+    "max_handler_us": 3353,
+    "last_status": 200,
+    "last_endpoint": 4,
+    "sockets": 0,
+    "max_sockets": 1,
+    "socket_limit": 4
+  },
+  "failure_hardware": {
+    "firmware": "0.7.0",
+    "protocol": 1,
+    "uptime_ms": 12609,
+    "boots": 94,
+    "cpu_mhz": 240,
+    "cores": 2,
+    "model": "ESP32-D0WD-V3",
+    "revision": 301,
+    "heap": 211276,
+    "minimum": 198436,
+    "largest": 110580,
+    "heap_total": 331532,
+    "heap_integrity": true,
+    "flash": 4194304,
+    "fs_total": 262144,
+    "fs_used": 147456,
+    "fs_ready": true,
+    "safe_mode": false,
+    "watchdog": true,
+    "reset_reason": 1,
+    "tasks": 12,
+    "loop_stack_highwater": 4796,
+    "wifi": true,
+    "bluetooth": false,
+    "owners": 2106,
+    "event_pending": 0,
+    "label": "Phase02Persist",
+    "floor": 65536,
+    "block": 32768
+  }
+}

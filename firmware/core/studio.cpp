@@ -1,6 +1,7 @@
 #include "studio.h"
 #include "neural.h"
 #include "image_ai.h"
+#include "remote_pc.h"
 #include <esp_heap_caps.h>
 #include <SHA2Builder.h>
 
@@ -52,7 +53,7 @@ void *studioAllocate(size_t bytes) {
 }
 bool viewBusy(const char *kind){return view.data&&(!kind||!strcmp(view.kind,kind));}
 void studioAbort(){free(view.data);view=View{};}
-void studioDisconnect(Frame &frame){imageDisconnect(frame);neuralDisconnect(frame);if(view.data&&view.session==frame.session)studioAbort();}
+void studioDisconnect(Frame &frame){remoteDisconnect(frame);imageDisconnect(frame);neuralDisconnect(frame);if(view.data&&view.session==frame.session)studioAbort();}
 void studioTick(){if(view.data&&millis()-view.last>15000){studioAbort();log("view_expired");}}
 uint8_t *viewCreate(Frame &frame,bool usb,size_t bytes,const char *kind) {
   if(view.data)return nullptr;
@@ -65,11 +66,11 @@ void viewReply(Print &out,unsigned id,const char *metadata) {
   view.crc=studioCRC(view.data,view.size);
   out.printf("{\"v\":1,\"id\":%u,\"ok\":true,\"code\":\"OK\",\"data\":{\"id\":%u,\"size\":%u,\"crc\":%u,\"chunk\":1536,\"kind\":\"%s\",%s}}\n",id,view.id,view.size,view.crc,view.kind,metadata);
 }
-bool studioPrepare(App &app){if(app.manifest.resources&ImageAI)return imagePrepare(app);return (app.manifest.resources&Neural)?neuralPrepare(app):(app.manifest.resources&Bio)?bioPrepare(app):pixelPrepare(app);}
-void studioWork(App &app){if(app.manifest.resources&ImageAI){imageWork(app);return;}if(app.manifest.resources&Neural)neuralWork(app);else if(app.manifest.resources&Bio)bioWork(app);else pixelWork(app);}
-void studioRelease(App &app){if(app.manifest.resources&ImageAI){imageRelease();return;}if(app.manifest.resources&Neural)neuralRelease();else if(app.manifest.resources&Bio)bioRelease();else pixelRelease();}
-unsigned studioCore(const App &app){if(app.manifest.resources&ImageAI)return 0;return (app.manifest.resources&Neural)?neuralCore():(app.manifest.resources&Bio)?bioCore():pixelCore();}
-bool studioBusy(const App &app){if(app.manifest.resources&ImageAI)return false;return viewBusy((app.manifest.resources&Neural)?"neural":(app.manifest.resources&Bio)?"bio":"pixel");}
+bool studioPrepare(App &app){if(app.manifest.resources&Remote)return remotePrepare(app);if(app.manifest.resources&ImageAI)return imagePrepare(app);return (app.manifest.resources&Neural)?neuralPrepare(app):(app.manifest.resources&Bio)?bioPrepare(app):pixelPrepare(app);}
+void studioWork(App &app){if(app.manifest.resources&Remote){remoteWork(app);return;}if(app.manifest.resources&ImageAI){imageWork(app);return;}if(app.manifest.resources&Neural)neuralWork(app);else if(app.manifest.resources&Bio)bioWork(app);else pixelWork(app);}
+void studioRelease(App &app){if(app.manifest.resources&Remote){remoteRelease();return;}if(app.manifest.resources&ImageAI){imageRelease();return;}if(app.manifest.resources&Neural)neuralRelease();else if(app.manifest.resources&Bio)bioRelease();else pixelRelease();}
+unsigned studioCore(const App &app){if(app.manifest.resources&Remote)return 0;if(app.manifest.resources&ImageAI)return 0;return (app.manifest.resources&Neural)?neuralCore():(app.manifest.resources&Bio)?bioCore():pixelCore();}
+bool studioBusy(const App &app){if(app.manifest.resources&Remote)return false;if(app.manifest.resources&ImageAI)return false;return viewBusy((app.manifest.resources&Neural)?"neural":(app.manifest.resources&Bio)?"bio":"pixel");}
 bool studioCommand(Print &out,Frame &frame,bool usb,unsigned id,const char *cmd,char *a,char *b) {
   if(imageCommand(out,frame,usb,id,cmd,a,b)||neuralCommand(out,frame,usb,id,cmd,a,b)||bioCommand(out,frame,usb,id,cmd,a,b)||pixelCommand(out,frame,usb,id,cmd,a,b))return true;
   if(strncmp(cmd,"ASSET_",6))return false;

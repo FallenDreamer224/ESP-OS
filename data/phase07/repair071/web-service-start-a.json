@@ -1,0 +1,15 @@
+{
+  "role": "Observed native desktop readiness; actual phone GET confirmation still pending",
+  "firmware": "0.7.1",
+  "USB": "COM5, auto-detected desktop selector",
+  "initial_UI": "Wireless services: access_point active,192.168.4.1,1 clients,generic TCP port7341; Remote PC diagnostics unavailable",
+  "action": "Remote PC -> Start controller page (control stays disabled)",
+  "observed_response": "START remote-pc -> OK",
+  "after_UI": "AP on;0 controller requests served;0 send errors;REMOTE CONTROL DISABLED",
+  "controller_URL": "http://192.168.4.1:7342",
+  "laptop_network_changed": false,
+  "firmware_reflashed": false,
+  "source_change": "English connection guidance corrected; running desktop is not restarted for a label change",
+  "actual_phone_page_load": "passed: owner confirmed Remote PC appears in Chrome on iPhone 12 Pro",
+  "scope": "Web-page access only; no sustained input or disconnect acceptance claimed"
+}

@@ -1,0 +1,6210 @@
+{
+  "role": "Physical Phase0.7.1 USB-only regressions. Never changes laptop networking or injects OS input.",
+  "build": {
+    "boot_app0.bin": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0",
+    "core.ino.bin": "1cee54a5e754522232bc8c94ab619b7262125a138041fc9858a3eb35fcfa2705",
+    "core.ino.bootloader.bin": "5ec0756f2ef2b3c921799e02d9df74613eb7a3ae37b4c7f668c13390e41433c1",
+    "core.ino.merged.bin": "fe100f80d93f16163b7f45c4210d5c09f78021bed74d7e40f57b011eee6236be",
+    "core.ino.partitions.bin": "f26d55c34a06f24ed917555cc4608a87f7c2300a6a71e20153d6dd43816e2f18"
+  },
+  "tests": [
+    {
+      "name": "STATUS_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "initial_healthy",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "APPS_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "preserve_existing_creative_runtime",
+      "status": "passed",
+      "detail": []
+    },
+    {
+      "name": "STATUS_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "radio_off_healthy",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "START_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "STATUS_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "AP_only_healthy",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "START_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_STATUS_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "lifecycle_default_OFF_0",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_HTTP_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "stream_default_OFF_0",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "AP_20MHz_0",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "STOP_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "STATUS_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "START_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_STATUS_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "lifecycle_default_OFF_1",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_HTTP_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "stream_default_OFF_1",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "AP_20MHz_1",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "STOP_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "STATUS_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "START_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_STATUS_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "lifecycle_default_OFF_2",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_HTTP_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "stream_default_OFF_2",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "AP_20MHz_2",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "STOP_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "STATUS_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "START_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_STATUS_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "lifecycle_default_OFF_3",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_HTTP_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "stream_default_OFF_3",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "AP_20MHz_3",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "STOP_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "STATUS_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "START_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_STATUS_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "lifecycle_default_OFF_4",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_HTTP_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "stream_default_OFF_4",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "AP_20MHz_4",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "STOP_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "STATUS_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "START_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_STATUS_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "lifecycle_default_OFF_5",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_HTTP_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "stream_default_OFF_5",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "AP_20MHz_5",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "STOP_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "STATUS_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "START_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_STATUS_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "lifecycle_default_OFF_6",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_HTTP_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "stream_default_OFF_6",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "AP_20MHz_6",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "STOP_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "STATUS_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "START_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_STATUS_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "lifecycle_default_OFF_7",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_HTTP_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "stream_default_OFF_7",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "AP_20MHz_7",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "STOP_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "STATUS_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "START_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_STATUS_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "lifecycle_default_OFF_8",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_HTTP_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "stream_default_OFF_8",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "AP_20MHz_8",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "STOP_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "STATUS_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "START_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_STATUS_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "lifecycle_default_OFF_9",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_HTTP_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "stream_default_OFF_9",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "AP_20MHz_9",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "STOP_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "STATUS_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "START_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_STATUS_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "lifecycle_default_OFF_10",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_HTTP_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "stream_default_OFF_10",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "AP_20MHz_10",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "STOP_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "STATUS_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "START_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_STATUS_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "lifecycle_default_OFF_11",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_HTTP_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "stream_default_OFF_11",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "AP_20MHz_11",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "STOP_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "STATUS_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "START_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_STATUS_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "lifecycle_default_OFF_12",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_HTTP_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "stream_default_OFF_12",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "AP_20MHz_12",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "STOP_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "STATUS_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "START_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_STATUS_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "lifecycle_default_OFF_13",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_HTTP_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "stream_default_OFF_13",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "AP_20MHz_13",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "STOP_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "STATUS_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "START_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_STATUS_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "lifecycle_default_OFF_14",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_HTTP_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "stream_default_OFF_14",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "AP_20MHz_14",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "STOP_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "STATUS_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "START_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_STATUS_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "lifecycle_default_OFF_15",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_HTTP_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "stream_default_OFF_15",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "AP_20MHz_15",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "STOP_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "STATUS_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "START_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_STATUS_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "lifecycle_default_OFF_16",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_HTTP_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "stream_default_OFF_16",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "AP_20MHz_16",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "STOP_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "STATUS_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "START_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_STATUS_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "lifecycle_default_OFF_17",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_HTTP_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "stream_default_OFF_17",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "AP_20MHz_17",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "STOP_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "STATUS_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "START_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_STATUS_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "lifecycle_default_OFF_18",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_HTTP_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "stream_default_OFF_18",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "AP_20MHz_18",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "STOP_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "STATUS_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "START_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_STATUS_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "lifecycle_default_OFF_19",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_HTTP_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "stream_default_OFF_19",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "AP_20MHz_19",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "STOP_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "STATUS_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "repeated_lifecycle_cleanup_bounded",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "START_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "STATUS_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "AP_remote_idle_healthy",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_DIAG_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "bounded_numeric_diagnostic_schema",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_DIAG_E_INPUT",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_ENABLE_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "single_use_code_shape",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_E_OWNER",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_ALLOW_E_VALUE",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_E_INPUT",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_E_VALUE",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_E_STATE",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_0",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_1",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_2",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_3",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_4",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_5",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_6",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_7",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_8",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_9",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_10",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_11",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_12",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_13",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_14",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_15",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_16",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_17",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_18",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_19",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_20",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_21",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_22",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_23",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_24",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_25",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_26",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_27",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_28",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_29",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_30",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_31",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_32",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_33",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_34",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_35",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_36",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_37",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_38",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_39",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_40",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_41",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_42",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_43",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_44",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_45",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_46",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_47",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_48",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_49",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_50",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_51",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_52",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_53",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_54",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_55",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_56",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_57",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_58",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_59",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_60",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_61",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_62",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_63",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_64",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_65",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_66",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_67",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_68",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_69",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_70",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_71",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_72",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_73",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_74",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_75",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_76",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_77",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_78",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_79",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_80",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_81",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_82",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_83",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_84",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_85",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_86",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_87",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_88",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_89",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_90",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_91",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_92",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_93",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_94",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_95",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_96",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_97",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_98",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_99",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_APP_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_APP_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_APP_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_APP_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_APP_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_APP_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_APP_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_APP_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_APP_E_QUEUE_FULL",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TELEM_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TELEM_E_VALUE",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "host_lease_expires_without_poll",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_ENABLE_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_STATUS_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "HELLO_invalidates_authorization",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_E_OWNER",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "BioSim_rule_world_on_ESP32",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "BioSim_rule_20_actual_steps",
+      "status": "passed",
+      "detail": {
+        "actual_completed_tick": 20,
+        "note": "BIO_STEP acknowledges scheduling; completion is polled without resending the mutation"
+      }
+    },
+    {
+      "name": "BioSim_neural_world_on_ESP32",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "PixelForge_on_ESP32",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "NeuralLab_100_exact_device_inferences",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "FileVault_destination_unused",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "FileVault_SHA_roundtrip",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "FileVault_fixture_removed",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "ImageAI_actual_embedded_queue_fixture",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "STATUS_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "modest_coexistence_healthy",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "optional_existing_Comfy_discovery",
+      "status": "skipped",
+      "detail": "Existing local backend unavailable; no backend was started. Embedded ImageAI coordination passed separately."
+    },
+    {
+      "name": "STOP_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "STOP_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "STOP_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "STOP_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "SET_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "START_E_RESOURCE",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "resource_rejection_preserves_world_CRC",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "SET_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "STOP_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "STOP_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "START_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_STATUS_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "resource_recovery_default_OFF",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "STATUS_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "post_regression_idle_healthy",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "USB_soak_1",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "USB_soak_2",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "USB_soak_3",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "USB_soak_4",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "USB_soak_5",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "USB_soak_6",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "USB_soak_7",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "USB_soak_8",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "USB_soak_9",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "USB_soak_10",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "USB_soak_11",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "USB_soak_12",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "USB_soak_13",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "USB_soak_14",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "USB_soak_15",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "USB_soak_16",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "USB_soak_17",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "USB_soak_18",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "USB_soak_19",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "USB_soak_20",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "USB_soak_21",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "USB_soak_22",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "USB_soak_23",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "USB_soak_24",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "USB_soak_25",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "USB_soak_26",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "USB_soak_27",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "USB_soak_28",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "USB_soak_29",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "USB_soak_30",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "USB_soak_31",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "USB_soak_32",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "USB_soak_33",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "USB_soak_34",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "USB_soak_35",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "USB_soak_36",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "USB_soak_37",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "USB_soak_38",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "USB_soak_39",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "USB_soak_40",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "USB_soak_41",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "USB_soak_42",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "USB_soak_43",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "USB_soak_44",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "USB_soak_45",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "USB_soak_46",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "USB_soak_47",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "USB_soak_48",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "USB_soak_49",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "USB_soak_50",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "USB_soak_51",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "USB_soak_52",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "USB_soak_53",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "USB_soak_54",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "USB_soak_55",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "USB_soak_56",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "USB_soak_57",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "USB_soak_58",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "USB_soak_59",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "USB_soak_60",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "USB_soak_61",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "USB_soak_62",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "USB_soak_63",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "USB_soak_64",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "USB_soak_65",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "USB_soak_66",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "USB_soak_67",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "USB_soak_68",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "USB_soak_69",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "USB_soak_70",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "USB_soak_71",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "USB_soak_72",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "USB_soak_73",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "USB_soak_74",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "USB_soak_75",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "USB_soak_76",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "USB_soak_77",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "USB_soak_78",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "USB_soak_79",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "USB_soak_80",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "USB_soak_81",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "USB_soak_82",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "USB_soak_83",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "USB_soak_84",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "USB_soak_85",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "USB_soak_86",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "USB_soak_87",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "USB_soak_88",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "USB_soak_89",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "USB_soak_90",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "USB_soak_91",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "USB_soak_92",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "USB_soak_93",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "USB_soak_94",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "USB_soak_95",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "USB_soak_96",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "USB_soak_97",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "USB_soak_98",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "USB_soak_99",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "soak_heap_bounded",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_HTTP_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_STATUS_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "no_network_control_authorization",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "STOP_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "STOP_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "STATUS_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "final_cleanup_healthy",
+      "status": "passed",
+      "detail": null
+    }
+  ],
+  "snapshots": [
+    {
+      "stage": "initial",
+      "firmware": "0.7.1",
+      "protocol": 1,
+      "uptime_ms": 44557,
+      "boots": 115,
+      "cpu_mhz": 240,
+      "cores": 2,
+      "model": "ESP32-D0WD-V3",
+      "revision": 301,
+      "heap": 280308,
+      "minimum": 250620,
+      "largest": 110580,
+      "heap_total": 331180,
+      "heap_integrity": true,
+      "flash": 4194304,
+      "fs_total": 262144,
+      "fs_used": 155648,
+      "fs_ready": true,
+      "safe_mode": false,
+      "watchdog": true,
+      "reset_reason": 1,
+      "tasks": 7,
+      "loop_stack_highwater": 4796,
+      "wifi": false,
+      "bluetooth": false,
+      "owners": 24,
+      "event_pending": 0,
+      "label": "Phase02Persist",
+      "floor": 65536,
+      "block": 32768
+    },
+    {
+      "stage": "radio_off",
+      "firmware": "0.7.1",
+      "protocol": 1,
+      "uptime_ms": 44913,
+      "boots": 115,
+      "cpu_mhz": 240,
+      "cores": 2,
+      "model": "ESP32-D0WD-V3",
+      "revision": 301,
+      "heap": 280308,
+      "minimum": 250620,
+      "largest": 110580,
+      "heap_total": 331180,
+      "heap_integrity": true,
+      "flash": 4194304,
+      "fs_total": 262144,
+      "fs_used": 155648,
+      "fs_ready": true,
+      "safe_mode": false,
+      "watchdog": true,
+      "reset_reason": 1,
+      "tasks": 7,
+      "loop_stack_highwater": 4796,
+      "wifi": false,
+      "bluetooth": false,
+      "owners": 24,
+      "event_pending": 0,
+      "label": "Phase02Persist",
+      "floor": 65536,
+      "block": 32768
+    },
+    {
+      "stage": "AP_only",
+      "firmware": "0.7.1",
+      "protocol": 1,
+      "uptime_ms": 45341,
+      "boots": 115,
+      "cpu_mhz": 240,
+      "cores": 2,
+      "model": "ESP32-D0WD-V3",
+      "revision": 301,
+      "heap": 222980,
+      "minimum": 222548,
+      "largest": 110580,
+      "heap_total": 331180,
+      "heap_integrity": true,
+      "flash": 4194304,
+      "fs_total": 262144,
+      "fs_used": 155648,
+      "fs_ready": true,
+      "safe_mode": false,
+      "watchdog": true,
+      "reset_reason": 1,
+      "tasks": 11,
+      "loop_stack_highwater": 4464,
+      "wifi": true,
+      "bluetooth": false,
+      "owners": 58,
+      "event_pending": 0,
+      "label": "Phase02Persist",
+      "floor": 65536,
+      "block": 32768
+    },
+    {
+      "stage": "AP_remote_idle",
+      "firmware": "0.7.1",
+      "protocol": 1,
+      "uptime_ms": 49992,
+      "boots": 115,
+      "cpu_mhz": 240,
+      "cores": 2,
+      "model": "ESP32-D0WD-V3",
+      "revision": 301,
+      "heap": 211408,
+      "minimum": 210848,
+      "largest": 110580,
+      "heap_total": 331180,
+      "heap_integrity": true,
+      "flash": 4194304,
+      "fs_total": 262144,
+      "fs_used": 155648,
+      "fs_ready": true,
+      "safe_mode": false,
+      "watchdog": true,
+      "reset_reason": 1,
+      "tasks": 12,
+      "loop_stack_highwater": 4464,
+      "wifi": true,
+      "bluetooth": false,
+      "owners": 2106,
+      "event_pending": 0,
+      "label": "Phase02Persist",
+      "floor": 65536,
+      "block": 32768
+    },
+    {
+      "stage": "modest_coexistence",
+      "firmware": "0.7.1",
+      "protocol": 1,
+      "uptime_ms": 59393,
+      "boots": 115,
+      "cpu_mhz": 240,
+      "cores": 2,
+      "model": "ESP32-D0WD-V3",
+      "revision": 301,
+      "heap": 179492,
+      "minimum": 174404,
+      "largest": 110580,
+      "heap_total": 331180,
+      "heap_integrity": true,
+      "flash": 4194304,
+      "fs_total": 262144,
+      "fs_used": 155648,
+      "fs_ready": true,
+      "safe_mode": false,
+      "watchdog": true,
+      "reset_reason": 1,
+      "tasks": 16,
+      "loop_stack_highwater": 2784,
+      "wifi": true,
+      "bluetooth": false,
+      "owners": 4090,
+      "event_pending": 0,
+      "label": "Phase02Persist",
+      "floor": 65536,
+      "block": 32768
+    },
+    {
+      "stage": "post_regression_idle",
+      "firmware": "0.7.1",
+      "protocol": 1,
+      "uptime_ms": 64347,
+      "boots": 115,
+      "cpu_mhz": 240,
+      "cores": 2,
+      "model": "ESP32-D0WD-V3",
+      "revision": 301,
+      "heap": 211408,
+      "minimum": 94412,
+      "largest": 110580,
+      "heap_total": 331180,
+      "heap_integrity": true,
+      "flash": 4194304,
+      "fs_total": 262144,
+      "fs_used": 155648,
+      "fs_ready": true,
+      "safe_mode": false,
+      "watchdog": true,
+      "reset_reason": 1,
+      "tasks": 12,
+      "loop_stack_highwater": 2784,
+      "wifi": true,
+      "bluetooth": false,
+      "owners": 2106,
+      "event_pending": 0,
+      "label": "Phase02Persist",
+      "floor": 65536,
+      "block": 32768
+    },
+    {
+      "stage": "final_cleanup",
+      "firmware": "0.7.1",
+      "protocol": 1,
+      "uptime_ms": 124696,
+      "boots": 115,
+      "cpu_mhz": 240,
+      "cores": 2,
+      "model": "ESP32-D0WD-V3",
+      "revision": 301,
+      "heap": 260400,
+      "minimum": 94412,
+      "largest": 110580,
+      "heap_total": 331180,
+      "heap_integrity": true,
+      "flash": 4194304,
+      "fs_total": 262144,
+      "fs_used": 155648,
+      "fs_ready": true,
+      "safe_mode": false,
+      "watchdog": true,
+      "reset_reason": 1,
+      "tasks": 10,
+      "loop_stack_highwater": 2784,
+      "wifi": false,
+      "bluetooth": false,
+      "owners": 24,
+      "event_pending": 0,
+      "label": "Phase02Persist",
+      "floor": 65536,
+      "block": 32768
+    }
+  ],
+  "lifecycle_heap": [
+    222980,
+    222980,
+    222972,
+    222972,
+    222988,
+    222988,
+    222988,
+    222980,
+    222980,
+    222980,
+    222980,
+    222980,
+    222980,
+    222980,
+    222980,
+    222980,
+    222980,
+    222980,
+    222980,
+    222980
+  ],
+  "tick_ms": [
+    22.025199999916367,
+    22.01519999653101,
+    23.81469999818364,
+    23.417399999743793,
+    23.08659999835072,
+    24.013900001591537,
+    22.468200004368555,
+    20.952499995473772,
+    24.256899996544234,
+    22.530099995492492,
+    23.65490000374848,
+    23.019500004011206,
+    20.413600002939347,
+    23.635300000023562,
+    23.468100000172853,
+    23.772499996994156,
+    23.428300002706237,
+    23.235300002852455,
+    23.564600000099745,
+    23.16459999565268,
+    23.824199997761752,
+    23.175999995146412,
+    24.010499997530133,
+    22.540500001923647,
+    23.421999998390675,
+    23.161199998867232,
+    23.867299998528324,
+    22.944500000448897,
+    23.702700003923383,
+    23.364499997114763,
+    23.830300000554416,
+    23.237800000060815,
+    23.346699999819975,
+    24.29140000458574,
+    22.593699999561068,
+    24.00869999837596,
+    22.818899997218978,
+    23.373500000161584,
+    23.525500000687316,
+    23.73299999453593,
+    23.034500001813285,
+    23.89460000267718,
+    23.24380000209203,
+    23.4472999945865,
+    23.745500002405606,
+    22.834899995359592,
+    20.62780000414932,
+    20.549900000332855,
+    23.787199999787845,
+    22.96310000383528,
+    23.9579999979469,
+    22.78709999518469,
+    23.281299996597227,
+    23.392899995087646,
+    23.750100001052488,
+    23.14759999717353,
+    23.728500003926456,
+    23.23840000462951,
+    23.746500002744142,
+    23.36210000066785,
+    23.126500003854744,
+    23.712199996225536,
+    22.47440000064671,
+    20.573700006934814,
+    24.004700004297774,
+    22.845599996799137,
+    23.23690000048373,
+    23.49510000203736,
+    23.694700001215097,
+    22.828999994089827,
+    24.300500001118053,
+    22.06569999543717,
+    23.456299997633323,
+    23.629999996046536,
+    23.705100000370294,
+    23.40879999974277,
+    22.47419999912381,
+    24.006500003451947,
+    22.706000003381632,
+    23.581699999340344,
+    22.99769999808632,
+    23.72099999774946,
+    23.110499998438172,
+    23.809000005712733,
+    23.01580000494141,
+    23.710099994787015,
+    23.038899998937268,
+    23.19829999760259,
+    23.34780000091996,
+    22.522499995830003,
+    23.96710000175517,
+    22.72159999847645,
+    23.52740000060294,
+    23.365799999737646,
+    23.862599999119993,
+    22.34429999953136,
+    23.45200000127079,
+    24.170099997718353,
+    22.39739999640733,
+    23.779700000886805
+  ],
+  "laptop_network_operations": 0,
+  "coexistence": {
+    "firmware": "0.7.1",
+    "protocol": 1,
+    "uptime_ms": 59393,
+    "boots": 115,
+    "cpu_mhz": 240,
+    "cores": 2,
+    "model": "ESP32-D0WD-V3",
+    "revision": 301,
+    "heap": 179492,
+    "minimum": 174404,
+    "largest": 110580,
+    "heap_total": 331180,
+    "heap_integrity": true,
+    "flash": 4194304,
+    "fs_total": 262144,
+    "fs_used": 155648,
+    "fs_ready": true,
+    "safe_mode": false,
+    "watchdog": true,
+    "reset_reason": 1,
+    "tasks": 16,
+    "loop_stack_highwater": 2784,
+    "wifi": true,
+    "bluetooth": false,
+    "owners": 4090,
+    "event_pending": 0,
+    "label": "Phase02Persist",
+    "floor": 65536,
+    "block": 32768
+  },
+  "backend_discovery": false,
+  "soak_samples": [
+    {
+      "firmware": "0.7.1",
+      "protocol": 1,
+      "uptime_ms": 64454,
+      "boots": 115,
+      "cpu_mhz": 240,
+      "cores": 2,
+      "model": "ESP32-D0WD-V3",
+      "revision": 301,
+      "heap": 211408,
+      "minimum": 94412,
+      "largest": 110580,
+      "heap_total": 331180,
+      "heap_integrity": true,
+      "flash": 4194304,
+      "fs_total": 262144,
+      "fs_used": 155648,
+      "fs_ready": true,
+      "safe_mode": false,
+      "watchdog": true,
+      "reset_reason": 1,
+      "tasks": 12,
+      "loop_stack_highwater": 2784,
+      "wifi": true,
+      "bluetooth": false,
+      "owners": 2106,
+      "event_pending": 0,
+      "label": "Phase02Persist",
+      "floor": 65536,
+      "block": 32768
+    },
+    {
+      "firmware": "0.7.1",
+      "protocol": 1,
+      "uptime_ms": 65061,
+      "boots": 115,
+      "cpu_mhz": 240,
+      "cores": 2,
+      "model": "ESP32-D0WD-V3",
+      "revision": 301,
+      "heap": 211408,
+      "minimum": 94412,
+      "largest": 110580,
+      "heap_total": 331180,
+      "heap_integrity": true,
+      "flash": 4194304,
+      "fs_total": 262144,
+      "fs_used": 155648,
+      "fs_ready": true,
+      "safe_mode": false,
+      "watchdog": true,
+      "reset_reason": 1,
+      "tasks": 12,
+      "loop_stack_highwater": 2784,
+      "wifi": true,
+      "bluetooth": false,
+      "owners": 2106,
+      "event_pending": 0,
+      "label": "Phase02Persist",
+      "floor": 65536,
+      "block": 32768
+    },
+    {
+      "firmware": "0.7.1",
+      "protocol": 1,
+      "uptime_ms": 65668,
+      "boots": 115,
+      "cpu_mhz": 240,
+      "cores": 2,
+      "model": "ESP32-D0WD-V3",
+      "revision": 301,
+      "heap": 211408,
+      "minimum": 94412,
+      "largest": 110580,
+      "heap_total": 331180,
+      "heap_integrity": true,
+      "flash": 4194304,
+      "fs_total": 262144,
+      "fs_used": 155648,
+      "fs_ready": true,
+      "safe_mode": false,
+      "watchdog": true,
+      "reset_reason": 1,
+      "tasks": 12,
+      "loop_stack_highwater": 2784,
+      "wifi": true,
+      "bluetooth": false,
+      "owners": 2106,
+      "event_pending": 0,
+      "label": "Phase02Persist",
+      "floor": 65536,
+      "block": 32768
+    },
+    {
+      "firmware": "0.7.1",
+      "protocol": 1,
+      "uptime_ms": 66275,
+      "boots": 115,
+      "cpu_mhz": 240,
+      "cores": 2,
+      "model": "ESP32-D0WD-V3",
+      "revision": 301,
+      "heap": 211408,
+      "minimum": 94412,
+      "largest": 110580,
+      "heap_total": 331180,
+      "heap_integrity": true,
+      "flash": 4194304,
+      "fs_total": 262144,
+      "fs_used": 155648,
+      "fs_ready": true,
+      "safe_mode": false,
+      "watchdog": true,
+      "reset_reason": 1,
+      "tasks": 12,
+      "loop_stack_highwater": 2784,
+      "wifi": true,
+      "bluetooth": false,
+      "owners": 2106,
+      "event_pending": 0,
+      "label": "Phase02Persist",
+      "floor": 65536,
+      "block": 32768
+    },
+    {
+      "firmware": "0.7.1",
+      "protocol": 1,
+      "uptime_ms": 66882,
+      "boots": 115,
+      "cpu_mhz": 240,
+      "cores": 2,
+      "model": "ESP32-D0WD-V3",
+      "revision": 301,
+      "heap": 211408,
+      "minimum": 94412,
+      "largest": 110580,
+      "heap_total": 331180,
+      "heap_integrity": true,
+      "flash": 4194304,
+      "fs_total": 262144,
+      "fs_used": 155648,
+      "fs_ready": true,
+      "safe_mode": false,
+      "watchdog": true,
+      "reset_reason": 1,
+      "tasks": 12,
+      "loop_stack_highwater": 2784,
+      "wifi": true,
+      "bluetooth": false,
+      "owners": 2106,
+      "event_pending": 0,
+      "label": "Phase02Persist",
+      "floor": 65536,
+      "block": 32768
+    },
+    {
+      "firmware": "0.7.1",
+      "protocol": 1,
+      "uptime_ms": 67489,
+      "boots": 115,
+      "cpu_mhz": 240,
+      "cores": 2,
+      "model": "ESP32-D0WD-V3",
+      "revision": 301,
+      "heap": 211408,
+      "minimum": 94412,
+      "largest": 110580,
+      "heap_total": 331180,
+      "heap_integrity": true,
+      "flash": 4194304,
+      "fs_total": 262144,
+      "fs_used": 155648,
+      "fs_ready": true,
+      "safe_mode": false,
+      "watchdog": true,
+      "reset_reason": 1,
+      "tasks": 12,
+      "loop_stack_highwater": 2784,
+      "wifi": true,
+      "bluetooth": false,
+      "owners": 2106,
+      "event_pending": 0,
+      "label": "Phase02Persist",
+      "floor": 65536,
+      "block": 32768
+    },
+    {
+      "firmware": "0.7.1",
+      "protocol": 1,
+      "uptime_ms": 68096,
+      "boots": 115,
+      "cpu_mhz": 240,
+      "cores": 2,
+      "model": "ESP32-D0WD-V3",
+      "revision": 301,
+      "heap": 211408,
+      "minimum": 94412,
+      "largest": 110580,
+      "heap_total": 331180,
+      "heap_integrity": true,
+      "flash": 4194304,
+      "fs_total": 262144,
+      "fs_used": 155648,
+      "fs_ready": true,
+      "safe_mode": false,
+      "watchdog": true,
+      "reset_reason": 1,
+      "tasks": 12,
+      "loop_stack_highwater": 2784,
+      "wifi": true,
+      "bluetooth": false,
+      "owners": 2106,
+      "event_pending": 0,
+      "label": "Phase02Persist",
+      "floor": 65536,
+      "block": 32768
+    },
+    {
+      "firmware": "0.7.1",
+      "protocol": 1,
+      "uptime_ms": 68703,
+      "boots": 115,
+      "cpu_mhz": 240,
+      "cores": 2,
+      "model": "ESP32-D0WD-V3",
+      "revision": 301,
+      "heap": 211408,
+      "minimum": 94412,
+      "largest": 110580,
+      "heap_total": 331180,
+      "heap_integrity": true,
+      "flash": 4194304,
+      "fs_total": 262144,
+      "fs_used": 155648,
+      "fs_ready": true,
+      "safe_mode": false,
+      "watchdog": true,
+      "reset_reason": 1,
+      "tasks": 12,
+      "loop_stack_highwater": 2784,
+      "wifi": true,
+      "bluetooth": false,
+      "owners": 2106,
+      "event_pending": 0,
+      "label": "Phase02Persist",
+      "floor": 65536,
+      "block": 32768
+    },
+    {
+      "firmware": "0.7.1",
+      "protocol": 1,
+      "uptime_ms": 69310,
+      "boots": 115,
+      "cpu_mhz": 240,
+      "cores": 2,
+      "model": "ESP32-D0WD-V3",
+      "revision": 301,
+      "heap": 211408,
+      "minimum": 94412,
+      "largest": 110580,
+      "heap_total": 331180,
+      "heap_integrity": true,
+      "flash": 4194304,
+      "fs_total": 262144,
+      "fs_used": 155648,
+      "fs_ready": true,
+      "safe_mode": false,
+      "watchdog": true,
+      "reset_reason": 1,
+      "tasks": 12,
+      "loop_stack_highwater": 2784,
+      "wifi": true,
+      "bluetooth": false,
+      "owners": 2106,
+      "event_pending": 0,
+      "label": "Phase02Persist",
+      "floor": 65536,
+      "block": 32768
+    },
+    {
+      "firmware": "0.7.1",
+      "protocol": 1,
+      "uptime_ms": 69917,
+      "boots": 115,
+      "cpu_mhz": 240,
+      "cores": 2,
+      "model": "ESP32-D0WD-V3",
+      "revision": 301,
+      "heap": 211408,
+      "minimum": 94412,
+      "largest": 110580,
+      "heap_total": 331180,
+      "heap_integrity": true,
+      "flash": 4194304,
+      "fs_total": 262144,
+      "fs_used": 155648,
+      "fs_ready": true,
+      "safe_mode": false,
+      "watchdog": true,
+      "reset_reason": 1,
+      "tasks": 12,
+      "loop_stack_highwater": 2784,
+      "wifi": true,
+      "bluetooth": false,
+      "owners": 2106,
+      "event_pending": 0,
+      "label": "Phase02Persist",
+      "floor": 65536,
+      "block": 32768
+    },
+    {
+      "firmware": "0.7.1",
+      "protocol": 1,
+      "uptime_ms": 70524,
+      "boots": 115,
+      "cpu_mhz": 240,
+      "cores": 2,
+      "model": "ESP32-D0WD-V3",
+      "revision": 301,
+      "heap": 211408,
+      "minimum": 94412,
+      "largest": 110580,
+      "heap_total": 331180,
+      "heap_integrity": true,
+      "flash": 4194304,
+      "fs_total": 262144,
+      "fs_used": 155648,
+      "fs_ready": true,
+      "safe_mode": false,
+      "watchdog": true,
+      "reset_reason": 1,
+      "tasks": 12,
+      "loop_stack_highwater": 2784,
+      "wifi": true,
+      "bluetooth": false,
+      "owners": 2106,
+      "event_pending": 0,
+      "label": "Phase02Persist",
+      "floor": 65536,
+      "block": 32768
+    },
+    {
+      "firmware": "0.7.1",
+      "protocol": 1,
+      "uptime_ms": 71131,
+      "boots": 115,
+      "cpu_mhz": 240,
+      "cores": 2,
+      "model": "ESP32-D0WD-V3",
+      "revision": 301,
+      "heap": 211408,
+      "minimum": 94412,
+      "largest": 110580,
+      "heap_total": 331180,
+      "heap_integrity": true,
+      "flash": 4194304,
+      "fs_total": 262144,
+      "fs_used": 155648,
+      "fs_ready": true,
+      "safe_mode": false,
+      "watchdog": true,
+      "reset_reason": 1,
+      "tasks": 12,
+      "loop_stack_highwater": 2784,
+      "wifi": true,
+      "bluetooth": false,
+      "owners": 2106,
+      "event_pending": 0,
+      "label": "Phase02Persist",
+      "floor": 65536,
+      "block": 32768
+    },
+    {
+      "firmware": "0.7.1",
+      "protocol": 1,
+      "uptime_ms": 71738,
+      "boots": 115,
+      "cpu_mhz": 240,
+      "cores": 2,
+      "model": "ESP32-D0WD-V3",
+      "revision": 301,
+      "heap": 211408,
+      "minimum": 94412,
+      "largest": 110580,
+      "heap_total": 331180,
+      "heap_integrity": true,
+      "flash": 4194304,
+      "fs_total": 262144,
+      "fs_used": 155648,
+      "fs_ready": true,
+      "safe_mode": false,
+      "watchdog": true,
+      "reset_reason": 1,
+      "tasks": 12,
+      "loop_stack_highwater": 2784,
+      "wifi": true,
+      "bluetooth": false,
+      "owners": 2106,
+      "event_pending": 0,
+      "label": "Phase02Persist",
+      "floor": 65536,
+      "block": 32768
+    },
+    {
+      "firmware": "0.7.1",
+      "protocol": 1,
+      "uptime_ms": 72345,
+      "boots": 115,
+      "cpu_mhz": 240,
+      "cores": 2,
+      "model": "ESP32-D0WD-V3",
+      "revision": 301,
+      "heap": 211408,
+      "minimum": 94412,
+      "largest": 110580,
+      "heap_total": 331180,
+      "heap_integrity": true,
+      "flash": 4194304,
+      "fs_total": 262144,
+      "fs_used": 155648,
+      "fs_ready": true,
+      "safe_mode": false,
+      "watchdog": true,
+      "reset_reason": 1,
+      "tasks": 12,
+      "loop_stack_highwater": 2784,
+      "wifi": true,
+      "bluetooth": false,
+      "owners": 2106,
+      "event_pending": 0,
+      "label": "Phase02Persist",
+      "floor": 65536,
+      "block": 32768
+    },
+    {
+      "firmware": "0.7.1",
+      "protocol": 1,
+      "uptime_ms": 72952,
+      "boots": 115,
+      "cpu_mhz": 240,
+      "cores": 2,
+      "model": "ESP32-D0WD-V3",
+      "revision": 301,
+      "heap": 211408,
+      "minimum": 94412,
+      "largest": 110580,
+      "heap_total": 331180,
+      "heap_integrity": true,
+      "flash": 4194304,
+      "fs_total": 262144,
+      "fs_used": 155648,
+      "fs_ready": true,
+      "safe_mode": false,
+      "watchdog": true,
+      "reset_reason": 1,
+      "tasks": 12,
+      "loop_stack_highwater": 2784,
+      "wifi": true,
+      "bluetooth": false,
+      "owners": 2106,
+      "event_pending": 0,
+      "label": "Phase02Persist",
+      "floor": 65536,
+      "block": 32768
+    },
+    {
+      "firmware": "0.7.1",
+      "protocol": 1,
+      "uptime_ms": 73559,
+      "boots": 115,
+      "cpu_mhz": 240,
+      "cores": 2,
+      "model": "ESP32-D0WD-V3",
+      "revision": 301,
+      "heap": 211408,
+      "minimum": 94412,
+      "largest": 110580,
+      "heap_total": 331180,
+      "heap_integrity": true,
+      "flash": 4194304,
+      "fs_total": 262144,
+      "fs_used": 155648,
+      "fs_ready": true,
+      "safe_mode": false,
+      "watchdog": true,
+      "reset_reason": 1,
+      "tasks": 12,
+      "loop_stack_highwater": 2784,
+      "wifi": true,
+      "bluetooth": false,
+      "owners": 2106,
+      "event_pending": 0,
+      "label": "Phase02Persist",
+      "floor": 65536,
+      "block": 32768
+    },
+    {
+      "firmware": "0.7.1",
+      "protocol": 1,
+      "uptime_ms": 74166,
+      "boots": 115,
+      "cpu_mhz": 240,
+      "cores": 2,
+      "model": "ESP32-D0WD-V3",
+      "revision": 301,
+      "heap": 211408,
+      "minimum": 94412,
+      "largest": 110580,
+      "heap_total": 331180,
+      "heap_integrity": true,
+      "flash": 4194304,
+      "fs_total": 262144,
+      "fs_used": 155648,
+      "fs_ready": true,
+      "safe_mode": false,
+      "watchdog": true,
+      "reset_reason": 1,
+      "tasks": 12,
+      "loop_stack_highwater": 2784,
+      "wifi": true,
+      "bluetooth": false,
+      "owners": 2106,
+      "event_pending": 0,
+      "label": "Phase02Persist",
+      "floor": 65536,
+      "block": 32768
+    },
+    {
+      "firmware": "0.7.1",
+      "protocol": 1,
+      "uptime_ms": 74773,
+      "boots": 115,
+      "cpu_mhz": 240,
+      "cores": 2,
+      "model": "ESP32-D0WD-V3",
+      "revision": 301,
+      "heap": 211408,
+      "minimum": 94412,
+      "largest": 110580,
+      "heap_total": 331180,
+      "heap_integrity": true,
+      "flash": 4194304,
+      "fs_total": 262144,
+      "fs_used": 155648,
+      "fs_ready": true,
+      "safe_mode": false,
+      "watchdog": true,
+      "reset_reason": 1,
+      "tasks": 12,
+      "loop_stack_highwater": 2784,
+      "wifi": true,
+      "bluetooth": false,
+      "owners": 2106,
+      "event_pending": 0,
+      "label": "Phase02Persist",
+      "floor": 65536,
+      "block": 32768
+    },
+    {
+      "firmware": "0.7.1",
+      "protocol": 1,
+      "uptime_ms": 75380,
+      "boots": 115,
+      "cpu_mhz": 240,
+      "cores": 2,
+      "model": "ESP32-D0WD-V3",
+      "revision": 301,
+      "heap": 211408,
+      "minimum": 94412,
+      "largest": 110580,
+      "heap_total": 331180,
+      "heap_integrity": true,
+      "flash": 4194304,
+      "fs_total": 262144,
+      "fs_used": 155648,
+      "fs_ready": true,
+      "safe_mode": false,
+      "watchdog": true,
+      "reset_reason": 1,
+      "tasks": 12,
+      "loop_stack_highwater": 2784,
+      "wifi": true,
+      "bluetooth": false,
+      "owners": 2106,
+      "event_pending": 0,
+      "label": "Phase02Persist",
+      "floor": 65536,
+      "block": 32768
+    },
+    {
+      "firmware": "0.7.1",
+      "protocol": 1,
+      "uptime_ms": 75987,
+      "boots": 115,
+      "cpu_mhz": 240,
+      "cores": 2,
+      "model": "ESP32-D0WD-V3",
+      "revision": 301,
+      "heap": 211408,
+      "minimum": 94412,
+      "largest": 110580,
+      "heap_total": 331180,
+      "heap_integrity": true,
+      "flash": 4194304,
+      "fs_total": 262144,
+      "fs_used": 155648,
+      "fs_ready": true,
+      "safe_mode": false,
+      "watchdog": true,
+      "reset_reason": 1,
+      "tasks": 12,
+      "loop_stack_highwater": 2784,
+      "wifi": true,
+      "bluetooth": false,
+      "owners": 2106,
+      "event_pending": 0,
+      "label": "Phase02Persist",
+      "floor": 65536,
+      "block": 32768
+    },
+    {
+      "firmware": "0.7.1",
+      "protocol": 1,
+      "uptime_ms": 76594,
+      "boots": 115,
+      "cpu_mhz": 240,
+      "cores": 2,
+      "model": "ESP32-D0WD-V3",
+      "revision": 301,
+      "heap": 211408,
+      "minimum": 94412,
+      "largest": 110580,
+      "heap_total": 331180,
+      "heap_integrity": true,
+      "flash": 4194304,
+      "fs_total": 262144,
+      "fs_used": 155648,
+      "fs_ready": true,
+      "safe_mode": false,
+      "watchdog": true,
+      "reset_reason": 1,
+      "tasks": 12,
+      "loop_stack_highwater": 2784,
+      "wifi": true,
+      "bluetooth": false,
+      "owners": 2106,
+      "event_pending": 0,
+      "label": "Phase02Persist",
+      "floor": 65536,
+      "block": 32768
+    },
+    {
+      "firmware": "0.7.1",
+      "protocol": 1,
+      "uptime_ms": 77201,
+      "boots": 115,
+      "cpu_mhz": 240,
+      "cores": 2,
+      "model": "ESP32-D0WD-V3",
+      "revision": 301,
+      "heap": 211408,
+      "minimum": 94412,
+      "largest": 110580,
+      "heap_total": 331180,
+      "heap_integrity": true,
+      "flash": 4194304,
+      "fs_total": 262144,
+      "fs_used": 155648,
+      "fs_ready": true,
+      "safe_mode": false,
+      "watchdog": true,
+      "reset_reason": 1,
+      "tasks": 12,
+      "loop_stack_highwater": 2784,
+      "wifi": true,
+      "bluetooth": false,
+      "owners": 2106,
+      "event_pending": 0,
+      "label": "Phase02Persist",
+      "floor": 65536,
+      "block": 32768
+    },
+    {
+      "firmware": "0.7.1",
+      "protocol": 1,
+      "uptime_ms": 77808,
+      "boots": 115,
+      "cpu_mhz": 240,
+      "cores": 2,
+      "model": "ESP32-D0WD-V3",
+      "revision": 301,
+      "heap": 211408,
+      "minimum": 94412,
+      "largest": 110580,
+      "heap_total": 331180,
+      "heap_integrity": true,
+      "flash": 4194304,
+      "fs_total": 262144,
+      "fs_used": 155648,
+      "fs_ready": true,
+      "safe_mode": false,
+      "watchdog": true,
+      "reset_reason": 1,
+      "tasks": 12,
+      "loop_stack_highwater": 2784,
+      "wifi": true,
+      "bluetooth": false,
+      "owners": 2106,
+      "event_pending": 0,
+      "label": "Phase02Persist",
+      "floor": 65536,
+      "block": 32768
+    },
+    {
+      "firmware": "0.7.1",
+      "protocol": 1,
+      "uptime_ms": 78415,
+      "boots": 115,
+      "cpu_mhz": 240,
+      "cores": 2,
+      "model": "ESP32-D0WD-V3",
+      "revision": 301,
+      "heap": 211408,
+      "minimum": 94412,
+      "largest": 110580,
+      "heap_total": 331180,
+      "heap_integrity": true,
+      "flash": 4194304,
+      "fs_total": 262144,
+      "fs_used": 155648,
+      "fs_ready": true,
+      "safe_mode": false,
+      "watchdog": true,
+      "reset_reason": 1,
+      "tasks": 12,
+      "loop_stack_highwater": 2784,
+      "wifi": true,
+      "bluetooth": false,
+      "owners": 2106,
+      "event_pending": 0,
+      "label": "Phase02Persist",
+      "floor": 65536,
+      "block": 32768
+    },
+    {
+      "firmware": "0.7.1",
+      "protocol": 1,
+      "uptime_ms": 79022,
+      "boots": 115,
+      "cpu_mhz": 240,
+      "cores": 2,
+      "model": "ESP32-D0WD-V3",
+      "revision": 301,
+      "heap": 211408,
+      "minimum": 94412,
+      "largest": 110580,
+      "heap_total": 331180,
+      "heap_integrity": true,
+      "flash": 4194304,
+      "fs_total": 262144,
+      "fs_used": 155648,
+      "fs_ready": true,
+      "safe_mode": false,
+      "watchdog": true,
+      "reset_reason": 1,
+      "tasks": 12,
+      "loop_stack_highwater": 2784,
+      "wifi": true,
+      "bluetooth": false,
+      "owners": 2106,
+      "event_pending": 0,
+      "label": "Phase02Persist",
+      "floor": 65536,
+      "block": 32768
+    },
+    {
+      "firmware": "0.7.1",
+      "protocol": 1,
+      "uptime_ms": 79629,
+      "boots": 115,
+      "cpu_mhz": 240,
+      "cores": 2,
+      "model": "ESP32-D0WD-V3",
+      "revision": 301,
+      "heap": 211408,
+      "minimum": 94412,
+      "largest": 110580,
+      "heap_total": 331180,
+      "heap_integrity": true,
+      "flash": 4194304,
+      "fs_total": 262144,
+      "fs_used": 155648,
+      "fs_ready": true,
+      "safe_mode": false,
+      "watchdog": true,
+      "reset_reason": 1,
+      "tasks": 12,
+      "loop_stack_highwater": 2784,
+      "wifi": true,
+      "bluetooth": false,
+      "owners": 2106,
+      "event_pending": 0,
+      "label": "Phase02Persist",
+      "floor": 65536,
+      "block": 32768
+    },
+    {
+      "firmware": "0.7.1",
+      "protocol": 1,
+      "uptime_ms": 80237,
+      "boots": 115,
+      "cpu_mhz": 240,
+      "cores": 2,
+      "model": "ESP32-D0WD-V3",
+      "revision": 301,
+      "heap": 211408,
+      "minimum": 94412,
+      "largest": 110580,
+      "heap_total": 331180,
+      "heap_integrity": true,
+      "flash": 4194304,
+      "fs_total": 262144,
+      "fs_used": 155648,
+      "fs_ready": true,
+      "safe_mode": false,
+      "watchdog": true,
+      "reset_reason": 1,
+      "tasks": 12,
+      "loop_stack_highwater": 2784,
+      "wifi": true,
+      "bluetooth": false,
+      "owners": 2106,
+      "event_pending": 0,
+      "label": "Phase02Persist",
+      "floor": 65536,
+      "block": 32768
+    },
+    {
+      "firmware": "0.7.1",
+      "protocol": 1,
+      "uptime_ms": 80844,
+      "boots": 115,
+      "cpu_mhz": 240,
+      "cores": 2,
+      "model": "ESP32-D0WD-V3",
+      "revision": 301,
+      "heap": 211408,
+      "minimum": 94412,
+      "largest": 110580,
+      "heap_total": 331180,
+      "heap_integrity": true,
+      "flash": 4194304,
+      "fs_total": 262144,
+      "fs_used": 155648,
+      "fs_ready": true,
+      "safe_mode": false,
+      "watchdog": true,
+      "reset_reason": 1,
+      "tasks": 12,
+      "loop_stack_highwater": 2784,
+      "wifi": true,
+      "bluetooth": false,
+      "owners": 2106,
+      "event_pending": 0,
+      "label": "Phase02Persist",
+      "floor": 65536,
+      "block": 32768
+    },
+    {
+      "firmware": "0.7.1",
+      "protocol": 1,
+      "uptime_ms": 81451,
+      "boots": 115,
+      "cpu_mhz": 240,
+      "cores": 2,
+      "model": "ESP32-D0WD-V3",
+      "revision": 301,
+      "heap": 211408,
+      "minimum": 94412,
+      "largest": 110580,
+      "heap_total": 331180,
+      "heap_integrity": true,
+      "flash": 4194304,
+      "fs_total": 262144,
+      "fs_used": 155648,
+      "fs_ready": true,
+      "safe_mode": false,
+      "watchdog": true,
+      "reset_reason": 1,
+      "tasks": 12,
+      "loop_stack_highwater": 2784,
+      "wifi": true,
+      "bluetooth": false,
+      "owners": 2106,
+      "event_pending": 0,
+      "label": "Phase02Persist",
+      "floor": 65536,
+      "block": 32768
+    },
+    {
+      "firmware": "0.7.1",
+      "protocol": 1,
+      "uptime_ms": 82058,
+      "boots": 115,
+      "cpu_mhz": 240,
+      "cores": 2,
+      "model": "ESP32-D0WD-V3",
+      "revision": 301,
+      "heap": 211408,
+      "minimum": 94412,
+      "largest": 110580,
+      "heap_total": 331180,
+      "heap_integrity": true,
+      "flash": 4194304,
+      "fs_total": 262144,
+      "fs_used": 155648,
+      "fs_ready": true,
+      "safe_mode": false,
+      "watchdog": true,
+      "reset_reason": 1,
+      "tasks": 12,
+      "loop_stack_highwater": 2784,
+      "wifi": true,
+      "bluetooth": false,
+      "owners": 2106,
+      "event_pending": 0,
+      "label": "Phase02Persist",
+      "floor": 65536,
+      "block": 32768
+    },
+    {
+      "firmware": "0.7.1",
+      "protocol": 1,
+      "uptime_ms": 82665,
+      "boots": 115,
+      "cpu_mhz": 240,
+      "cores": 2,
+      "model": "ESP32-D0WD-V3",
+      "revision": 301,
+      "heap": 211408,
+      "minimum": 94412,
+      "largest": 110580,
+      "heap_total": 331180,
+      "heap_integrity": true,
+      "flash": 4194304,
+      "fs_total": 262144,
+      "fs_used": 155648,
+      "fs_ready": true,
+      "safe_mode": false,
+      "watchdog": true,
+      "reset_reason": 1,
+      "tasks": 12,
+      "loop_stack_highwater": 2784,
+      "wifi": true,
+      "bluetooth": false,
+      "owners": 2106,
+      "event_pending": 0,
+      "label": "Phase02Persist",
+      "floor": 65536,
+      "block": 32768
+    },
+    {
+      "firmware": "0.7.1",
+      "protocol": 1,
+      "uptime_ms": 83272,
+      "boots": 115,
+      "cpu_mhz": 240,
+      "cores": 2,
+      "model": "ESP32-D0WD-V3",
+      "revision": 301,
+      "heap": 211408,
+      "minimum": 94412,
+      "largest": 110580,
+      "heap_total": 331180,
+      "heap_integrity": true,
+      "flash": 4194304,
+      "fs_total": 262144,
+      "fs_used": 155648,
+      "fs_ready": true,
+      "safe_mode": false,
+      "watchdog": true,
+      "reset_reason": 1,
+      "tasks": 12,
+      "loop_stack_highwater": 2784,
+      "wifi": true,
+      "bluetooth": false,
+      "owners": 2106,
+      "event_pending": 0,
+      "label": "Phase02Persist",
+      "floor": 65536,
+      "block": 32768
+    },
+    {
+      "firmware": "0.7.1",
+      "protocol": 1,
+      "uptime_ms": 83879,
+      "boots": 115,
+      "cpu_mhz": 240,
+      "cores": 2,
+      "model": "ESP32-D0WD-V3",
+      "revision": 301,
+      "heap": 211408,
+      "minimum": 94412,
+      "largest": 110580,
+      "heap_total": 331180,
+      "heap_integrity": true,
+      "flash": 4194304,
+      "fs_total": 262144,
+      "fs_used": 155648,
+      "fs_ready": true,
+      "safe_mode": false,
+      "watchdog": true,
+      "reset_reason": 1,
+      "tasks": 12,
+      "loop_stack_highwater": 2784,
+      "wifi": true,
+      "bluetooth": false,
+      "owners": 2106,
+      "event_pending": 0,
+      "label": "Phase02Persist",
+      "floor": 65536,
+      "block": 32768
+    },
+    {
+      "firmware": "0.7.1",
+      "protocol": 1,
+      "uptime_ms": 84486,
+      "boots": 115,
+      "cpu_mhz": 240,
+      "cores": 2,
+      "model": "ESP32-D0WD-V3",
+      "revision": 301,
+      "heap": 211408,
+      "minimum": 94412,
+      "largest": 110580,
+      "heap_total": 331180,
+      "heap_integrity": true,
+      "flash": 4194304,
+      "fs_total": 262144,
+      "fs_used": 155648,
+      "fs_ready": true,
+      "safe_mode": false,
+      "watchdog": true,
+      "reset_reason": 1,
+      "tasks": 12,
+      "loop_stack_highwater": 2784,
+      "wifi": true,
+      "bluetooth": false,
+      "owners": 2106,
+      "event_pending": 0,
+      "label": "Phase02Persist",
+      "floor": 65536,
+      "block": 32768
+    },
+    {
+      "firmware": "0.7.1",
+      "protocol": 1,
+      "uptime_ms": 85093,
+      "boots": 115,
+      "cpu_mhz": 240,
+      "cores": 2,
+      "model": "ESP32-D0WD-V3",
+      "revision": 301,
+      "heap": 211408,
+      "minimum": 94412,
+      "largest": 110580,
+      "heap_total": 331180,
+      "heap_integrity": true,
+      "flash": 4194304,
+      "fs_total": 262144,
+      "fs_used": 155648,
+      "fs_ready": true,
+      "safe_mode": false,
+      "watchdog": true,
+      "reset_reason": 1,
+      "tasks": 12,
+      "loop_stack_highwater": 2784,
+      "wifi": true,
+      "bluetooth": false,
+      "owners": 2106,
+      "event_pending": 0,
+      "label": "Phase02Persist",
+      "floor": 65536,
+      "block": 32768
+    },
+    {
+      "firmware": "0.7.1",
+      "protocol": 1,
+      "uptime_ms": 85700,
+      "boots": 115,
+      "cpu_mhz": 240,
+      "cores": 2,
+      "model": "ESP32-D0WD-V3",
+      "revision": 301,
+      "heap": 211408,
+      "minimum": 94412,
+      "largest": 110580,
+      "heap_total": 331180,
+      "heap_integrity": true,
+      "flash": 4194304,
+      "fs_total": 262144,
+      "fs_used": 155648,
+      "fs_ready": true,
+      "safe_mode": false,
+      "watchdog": true,
+      "reset_reason": 1,
+      "tasks": 12,
+      "loop_stack_highwater": 2784,
+      "wifi": true,
+      "bluetooth": false,
+      "owners": 2106,
+      "event_pending": 0,
+      "label": "Phase02Persist",
+      "floor": 65536,
+      "block": 32768
+    },
+    {
+      "firmware": "0.7.1",
+      "protocol": 1,
+      "uptime_ms": 86307,
+      "boots": 115,
+      "cpu_mhz": 240,
+      "cores": 2,
+      "model": "ESP32-D0WD-V3",
+      "revision": 301,
+      "heap": 211408,
+      "minimum": 94412,
+      "largest": 110580,
+      "heap_total": 331180,
+      "heap_integrity": true,
+      "flash": 4194304,
+      "fs_total": 262144,
+      "fs_used": 155648,
+      "fs_ready": true,
+      "safe_mode": false,
+      "watchdog": true,
+      "reset_reason": 1,
+      "tasks": 12,
+      "loop_stack_highwater": 2784,
+      "wifi": true,
+      "bluetooth": false,
+      "owners": 2106,
+      "event_pending": 0,
+      "label": "Phase02Persist",
+      "floor": 65536,
+      "block": 32768
+    },
+    {
+      "firmware": "0.7.1",
+      "protocol": 1,
+      "uptime_ms": 86914,
+      "boots": 115,
+      "cpu_mhz": 240,
+      "cores": 2,
+      "model": "ESP32-D0WD-V3",
+      "revision": 301,
+      "heap": 211408,
+      "minimum": 94412,
+      "largest": 110580,
+      "heap_total": 331180,
+      "heap_integrity": true,
+      "flash": 4194304,
+      "fs_total": 262144,
+      "fs_used": 155648,
+      "fs_ready": true,
+      "safe_mode": false,
+      "watchdog": true,
+      "reset_reason": 1,
+      "tasks": 12,
+      "loop_stack_highwater": 2784,
+      "wifi": true,
+      "bluetooth": false,
+      "owners": 2106,
+      "event_pending": 0,
+      "label": "Phase02Persist",
+      "floor": 65536,
+      "block": 32768
+    },
+    {
+      "firmware": "0.7.1",
+      "protocol": 1,
+      "uptime_ms": 87521,
+      "boots": 115,
+      "cpu_mhz": 240,
+      "cores": 2,
+      "model": "ESP32-D0WD-V3",
+      "revision": 301,
+      "heap": 211408,
+      "minimum": 94412,
+      "largest": 110580,
+      "heap_total": 331180,
+      "heap_integrity": true,
+      "flash": 4194304,
+      "fs_total": 262144,
+      "fs_used": 155648,
+      "fs_ready": true,
+      "safe_mode": false,
+      "watchdog": true,
+      "reset_reason": 1,
+      "tasks": 12,
+      "loop_stack_highwater": 2784,
+      "wifi": true,
+      "bluetooth": false,
+      "owners": 2106,
+      "event_pending": 0,
+      "label": "Phase02Persist",
+      "floor": 65536,
+      "block": 32768
+    },
+    {
+      "firmware": "0.7.1",
+      "protocol": 1,
+      "uptime_ms": 88128,
+      "boots": 115,
+      "cpu_mhz": 240,
+      "cores": 2,
+      "model": "ESP32-D0WD-V3",
+      "revision": 301,
+      "heap": 211408,
+      "minimum": 94412,
+      "largest": 110580,
+      "heap_total": 331180,
+      "heap_integrity": true,
+      "flash": 4194304,
+      "fs_total": 262144,
+      "fs_used": 155648,
+      "fs_ready": true,
+      "safe_mode": false,
+      "watchdog": true,
+      "reset_reason": 1,
+      "tasks": 12,
+      "loop_stack_highwater": 2784,
+      "wifi": true,
+      "bluetooth": false,
+      "owners": 2106,
+      "event_pending": 0,
+      "label": "Phase02Persist",
+      "floor": 65536,
+      "block": 32768
+    },
+    {
+      "firmware": "0.7.1",
+      "protocol": 1,
+      "uptime_ms": 88735,
+      "boots": 115,
+      "cpu_mhz": 240,
+      "cores": 2,
+      "model": "ESP32-D0WD-V3",
+      "revision": 301,
+      "heap": 211408,
+      "minimum": 94412,
+      "largest": 110580,
+      "heap_total": 331180,
+      "heap_integrity": true,
+      "flash": 4194304,
+      "fs_total": 262144,
+      "fs_used": 155648,
+      "fs_ready": true,
+      "safe_mode": false,
+      "watchdog": true,
+      "reset_reason": 1,
+      "tasks": 12,
+      "loop_stack_highwater": 2784,
+      "wifi": true,
+      "bluetooth": false,
+      "owners": 2106,
+      "event_pending": 0,
+      "label": "Phase02Persist",
+      "floor": 65536,
+      "block": 32768
+    },
+    {
+      "firmware": "0.7.1",
+      "protocol": 1,
+      "uptime_ms": 89342,
+      "boots": 115,
+      "cpu_mhz": 240,
+      "cores": 2,
+      "model": "ESP32-D0WD-V3",
+      "revision": 301,
+      "heap": 211408,
+      "minimum": 94412,
+      "largest": 110580,
+      "heap_total": 331180,
+      "heap_integrity": true,
+      "flash": 4194304,
+      "fs_total": 262144,
+      "fs_used": 155648,
+      "fs_ready": true,
+      "safe_mode": false,
+      "watchdog": true,
+      "reset_reason": 1,
+      "tasks": 12,
+      "loop_stack_highwater": 2784,
+      "wifi": true,
+      "bluetooth": false,
+      "owners": 2106,
+      "event_pending": 0,
+      "label": "Phase02Persist",
+      "floor": 65536,
+      "block": 32768
+    },
+    {
+      "firmware": "0.7.1",
+      "protocol": 1,
+      "uptime_ms": 89949,
+      "boots": 115,
+      "cpu_mhz": 240,
+      "cores": 2,
+      "model": "ESP32-D0WD-V3",
+      "revision": 301,
+      "heap": 211408,
+      "minimum": 94412,
+      "largest": 110580,
+      "heap_total": 331180,
+      "heap_integrity": true,
+      "flash": 4194304,
+      "fs_total": 262144,
+      "fs_used": 155648,
+      "fs_ready": true,
+      "safe_mode": false,
+      "watchdog": true,
+      "reset_reason": 1,
+      "tasks": 12,
+      "loop_stack_highwater": 2784,
+      "wifi": true,
+      "bluetooth": false,
+      "owners": 2106,
+      "event_pending": 0,
+      "label": "Phase02Persist",
+      "floor": 65536,
+      "block": 32768
+    },
+    {
+      "firmware": "0.7.1",
+      "protocol": 1,
+      "uptime_ms": 90557,
+      "boots": 115,
+      "cpu_mhz": 240,
+      "cores": 2,
+      "model": "ESP32-D0WD-V3",
+      "revision": 301,
+      "heap": 211408,
+      "minimum": 94412,
+      "largest": 110580,
+      "heap_total": 331180,
+      "heap_integrity": true,
+      "flash": 4194304,
+      "fs_total": 262144,
+      "fs_used": 155648,
+      "fs_ready": true,
+      "safe_mode": false,
+      "watchdog": true,
+      "reset_reason": 1,
+      "tasks": 12,
+      "loop_stack_highwater": 2784,
+      "wifi": true,
+      "bluetooth": false,
+      "owners": 2106,
+      "event_pending": 0,
+      "label": "Phase02Persist",
+      "floor": 65536,
+      "block": 32768
+    },
+    {
+      "firmware": "0.7.1",
+      "protocol": 1,
+      "uptime_ms": 91164,
+      "boots": 115,
+      "cpu_mhz": 240,
+      "cores": 2,
+      "model": "ESP32-D0WD-V3",
+      "revision": 301,
+      "heap": 211408,
+      "minimum": 94412,
+      "largest": 110580,
+      "heap_total": 331180,
+      "heap_integrity": true,
+      "flash": 4194304,
+      "fs_total": 262144,
+      "fs_used": 155648,
+      "fs_ready": true,
+      "safe_mode": false,
+      "watchdog": true,
+      "reset_reason": 1,
+      "tasks": 12,
+      "loop_stack_highwater": 2784,
+      "wifi": true,
+      "bluetooth": false,
+      "owners": 2106,
+      "event_pending": 0,
+      "label": "Phase02Persist",
+      "floor": 65536,
+      "block": 32768
+    },
+    {
+      "firmware": "0.7.1",
+      "protocol": 1,
+      "uptime_ms": 91771,
+      "boots": 115,
+      "cpu_mhz": 240,
+      "cores": 2,
+      "model": "ESP32-D0WD-V3",
+      "revision": 301,
+      "heap": 211408,
+      "minimum": 94412,
+      "largest": 110580,
+      "heap_total": 331180,
+      "heap_integrity": true,
+      "flash": 4194304,
+      "fs_total": 262144,
+      "fs_used": 155648,
+      "fs_ready": true,
+      "safe_mode": false,
+      "watchdog": true,
+      "reset_reason": 1,
+      "tasks": 12,
+      "loop_stack_highwater": 2784,
+      "wifi": true,
+      "bluetooth": false,
+      "owners": 2106,
+      "event_pending": 0,
+      "label": "Phase02Persist",
+      "floor": 65536,
+      "block": 32768
+    },
+    {
+      "firmware": "0.7.1",
+      "protocol": 1,
+      "uptime_ms": 92378,
+      "boots": 115,
+      "cpu_mhz": 240,
+      "cores": 2,
+      "model": "ESP32-D0WD-V3",
+      "revision": 301,
+      "heap": 211408,
+      "minimum": 94412,
+      "largest": 110580,
+      "heap_total": 331180,
+      "heap_integrity": true,
+      "flash": 4194304,
+      "fs_total": 262144,
+      "fs_used": 155648,
+      "fs_ready": true,
+      "safe_mode": false,
+      "watchdog": true,
+      "reset_reason": 1,
+      "tasks": 12,
+      "loop_stack_highwater": 2784,
+      "wifi": true,
+      "bluetooth": false,
+      "owners": 2106,
+      "event_pending": 0,
+      "label": "Phase02Persist",
+      "floor": 65536,
+      "block": 32768
+    },
+    {
+      "firmware": "0.7.1",
+      "protocol": 1,
+      "uptime_ms": 92985,
+      "boots": 115,
+      "cpu_mhz": 240,
+      "cores": 2,
+      "model": "ESP32-D0WD-V3",
+      "revision": 301,
+      "heap": 211408,
+      "minimum": 94412,
+      "largest": 110580,
+      "heap_total": 331180,
+      "heap_integrity": true,
+      "flash": 4194304,
+      "fs_total": 262144,
+      "fs_used": 155648,
+      "fs_ready": true,
+      "safe_mode": false,
+      "watchdog": true,
+      "reset_reason": 1,
+      "tasks": 12,
+      "loop_stack_highwater": 2784,
+      "wifi": true,
+      "bluetooth": false,
+      "owners": 2106,
+      "event_pending": 0,
+      "label": "Phase02Persist",
+      "floor": 65536,
+      "block": 32768
+    },
+    {
+      "firmware": "0.7.1",
+      "protocol": 1,
+      "uptime_ms": 93592,
+      "boots": 115,
+      "cpu_mhz": 240,
+      "cores": 2,
+      "model": "ESP32-D0WD-V3",
+      "revision": 301,
+      "heap": 211408,
+      "minimum": 94412,
+      "largest": 110580,
+      "heap_total": 331180,
+      "heap_integrity": true,
+      "flash": 4194304,
+      "fs_total": 262144,
+      "fs_used": 155648,
+      "fs_ready": true,
+      "safe_mode": false,
+      "watchdog": true,
+      "reset_reason": 1,
+      "tasks": 12,
+      "loop_stack_highwater": 2784,
+      "wifi": true,
+      "bluetooth": false,
+      "owners": 2106,
+      "event_pending": 0,
+      "label": "Phase02Persist",
+      "floor": 65536,
+      "block": 32768
+    },
+    {
+      "firmware": "0.7.1",
+      "protocol": 1,
+      "uptime_ms": 94199,
+      "boots": 115,
+      "cpu_mhz": 240,
+      "cores": 2,
+      "model": "ESP32-D0WD-V3",
+      "revision": 301,
+      "heap": 211408,
+      "minimum": 94412,
+      "largest": 110580,
+      "heap_total": 331180,
+      "heap_integrity": true,
+      "flash": 4194304,
+      "fs_total": 262144,
+      "fs_used": 155648,
+      "fs_ready": true,
+      "safe_mode": false,
+      "watchdog": true,
+      "reset_reason": 1,
+      "tasks": 12,
+      "loop_stack_highwater": 2784,
+      "wifi": true,
+      "bluetooth": false,
+      "owners": 2106,
+      "event_pending": 0,
+      "label": "Phase02Persist",
+      "floor": 65536,
+      "block": 32768
+    },
+    {
+      "firmware": "0.7.1",
+      "protocol": 1,
+      "uptime_ms": 94806,
+      "boots": 115,
+      "cpu_mhz": 240,
+      "cores": 2,
+      "model": "ESP32-D0WD-V3",
+      "revision": 301,
+      "heap": 211408,
+      "minimum": 94412,
+      "largest": 110580,
+      "heap_total": 331180,
+      "heap_integrity": true,
+      "flash": 4194304,
+      "fs_total": 262144,
+      "fs_used": 155648,
+      "fs_ready": true,
+      "safe_mode": false,
+      "watchdog": true,
+      "reset_reason": 1,
+      "tasks": 12,
+      "loop_stack_highwater": 2784,
+      "wifi": true,
+      "bluetooth": false,
+      "owners": 2106,
+      "event_pending": 0,
+      "label": "Phase02Persist",
+      "floor": 65536,
+      "block": 32768
+    },
+    {
+      "firmware": "0.7.1",
+      "protocol": 1,
+      "uptime_ms": 95413,
+      "boots": 115,
+      "cpu_mhz": 240,
+      "cores": 2,
+      "model": "ESP32-D0WD-V3",
+      "revision": 301,
+      "heap": 211408,
+      "minimum": 94412,
+      "largest": 110580,
+      "heap_total": 331180,
+      "heap_integrity": true,
+      "flash": 4194304,
+      "fs_total": 262144,
+      "fs_used": 155648,
+      "fs_ready": true,
+      "safe_mode": false,
+      "watchdog": true,
+      "reset_reason": 1,
+      "tasks": 12,
+      "loop_stack_highwater": 2784,
+      "wifi": true,
+      "bluetooth": false,
+      "owners": 2106,
+      "event_pending": 0,
+      "label": "Phase02Persist",
+      "floor": 65536,
+      "block": 32768
+    },
+    {
+      "firmware": "0.7.1",
+      "protocol": 1,
+      "uptime_ms": 96020,
+      "boots": 115,
+      "cpu_mhz": 240,
+      "cores": 2,
+      "model": "ESP32-D0WD-V3",
+      "revision": 301,
+      "heap": 211408,
+      "minimum": 94412,
+      "largest": 110580,
+      "heap_total": 331180,
+      "heap_integrity": true,
+      "flash": 4194304,
+      "fs_total": 262144,
+      "fs_used": 155648,
+      "fs_ready": true,
+      "safe_mode": false,
+      "watchdog": true,
+      "reset_reason": 1,
+      "tasks": 12,
+      "loop_stack_highwater": 2784,
+      "wifi": true,
+      "bluetooth": false,
+      "owners": 2106,
+      "event_pending": 0,
+      "label": "Phase02Persist",
+      "floor": 65536,
+      "block": 32768
+    },
+    {
+      "firmware": "0.7.1",
+      "protocol": 1,
+      "uptime_ms": 96627,
+      "boots": 115,
+      "cpu_mhz": 240,
+      "cores": 2,
+      "model": "ESP32-D0WD-V3",
+      "revision": 301,
+      "heap": 211408,
+      "minimum": 94412,
+      "largest": 110580,
+      "heap_total": 331180,
+      "heap_integrity": true,
+      "flash": 4194304,
+      "fs_total": 262144,
+      "fs_used": 155648,
+      "fs_ready": true,
+      "safe_mode": false,
+      "watchdog": true,
+      "reset_reason": 1,
+      "tasks": 12,
+      "loop_stack_highwater": 2784,
+      "wifi": true,
+      "bluetooth": false,
+      "owners": 2106,
+      "event_pending": 0,
+      "label": "Phase02Persist",
+      "floor": 65536,
+      "block": 32768
+    },
+    {
+      "firmware": "0.7.1",
+      "protocol": 1,
+      "uptime_ms": 97234,
+      "boots": 115,
+      "cpu_mhz": 240,
+      "cores": 2,
+      "model": "ESP32-D0WD-V3",
+      "revision": 301,
+      "heap": 211408,
+      "minimum": 94412,
+      "largest": 110580,
+      "heap_total": 331180,
+      "heap_integrity": true,
+      "flash": 4194304,
+      "fs_total": 262144,
+      "fs_used": 155648,
+      "fs_ready": true,
+      "safe_mode": false,
+      "watchdog": true,
+      "reset_reason": 1,
+      "tasks": 12,
+      "loop_stack_highwater": 2784,
+      "wifi": true,
+      "bluetooth": false,
+      "owners": 2106,
+      "event_pending": 0,
+      "label": "Phase02Persist",
+      "floor": 65536,
+      "block": 32768
+    },
+    {
+      "firmware": "0.7.1",
+      "protocol": 1,
+      "uptime_ms": 97841,
+      "boots": 115,
+      "cpu_mhz": 240,
+      "cores": 2,
+      "model": "ESP32-D0WD-V3",
+      "revision": 301,
+      "heap": 211408,
+      "minimum": 94412,
+      "largest": 110580,
+      "heap_total": 331180,
+      "heap_integrity": true,
+      "flash": 4194304,
+      "fs_total": 262144,
+      "fs_used": 155648,
+      "fs_ready": true,
+      "safe_mode": false,
+      "watchdog": true,
+      "reset_reason": 1,
+      "tasks": 12,
+      "loop_stack_highwater": 2784,
+      "wifi": true,
+      "bluetooth": false,
+      "owners": 2106,
+      "event_pending": 0,
+      "label": "Phase02Persist",
+      "floor": 65536,
+      "block": 32768
+    },
+    {
+      "firmware": "0.7.1",
+      "protocol": 1,
+      "uptime_ms": 98448,
+      "boots": 115,
+      "cpu_mhz": 240,
+      "cores": 2,
+      "model": "ESP32-D0WD-V3",
+      "revision": 301,
+      "heap": 211408,
+      "minimum": 94412,
+      "largest": 110580,
+      "heap_total": 331180,
+      "heap_integrity": true,
+      "flash": 4194304,
+      "fs_total": 262144,
+      "fs_used": 155648,
+      "fs_ready": true,
+      "safe_mode": false,
+      "watchdog": true,
+      "reset_reason": 1,
+      "tasks": 12,
+      "loop_stack_highwater": 2784,
+      "wifi": true,
+      "bluetooth": false,
+      "owners": 2106,
+      "event_pending": 0,
+      "label": "Phase02Persist",
+      "floor": 65536,
+      "block": 32768
+    },
+    {
+      "firmware": "0.7.1",
+      "protocol": 1,
+      "uptime_ms": 99056,
+      "boots": 115,
+      "cpu_mhz": 240,
+      "cores": 2,
+      "model": "ESP32-D0WD-V3",
+      "revision": 301,
+      "heap": 211408,
+      "minimum": 94412,
+      "largest": 110580,
+      "heap_total": 331180,
+      "heap_integrity": true,
+      "flash": 4194304,
+      "fs_total": 262144,
+      "fs_used": 155648,
+      "fs_ready": true,
+      "safe_mode": false,
+      "watchdog": true,
+      "reset_reason": 1,
+      "tasks": 12,
+      "loop_stack_highwater": 2784,
+      "wifi": true,
+      "bluetooth": false,
+      "owners": 2106,
+      "event_pending": 0,
+      "label": "Phase02Persist",
+      "floor": 65536,
+      "block": 32768
+    },
+    {
+      "firmware": "0.7.1",
+      "protocol": 1,
+      "uptime_ms": 99663,
+      "boots": 115,
+      "cpu_mhz": 240,
+      "cores": 2,
+      "model": "ESP32-D0WD-V3",
+      "revision": 301,
+      "heap": 211408,
+      "minimum": 94412,
+      "largest": 110580,
+      "heap_total": 331180,
+      "heap_integrity": true,
+      "flash": 4194304,
+      "fs_total": 262144,
+      "fs_used": 155648,
+      "fs_ready": true,
+      "safe_mode": false,
+      "watchdog": true,
+      "reset_reason": 1,
+      "tasks": 12,
+      "loop_stack_highwater": 2784,
+      "wifi": true,
+      "bluetooth": false,
+      "owners": 2106,
+      "event_pending": 0,
+      "label": "Phase02Persist",
+      "floor": 65536,
+      "block": 32768
+    },
+    {
+      "firmware": "0.7.1",
+      "protocol": 1,
+      "uptime_ms": 100270,
+      "boots": 115,
+      "cpu_mhz": 240,
+      "cores": 2,
+      "model": "ESP32-D0WD-V3",
+      "revision": 301,
+      "heap": 211408,
+      "minimum": 94412,
+      "largest": 110580,
+      "heap_total": 331180,
+      "heap_integrity": true,
+      "flash": 4194304,
+      "fs_total": 262144,
+      "fs_used": 155648,
+      "fs_ready": true,
+      "safe_mode": false,
+      "watchdog": true,
+      "reset_reason": 1,
+      "tasks": 12,
+      "loop_stack_highwater": 2784,
+      "wifi": true,
+      "bluetooth": false,
+      "owners": 2106,
+      "event_pending": 0,
+      "label": "Phase02Persist",
+      "floor": 65536,
+      "block": 32768
+    },
+    {
+      "firmware": "0.7.1",
+      "protocol": 1,
+      "uptime_ms": 100877,
+      "boots": 115,
+      "cpu_mhz": 240,
+      "cores": 2,
+      "model": "ESP32-D0WD-V3",
+      "revision": 301,
+      "heap": 211408,
+      "minimum": 94412,
+      "largest": 110580,
+      "heap_total": 331180,
+      "heap_integrity": true,
+      "flash": 4194304,
+      "fs_total": 262144,
+      "fs_used": 155648,
+      "fs_ready": true,
+      "safe_mode": false,
+      "watchdog": true,
+      "reset_reason": 1,
+      "tasks": 12,
+      "loop_stack_highwater": 2784,
+      "wifi": true,
+      "bluetooth": false,
+      "owners": 2106,
+      "event_pending": 0,
+      "label": "Phase02Persist",
+      "floor": 65536,
+      "block": 32768
+    },
+    {
+      "firmware": "0.7.1",
+      "protocol": 1,
+      "uptime_ms": 101484,
+      "boots": 115,
+      "cpu_mhz": 240,
+      "cores": 2,
+      "model": "ESP32-D0WD-V3",
+      "revision": 301,
+      "heap": 211408,
+      "minimum": 94412,
+      "largest": 110580,
+      "heap_total": 331180,
+      "heap_integrity": true,
+      "flash": 4194304,
+      "fs_total": 262144,
+      "fs_used": 155648,
+      "fs_ready": true,
+      "safe_mode": false,
+      "watchdog": true,
+      "reset_reason": 1,
+      "tasks": 12,
+      "loop_stack_highwater": 2784,
+      "wifi": true,
+      "bluetooth": false,
+      "owners": 2106,
+      "event_pending": 0,
+      "label": "Phase02Persist",
+      "floor": 65536,
+      "block": 32768
+    },
+    {
+      "firmware": "0.7.1",
+      "protocol": 1,
+      "uptime_ms": 102091,
+      "boots": 115,
+      "cpu_mhz": 240,
+      "cores": 2,
+      "model": "ESP32-D0WD-V3",
+      "revision": 301,
+      "heap": 211408,
+      "minimum": 94412,
+      "largest": 110580,
+      "heap_total": 331180,
+      "heap_integrity": true,
+      "flash": 4194304,
+      "fs_total": 262144,
+      "fs_used": 155648,
+      "fs_ready": true,
+      "safe_mode": false,
+      "watchdog": true,
+      "reset_reason": 1,
+      "tasks": 12,
+      "loop_stack_highwater": 2784,
+      "wifi": true,
+      "bluetooth": false,
+      "owners": 2106,
+      "event_pending": 0,
+      "label": "Phase02Persist",
+      "floor": 65536,
+      "block": 32768
+    },
+    {
+      "firmware": "0.7.1",
+      "protocol": 1,
+      "uptime_ms": 102698,
+      "boots": 115,
+      "cpu_mhz": 240,
+      "cores": 2,
+      "model": "ESP32-D0WD-V3",
+      "revision": 301,
+      "heap": 211408,
+      "minimum": 94412,
+      "largest": 110580,
+      "heap_total": 331180,
+      "heap_integrity": true,
+      "flash": 4194304,
+      "fs_total": 262144,
+      "fs_used": 155648,
+      "fs_ready": true,
+      "safe_mode": false,
+      "watchdog": true,
+      "reset_reason": 1,
+      "tasks": 12,
+      "loop_stack_highwater": 2784,
+      "wifi": true,
+      "bluetooth": false,
+      "owners": 2106,
+      "event_pending": 0,
+      "label": "Phase02Persist",
+      "floor": 65536,
+      "block": 32768
+    },
+    {
+      "firmware": "0.7.1",
+      "protocol": 1,
+      "uptime_ms": 103305,
+      "boots": 115,
+      "cpu_mhz": 240,
+      "cores": 2,
+      "model": "ESP32-D0WD-V3",
+      "revision": 301,
+      "heap": 211408,
+      "minimum": 94412,
+      "largest": 110580,
+      "heap_total": 331180,
+      "heap_integrity": true,
+      "flash": 4194304,
+      "fs_total": 262144,
+      "fs_used": 155648,
+      "fs_ready": true,
+      "safe_mode": false,
+      "watchdog": true,
+      "reset_reason": 1,
+      "tasks": 12,
+      "loop_stack_highwater": 2784,
+      "wifi": true,
+      "bluetooth": false,
+      "owners": 2106,
+      "event_pending": 0,
+      "label": "Phase02Persist",
+      "floor": 65536,
+      "block": 32768
+    },
+    {
+      "firmware": "0.7.1",
+      "protocol": 1,
+      "uptime_ms": 103912,
+      "boots": 115,
+      "cpu_mhz": 240,
+      "cores": 2,
+      "model": "ESP32-D0WD-V3",
+      "revision": 301,
+      "heap": 211408,
+      "minimum": 94412,
+      "largest": 110580,
+      "heap_total": 331180,
+      "heap_integrity": true,
+      "flash": 4194304,
+      "fs_total": 262144,
+      "fs_used": 155648,
+      "fs_ready": true,
+      "safe_mode": false,
+      "watchdog": true,
+      "reset_reason": 1,
+      "tasks": 12,
+      "loop_stack_highwater": 2784,
+      "wifi": true,
+      "bluetooth": false,
+      "owners": 2106,
+      "event_pending": 0,
+      "label": "Phase02Persist",
+      "floor": 65536,
+      "block": 32768
+    },
+    {
+      "firmware": "0.7.1",
+      "protocol": 1,
+      "uptime_ms": 104519,
+      "boots": 115,
+      "cpu_mhz": 240,
+      "cores": 2,
+      "model": "ESP32-D0WD-V3",
+      "revision": 301,
+      "heap": 211408,
+      "minimum": 94412,
+      "largest": 110580,
+      "heap_total": 331180,
+      "heap_integrity": true,
+      "flash": 4194304,
+      "fs_total": 262144,
+      "fs_used": 155648,
+      "fs_ready": true,
+      "safe_mode": false,
+      "watchdog": true,
+      "reset_reason": 1,
+      "tasks": 12,
+      "loop_stack_highwater": 2784,
+      "wifi": true,
+      "bluetooth": false,
+      "owners": 2106,
+      "event_pending": 0,
+      "label": "Phase02Persist",
+      "floor": 65536,
+      "block": 32768
+    },
+    {
+      "firmware": "0.7.1",
+      "protocol": 1,
+      "uptime_ms": 105126,
+      "boots": 115,
+      "cpu_mhz": 240,
+      "cores": 2,
+      "model": "ESP32-D0WD-V3",
+      "revision": 301,
+      "heap": 211408,
+      "minimum": 94412,
+      "largest": 110580,
+      "heap_total": 331180,
+      "heap_integrity": true,
+      "flash": 4194304,
+      "fs_total": 262144,
+      "fs_used": 155648,
+      "fs_ready": true,
+      "safe_mode": false,
+      "watchdog": true,
+      "reset_reason": 1,
+      "tasks": 12,
+      "loop_stack_highwater": 2784,
+      "wifi": true,
+      "bluetooth": false,
+      "owners": 2106,
+      "event_pending": 0,
+      "label": "Phase02Persist",
+      "floor": 65536,
+      "block": 32768
+    },
+    {
+      "firmware": "0.7.1",
+      "protocol": 1,
+      "uptime_ms": 105733,
+      "boots": 115,
+      "cpu_mhz": 240,
+      "cores": 2,
+      "model": "ESP32-D0WD-V3",
+      "revision": 301,
+      "heap": 211408,
+      "minimum": 94412,
+      "largest": 110580,
+      "heap_total": 331180,
+      "heap_integrity": true,
+      "flash": 4194304,
+      "fs_total": 262144,
+      "fs_used": 155648,
+      "fs_ready": true,
+      "safe_mode": false,
+      "watchdog": true,
+      "reset_reason": 1,
+      "tasks": 12,
+      "loop_stack_highwater": 2784,
+      "wifi": true,
+      "bluetooth": false,
+      "owners": 2106,
+      "event_pending": 0,
+      "label": "Phase02Persist",
+      "floor": 65536,
+      "block": 32768
+    },
+    {
+      "firmware": "0.7.1",
+      "protocol": 1,
+      "uptime_ms": 106340,
+      "boots": 115,
+      "cpu_mhz": 240,
+      "cores": 2,
+      "model": "ESP32-D0WD-V3",
+      "revision": 301,
+      "heap": 211408,
+      "minimum": 94412,
+      "largest": 110580,
+      "heap_total": 331180,
+      "heap_integrity": true,
+      "flash": 4194304,
+      "fs_total": 262144,
+      "fs_used": 155648,
+      "fs_ready": true,
+      "safe_mode": false,
+      "watchdog": true,
+      "reset_reason": 1,
+      "tasks": 12,
+      "loop_stack_highwater": 2784,
+      "wifi": true,
+      "bluetooth": false,
+      "owners": 2106,
+      "event_pending": 0,
+      "label": "Phase02Persist",
+      "floor": 65536,
+      "block": 32768
+    },
+    {
+      "firmware": "0.7.1",
+      "protocol": 1,
+      "uptime_ms": 106947,
+      "boots": 115,
+      "cpu_mhz": 240,
+      "cores": 2,
+      "model": "ESP32-D0WD-V3",
+      "revision": 301,
+      "heap": 211408,
+      "minimum": 94412,
+      "largest": 110580,
+      "heap_total": 331180,
+      "heap_integrity": true,
+      "flash": 4194304,
+      "fs_total": 262144,
+      "fs_used": 155648,
+      "fs_ready": true,
+      "safe_mode": false,
+      "watchdog": true,
+      "reset_reason": 1,
+      "tasks": 12,
+      "loop_stack_highwater": 2784,
+      "wifi": true,
+      "bluetooth": false,
+      "owners": 2106,
+      "event_pending": 0,
+      "label": "Phase02Persist",
+      "floor": 65536,
+      "block": 32768
+    },
+    {
+      "firmware": "0.7.1",
+      "protocol": 1,
+      "uptime_ms": 107554,
+      "boots": 115,
+      "cpu_mhz": 240,
+      "cores": 2,
+      "model": "ESP32-D0WD-V3",
+      "revision": 301,
+      "heap": 211408,
+      "minimum": 94412,
+      "largest": 110580,
+      "heap_total": 331180,
+      "heap_integrity": true,
+      "flash": 4194304,
+      "fs_total": 262144,
+      "fs_used": 155648,
+      "fs_ready": true,
+      "safe_mode": false,
+      "watchdog": true,
+      "reset_reason": 1,
+      "tasks": 12,
+      "loop_stack_highwater": 2784,
+      "wifi": true,
+      "bluetooth": false,
+      "owners": 2106,
+      "event_pending": 0,
+      "label": "Phase02Persist",
+      "floor": 65536,
+      "block": 32768
+    },
+    {
+      "firmware": "0.7.1",
+      "protocol": 1,
+      "uptime_ms": 108161,
+      "boots": 115,
+      "cpu_mhz": 240,
+      "cores": 2,
+      "model": "ESP32-D0WD-V3",
+      "revision": 301,
+      "heap": 211408,
+      "minimum": 94412,
+      "largest": 110580,
+      "heap_total": 331180,
+      "heap_integrity": true,
+      "flash": 4194304,
+      "fs_total": 262144,
+      "fs_used": 155648,
+      "fs_ready": true,
+      "safe_mode": false,
+      "watchdog": true,
+      "reset_reason": 1,
+      "tasks": 12,
+      "loop_stack_highwater": 2784,
+      "wifi": true,
+      "bluetooth": false,
+      "owners": 2106,
+      "event_pending": 0,
+      "label": "Phase02Persist",
+      "floor": 65536,
+      "block": 32768
+    },
+    {
+      "firmware": "0.7.1",
+      "protocol": 1,
+      "uptime_ms": 108768,
+      "boots": 115,
+      "cpu_mhz": 240,
+      "cores": 2,
+      "model": "ESP32-D0WD-V3",
+      "revision": 301,
+      "heap": 211408,
+      "minimum": 94412,
+      "largest": 110580,
+      "heap_total": 331180,
+      "heap_integrity": true,
+      "flash": 4194304,
+      "fs_total": 262144,
+      "fs_used": 155648,
+      "fs_ready": true,
+      "safe_mode": false,
+      "watchdog": true,
+      "reset_reason": 1,
+      "tasks": 12,
+      "loop_stack_highwater": 2784,
+      "wifi": true,
+      "bluetooth": false,
+      "owners": 2106,
+      "event_pending": 0,
+      "label": "Phase02Persist",
+      "floor": 65536,
+      "block": 32768
+    },
+    {
+      "firmware": "0.7.1",
+      "protocol": 1,
+      "uptime_ms": 109375,
+      "boots": 115,
+      "cpu_mhz": 240,
+      "cores": 2,
+      "model": "ESP32-D0WD-V3",
+      "revision": 301,
+      "heap": 211408,
+      "minimum": 94412,
+      "largest": 110580,
+      "heap_total": 331180,
+      "heap_integrity": true,
+      "flash": 4194304,
+      "fs_total": 262144,
+      "fs_used": 155648,
+      "fs_ready": true,
+      "safe_mode": false,
+      "watchdog": true,
+      "reset_reason": 1,
+      "tasks": 12,
+      "loop_stack_highwater": 2784,
+      "wifi": true,
+      "bluetooth": false,
+      "owners": 2106,
+      "event_pending": 0,
+      "label": "Phase02Persist",
+      "floor": 65536,
+      "block": 32768
+    },
+    {
+      "firmware": "0.7.1",
+      "protocol": 1,
+      "uptime_ms": 109983,
+      "boots": 115,
+      "cpu_mhz": 240,
+      "cores": 2,
+      "model": "ESP32-D0WD-V3",
+      "revision": 301,
+      "heap": 211408,
+      "minimum": 94412,
+      "largest": 110580,
+      "heap_total": 331180,
+      "heap_integrity": true,
+      "flash": 4194304,
+      "fs_total": 262144,
+      "fs_used": 155648,
+      "fs_ready": true,
+      "safe_mode": false,
+      "watchdog": true,
+      "reset_reason": 1,
+      "tasks": 12,
+      "loop_stack_highwater": 2784,
+      "wifi": true,
+      "bluetooth": false,
+      "owners": 2106,
+      "event_pending": 0,
+      "label": "Phase02Persist",
+      "floor": 65536,
+      "block": 32768
+    },
+    {
+      "firmware": "0.7.1",
+      "protocol": 1,
+      "uptime_ms": 110590,
+      "boots": 115,
+      "cpu_mhz": 240,
+      "cores": 2,
+      "model": "ESP32-D0WD-V3",
+      "revision": 301,
+      "heap": 211408,
+      "minimum": 94412,
+      "largest": 110580,
+      "heap_total": 331180,
+      "heap_integrity": true,
+      "flash": 4194304,
+      "fs_total": 262144,
+      "fs_used": 155648,
+      "fs_ready": true,
+      "safe_mode": false,
+      "watchdog": true,
+      "reset_reason": 1,
+      "tasks": 12,
+      "loop_stack_highwater": 2784,
+      "wifi": true,
+      "bluetooth": false,
+      "owners": 2106,
+      "event_pending": 0,
+      "label": "Phase02Persist",
+      "floor": 65536,
+      "block": 32768
+    },
+    {
+      "firmware": "0.7.1",
+      "protocol": 1,
+      "uptime_ms": 111197,
+      "boots": 115,
+      "cpu_mhz": 240,
+      "cores": 2,
+      "model": "ESP32-D0WD-V3",
+      "revision": 301,
+      "heap": 211408,
+      "minimum": 94412,
+      "largest": 110580,
+      "heap_total": 331180,
+      "heap_integrity": true,
+      "flash": 4194304,
+      "fs_total": 262144,
+      "fs_used": 155648,
+      "fs_ready": true,
+      "safe_mode": false,
+      "watchdog": true,
+      "reset_reason": 1,
+      "tasks": 12,
+      "loop_stack_highwater": 2784,
+      "wifi": true,
+      "bluetooth": false,
+      "owners": 2106,
+      "event_pending": 0,
+      "label": "Phase02Persist",
+      "floor": 65536,
+      "block": 32768
+    },
+    {
+      "firmware": "0.7.1",
+      "protocol": 1,
+      "uptime_ms": 111804,
+      "boots": 115,
+      "cpu_mhz": 240,
+      "cores": 2,
+      "model": "ESP32-D0WD-V3",
+      "revision": 301,
+      "heap": 211408,
+      "minimum": 94412,
+      "largest": 110580,
+      "heap_total": 331180,
+      "heap_integrity": true,
+      "flash": 4194304,
+      "fs_total": 262144,
+      "fs_used": 155648,
+      "fs_ready": true,
+      "safe_mode": false,
+      "watchdog": true,
+      "reset_reason": 1,
+      "tasks": 12,
+      "loop_stack_highwater": 2784,
+      "wifi": true,
+      "bluetooth": false,
+      "owners": 2106,
+      "event_pending": 0,
+      "label": "Phase02Persist",
+      "floor": 65536,
+      "block": 32768
+    },
+    {
+      "firmware": "0.7.1",
+      "protocol": 1,
+      "uptime_ms": 112411,
+      "boots": 115,
+      "cpu_mhz": 240,
+      "cores": 2,
+      "model": "ESP32-D0WD-V3",
+      "revision": 301,
+      "heap": 211408,
+      "minimum": 94412,
+      "largest": 110580,
+      "heap_total": 331180,
+      "heap_integrity": true,
+      "flash": 4194304,
+      "fs_total": 262144,
+      "fs_used": 155648,
+      "fs_ready": true,
+      "safe_mode": false,
+      "watchdog": true,
+      "reset_reason": 1,
+      "tasks": 12,
+      "loop_stack_highwater": 2784,
+      "wifi": true,
+      "bluetooth": false,
+      "owners": 2106,
+      "event_pending": 0,
+      "label": "Phase02Persist",
+      "floor": 65536,
+      "block": 32768
+    },
+    {
+      "firmware": "0.7.1",
+      "protocol": 1,
+      "uptime_ms": 113016,
+      "boots": 115,
+      "cpu_mhz": 240,
+      "cores": 2,
+      "model": "ESP32-D0WD-V3",
+      "revision": 301,
+      "heap": 211408,
+      "minimum": 94412,
+      "largest": 110580,
+      "heap_total": 331180,
+      "heap_integrity": true,
+      "flash": 4194304,
+      "fs_total": 262144,
+      "fs_used": 155648,
+      "fs_ready": true,
+      "safe_mode": false,
+      "watchdog": true,
+      "reset_reason": 1,
+      "tasks": 12,
+      "loop_stack_highwater": 2784,
+      "wifi": true,
+      "bluetooth": false,
+      "owners": 2106,
+      "event_pending": 0,
+      "label": "Phase02Persist",
+      "floor": 65536,
+      "block": 32768
+    },
+    {
+      "firmware": "0.7.1",
+      "protocol": 1,
+      "uptime_ms": 113624,
+      "boots": 115,
+      "cpu_mhz": 240,
+      "cores": 2,
+      "model": "ESP32-D0WD-V3",
+      "revision": 301,
+      "heap": 211408,
+      "minimum": 94412,
+      "largest": 110580,
+      "heap_total": 331180,
+      "heap_integrity": true,
+      "flash": 4194304,
+      "fs_total": 262144,
+      "fs_used": 155648,
+      "fs_ready": true,
+      "safe_mode": false,
+      "watchdog": true,
+      "reset_reason": 1,
+      "tasks": 12,
+      "loop_stack_highwater": 2784,
+      "wifi": true,
+      "bluetooth": false,
+      "owners": 2106,
+      "event_pending": 0,
+      "label": "Phase02Persist",
+      "floor": 65536,
+      "block": 32768
+    },
+    {
+      "firmware": "0.7.1",
+      "protocol": 1,
+      "uptime_ms": 114231,
+      "boots": 115,
+      "cpu_mhz": 240,
+      "cores": 2,
+      "model": "ESP32-D0WD-V3",
+      "revision": 301,
+      "heap": 211408,
+      "minimum": 94412,
+      "largest": 110580,
+      "heap_total": 331180,
+      "heap_integrity": true,
+      "flash": 4194304,
+      "fs_total": 262144,
+      "fs_used": 155648,
+      "fs_ready": true,
+      "safe_mode": false,
+      "watchdog": true,
+      "reset_reason": 1,
+      "tasks": 12,
+      "loop_stack_highwater": 2784,
+      "wifi": true,
+      "bluetooth": false,
+      "owners": 2106,
+      "event_pending": 0,
+      "label": "Phase02Persist",
+      "floor": 65536,
+      "block": 32768
+    },
+    {
+      "firmware": "0.7.1",
+      "protocol": 1,
+      "uptime_ms": 114838,
+      "boots": 115,
+      "cpu_mhz": 240,
+      "cores": 2,
+      "model": "ESP32-D0WD-V3",
+      "revision": 301,
+      "heap": 211408,
+      "minimum": 94412,
+      "largest": 110580,
+      "heap_total": 331180,
+      "heap_integrity": true,
+      "flash": 4194304,
+      "fs_total": 262144,
+      "fs_used": 155648,
+      "fs_ready": true,
+      "safe_mode": false,
+      "watchdog": true,
+      "reset_reason": 1,
+      "tasks": 12,
+      "loop_stack_highwater": 2784,
+      "wifi": true,
+      "bluetooth": false,
+      "owners": 2106,
+      "event_pending": 0,
+      "label": "Phase02Persist",
+      "floor": 65536,
+      "block": 32768
+    },
+    {
+      "firmware": "0.7.1",
+      "protocol": 1,
+      "uptime_ms": 115445,
+      "boots": 115,
+      "cpu_mhz": 240,
+      "cores": 2,
+      "model": "ESP32-D0WD-V3",
+      "revision": 301,
+      "heap": 211408,
+      "minimum": 94412,
+      "largest": 110580,
+      "heap_total": 331180,
+      "heap_integrity": true,
+      "flash": 4194304,
+      "fs_total": 262144,
+      "fs_used": 155648,
+      "fs_ready": true,
+      "safe_mode": false,
+      "watchdog": true,
+      "reset_reason": 1,
+      "tasks": 12,
+      "loop_stack_highwater": 2784,
+      "wifi": true,
+      "bluetooth": false,
+      "owners": 2106,
+      "event_pending": 0,
+      "label": "Phase02Persist",
+      "floor": 65536,
+      "block": 32768
+    },
+    {
+      "firmware": "0.7.1",
+      "protocol": 1,
+      "uptime_ms": 116052,
+      "boots": 115,
+      "cpu_mhz": 240,
+      "cores": 2,
+      "model": "ESP32-D0WD-V3",
+      "revision": 301,
+      "heap": 211408,
+      "minimum": 94412,
+      "largest": 110580,
+      "heap_total": 331180,
+      "heap_integrity": true,
+      "flash": 4194304,
+      "fs_total": 262144,
+      "fs_used": 155648,
+      "fs_ready": true,
+      "safe_mode": false,
+      "watchdog": true,
+      "reset_reason": 1,
+      "tasks": 12,
+      "loop_stack_highwater": 2784,
+      "wifi": true,
+      "bluetooth": false,
+      "owners": 2106,
+      "event_pending": 0,
+      "label": "Phase02Persist",
+      "floor": 65536,
+      "block": 32768
+    },
+    {
+      "firmware": "0.7.1",
+      "protocol": 1,
+      "uptime_ms": 116659,
+      "boots": 115,
+      "cpu_mhz": 240,
+      "cores": 2,
+      "model": "ESP32-D0WD-V3",
+      "revision": 301,
+      "heap": 211408,
+      "minimum": 94412,
+      "largest": 110580,
+      "heap_total": 331180,
+      "heap_integrity": true,
+      "flash": 4194304,
+      "fs_total": 262144,
+      "fs_used": 155648,
+      "fs_ready": true,
+      "safe_mode": false,
+      "watchdog": true,
+      "reset_reason": 1,
+      "tasks": 12,
+      "loop_stack_highwater": 2784,
+      "wifi": true,
+      "bluetooth": false,
+      "owners": 2106,
+      "event_pending": 0,
+      "label": "Phase02Persist",
+      "floor": 65536,
+      "block": 32768
+    },
+    {
+      "firmware": "0.7.1",
+      "protocol": 1,
+      "uptime_ms": 117266,
+      "boots": 115,
+      "cpu_mhz": 240,
+      "cores": 2,
+      "model": "ESP32-D0WD-V3",
+      "revision": 301,
+      "heap": 211408,
+      "minimum": 94412,
+      "largest": 110580,
+      "heap_total": 331180,
+      "heap_integrity": true,
+      "flash": 4194304,
+      "fs_total": 262144,
+      "fs_used": 155648,
+      "fs_ready": true,
+      "safe_mode": false,
+      "watchdog": true,
+      "reset_reason": 1,
+      "tasks": 12,
+      "loop_stack_highwater": 2784,
+      "wifi": true,
+      "bluetooth": false,
+      "owners": 2106,
+      "event_pending": 0,
+      "label": "Phase02Persist",
+      "floor": 65536,
+      "block": 32768
+    },
+    {
+      "firmware": "0.7.1",
+      "protocol": 1,
+      "uptime_ms": 117873,
+      "boots": 115,
+      "cpu_mhz": 240,
+      "cores": 2,
+      "model": "ESP32-D0WD-V3",
+      "revision": 301,
+      "heap": 211408,
+      "minimum": 94412,
+      "largest": 110580,
+      "heap_total": 331180,
+      "heap_integrity": true,
+      "flash": 4194304,
+      "fs_total": 262144,
+      "fs_used": 155648,
+      "fs_ready": true,
+      "safe_mode": false,
+      "watchdog": true,
+      "reset_reason": 1,
+      "tasks": 12,
+      "loop_stack_highwater": 2784,
+      "wifi": true,
+      "bluetooth": false,
+      "owners": 2106,
+      "event_pending": 0,
+      "label": "Phase02Persist",
+      "floor": 65536,
+      "block": 32768
+    },
+    {
+      "firmware": "0.7.1",
+      "protocol": 1,
+      "uptime_ms": 118480,
+      "boots": 115,
+      "cpu_mhz": 240,
+      "cores": 2,
+      "model": "ESP32-D0WD-V3",
+      "revision": 301,
+      "heap": 211408,
+      "minimum": 94412,
+      "largest": 110580,
+      "heap_total": 331180,
+      "heap_integrity": true,
+      "flash": 4194304,
+      "fs_total": 262144,
+      "fs_used": 155648,
+      "fs_ready": true,
+      "safe_mode": false,
+      "watchdog": true,
+      "reset_reason": 1,
+      "tasks": 12,
+      "loop_stack_highwater": 2784,
+      "wifi": true,
+      "bluetooth": false,
+      "owners": 2106,
+      "event_pending": 0,
+      "label": "Phase02Persist",
+      "floor": 65536,
+      "block": 32768
+    },
+    {
+      "firmware": "0.7.1",
+      "protocol": 1,
+      "uptime_ms": 119087,
+      "boots": 115,
+      "cpu_mhz": 240,
+      "cores": 2,
+      "model": "ESP32-D0WD-V3",
+      "revision": 301,
+      "heap": 211408,
+      "minimum": 94412,
+      "largest": 110580,
+      "heap_total": 331180,
+      "heap_integrity": true,
+      "flash": 4194304,
+      "fs_total": 262144,
+      "fs_used": 155648,
+      "fs_ready": true,
+      "safe_mode": false,
+      "watchdog": true,
+      "reset_reason": 1,
+      "tasks": 12,
+      "loop_stack_highwater": 2784,
+      "wifi": true,
+      "bluetooth": false,
+      "owners": 2106,
+      "event_pending": 0,
+      "label": "Phase02Persist",
+      "floor": 65536,
+      "block": 32768
+    },
+    {
+      "firmware": "0.7.1",
+      "protocol": 1,
+      "uptime_ms": 119694,
+      "boots": 115,
+      "cpu_mhz": 240,
+      "cores": 2,
+      "model": "ESP32-D0WD-V3",
+      "revision": 301,
+      "heap": 211408,
+      "minimum": 94412,
+      "largest": 110580,
+      "heap_total": 331180,
+      "heap_integrity": true,
+      "flash": 4194304,
+      "fs_total": 262144,
+      "fs_used": 155648,
+      "fs_ready": true,
+      "safe_mode": false,
+      "watchdog": true,
+      "reset_reason": 1,
+      "tasks": 12,
+      "loop_stack_highwater": 2784,
+      "wifi": true,
+      "bluetooth": false,
+      "owners": 2106,
+      "event_pending": 0,
+      "label": "Phase02Persist",
+      "floor": 65536,
+      "block": 32768
+    },
+    {
+      "firmware": "0.7.1",
+      "protocol": 1,
+      "uptime_ms": 120301,
+      "boots": 115,
+      "cpu_mhz": 240,
+      "cores": 2,
+      "model": "ESP32-D0WD-V3",
+      "revision": 301,
+      "heap": 211408,
+      "minimum": 94412,
+      "largest": 110580,
+      "heap_total": 331180,
+      "heap_integrity": true,
+      "flash": 4194304,
+      "fs_total": 262144,
+      "fs_used": 155648,
+      "fs_ready": true,
+      "safe_mode": false,
+      "watchdog": true,
+      "reset_reason": 1,
+      "tasks": 12,
+      "loop_stack_highwater": 2784,
+      "wifi": true,
+      "bluetooth": false,
+      "owners": 2106,
+      "event_pending": 0,
+      "label": "Phase02Persist",
+      "floor": 65536,
+      "block": 32768
+    },
+    {
+      "firmware": "0.7.1",
+      "protocol": 1,
+      "uptime_ms": 120908,
+      "boots": 115,
+      "cpu_mhz": 240,
+      "cores": 2,
+      "model": "ESP32-D0WD-V3",
+      "revision": 301,
+      "heap": 211408,
+      "minimum": 94412,
+      "largest": 110580,
+      "heap_total": 331180,
+      "heap_integrity": true,
+      "flash": 4194304,
+      "fs_total": 262144,
+      "fs_used": 155648,
+      "fs_ready": true,
+      "safe_mode": false,
+      "watchdog": true,
+      "reset_reason": 1,
+      "tasks": 12,
+      "loop_stack_highwater": 2784,
+      "wifi": true,
+      "bluetooth": false,
+      "owners": 2106,
+      "event_pending": 0,
+      "label": "Phase02Persist",
+      "floor": 65536,
+      "block": 32768
+    },
+    {
+      "firmware": "0.7.1",
+      "protocol": 1,
+      "uptime_ms": 121515,
+      "boots": 115,
+      "cpu_mhz": 240,
+      "cores": 2,
+      "model": "ESP32-D0WD-V3",
+      "revision": 301,
+      "heap": 211408,
+      "minimum": 94412,
+      "largest": 110580,
+      "heap_total": 331180,
+      "heap_integrity": true,
+      "flash": 4194304,
+      "fs_total": 262144,
+      "fs_used": 155648,
+      "fs_ready": true,
+      "safe_mode": false,
+      "watchdog": true,
+      "reset_reason": 1,
+      "tasks": 12,
+      "loop_stack_highwater": 2784,
+      "wifi": true,
+      "bluetooth": false,
+      "owners": 2106,
+      "event_pending": 0,
+      "label": "Phase02Persist",
+      "floor": 65536,
+      "block": 32768
+    },
+    {
+      "firmware": "0.7.1",
+      "protocol": 1,
+      "uptime_ms": 122122,
+      "boots": 115,
+      "cpu_mhz": 240,
+      "cores": 2,
+      "model": "ESP32-D0WD-V3",
+      "revision": 301,
+      "heap": 211408,
+      "minimum": 94412,
+      "largest": 110580,
+      "heap_total": 331180,
+      "heap_integrity": true,
+      "flash": 4194304,
+      "fs_total": 262144,
+      "fs_used": 155648,
+      "fs_ready": true,
+      "safe_mode": false,
+      "watchdog": true,
+      "reset_reason": 1,
+      "tasks": 12,
+      "loop_stack_highwater": 2784,
+      "wifi": true,
+      "bluetooth": false,
+      "owners": 2106,
+      "event_pending": 0,
+      "label": "Phase02Persist",
+      "floor": 65536,
+      "block": 32768
+    },
+    {
+      "firmware": "0.7.1",
+      "protocol": 1,
+      "uptime_ms": 122729,
+      "boots": 115,
+      "cpu_mhz": 240,
+      "cores": 2,
+      "model": "ESP32-D0WD-V3",
+      "revision": 301,
+      "heap": 211408,
+      "minimum": 94412,
+      "largest": 110580,
+      "heap_total": 331180,
+      "heap_integrity": true,
+      "flash": 4194304,
+      "fs_total": 262144,
+      "fs_used": 155648,
+      "fs_ready": true,
+      "safe_mode": false,
+      "watchdog": true,
+      "reset_reason": 1,
+      "tasks": 12,
+      "loop_stack_highwater": 2784,
+      "wifi": true,
+      "bluetooth": false,
+      "owners": 2106,
+      "event_pending": 0,
+      "label": "Phase02Persist",
+      "floor": 65536,
+      "block": 32768
+    },
+    {
+      "firmware": "0.7.1",
+      "protocol": 1,
+      "uptime_ms": 123336,
+      "boots": 115,
+      "cpu_mhz": 240,
+      "cores": 2,
+      "model": "ESP32-D0WD-V3",
+      "revision": 301,
+      "heap": 211408,
+      "minimum": 94412,
+      "largest": 110580,
+      "heap_total": 331180,
+      "heap_integrity": true,
+      "flash": 4194304,
+      "fs_total": 262144,
+      "fs_used": 155648,
+      "fs_ready": true,
+      "safe_mode": false,
+      "watchdog": true,
+      "reset_reason": 1,
+      "tasks": 12,
+      "loop_stack_highwater": 2784,
+      "wifi": true,
+      "bluetooth": false,
+      "owners": 2106,
+      "event_pending": 0,
+      "label": "Phase02Persist",
+      "floor": 65536,
+      "block": 32768
+    },
+    {
+      "firmware": "0.7.1",
+      "protocol": 1,
+      "uptime_ms": 123943,
+      "boots": 115,
+      "cpu_mhz": 240,
+      "cores": 2,
+      "model": "ESP32-D0WD-V3",
+      "revision": 301,
+      "heap": 211408,
+      "minimum": 94412,
+      "largest": 110580,
+      "heap_total": 331180,
+      "heap_integrity": true,
+      "flash": 4194304,
+      "fs_total": 262144,
+      "fs_used": 155648,
+      "fs_ready": true,
+      "safe_mode": false,
+      "watchdog": true,
+      "reset_reason": 1,
+      "tasks": 12,
+      "loop_stack_highwater": 2784,
+      "wifi": true,
+      "bluetooth": false,
+      "owners": 2106,
+      "event_pending": 0,
+      "label": "Phase02Persist",
+      "floor": 65536,
+      "block": 32768
+    }
+  ],
+  "soak_seconds": 60.09521230000246,
+  "HTTP": {
+    "accepted": 0,
+    "idle_expired": 0,
+    "partial_expired": 0,
+    "requests": 0,
+    "rejected": 0,
+    "send_failed": 0,
+    "last_wait_ms": 0,
+    "last_handler_us": 0,
+    "max_handler_us": 0,
+    "last_status": 0,
+    "last_endpoint": 0,
+    "sockets": 0,
+    "max_sockets": 0,
+    "socket_limit": 4,
+    "waiting_expired": 0,
+    "active_idle_expired": 0,
+    "stream": {
+      "active": false,
+      "opened": 0,
+      "frames": 0,
+      "rejected": 0,
+      "send_failed": 0,
+      "partial_expired": 0,
+      "closed": 0,
+      "pending_bytes": 0
+    },
+    "radio": {
+      "channel": 1,
+      "bandwidth_enum": 1,
+      "tx_power_quarter_dbm": 78,
+      "station_power_save_enum": 1,
+      "clients": 0,
+      "client_rssi_dbm": null
+    }
+  },
+  "final": {
+    "firmware": "0.7.1",
+    "protocol": 1,
+    "uptime_ms": 124696,
+    "boots": 115,
+    "cpu_mhz": 240,
+    "cores": 2,
+    "model": "ESP32-D0WD-V3",
+    "revision": 301,
+    "heap": 260400,
+    "minimum": 94412,
+    "largest": 110580,
+    "heap_total": 331180,
+    "heap_integrity": true,
+    "flash": 4194304,
+    "fs_total": 262144,
+    "fs_used": 155648,
+    "fs_ready": true,
+    "safe_mode": false,
+    "watchdog": true,
+    "reset_reason": 1,
+    "tasks": 10,
+    "loop_stack_highwater": 2784,
+    "wifi": false,
+    "bluetooth": false,
+    "owners": 24,
+    "event_pending": 0,
+    "label": "Phase02Persist",
+    "floor": 65536,
+    "block": 32768
+  },
+  "tick_median_ms": 23.369649999949615,
+  "tick_max_ms": 24.300500001118053,
+  "measurement_boundary": "100 empty compact USB polls while unpaired, not action delivery or Windows execution"
+}

@@ -65,8 +65,17 @@ class Client:
             if response.get('id')!=self.sequence:continue
             if response.get('v')!=1:raise ProtocolError('E_VERSION','Unexpected response version')
             if self.evidence:
-                safe_command=command.split()[0] if command.startswith(('AUTH ','IA_BIND ')) else command
-                safe_response={**response,'data':'<redacted>'} if command=='NETKEY' else response
+                safe_command=command.split()[0] if command.startswith(('AUTH ','IA_BIND ','RP_')) else command
+                safe_response={**response,'data':'<redacted>'} if command=='NETKEY' or command.startswith(('RP_ENABLE ','RP_ALLOW ')) else response
+                if command.startswith('RP_POLL ') and isinstance(response.get('data'),dict):
+                    safe_data=dict(response['data'])
+                    if safe_data.get('action'):safe_data['action']={**safe_data['action'],'payload':'<redacted>'}
+                    safe_response={**response,'data':safe_data}
+                if command.startswith('RP_TICK ') and isinstance(response.get('data'),dict):
+                    safe_data=dict(response['data'])
+                    if isinstance(safe_data.get('v'),list) and len(safe_data['v'])==4:
+                        safe_data['v']=[*safe_data['v'][:2],'<redacted>',safe_data['v'][3]]
+                    safe_response={**response,'data':safe_data}
                 self.evidence.write(json.dumps({'time':time.time(),'command':safe_command,'response':safe_response,'rtt_ms':(time.monotonic()-start)*1000})+'\n');self.evidence.flush()
             return response
         raise ProtocolError('E_TIMEOUT',command.split()[0])

@@ -1,0 +1,70 @@
+{
+  "candidate": 8,
+  "owner_error": "Request timed out at /action; input stopped - fresh local approval required",
+  "owner_confirmed_test8_typing": true,
+  "marker_observed_in_fixture": true,
+  "observed_active_seconds": 40.99996820000524,
+  "end_reason": "controller_timeout",
+  "latest_host_results": [
+    {
+      "id": 270,
+      "kind": "move",
+      "code": "OK",
+      "host_execution_ms": 0.450999999884516
+    },
+    {
+      "id": 271,
+      "kind": "move",
+      "code": "OK",
+      "host_execution_ms": 0.7659999973839149
+    },
+    {
+      "id": 272,
+      "kind": "move",
+      "code": "OK",
+      "host_execution_ms": 0.898900005267933
+    },
+    {
+      "id": 273,
+      "kind": "move",
+      "code": "OK",
+      "host_execution_ms": 0.5212000105530024
+    },
+    {
+      "id": 274,
+      "kind": "move",
+      "code": "OK",
+      "host_execution_ms": 0.6861000001663342
+    },
+    {
+      "id": 275,
+      "kind": "move",
+      "code": "OK",
+      "host_execution_ms": 1.3108999992255121
+    }
+  ],
+  "HTTP": {
+    "accepted": 7,
+    "idle_expired": 6,
+    "partial_expired": 0,
+    "requests": 414,
+    "rejected": 0,
+    "send_failed": 0,
+    "last_wait_ms": 132,
+    "last_handler_us": 3142,
+    "max_handler_us": 6462,
+    "last_status": 200,
+    "last_endpoint": 8,
+    "sockets": 0,
+    "max_sockets": 3,
+    "socket_limit": 4,
+    "waiting_expired": 3,
+    "active_idle_expired": 3
+  },
+  "held_after_stop": {
+    "keys": 0,
+    "buttons": 0
+  },
+  "source": "native3/session.jsonl",
+  "interpretation": "Last recorded action completed on host; phone reported missing reply, then controller liveness expired. Exact RF/TCP failure source remains unproven. No action replay permitted."
+}

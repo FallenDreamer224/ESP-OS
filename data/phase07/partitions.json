@@ -1,0 +1,55 @@
+{
+  "basis": "Parsed component physically digest-verified by esptool verify-flash; unchanged from Phase 0.6",
+  "sha256": "f26d55c34a06f24ed917555cc4608a87f7c2300a6a71e20153d6dd43816e2f18",
+  "flash_bytes": 4194304,
+  "partitions": [
+    {
+      "label": "nvs",
+      "type": 1,
+      "subtype": 2,
+      "offset": "0x9000",
+      "bytes": 20480,
+      "flags": 0
+    },
+    {
+      "label": "otadata",
+      "type": 1,
+      "subtype": 0,
+      "offset": "0xe000",
+      "bytes": 8192,
+      "flags": 0
+    },
+    {
+      "label": "app0",
+      "type": 0,
+      "subtype": 16,
+      "offset": "0x10000",
+      "bytes": 1900544,
+      "flags": 0
+    },
+    {
+      "label": "app1",
+      "type": 0,
+      "subtype": 17,
+      "offset": "0x1e0000",
+      "bytes": 1900544,
+      "flags": 0
+    },
+    {
+      "label": "spiffs",
+      "type": 1,
+      "subtype": 130,
+      "offset": "0x3b0000",
+      "bytes": 262144,
+      "flags": 0
+    },
+    {
+      "label": "coredump",
+      "type": 1,
+      "subtype": 3,
+      "offset": "0x3f0000",
+      "bytes": 65536,
+      "flags": 0
+    }
+  ]
+}

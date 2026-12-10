@@ -8,3 +8,6 @@ logs/
 .env
 
 userdata/
+
+# Local experimental iteration images; public recovery/phase06 remains tracked.
+recovery/phase07-candidate*/

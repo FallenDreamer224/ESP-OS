@@ -1,0 +1,161 @@
+{
+  "phase": "0.7",
+  "firmware": "0.7.0",
+  "candidate": 8,
+  "image_sha256": "3bbfd4a94291aa50062944d3f77339ee7e6c62b5e31f88f2bea5888d7b478518",
+  "complete": false,
+  "selected_suites": {
+    "actual_controller_scheduler": {
+      "passed": 8,
+      "failed": 0,
+      "skipped": 0,
+      "blocked": 0
+    },
+    "physical_Flash": {
+      "passed": 5,
+      "failed": 0,
+      "skipped": 0,
+      "blocked": 0
+    },
+    "host": {
+      "passed": 173,
+      "failed": 0,
+      "skipped": 0,
+      "blocked": 0
+    },
+    "controller_scheduler": {
+      "passed": 7,
+      "failed": 0,
+      "skipped": 0,
+      "blocked": 0
+    },
+    "full_board_regression": {
+      "passed": 102,
+      "failed": 1,
+      "skipped": 0,
+      "blocked": 0
+    },
+    "persistent_HTTP": {
+      "passed": 26,
+      "failed": 1,
+      "skipped": 0,
+      "blocked": 0
+    }
+  },
+  "automated_counts": {
+    "passed": 321,
+    "failed": 2,
+    "skipped": 0,
+    "blocked": 0
+  },
+  "provenance": {
+    "actual_controller_scheduler": "controller8/results.json; actual served JS over ESP32 HTTP, deterministic USB ACKs, no Windows injection",
+    "physical_Flash": "candidate8-final.json; one read-only esptool session",
+    "host": "host-candidate8-verified.xml",
+    "controller_scheduler": "controller-candidate8-results.txt",
+    "full_board_regression": "physical12/results.json; incomplete due HTTP read timeout, exception counts as failed",
+    "persistent_HTTP": "keepalive10/results.json; failed due HTTP timeout"
+  },
+  "earlier_candidate_results": {
+    "Windows_input": {
+      "counts": {
+        "passed": 152,
+        "failed": 0,
+        "skipped": 0,
+        "blocked": 0
+      },
+      "evidence": "windows10/results.json",
+      "image_sha256": "44d3d71a16fc5aee14a9581ae4fbabbe60bdf32964abbe9484cc7db3c767fdcd",
+      "scope": "Earlier candidate, explicitly separate from current-image results"
+    },
+    "HTTP_edges": {
+      "counts": {
+        "passed": 60,
+        "failed": 0,
+        "skipped": 0,
+        "blocked": 0
+      },
+      "evidence": "edges11/results.json",
+      "image_sha256": "44d3d71a16fc5aee14a9581ae4fbabbe60bdf32964abbe9484cc7db3c767fdcd",
+      "scope": "Earlier candidate, explicitly separate from current-image results"
+    },
+    "persistent_HTTP": {
+      "counts": {
+        "passed": 106,
+        "failed": 0,
+        "skipped": 0,
+        "blocked": 0
+      },
+      "evidence": "keepalive9/results.json",
+      "image_sha256": "44d3d71a16fc5aee14a9581ae4fbabbe60bdf32964abbe9484cc7db3c767fdcd",
+      "scope": "Earlier candidate, explicitly separate from current-image results"
+    },
+    "full_board_regression": {
+      "counts": {
+        "passed": 626,
+        "failed": 0,
+        "skipped": 0,
+        "blocked": 0
+      },
+      "evidence": "physical9/results.json",
+      "image_sha256": "ff541250be78a31f5929490cc5e20e8f0384a35d1f88977a0bd0fc632e04985c",
+      "scope": "Earlier candidate, explicitly separate from current-image results"
+    },
+    "abrupt_exit": {
+      "counts": {
+        "passed": 4,
+        "failed": 0,
+        "skipped": 0,
+        "blocked": 0
+      },
+      "evidence": "guard1/results.json",
+      "image_sha256": null,
+      "scope": "Earlier candidate, explicitly separate from current-image results"
+    }
+  },
+  "mobile_status": "failed_action_reply_timeout",
+  "mobile_device": "iPhone 12 Pro",
+  "mobile_browser": "not supplied",
+  "native_final_control_disabled": true,
+  "readiness": [
+    {
+      "name": "real_iPhone_foreground_speed_stability_click_scroll_text",
+      "status": "failed",
+      "reason": "TEST8 typing confirmed, but second current-candidate session ended controller_timeout after phone /action reply timeout."
+    },
+    {
+      "name": "broad_PC_AP_stability",
+      "status": "failed",
+      "reason": "Intermittent timeouts/resets remain in broad Windows Wi-Fi fixtures; source unproven."
+    }
+  ],
+  "not_implemented": [
+    "optional macros",
+    "QR",
+    "TLS",
+    "station/Internet control",
+    "Firmware Hub/OTA"
+  ],
+  "unexecuted": [
+    "literal USB cable unplug in Phase 0.7",
+    "multiple mobile/browser families",
+    "overnight endurance",
+    "real external slide-deck and playback outcomes"
+  ],
+  "native_handoff": {
+    "native_evidence": "native3/session.jsonl",
+    "elapsed_s": 210.004277,
+    "USB_connected": true,
+    "AP_active": true,
+    "safe_mode": false,
+    "control_disabled": true,
+    "held_keys": 0,
+    "held_buttons": 0,
+    "approved_sandbox_open": true,
+    "candidate": 8
+  },
+  "mobile_observations": [
+    "mobile-candidate8-feedback1.json",
+    "mobile-candidate8-action-timeout.json"
+  ]
+}

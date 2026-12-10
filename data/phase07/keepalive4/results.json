@@ -1,0 +1,98 @@
+{
+  "role": "Actual ESP32 AP/USB persistent HTTP and competing idle socket probe; no authorization/OS input",
+  "tests": [
+    {
+      "name": "start_wifi",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "start_remote-pc",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "persistent_response_0",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "explicit_response_length_0",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "response_reuses_connection_0",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "persistent_response_1",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "explicit_response_length_1",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "response_reuses_connection_1",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "persistent_response_2",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "explicit_response_length_2",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "response_reuses_connection_2",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "persistent_response_3",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "explicit_response_length_3",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "response_reuses_connection_3",
+      "status": "passed",
+      "detail": null
+    }
+  ],
+  "latencies_ms": [
+    103.58649998670444,
+    470.25899999425747,
+    137.73180000134744,
+    683.7169999926118
+  ],
+  "scan_request_code": 0,
+  "join_wait_seconds": 0.6680878000042867,
+  "owner_ap_joined": true,
+  "AP": {
+    "ssid": "ESP-OS-Core",
+    "active": true,
+    "ip": "192.168.4.1",
+    "clients": 1,
+    "port": 7341,
+    "mode": "access_point",
+    "tls": false
+  },
+  "TCP_connect_ms": 463.2465000031516,
+  "original_network_restored": true,
+  "restore_wait_seconds": 0.5936210999934701,
+  "temporary_profile_removed": true,
+  "error": "RemoteDisconnected('Remote end closed connection without response')"
+}

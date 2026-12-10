@@ -1,0 +1,505 @@
+{
+  "build": {
+    "boot_app0.bin": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0",
+    "core.ino.bin": "ff541250be78a31f5929490cc5e20e8f0384a35d1f88977a0bd0fc632e04985c",
+    "core.ino.bootloader.bin": "5ec0756f2ef2b3c921799e02d9df74613eb7a3ae37b4c7f668c13390e41433c1",
+    "core.ino.merged.bin": "4807e9f23398fad335b065bed7235090b7f7601a4e7efb122fe55d3cd62de8cf",
+    "core.ino.partitions.bin": "f26d55c34a06f24ed917555cc4608a87f7c2300a6a71e20153d6dd43816e2f18"
+  },
+  "tests": [
+    {
+      "name": "actual_pending_fixture",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "fresh_local_fixture_approval",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_text",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "actual_Unicode_text_in_scoped_window",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_key",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_key",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_key",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_key",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_shortcut",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_key",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_click",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_click",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_click",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_double",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_scroll",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_hscroll",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_present",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_present",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_present",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_present",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "real_mouse_and_keyboard_events_observed",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    }
+  ],
+  "role": "Actual ESP32 AP/USB and Windows input, scoped to this explicitly approved fixture window",
+  "timings_ms": [
+    305.8526999957394,
+    279.1940000024624,
+    201.12929999595508,
+    309.81469999824185,
+    388.317899996764,
+    220.48489999724552,
+    293.71870000613853,
+    414.32399999757763,
+    303.4879000042565,
+    309.09179999434855,
+    221.15270000358578,
+    301.51699999987613,
+    292.10170000442304,
+    227.94870000507217,
+    301.1737000051653,
+    721.4340999926208,
+    401.8328000092879,
+    294.70990000118036,
+    223.96200000366662,
+    281.55090000655036,
+    357.70269999920856,
+    390.48170000023674,
+    309.4615000009071,
+    171.90100000880193,
+    131.92160001199227,
+    103.36280000046827,
+    87.80140000453684,
+    148.6647000128869,
+    213.0267000029562,
+    111.8205999955535
+  ],
+  "scan_request_code": 0,
+  "join_wait_seconds": 0.6561586000025272,
+  "post_join_settle_seconds": 8,
+  "owner_ap_joined": true,
+  "last_HTTP_path": "/status",
+  "original_network_restored": true,
+  "restore_wait_seconds": 0.5936883999966085,
+  "temporary_profile_removed": true,
+  "error": "ConnectionError(ProtocolError('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None)))",
+  "agent_failure": {
+    "enabled": false,
+    "session": 0,
+    "permissions": 0,
+    "pairing_code": "",
+    "reason": "controller_timeout",
+    "device": {
+      "enabled": false,
+      "active": false,
+      "pending": 0,
+      "session": 0,
+      "permissions": 63,
+      "reason": "controller_timeout",
+      "grant_remaining_ms": 0,
+      "queued": 0,
+      "last_ack": 31,
+      "host_online": false,
+      "controller_online": false,
+      "action": null,
+      "capacity": 8,
+      "queue_bytes": 1752,
+      "accepted": 31,
+      "aggregated": 0,
+      "dropped": 0,
+      "acked": 31,
+      "heap": 198700,
+      "minimum": 88392,
+      "largest": 110580,
+      "stack": 3456
+    },
+    "host": [
+      778,
+      18836,
+      5485,
+      936,
+      95293,
+      100,
+      0,
+      0,
+      4096,
+      20,
+      201,
+      139
+    ],
+    "history": [
+      {
+        "id": 1,
+        "kind": "text",
+        "code": "OK",
+        "host_execution_ms": 95.9485999919707
+      },
+      {
+        "id": 2,
+        "kind": "key",
+        "code": "OK",
+        "host_execution_ms": 1.7316000012215227
+      },
+      {
+        "id": 3,
+        "kind": "key",
+        "code": "OK",
+        "host_execution_ms": 2.2841999889351428
+      },
+      {
+        "id": 4,
+        "kind": "key",
+        "code": "OK",
+        "host_execution_ms": 1.648300007218495
+      },
+      {
+        "id": 5,
+        "kind": "key",
+        "code": "OK",
+        "host_execution_ms": 2.2560999932466075
+      },
+      {
+        "id": 6,
+        "kind": "shortcut",
+        "code": "OK",
+        "host_execution_ms": 3.741500011528842
+      },
+      {
+        "id": 7,
+        "kind": "key",
+        "code": "OK",
+        "host_execution_ms": 1.3866000081179664
+      },
+      {
+        "id": 8,
+        "kind": "move",
+        "code": "OK",
+        "host_execution_ms": 0.46270000166259706
+      },
+      {
+        "id": 9,
+        "kind": "move",
+        "code": "OK",
+        "host_execution_ms": 0.49390000640414655
+      },
+      {
+        "id": 10,
+        "kind": "move",
+        "code": "OK",
+        "host_execution_ms": 0.3802999999606982
+      },
+      {
+        "id": 11,
+        "kind": "click",
+        "code": "OK",
+        "host_execution_ms": 49.585700005991384
+      },
+      {
+        "id": 12,
+        "kind": "click",
+        "code": "OK",
+        "host_execution_ms": 51.05500000354368
+      },
+      {
+        "id": 13,
+        "kind": "click",
+        "code": "OK",
+        "host_execution_ms": 51.18249999941327
+      },
+      {
+        "id": 14,
+        "kind": "double",
+        "code": "OK",
+        "host_execution_ms": 95.60139999666717
+      },
+      {
+        "id": 15,
+        "kind": "scroll",
+        "code": "OK",
+        "host_execution_ms": 12.30849999410566
+      },
+      {
+        "id": 16,
+        "kind": "hscroll",
+        "code": "OK",
+        "host_execution_ms": 0.9504000045126304
+      },
+      {
+        "id": 17,
+        "kind": "present",
+        "code": "OK",
+        "host_execution_ms": 1.4015999913681298
+      },
+      {
+        "id": 18,
+        "kind": "present",
+        "code": "OK",
+        "host_execution_ms": 1.7731999978423119
+      },
+      {
+        "id": 19,
+        "kind": "present",
+        "code": "OK",
+        "host_execution_ms": 1.4135000092210248
+      },
+      {
+        "id": 20,
+        "kind": "present",
+        "code": "OK",
+        "host_execution_ms": 1.637599998502992
+      },
+      {
+        "id": 21,
+        "kind": "move",
+        "code": "OK",
+        "host_execution_ms": 0.5265999934636056
+      },
+      {
+        "id": 22,
+        "kind": "move",
+        "code": "OK",
+        "host_execution_ms": 0.8429000008618459
+      },
+      {
+        "id": 23,
+        "kind": "move",
+        "code": "OK",
+        "host_execution_ms": 0.5899000097997487
+      },
+      {
+        "id": 24,
+        "kind": "move",
+        "code": "OK",
+        "host_execution_ms": 0.8681000035721809
+      },
+      {
+        "id": 25,
+        "kind": "move",
+        "code": "OK",
+        "host_execution_ms": 0.477400011732243
+      },
+      {
+        "id": 26,
+        "kind": "move",
+        "code": "OK",
+        "host_execution_ms": 0.52299999515526
+      },
+      {
+        "id": 27,
+        "kind": "move",
+        "code": "OK",
+        "host_execution_ms": 0.5077999958302826
+      },
+      {
+        "id": 28,
+        "kind": "move",
+        "code": "OK",
+        "host_execution_ms": 0.5939999973634258
+      },
+      {
+        "id": 29,
+        "kind": "move",
+        "code": "OK",
+        "host_execution_ms": 0.6430999928852543
+      },
+      {
+        "id": 30,
+        "kind": "move",
+        "code": "OK",
+        "host_execution_ms": 0.43650000588968396
+      },
+      {
+        "id": 31,
+        "kind": "move",
+        "code": "OK",
+        "host_execution_ms": 0.5967999895801768
+      }
+    ],
+    "held_keys": 0,
+    "held_buttons": 0
+  },
+  "guard_exit": null,
+  "device_failure": {
+    "enabled": false,
+    "active": false,
+    "pending": 0,
+    "session": 0,
+    "permissions": 63,
+    "host_online": false,
+    "controller_online": false,
+    "queued": 0,
+    "capacity": 8,
+    "queue_bytes": 1752,
+    "accepted": 31,
+    "aggregated": 0,
+    "dropped": 0,
+    "acked": 31,
+    "last_ack": 31,
+    "reason": "local_revocation",
+    "heap": 198860,
+    "minimum": 88392,
+    "largest": 110580,
+    "stack": 3456,
+    "grant_remaining_ms": 0,
+    "controller_age_ms": 2949,
+    "host_age_ms": 484
+  },
+  "HTTP_failure": {
+    "accepted": 64,
+    "idle_expired": 6,
+    "partial_expired": 0,
+    "requests": 520,
+    "rejected": 24,
+    "send_failed": 0,
+    "last_wait_ms": 54,
+    "last_handler_us": 4494,
+    "max_handler_us": 307033,
+    "last_status": 200,
+    "last_endpoint": 7,
+    "sockets": 1,
+    "max_sockets": 3,
+    "socket_limit": 4
+  }
+}

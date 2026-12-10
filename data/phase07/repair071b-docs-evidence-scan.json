@@ -1,0 +1,7 @@
+{
+  "scope": "Known credential field names in Phase07 JSON/JSONL; not a comprehensive secret detector. Values are never printed. Native live log may grow after this scan.",
+  "files_checked": 181,
+  "findings": [],
+  "parse_errors": [],
+  "status": "passed"
+}

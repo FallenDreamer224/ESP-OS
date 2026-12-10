@@ -1,0 +1,52 @@
+{
+  "scope": "Local repository and attached workspace; existing records only, not a repeated hardware test",
+  "owner_statement": "Owner confirms Final Acceptance has already been completed",
+  "formal_closed": false,
+  "phase08_ready": false,
+  "release_gate": {
+    "passed": false,
+    "reason": "Phase 0.7 is incomplete; retain the validation report without a release"
+  },
+  "HEAD": "0e9bcc5adfe0ac929adbf99b4d0955008026e7d5",
+  "HEAD_subject": "Implement Phase 0.6 Image AI Studio and validate local ComfyUI coordination",
+  "phase07_completion_commits_all_refs": "",
+  "git_dirty": true,
+  "release_archives_found": [],
+  "summary_complete": false,
+  "summary_mobile_status": "full_grant_passed_remaining_coverage_pending",
+  "required_nonpassing_gates": [
+    {
+      "name": "phone_only_actual_WiFi_stability_and_input",
+      "required": true,
+      "status": "pending",
+      "reason": "Current iPhone Chrome five-minute/100 actual actions and fresh approval after expiry"
+    },
+    {
+      "name": "manual_disconnect_recovery",
+      "required": true,
+      "status": "pending",
+      "reason": "Separate phone-close/WiFi loss/literal USB unplug/reconnect/local STOP and fresh authorization"
+    },
+    {
+      "name": "final_native_USB_connected_control_OFF",
+      "required": true,
+      "status": "pending",
+      "reason": "After current phone acceptance"
+    }
+  ],
+  "latest_observer": {
+    "source": "data\\phase07\\repair071\\accept071c\\host.jsonl",
+    "snapshot_count": 809,
+    "last_host_ms": 442707.1569,
+    "online": true,
+    "enabled": false,
+    "session": 0,
+    "reason": "USB connected \u2014 control disabled; start a new pairing",
+    "held_keys": 0,
+    "held_buttons": 0,
+    "successful_actual_actions": 0
+  },
+  "previous_instrumented_successful_actions": 73,
+  "no_test_repeated": true,
+  "no_firmware_or_functionality_changed": true
+}

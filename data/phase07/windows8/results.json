@@ -1,0 +1,123 @@
+{
+  "build": {
+    "boot_app0.bin": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0",
+    "core.ino.bin": "ff541250be78a31f5929490cc5e20e8f0384a35d1f88977a0bd0fc632e04985c",
+    "core.ino.bootloader.bin": "5ec0756f2ef2b3c921799e02d9df74613eb7a3ae37b4c7f668c13390e41433c1",
+    "core.ino.merged.bin": "4807e9f23398fad335b065bed7235090b7f7601a4e7efb122fe55d3cd62de8cf",
+    "core.ino.partitions.bin": "f26d55c34a06f24ed917555cc4608a87f7c2300a6a71e20153d6dd43816e2f18"
+  },
+  "tests": [
+    {
+      "name": "actual_pending_fixture",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "fresh_local_fixture_approval",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_text",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "actual_Unicode_text_in_scoped_window",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_key",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_key",
+      "status": "passed",
+      "detail": null
+    }
+  ],
+  "role": "Actual ESP32 AP/USB and Windows input, scoped to this explicitly approved fixture window",
+  "timings_ms": [
+    521.0456999921007,
+    831.4027999876998
+  ],
+  "scan_request_code": 0,
+  "join_wait_seconds": 0.4876034000044456,
+  "post_join_settle_seconds": 8,
+  "owner_ap_joined": true,
+  "original_network_restored": true,
+  "restore_wait_seconds": 0.5126069000107236,
+  "temporary_profile_removed": true,
+  "error": "ConnectionError(ReadTimeoutError(\"HTTPConnectionPool(host='192.168.4.1', port=7342): Read timed out.\"))",
+  "agent_failure": {
+    "enabled": false,
+    "session": 0,
+    "permissions": 0,
+    "pairing_code": "",
+    "reason": "controller_timeout",
+    "device": {
+      "enabled": false,
+      "active": false,
+      "pending": 0,
+      "session": 0,
+      "permissions": 63,
+      "reason": "controller_timeout",
+      "grant_remaining_ms": 0,
+      "queued": 0,
+      "last_ack": 3,
+      "host_online": false,
+      "controller_online": false,
+      "action": null,
+      "capacity": 8,
+      "queue_bytes": 1752,
+      "accepted": 3,
+      "aggregated": 0,
+      "dropped": 0,
+      "acked": 3,
+      "heap": 203396,
+      "minimum": 88392,
+      "largest": 110580,
+      "stack": 3452
+    },
+    "host": [
+      782,
+      18630,
+      5691,
+      936,
+      94999,
+      99,
+      0,
+      0,
+      4096,
+      20,
+      129,
+      136
+    ],
+    "history": [
+      {
+        "id": 1,
+        "kind": "text",
+        "code": "OK",
+        "host_execution_ms": 94.62010000424925
+      },
+      {
+        "id": 2,
+        "kind": "key",
+        "code": "OK",
+        "host_execution_ms": 1.7623000021558255
+      },
+      {
+        "id": 3,
+        "kind": "key",
+        "code": "OK",
+        "host_execution_ms": 1.7708999948808923
+      }
+    ],
+    "held_keys": 0,
+    "held_buttons": 0
+  },
+  "guard_exit": null,
+  "status_error": "ValueError"
+}

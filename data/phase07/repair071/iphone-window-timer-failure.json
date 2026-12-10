@@ -1,0 +1,18 @@
+{
+  "status": "actual owner iPhone acceptance failed before stream initialization",
+  "owner_report": "Call only Window.setTimeout on instances of Window",
+  "device": "iPhone 12 Pro",
+  "browser": "Chrome",
+  "firmware": "0.7.1",
+  "image_sha256": "07493ea59ed08e3e1e419fb54a3eb809d6470ad62f526c7e1b0cc8576fe38aa2",
+  "evidence": "accept071a/host.jsonl",
+  "observed_stream_opened": 0,
+  "observed_stream_frames": 0,
+  "observed_fixture_text_length": 0,
+  "observed_fixture_event_counts": {},
+  "diagnosis": "Stored unbound Window.setTimeout was called as this.setTimer on an ESPRemoteStream instance. clearTimeout had the same receiver risk. Browser-native receiver validation was missing from Node tests.",
+  "repair": "Default timer wrappers call globalThis.setTimeout and globalThis.clearTimeout as methods of the correct global object. Injected test timers and all 2000ms deadlines remain unchanged.",
+  "before_controller_sha256": "cffd956e84ccf5c564bcd0fafcd28a3ff23d8af3b894b3977be5e2dc4427dfe5",
+  "after_controller_sha256": "219c73c9613ab20a4ef5b0af49eca7925379b8e0f8ba9564c555d0e29f293865",
+  "laptop_network_changed": false
+}

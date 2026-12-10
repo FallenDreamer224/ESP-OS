@@ -1,0 +1,22 @@
+{
+  "phase": "0.8",
+  "complete": false,
+  "firmware_unchanged": "repair071b0.7.1",
+  "physical_detection": "passed",
+  "private_backup_physical_verification": "passed",
+  "private_backup_local_SHA_recheck": "passed",
+  "backup_component_bytes": 2224128,
+  "native_busy_samples": 90,
+  "native_busy_RSS_min_bytes": 196608000,
+  "native_busy_RSS_max_bytes": 210014208,
+  "native_busy_frames_first": 946,
+  "native_busy_frames_last": 8297,
+  "host_new_manifest_tests_passed": 11,
+  "focused_widget_and_manifest_passed": 13,
+  "physical_install": "pending local confirmation",
+  "ROM_restore": "pending physical acceptance",
+  "interrupted_install": "pending controlled acceptance",
+  "smoke_regressions": "pending after install",
+  "phase07_release_gate": "unchanged; outstanding coverage tracked for1.0",
+  "checkpoint": "development only; not successful phase release"
+}

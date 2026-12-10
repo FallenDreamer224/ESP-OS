@@ -19,6 +19,8 @@ def main():
     build=ROOT/'builds/core';sketch=ROOT/'firmware/core'
     assert (sketch/'partitions.csv').read_bytes()==(ROOT/'firmware/diagnostic/partitions.csv').read_bytes(),'Partition migration is not authorized by this installer'
     if args.action=='build':
+        from generate_remote_assets import generate
+        generate()
         versions=json.loads(subprocess.check_output([str(cli),'core','list','--format','json'],text=True))
         assert any(v['id']=='esp32:esp32' and v.get('installed_version')=='4.0.0' for v in versions['platforms'])
         cache=build/'compiler-cache.json'

@@ -1,0 +1,22 @@
+{
+  "v": 1,
+  "id": 3,
+  "ok": true,
+  "code": "OK",
+  "data": {
+    "accepted": 1,
+    "idle_expired": 1,
+    "partial_expired": 0,
+    "requests": 4,
+    "rejected": 0,
+    "send_failed": 0,
+    "last_wait_ms": 298,
+    "last_handler_us": 2736,
+    "max_handler_us": 3545,
+    "last_status": 200,
+    "last_endpoint": 4,
+    "sockets": 0,
+    "max_sockets": 1,
+    "socket_limit": 4
+  }
+}

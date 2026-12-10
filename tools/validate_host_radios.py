@@ -3,6 +3,11 @@
 Temporarily connects the existing Wi-Fi adapter to the diagnostic AP, then restores
 its existing saved network profile. Never reads the user's Wi-Fi password.
 """
+
+if __name__ == '__main__':
+    from network_policy import block_laptop_wifi_changes
+    block_laptop_wifi_changes()
+
 import json
 from pathlib import Path
 import re

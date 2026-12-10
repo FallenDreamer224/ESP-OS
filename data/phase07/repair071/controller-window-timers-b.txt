@@ -1,0 +1,31 @@
+✔ regression reproduces the iPhone Window receiver error in the previous implementation (4.7742ms)
+✔ default browser timers use the Window receiver for open, reply and close cleanup (7.6201ms)
+✔ a delayed browser timer cannot admit a reply past the existing two-second deadline (63.0293ms)
+✔ numeric timing correlates exact ACK IDs without subtracting device clocks (2.6015ms)
+✔ later ACK does not fabricate execution for skipped or cancelled identifiers (0.3457ms)
+✔ metrics arrays, action waiters and integer report stay bounded (11.7727ms)
+✔ diagnostics never retain action payloads or credentials (0.6349ms)
+✔ release bypasses one slow main reply within the existing two-wait limit (7.2171ms)
+✔ an occupied presence slot keeps release unsent without duplicating it (2.5057ms)
+✔ continuous pointer input has one coalesced unsent movement and stops at release (9.1543ms)
+✔ queued clicks are bounded and never execute after their local deadline (7.805ms)
+✔ uncertain action failure stops the channel without resending (3.3048ms)
+✔ idle controller sends a lightweight heartbeat (0.7959ms)
+✔ an unsent Down followed by Up is cancelled locally (1.3916ms)
+✔ release is admitted even when ordinary action slots are full (1.2534ms)
+✔ a slow reply triggers an immediate heartbeat using request-start time (0.7781ms)
+✔ heartbeat travels while an action reply is pending, without resending input (67.9993ms)
+✔ presence waits stay bounded when the reply is delayed (2.7161ms)
+✔ uncertain action timeout closes and never retries (1.7004ms)
+✔ duplicate or out-of-order reply fails closed (0.5384ms)
+✔ permissions errors do not duplicate or authorize an action (0.9721ms)
+✔ socket loss rejects outstanding input and never reconnects (0.3865ms)
+✔ missing server replies expire independently of continued sends (8.6054ms)
+ℹ tests 23
+ℹ suites 0
+ℹ pass 23
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 288.4461

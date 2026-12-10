@@ -1,0 +1,277 @@
+{
+  "tests": [
+    {
+      "name": "START_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "START_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "NETKEY_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "raw_asset_/",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "raw_asset_/app.js",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "raw_asset_/style.css",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "foreign_host",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "missing_origin",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "null_origin",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "duplicate_length",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "chunked_forbidden",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "large_body",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "negative_length",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "credential_URL_forbidden",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "preflight_not_allowed",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_ENABLE_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_POLL_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_ALLOW_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "actual_rate_limit",
+      "status": "passed",
+      "detail": [
+        "OK",
+        "OK",
+        "OK",
+        "OK",
+        "OK",
+        "OK",
+        "OK",
+        "OK",
+        "OK",
+        "OK",
+        "OK",
+        "OK",
+        "OK",
+        "OK",
+        "OK",
+        "OK",
+        "OK",
+        "OK",
+        "OK",
+        "OK",
+        "OK",
+        "OK",
+        "OK",
+        "OK",
+        "E_RATE"
+      ]
+    },
+    {
+      "name": "RP_POLL_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_ACK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_REVOKE_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_POLL_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "revocation_discards_actions",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_STATUS_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RESTART_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "STATUS_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "device_restart_leaves_all_radios_off",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "START_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_STATUS_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "device_restart_no_old_authorization",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "STOP_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "STATUS_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "final_heap_and_watchdog",
+      "status": "passed",
+      "detail": null
+    }
+  ],
+  "role": "Actual embedded HTTP security/rate/parser fixtures; no Windows input",
+  "asset_bytes": {
+    "/": {
+      "bytes": 4753,
+      "sha256": "ce219ee9e954462ef901661a3f62ea6d66785108e2b430e2ff7b5f86f8deb836"
+    },
+    "/app.js": {
+      "bytes": 5831,
+      "sha256": "05fef9dc5d5f6011e56fd7c13a8f17a83bd16557dbdda64cff810e69c7238bde"
+    },
+    "/style.css": {
+      "bytes": 1635,
+      "sha256": "4e34fe45f6d632c03cb7020d56c3d2ce8bfa83ab2ecce4260912b41cc8e10380"
+    }
+  },
+  "owner_ap_joined": true,
+  "rate_test_seconds": 0.8097539000009419,
+  "rate_codes": [
+    "OK",
+    "OK",
+    "OK",
+    "OK",
+    "OK",
+    "OK",
+    "OK",
+    "OK",
+    "OK",
+    "OK",
+    "OK",
+    "OK",
+    "OK",
+    "OK",
+    "OK",
+    "OK",
+    "OK",
+    "OK",
+    "OK",
+    "OK",
+    "OK",
+    "OK",
+    "OK",
+    "OK",
+    "E_RATE"
+  ],
+  "original_network_restored": true,
+  "temporary_profile_removed": true,
+  "final": {
+    "firmware": "0.7.0",
+    "protocol": 1,
+    "uptime_ms": 7098,
+    "boots": 81,
+    "cpu_mhz": 240,
+    "cores": 2,
+    "model": "ESP32-D0WD-V3",
+    "revision": 301,
+    "heap": 280876,
+    "minimum": 251188,
+    "largest": 110580,
+    "heap_total": 331748,
+    "heap_integrity": true,
+    "flash": 4194304,
+    "fs_total": 262144,
+    "fs_used": 147456,
+    "fs_ready": true,
+    "safe_mode": false,
+    "watchdog": true,
+    "reset_reason": 3,
+    "tasks": 7,
+    "loop_stack_highwater": 4796,
+    "wifi": false,
+    "bluetooth": false,
+    "owners": 24,
+    "event_pending": 0,
+    "label": "Phase02Persist",
+    "floor": 65536,
+    "block": 32768
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "candidate": 8,
+  "image_sha256": "3bbfd4a94291aa50062944d3f77339ee7e6c62b5e31f88f2bea5888d7b478518",
+  "device": "iPhone 12 Pro",
+  "browser": "not supplied",
+  "owner_feedback": "feels better",
+  "observed_active_seconds": 42.0,
+  "active_samples": 43,
+  "successful_host_actions": 227,
+  "host_action_kinds": {
+    "move": 223,
+    "click": 4
+  },
+  "host_result_codes": {
+    "OK": 227
+  },
+  "session_end_reason": "E_TARGET",
+  "end_reason_boundary": "E_TARGET means the host refused its approved-window check; the exact foreground/scope change was not captured. It is not a heartbeat timeout result.",
+  "last_active_device_counters": {
+    "accepted": 236,
+    "aggregated": 10,
+    "acked": 226,
+    "queued": 0
+  },
+  "counter_boundary": "Device counters refresh separately; not an exact atomic sample of host history.",
+  "held_controls_after_stop": {
+    "keys": 0,
+    "buttons": 0
+  },
+  "input_coverage": {
+    "movement": "passed",
+    "click": "passed",
+    "scroll": "pending",
+    "text": "pending",
+    "three_minute_foreground_stability": "pending"
+  },
+  "source": "native3/session.jsonl",
+  "typed_text_or_credentials_included": false
+}

@@ -1,0 +1,432 @@
+{
+  "role": "Retrospective evidence analysis; independent clocks not subtracted",
+  "mobile_browser_owner_report": "Chrome on iPhone 12 Pro",
+  "native": {
+    "native2": {
+      "samples": 2913,
+      "last_elapsed_s": 2912.6190413000004,
+      "last_online": true,
+      "reasons": {
+        "USB unavailable \u2014 fresh local enable and approval required": 997,
+        "Pairing code expires in 60 seconds; approve the matching pending request locally": 21,
+        "REMOTE CONTROL ACTIVE \u2014 locally approved": 46,
+        "E_TARGET": 14,
+        "controller_or_grant_expired": 1834,
+        "Agent shut down": 1
+      },
+      "sessions": {
+        "3261773296": {
+          "first_s": 1010.0116913999955,
+          "last_s": 1012.0121048000001,
+          "minimum_heap": 204952,
+          "duration_observed_s": 2.000413400004618,
+          "new_actions_observed": 1,
+          "codes": {
+            "E_TARGET": 1
+          },
+          "kinds": {
+            "move": 1
+          },
+          "host_execution_ms": {
+            "n": 1,
+            "median": 0.16070000128820539,
+            "p95": 0.16070000128820539,
+            "maximum": 0.16070000128820539
+          }
+        },
+        "1519956096": {
+          "first_s": 1036.012407999995,
+          "last_s": 1078.012120399988,
+          "minimum_heap": 196448,
+          "duration_observed_s": 41.99971239999286,
+          "new_actions_observed": 83,
+          "codes": {
+            "OK": 83
+          },
+          "kinds": {
+            "move": 83
+          },
+          "host_execution_ms": {
+            "n": 83,
+            "median": 10.92689999495633,
+            "p95": 11.264399989158846,
+            "maximum": 11.479199994937517
+          }
+        }
+      },
+      "note": "First-seen history IDs attributed to last observed session; observer snapshots can miss exact end time. No typed text retained."
+    },
+    "native3": {
+      "samples": 1555,
+      "last_elapsed_s": 1554.882568999994,
+      "last_online": true,
+      "reasons": {
+        "USB unavailable \u2014 fresh local enable and approval required": 423,
+        "Pairing code expires in 60 seconds; approve the matching pending request locally": 23,
+        "REMOTE CONTROL ACTIVE \u2014 locally approved": 85,
+        "E_TARGET": 140,
+        "controller_timeout": 883,
+        "Agent shut down": 1
+      },
+      "sessions": {
+        "2840342782": {
+          "first_s": 439.0042194999987,
+          "last_s": 481.0040277999942,
+          "minimum_heap": 200944,
+          "duration_observed_s": 41.99980829999549,
+          "new_actions_observed": 228,
+          "codes": {
+            "OK": 227,
+            "E_TARGET": 1
+          },
+          "kinds": {
+            "move": 223,
+            "click": 5
+          },
+          "host_execution_ms": {
+            "n": 228,
+            "median": 0.7754499965813011,
+            "p95": 1.4266999933170155,
+            "maximum": 45.03749999275897
+          }
+        },
+        "1993330631": {
+          "first_s": 630.0035702999885,
+          "last_s": 671.0035384999937,
+          "minimum_heap": 201824,
+          "duration_observed_s": 40.99996820000524,
+          "new_actions_observed": 47,
+          "codes": {
+            "OK": 47
+          },
+          "kinds": {
+            "move": 45,
+            "text": 1,
+            "key": 1
+          },
+          "host_execution_ms": {
+            "n": 47,
+            "median": 0.7730999932391569,
+            "p95": 1.3426000077743083,
+            "maximum": 63.79459999152459
+          }
+        }
+      },
+      "note": "First-seen history IDs attributed to last observed session; observer snapshots can miss exact end time. No typed text retained."
+    },
+    "native4": {
+      "samples": 748,
+      "last_elapsed_s": 748.005688499994,
+      "last_online": true,
+      "reasons": {
+        "USB unavailable \u2014 fresh local enable and approval required": 747,
+        "Agent shut down": 1
+      },
+      "sessions": {},
+      "note": "First-seen history IDs attributed to last observed session; observer snapshots can miss exact end time. No typed text retained."
+    },
+    "native5": {
+      "samples": 2213,
+      "last_elapsed_s": 2212.7841237999965,
+      "last_online": true,
+      "reasons": {
+        "USB unavailable \u2014 fresh local enable and approval required": 37,
+        "USB connected \u2014 control disabled; start a new pairing": 2175,
+        "Agent shut down": 1
+      },
+      "sessions": {},
+      "note": "First-seen history IDs attributed to last observed session; observer snapshots can miss exact end time. No typed text retained."
+    }
+  },
+  "stream": {
+    "stream9a": {
+      "counts": {
+        "passed": 68
+      },
+      "error": null,
+      "controller": {
+        "role": "Actual ESP32 WebSocket and served scheduler; deterministic USB ACKs, no Windows input",
+        "requests": {
+          "/action": 289,
+          "/status": 13,
+          "/beat": 14
+        },
+        "max_pending": 1,
+        "max_queue": 0,
+        "max_motion": 1,
+        "max_buffered": 0,
+        "seconds": 30.0429152,
+        "error": null,
+        "last_sequence": 316,
+        "coalesced": 391,
+        "local_dropped": 0,
+        "pending_after_close": 0
+      },
+      "rtt_ms": {
+        "n": 316,
+        "median": 36.374350000001186,
+        "p95": 89.47310000000107,
+        "maximum": 1283.0492000000013
+      },
+      "failure_remote": null,
+      "failure_HTTP": null,
+      "fixture_acked": 226,
+      "progress": [
+        {
+          "progress_s": 30.0113815,
+          "requests": {
+            "/action": 289,
+            "/status": 12,
+            "/beat": 14
+          },
+          "pending": 0
+        }
+      ]
+    },
+    "stream9b": {
+      "counts": {
+        "passed": 55,
+        "failed": 1
+      },
+      "error": "AssertionError('sustained_actual_scheduler')",
+      "controller": {
+        "role": "Actual ESP32 WebSocket and served scheduler; deterministic USB ACKs, no Windows input",
+        "requests": {
+          "/action": 614,
+          "/status": 59,
+          "/beat": 120
+        },
+        "max_pending": 2,
+        "max_queue": 0,
+        "max_motion": 1,
+        "max_buffered": 0,
+        "seconds": 135.69477419999998,
+        "error": "Request timed out at /action; input stopped",
+        "last_sequence": 795,
+        "coalesced": 1243,
+        "local_dropped": 0,
+        "pending_after_close": 0
+      },
+      "rtt_ms": {
+        "n": 793,
+        "median": 52.755099999994854,
+        "p95": 185.91879999999946,
+        "maximum": 1108.6300999999949
+      },
+      "failure_remote": {
+        "enabled": false,
+        "active": false,
+        "pending": 0,
+        "session": 0,
+        "permissions": 35,
+        "host_online": false,
+        "controller_online": false,
+        "queued": 0,
+        "capacity": 8,
+        "queue_bytes": 1752,
+        "accepted": 616,
+        "aggregated": 113,
+        "dropped": 0,
+        "acked": 503,
+        "last_ack": 503,
+        "reason": "controller_disconnected",
+        "heap": 210792,
+        "minimum": 187732,
+        "largest": 110580,
+        "stack": 3460,
+        "grant_remaining_ms": 0,
+        "controller_age_ms": 2243,
+        "host_age_ms": 947
+      },
+      "failure_HTTP": {
+        "accepted": 30,
+        "idle_expired": 3,
+        "partial_expired": 0,
+        "requests": 65,
+        "rejected": 8,
+        "send_failed": 0,
+        "last_wait_ms": 21,
+        "last_handler_us": 1849,
+        "max_handler_us": 4565,
+        "last_status": 101,
+        "last_endpoint": 12,
+        "sockets": 0,
+        "max_sockets": 2,
+        "socket_limit": 4,
+        "waiting_expired": 3,
+        "active_idle_expired": 0,
+        "stream": {
+          "active": false,
+          "opened": 19,
+          "frames": 1186,
+          "rejected": 14,
+          "send_failed": 0,
+          "partial_expired": 0,
+          "closed": 19,
+          "pending_bytes": 0
+        }
+      },
+      "fixture_acked": 503,
+      "progress": [
+        {
+          "progress_s": 30.0073911,
+          "requests": {
+            "/action": 285,
+            "/status": 14,
+            "/beat": 14
+          },
+          "pending": 0
+        },
+        {
+          "progress_s": 60.0103892,
+          "requests": {
+            "/action": 285,
+            "/status": 29,
+            "/beat": 59
+          },
+          "pending": 0
+        },
+        {
+          "progress_s": 90.01617409999999,
+          "requests": {
+            "/action": 559,
+            "/status": 42,
+            "/beat": 73
+          },
+          "pending": 0
+        },
+        {
+          "progress_s": 120.01705709999999,
+          "requests": {
+            "/action": 559,
+            "/status": 57,
+            "/beat": 116
+          },
+          "pending": 1
+        }
+      ]
+    },
+    "stream11a": {
+      "counts": {
+        "passed": 55,
+        "failed": 1
+      },
+      "error": "RuntimeError('Windows WLAN command failed: connect')",
+      "controller": {
+        "role": "Actual ESP32 WebSocket and served scheduler; deterministic USB ACKs, no Windows input",
+        "requests": {
+          "/action": 603,
+          "/status": 55,
+          "/beat": 113
+        },
+        "max_pending": 1,
+        "max_queue": 0,
+        "max_motion": 1,
+        "max_buffered": 0,
+        "seconds": 116.1754632,
+        "error": "Controller reply heartbeat timed out; input stopped",
+        "last_sequence": 772,
+        "coalesced": 787,
+        "local_dropped": 0,
+        "pending_after_close": 0
+      },
+      "rtt_ms": {
+        "n": 771,
+        "median": 41.125499999994645,
+        "p95": 102.38300000000163,
+        "maximum": 745.0135000000009
+      },
+      "failure_remote": {
+        "enabled": false,
+        "active": false,
+        "pending": 0,
+        "session": 0,
+        "permissions": 35,
+        "host_online": false,
+        "controller_online": false,
+        "queued": 0,
+        "capacity": 8,
+        "queue_bytes": 1752,
+        "accepted": 604,
+        "aggregated": 141,
+        "dropped": 0,
+        "acked": 463,
+        "last_ack": 463,
+        "reason": "controller_disconnected",
+        "heap": 206912,
+        "minimum": 191540,
+        "largest": 110580,
+        "stack": 3452,
+        "grant_remaining_ms": 0,
+        "controller_age_ms": 3127,
+        "host_age_ms": 1329
+      },
+      "failure_HTTP": {
+        "accepted": 14,
+        "idle_expired": 1,
+        "partial_expired": 0,
+        "requests": 31,
+        "rejected": 4,
+        "send_failed": 0,
+        "last_wait_ms": 21,
+        "last_handler_us": 1898,
+        "max_handler_us": 5394,
+        "last_status": 101,
+        "last_endpoint": 12,
+        "sockets": 0,
+        "max_sockets": 2,
+        "socket_limit": 4,
+        "waiting_expired": 1,
+        "active_idle_expired": 0,
+        "stream": {
+          "active": false,
+          "opened": 9,
+          "frames": 780,
+          "rejected": 7,
+          "send_failed": 0,
+          "partial_expired": 0,
+          "closed": 9,
+          "pending_bytes": 0
+        },
+        "radio": {
+          "channel": 1,
+          "bandwidth_enum": 1,
+          "tx_power_quarter_dbm": 78,
+          "station_power_save_enum": 1,
+          "clients": 1,
+          "client_rssi_dbm": -38
+        }
+      },
+      "fixture_acked": 463,
+      "progress": [
+        {
+          "progress_s": 30.008097100000004,
+          "requests": {
+            "/action": 315,
+            "/status": 15,
+            "/beat": 15
+          },
+          "pending": 1
+        },
+        {
+          "progress_s": 60.009553499999996,
+          "requests": {
+            "/action": 315,
+            "/status": 30,
+            "/beat": 60
+          },
+          "pending": 0
+        },
+        {
+          "progress_s": 90.01658529999999,
+          "requests": {
+            "/action": 603,
+            "/status": 43,
+            "/beat": 74
+          },
+          "pending": 1
+        }
+      ]
+    }
+  }
+}

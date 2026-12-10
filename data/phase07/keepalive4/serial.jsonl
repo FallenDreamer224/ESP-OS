@@ -1,0 +1,7 @@
+{"time": 1796741862.2873745, "command": "HELLO 1", "response": {"v": 1, "id": 1, "ok": true, "code": "OK", "data": {"device": "b4bfe9e7f68c", "firmware": "0.7.0", "protocol": 1, "max_request": 192, "max_response": 4096, "capabilities": ["apps", "telemetry", "logs", "settings", "filesystem_check", "wifi_auth", "safe_mode", "filevault", "chunk64", "net_rotation", "biosim", "pixelforge", "asset1536", "neural_lab", "nn05", "image_ai", "remote_pc"]}}, "rtt_ms": 36.54929999902379}
+{"time": 1796741862.296947, "command": "STOP remote-pc", "response": {"v": 1, "id": 2, "ok": false, "code": "E_STATE", "data": {}}, "rtt_ms": 9.310899986303411}
+{"time": 1796741862.306397, "command": "STOP wifi", "response": {"v": 1, "id": 3, "ok": false, "code": "E_STATE", "data": {}}, "rtt_ms": 9.258799997041933}
+{"time": 1796741862.6239157, "command": "START wifi", "response": {"v": 1, "id": 4, "ok": true, "code": "OK", "data": {}}, "rtt_ms": 317.42879998637363}
+{"time": 1796741862.6356826, "command": "START remote-pc", "response": {"v": 1, "id": 5, "ok": true, "code": "OK", "data": {}}, "rtt_ms": 11.095199995907024}
+{"time": 1796741862.6568983, "command": "NETKEY", "response": {"v": 1, "id": 6, "ok": true, "code": "OK", "data": "<redacted>"}, "rtt_ms": 20.728000003146008}
+{"time": 1796741866.6137726, "command": "NETINFO", "response": {"v": 1, "id": 7, "ok": true, "code": "OK", "data": {"ssid": "ESP-OS-Core", "active": true, "ip": "192.168.4.1", "clients": 1, "port": 7341, "mode": "access_point", "tls": false}}, "rtt_ms": 17.793999999412335}

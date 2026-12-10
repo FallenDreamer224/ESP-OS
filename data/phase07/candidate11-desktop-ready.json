@@ -1,0 +1,32 @@
+{
+  "candidate": "11ap20",
+  "source": "native4/session.jsonl",
+  "elapsed_s": 364.0187908999942,
+  "USB_connected": true,
+  "control_disabled": true,
+  "AP_active": true,
+  "safe_mode": false,
+  "held_keys": 0,
+  "held_buttons": 0,
+  "radio": {
+    "channel": 1,
+    "bandwidth_enum": 1,
+    "tx_power_quarter_dbm": 78,
+    "station_power_save_enum": 1,
+    "clients": 0,
+    "client_rssi_dbm": null
+  },
+  "stream": {
+    "active": false,
+    "opened": 0,
+    "frames": 0,
+    "rejected": 0,
+    "send_failed": 0,
+    "partial_expired": 0,
+    "closed": 0,
+    "pending_bytes": 0
+  },
+  "approved_isolated_window_open": true,
+  "laptop_WLAN_mutations_performed": false,
+  "topology": "Laptop keeps ordinary Internet and USB; only owner iPhone joins ESP32 AP."
+}

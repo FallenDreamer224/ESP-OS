@@ -1,0 +1,75 @@
+{
+  "phase": "0.7",
+  "firmware": "0.7.0",
+  "selected_suites": {
+    "embedded_protocol": {
+      "passed": 821,
+      "failed": 0,
+      "skipped": 0,
+      "blocked": 0
+    },
+    "HTTP_edges": {
+      "passed": 34,
+      "failed": 0,
+      "skipped": 0,
+      "blocked": 0
+    },
+    "Windows_input": {
+      "passed": 152,
+      "failed": 0,
+      "skipped": 0,
+      "blocked": 0
+    },
+    "abrupt_exit": {
+      "passed": 4,
+      "failed": 0,
+      "skipped": 0,
+      "blocked": 0
+    },
+    "physical_Flash": {
+      "passed": 5,
+      "failed": 0,
+      "skipped": 0,
+      "blocked": 0
+    },
+    "host": {
+      "passed": 162,
+      "failed": 0,
+      "skipped": 0,
+      "blocked": 0
+    }
+  },
+  "automated_counts": {
+    "passed": 1178,
+    "failed": 0,
+    "skipped": 0,
+    "blocked": 0
+  },
+  "mobile_status": "failed: iPhone 12 Pro fetch timeout on candidate 2; correction and physical retest in progress",
+  "provenance": "Candidate 2 four components physically digest verified; actual ESP32 USB/AP fixtures and actual isolated Windows input are separately labelled.",
+  "excluded_attempts": [
+    "physical1",
+    "windows1",
+    "windows2",
+    "windows3",
+    "windows4",
+    "windows5"
+  ],
+  "not_implemented": [
+    "optional macros",
+    "QR",
+    "TLS",
+    "station/Internet access",
+    "Firmware Hub/OTA"
+  ],
+  "unexecuted": [
+    "real presentation slide deck",
+    "external media playback outcome",
+    "multiple phone/browser families",
+    "overnight endurance",
+    "literal USB cable unplug in Phase 0.7 (real software serial close tested)"
+  ],
+  "mobile_pairing_passed": 2,
+  "mobile_input_pending": true,
+  "current_firmware_validation": "Candidate 5 in progress; earlier selected suites below describe candidate 2 and are not final-candidate closure"
+}

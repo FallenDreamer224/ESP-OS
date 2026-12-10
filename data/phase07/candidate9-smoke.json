@@ -1,0 +1,176 @@
+{
+  "tests": [
+    {
+      "name": "boot_heap_filesystem_watchdog",
+      "status": "passed"
+    },
+    {
+      "name": "hardware_identity",
+      "status": "passed"
+    },
+    {
+      "name": "new_stream_capability",
+      "status": "passed"
+    },
+    {
+      "name": "radios_default_off",
+      "status": "passed"
+    },
+    {
+      "name": "start_remote_idle",
+      "status": "passed"
+    },
+    {
+      "name": "no_default_authorization",
+      "status": "passed"
+    },
+    {
+      "name": "stream_starts_off",
+      "status": "passed"
+    },
+    {
+      "name": "stop_remote_idle",
+      "status": "passed"
+    },
+    {
+      "name": "start_wifi",
+      "status": "passed"
+    },
+    {
+      "name": "start_remote_on_AP",
+      "status": "passed"
+    },
+    {
+      "name": "AP_heap_integrity_margin",
+      "status": "passed"
+    }
+  ],
+  "build": {
+    "boot_app0.bin": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0",
+    "core.ino.bin": "51c433a40f4a3ff9c43d96dd19a6d00860a87c7893ddce78aa61691b239d1fab",
+    "core.ino.bootloader.bin": "5ec0756f2ef2b3c921799e02d9df74613eb7a3ae37b4c7f668c13390e41433c1",
+    "core.ino.merged.bin": "46c6329204ff6a2b73aea9500d8a1c84b32397f8970ceedb65805dccf6659276",
+    "core.ino.partitions.bin": "f26d55c34a06f24ed917555cc4608a87f7c2300a6a71e20153d6dd43816e2f18"
+  },
+  "initial": {
+    "firmware": "0.7.0",
+    "protocol": 1,
+    "uptime_ms": 21609,
+    "boots": 106,
+    "cpu_mhz": 240,
+    "cores": 2,
+    "model": "ESP32-D0WD-V3",
+    "revision": 301,
+    "heap": 280308,
+    "minimum": 250620,
+    "largest": 110580,
+    "heap_total": 331180,
+    "heap_integrity": true,
+    "flash": 4194304,
+    "fs_total": 262144,
+    "fs_used": 155648,
+    "fs_ready": true,
+    "safe_mode": false,
+    "watchdog": true,
+    "reset_reason": 1,
+    "tasks": 7,
+    "loop_stack_highwater": 4796,
+    "wifi": false,
+    "bluetooth": false,
+    "owners": 24,
+    "event_pending": 0,
+    "label": "Phase02Persist",
+    "floor": 65536,
+    "block": 32768
+  },
+  "HTTP": {
+    "accepted": 0,
+    "idle_expired": 0,
+    "partial_expired": 0,
+    "requests": 0,
+    "rejected": 0,
+    "send_failed": 0,
+    "last_wait_ms": 0,
+    "last_handler_us": 0,
+    "max_handler_us": 0,
+    "last_status": 0,
+    "last_endpoint": 0,
+    "sockets": 0,
+    "max_sockets": 0,
+    "socket_limit": 4,
+    "waiting_expired": 0,
+    "active_idle_expired": 0,
+    "stream": {
+      "active": false,
+      "opened": 0,
+      "frames": 0,
+      "rejected": 0,
+      "send_failed": 0,
+      "partial_expired": 0,
+      "closed": 0,
+      "pending_bytes": 0
+    }
+  },
+  "active": {
+    "firmware": "0.7.0",
+    "protocol": 1,
+    "uptime_ms": 22172,
+    "boots": 106,
+    "cpu_mhz": 240,
+    "cores": 2,
+    "model": "ESP32-D0WD-V3",
+    "revision": 301,
+    "heap": 211424,
+    "minimum": 210968,
+    "largest": 110580,
+    "heap_total": 331180,
+    "heap_integrity": true,
+    "flash": 4194304,
+    "fs_total": 262144,
+    "fs_used": 155648,
+    "fs_ready": true,
+    "safe_mode": false,
+    "watchdog": true,
+    "reset_reason": 1,
+    "tasks": 12,
+    "loop_stack_highwater": 4432,
+    "wifi": true,
+    "bluetooth": false,
+    "owners": 2106,
+    "event_pending": 0,
+    "label": "Phase02Persist",
+    "floor": 65536,
+    "block": 32768
+  },
+  "final": {
+    "firmware": "0.7.0",
+    "protocol": 1,
+    "uptime_ms": 22324,
+    "boots": 106,
+    "cpu_mhz": 240,
+    "cores": 2,
+    "model": "ESP32-D0WD-V3",
+    "revision": 301,
+    "heap": 260408,
+    "minimum": 210688,
+    "largest": 110580,
+    "heap_total": 331180,
+    "heap_integrity": true,
+    "flash": 4194304,
+    "fs_total": 262144,
+    "fs_used": 155648,
+    "fs_ready": true,
+    "safe_mode": false,
+    "watchdog": true,
+    "reset_reason": 1,
+    "tasks": 10,
+    "loop_stack_highwater": 4432,
+    "wifi": false,
+    "bluetooth": false,
+    "owners": 24,
+    "event_pending": 0,
+    "label": "Phase02Persist",
+    "floor": 65536,
+    "block": 32768
+  }
+}

@@ -1,0 +1,4 @@
+{"time": 1796740721.027385, "command": "HELLO 1", "response": {"v": 1, "id": 1, "ok": true, "code": "OK", "data": {"device": "b4bfe9e7f68c", "firmware": "0.7.0", "protocol": 1, "max_request": 192, "max_response": 4096, "capabilities": ["apps", "telemetry", "logs", "settings", "filesystem_check", "wifi_auth", "safe_mode", "filevault", "chunk64", "net_rotation", "biosim", "pixelforge", "asset1536", "neural_lab", "nn05", "image_ai", "remote_pc"]}}, "rtt_ms": 36.114999995334074}
+{"time": 1796740721.2678626, "command": "START wifi", "response": {"v": 1, "id": 2, "ok": true, "code": "OK", "data": {}}, "rtt_ms": 240.23670000315178}
+{"time": 1796740721.279051, "command": "START remote-pc", "response": {"v": 1, "id": 3, "ok": true, "code": "OK", "data": {}}, "rtt_ms": 9.894100003293715}
+{"time": 1796740721.300339, "command": "NETKEY", "response": {"v": 1, "id": 4, "ok": true, "code": "OK", "data": "<redacted>"}, "rtt_ms": 21.183600008953363}

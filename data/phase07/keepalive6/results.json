@@ -1,0 +1,612 @@
+{
+  "role": "Actual ESP32 AP/USB persistent HTTP and competing idle socket probe; no authorization/OS input",
+  "tests": [
+    {
+      "name": "start_wifi",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "start_remote-pc",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "persistent_response_0",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "explicit_response_length_0",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "response_reuses_connection_0",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "persistent_response_1",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "explicit_response_length_1",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "response_reuses_connection_1",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "persistent_response_2",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "explicit_response_length_2",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "response_reuses_connection_2",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "persistent_response_3",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "explicit_response_length_3",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "response_reuses_connection_3",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "persistent_response_4",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "explicit_response_length_4",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "response_reuses_connection_4",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "persistent_response_5",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "explicit_response_length_5",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "response_reuses_connection_5",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "persistent_response_6",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "explicit_response_length_6",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "response_reuses_connection_6",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "persistent_response_7",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "explicit_response_length_7",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "response_reuses_connection_7",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "persistent_response_8",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "explicit_response_length_8",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "response_reuses_connection_8",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "persistent_response_9",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "explicit_response_length_9",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "response_reuses_connection_9",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "persistent_response_10",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "explicit_response_length_10",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "response_reuses_connection_10",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "persistent_response_11",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "explicit_response_length_11",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "response_reuses_connection_11",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "persistent_response_12",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "explicit_response_length_12",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "response_reuses_connection_12",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "persistent_response_13",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "explicit_response_length_13",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "response_reuses_connection_13",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "persistent_response_14",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "explicit_response_length_14",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "response_reuses_connection_14",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "persistent_response_15",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "explicit_response_length_15",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "response_reuses_connection_15",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "persistent_response_16",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "explicit_response_length_16",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "response_reuses_connection_16",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "persistent_response_17",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "explicit_response_length_17",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "response_reuses_connection_17",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "persistent_response_18",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "explicit_response_length_18",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "response_reuses_connection_18",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "persistent_response_19",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "explicit_response_length_19",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "response_reuses_connection_19",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "persistent_response_20",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "explicit_response_length_20",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "response_reuses_connection_20",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "persistent_response_21",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "explicit_response_length_21",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "response_reuses_connection_21",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "persistent_response_22",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "explicit_response_length_22",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "response_reuses_connection_22",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "persistent_response_23",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "explicit_response_length_23",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "response_reuses_connection_23",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "persistent_response_24",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "explicit_response_length_24",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "response_reuses_connection_24",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "persistent_response_25",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "explicit_response_length_25",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "response_reuses_connection_25",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "persistent_response_26",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "explicit_response_length_26",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "response_reuses_connection_26",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "persistent_response_27",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "explicit_response_length_27",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "response_reuses_connection_27",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "persistent_response_28",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "explicit_response_length_28",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "response_reuses_connection_28",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "persistent_response_29",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "explicit_response_length_29",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "response_reuses_connection_29",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "USB_HTTP_diagnostics",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "bounded_socket_count",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "no_send_failures",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "all_30_requests_on_one_connection",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "all_established_HTTP_roundtrips_below_2s",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "hardware_integrity_watchdog",
+      "status": "passed",
+      "detail": null
+    }
+  ],
+  "latencies_ms": [
+    514.7827999899164,
+    290.7763999974122,
+    511.7216999933589,
+    100.28650000458583,
+    804.5235000026878,
+    231.57509999873582,
+    186.08339999627788,
+    199.65599999704864,
+    131.11099999514408,
+    301.1077999981353,
+    83.64019999862649,
+    338.9053999999305,
+    98.33429999707732,
+    385.413800002425,
+    103.26430000714026,
+    213.23449999908917,
+    222.79109999362845,
+    87.25979999871925,
+    318.4744000027422,
+    309.83470000501256,
+    103.6529000120936,
+    299.6605000080308,
+    86.26050000020768,
+    409.4447000097716,
+    213.1907000002684,
+    206.0763999907067,
+    496.45890000101645,
+    106.78239999106154,
+    311.32439999782946,
+    119.68679999699816
+  ],
+  "http_before": {
+    "accepted": 1,
+    "idle_expired": 1,
+    "partial_expired": 0,
+    "requests": 1,
+    "rejected": 0,
+    "send_failed": 0,
+    "last_wait_ms": 168,
+    "last_handler_us": 3353,
+    "max_handler_us": 3353,
+    "last_status": 200,
+    "last_endpoint": 4,
+    "sockets": 0,
+    "max_sockets": 1,
+    "socket_limit": 4
+  },
+  "scan_request_code": 0,
+  "join_wait_seconds": 0.6450439000036567,
+  "owner_ap_joined": true,
+  "AP": {
+    "ssid": "ESP-OS-Core",
+    "active": true,
+    "ip": "192.168.4.1",
+    "clients": 1,
+    "port": 7341,
+    "mode": "access_point",
+    "tls": false
+  },
+  "AP_ping": {
+    "returncode": 0,
+    "output": "\nPinging 192.168.4.1 with 32 bytes of data:\nReply from 192.168.4.1: bytes=32 time=118ms TTL=64\nReply from 192.168.4.1: bytes=32 time=6ms TTL=64\nReply from 192.168.4.1: bytes=32 time=22ms TTL=64\nReply from 192.168.4.1: bytes=32 time=463ms TTL=64\n\nPing statistics for 192.168.4.1:\n    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),\nApproximate round trip times in milli-seconds:\n    Minimum = 6ms, Maximum = 463ms, Average = 152ms\n"
+  },
+  "TCP_connect_ms": 205.49910000409,
+  "http": {
+    "accepted": 4,
+    "idle_expired": 3,
+    "partial_expired": 0,
+    "requests": 31,
+    "rejected": 0,
+    "send_failed": 0,
+    "last_wait_ms": 128,
+    "last_handler_us": 3224,
+    "max_handler_us": 4201,
+    "last_status": 200,
+    "last_endpoint": 4,
+    "sockets": 1,
+    "max_sockets": 3,
+    "socket_limit": 4
+  },
+  "median_ms": 218.0127999963588,
+  "max_ms": 804.5235000026878,
+  "hardware": {
+    "firmware": "0.7.0",
+    "protocol": 1,
+    "uptime_ms": 244018,
+    "boots": 94,
+    "cpu_mhz": 240,
+    "cores": 2,
+    "model": "ESP32-D0WD-V3",
+    "revision": 301,
+    "heap": 202824,
+    "minimum": 194804,
+    "largest": 110580,
+    "heap_total": 331532,
+    "heap_integrity": true,
+    "flash": 4194304,
+    "fs_total": 262144,
+    "fs_used": 147456,
+    "fs_ready": true,
+    "safe_mode": false,
+    "watchdog": true,
+    "reset_reason": 1,
+    "tasks": 12,
+    "loop_stack_highwater": 4796,
+    "wifi": true,
+    "bluetooth": false,
+    "owners": 2106,
+    "event_pending": 0,
+    "label": "Phase02Persist",
+    "floor": 65536,
+    "block": 32768
+  },
+  "original_network_restored": true,
+  "restore_wait_seconds": 0.540731400004006,
+  "temporary_profile_removed": true
+}

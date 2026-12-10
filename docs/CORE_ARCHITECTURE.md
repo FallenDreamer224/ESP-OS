@@ -88,3 +88,14 @@ Reference: [ESP-IDF task watchdog](https://docs.espressif.com/projects/esp-idf/e
 ImageAI=1024 is a managed creative worker resource using a fixed placement-new arena and mutex-protected four-record queue. No full image/workflow or progress persistence enters device storage. Disconnect/HELLO interrupts live jobs and releases session binding; capability/epoch/reference checks govern explicit reconciliation. See IMAGE_AI.md for transitions and failure semantics.
 
 The desktop separates bounded Comfy HTTP/workflow building, persistent coordination and native view modules. Backend QThread requests device operations through an event relay to the existing serial worker; the Qt event loop never waits for network/device responses. Host output storage is independent of FileVault. Other app identities/lifecycle, authentication, framing and margins remain intact.
+
+
+## Phase 0.7 extension
+
+Remote PC is a managed app owning Remote=2048, a 6,144-byte arena and 4,096-byte core-0 worker stack. Its compact 1,752-byte state/queue fits the arena alongside bounded HTTP buffers. Static HTML/CSS/JS are in program Flash, generated from remote_web before Core builds. A bounded AP-only HTTP parser and one authenticated WebSocket share four total sockets on port 7342 and dispatch checked actions into eight fixed slots. Stream TX reuses the fixed HTTP arena; USB RP commands and negotiated ACK-before-next RP_TICK provide the independent trusted host channel. The laptop remains on ordinary Internet/USB while only the phone joins the AP. No Bluetooth or partition change.
+
+Windows adds independent grammar/target/permission enforcement, volatile local consent, a serialized input thread and independent contact watchdog. A visible release-only child guard handles held-control cleanup after abrupt parent exit; private pipe only, no listener/persistence. ServicesWorker remains the sole device-I/O worker and services short leases between requests. Storage mutations explicitly revoke before commit latency. The controller token never reaches generic TCP authorization, and starting services never enables control. See REMOTE_PC.md and REMOTE_PC_SECURITY.md for the trust model and finite bounds.
+
+## Phase 0.8 Firmware Hub
+
+Native Firmware Hub is implemented in desktop/firmware_hub.py and firmware_hub_page.py with serialized ServicesWorker ownership. No network firmware command or embedded resource allocation was added; repair071b/Protocol1 and partition map remain unchanged. Read docs/FIRMWARE_HUB.md (or FIRMWARE_HUB.md from docs) and PHASE_0.8_REPORT.md for the current IN PROGRESS physical acceptance status. Owner authorizes this phase despite outstanding Remote PC coverage tracked for Phase1.0; existing Phase0.7 release gates remain enforced.

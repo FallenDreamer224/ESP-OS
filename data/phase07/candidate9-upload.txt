@@ -1,0 +1,70 @@
+["C:\\Users\\yev\\Documents\\ESP-OS\\.venv\\Scripts\\python.exe", "-m", "esptool", "--chip", "esp32", "--port", "COM5", "--baud", "460800", "write-flash", "--flash-mode", "dio", "--flash-freq", "40m", "--flash-size", "4MB", "0x10000", "C:\\Users\\yev\\Documents\\ESP-OS\\builds\\core\\core.ino.bin"]
+esptool v5.7.0
+Serial port COM5:
+Connecting.......
+Connected to ESP32 on COM5:
+Chip type:          ESP32-D0WD-V3 (revision v3.1)
+Features:           Wi-Fi, BT, Dual Core + LP Core, 240MHz, Vref calibration in eFuse, Coding Scheme None
+Crystal frequency:  40MHz
+MAC:                b4:bf:e9:e7:f6:8c
+
+Uploading stub flasher...
+Running stub flasher...
+Stub flasher running.
+Changing baud rate to 460800...
+Changed.
+
+Configuring flash size...
+Flash will be erased from 0x00010000 to 0x00127fff...
+Compressed 1146880 bytes to 749868...
+Writing at 0x0001bc9d >                                2.2% 16.00kB/732.29kB [0s] 
+Writing at 0x00028293 =                                4.4% 32.00kB/732.29kB [0s] 
+Writing at 0x00030d28 =>                               6.6% 48.00kB/732.29kB [1s] 
+Writing at 0x000386b5 ==>                              8.7% 64.00kB/732.29kB [1s] 
+Writing at 0x0004344a ===                             10.9% 80.00kB/732.29kB [2s] 
+Writing at 0x00048673 ===>                            13.1% 96.00kB/732.29kB [2s] 
+Writing at 0x0004d796 ====>                           15.3% 112.00kB/732.29kB [2s] 
+Writing at 0x00052f4d =====                           17.5% 128.00kB/732.29kB [3s] 
+Writing at 0x000589ab =====>                          19.7% 144.00kB/732.29kB [3s] 
+Writing at 0x0005e27f ======>                         21.8% 160.00kB/732.29kB [4s] 
+Writing at 0x000635ba =======                         24.0% 176.00kB/732.29kB [4s] 
+Writing at 0x00068ce4 =======>                        26.2% 192.00kB/732.29kB [4s] 
+Writing at 0x0006e14b ========>                       28.4% 208.00kB/732.29kB [5s] 
+Writing at 0x00073627 =========                       30.6% 224.00kB/732.29kB [5s] 
+Writing at 0x00078c72 =========>                      32.8% 240.00kB/732.29kB [6s] 
+Writing at 0x0007e23b ==========                      35.0% 256.00kB/732.29kB [6s] 
+Writing at 0x00083c18 ===========                     37.1% 272.00kB/732.29kB [6s] 
+Writing at 0x00089500 ===========>                    39.3% 288.00kB/732.29kB [7s] 
+Writing at 0x0008ebd1 ============                    41.5% 304.00kB/732.29kB [7s] 
+Writing at 0x00093f1a =============                   43.7% 320.00kB/732.29kB [8s] 
+Writing at 0x00099392 =============>                  45.9% 336.00kB/732.29kB [8s] 
+Writing at 0x0009ec63 ==============                  48.1% 352.00kB/732.29kB [9s] 
+Writing at 0x000a3d5a ===============                 50.3% 368.00kB/732.29kB [9s] 
+Writing at 0x000a9200 ===============>                52.4% 384.00kB/732.29kB [9s] 
+Writing at 0x000ae680 ================                54.6% 400.00kB/732.29kB [10s] 
+Writing at 0x000b4451 =================               56.8% 416.00kB/732.29kB [10s] 
+Writing at 0x000b9b76 =================>              59.0% 432.00kB/732.29kB [11s] 
+Writing at 0x000bf562 ==================              61.2% 448.00kB/732.29kB [11s] 
+Writing at 0x000c4eb9 ===================             63.4% 464.00kB/732.29kB [11s] 
+Writing at 0x000ca40c ===================>            65.5% 480.00kB/732.29kB [12s] 
+Writing at 0x000cf9e5 ====================            67.7% 496.00kB/732.29kB [12s] 
+Writing at 0x000d518f ====================>           69.9% 512.00kB/732.29kB [13s] 
+Writing at 0x000dabbd =====================>          72.1% 528.00kB/732.29kB [13s] 
+Writing at 0x000e079f ======================          74.3% 544.00kB/732.29kB [13s] 
+Writing at 0x000e5f4c ======================>         76.5% 560.00kB/732.29kB [14s] 
+Writing at 0x000eb98b =======================>        78.7% 576.00kB/732.29kB [14s] 
+Writing at 0x000f1963 ========================        80.8% 592.00kB/732.29kB [15s] 
+Writing at 0x000f73a8 ========================>       83.0% 608.00kB/732.29kB [15s] 
+Writing at 0x0010053c =========================>      85.2% 624.00kB/732.29kB [15s] 
+Writing at 0x001061ec ==========================      87.4% 640.00kB/732.29kB [16s] 
+Writing at 0x0010b516 ==========================>     89.6% 656.00kB/732.29kB [16s] 
+Writing at 0x00110fb5 ===========================>    91.8% 672.00kB/732.29kB [17s] 
+Writing at 0x001181d6 ============================    94.0% 688.00kB/732.29kB [17s] 
+Writing at 0x0011dcd2 ============================>   96.1% 704.00kB/732.29kB [18s] 
+Writing at 0x00123944 =============================   98.3% 720.00kB/732.29kB [18s] 
+Writing at 0x00128000 ============================== 100.0% 732.29kB/732.29kB [18s] 
+Wrote 1146880 bytes (749868 compressed) at 0x00010000 in 18.9 seconds (485.9 kbit/s).
+Verifying written data...
+Hash of data verified.
+
+Hard resetting via RTS pin...

@@ -1,0 +1,22 @@
+✔ continuous pointer input has one coalesced unsent movement and stops at release (5.7763ms)
+✔ queued clicks are bounded and never execute after their local deadline (1.7052ms)
+✔ uncertain action failure stops the channel without resending (2.1745ms)
+✔ idle controller sends a lightweight heartbeat (0.974ms)
+✔ an unsent Down followed by Up is cancelled locally (1.0191ms)
+✔ release is admitted even when ordinary action slots are full (0.7433ms)
+✔ a slow reply triggers an immediate heartbeat using request-start time (0.6876ms)
+✔ heartbeat travels while an action reply is pending, without resending input (28.461ms)
+✔ presence waits stay bounded when the reply is delayed (0.6432ms)
+✔ uncertain action timeout closes and never retries (0.3756ms)
+✔ duplicate or out-of-order reply fails closed (0.2211ms)
+✔ permissions errors do not duplicate or authorize an action (0.2032ms)
+✔ socket loss rejects outstanding input and never reconnects (0.1843ms)
+✔ missing server replies expire independently of continued sends (4.0664ms)
+ℹ tests 14
+ℹ suites 0
+ℹ pass 14
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 141.3251

@@ -1,0 +1,144 @@
+{
+  "phase": "0.7",
+  "firmware": "0.7.0",
+  "candidate": "11ap20",
+  "complete": false,
+  "image_sha256": "c6189d2f415d8e461a2d7b9686868869ab795c08757a418bbe76365feb29442c",
+  "selected_suites": {
+    "host_including_network_policy": {
+      "passed": 185,
+      "failed": 0,
+      "skipped": 0,
+      "blocked": 0
+    },
+    "controller_JS": {
+      "passed": 14,
+      "failed": 0,
+      "skipped": 0,
+      "blocked": 0
+    },
+    "physical_Flash": {
+      "passed": 5,
+      "failed": 0,
+      "skipped": 0,
+      "blocked": 0
+    },
+    "USB_health": {
+      "passed": 1,
+      "failed": 0,
+      "skipped": 0,
+      "blocked": 0
+    },
+    "USB_current_regressions": {
+      "passed": 527,
+      "failed": 0,
+      "skipped": 1,
+      "blocked": 0
+    }
+  },
+  "automated_counts": {
+    "passed": 732,
+    "failed": 0,
+    "skipped": 1,
+    "blocked": 0
+  },
+  "provenance": {
+    "host_including_network_policy": "host-candidate11c.xml; includes6 laptop-network guards and6 fail-closed release checks",
+    "controller_JS": "controller-candidate11c-tests.txt",
+    "physical_Flash": "candidate11-final.json",
+    "USB_health": "candidate11-usb-health.json",
+    "USB_current_regressions": "usb11b/results.json and serial.jsonl; no laptop WLAN changes or OS input"
+  },
+  "legacy_PC_AP_attempt": {
+    "evidence": "stream11a/results.json",
+    "passed_assertions": 55,
+    "failed_assertions": 1,
+    "unhandled_restore_error": "RuntimeError('Windows WLAN command failed: connect')",
+    "observed_scheduler_seconds": 116.1754632,
+    "controller_error": "Controller reply heartbeat timed out; input stopped",
+    "status": "failed; retained, not relabelled passed",
+    "topology": "Laptop joined ESP32 AP, interrupting the owner-reported Codex Internet connection; this topology is now prohibited."
+  },
+  "mobile_status": "pending_current_persistent_transport_retest",
+  "mobile_device": "iPhone 12 Pro",
+  "mobile_browser": "not supplied",
+  "native_final_control_disabled": true,
+  "readiness": [
+    {
+      "name": "phone_only_actual_WiFi_stability_and_input",
+      "required": true,
+      "status": "blocked",
+      "reason": "Actual current iPhone five-minute foreground input/expiry test with browser identified; laptop stays on Internet/USB."
+    },
+    {
+      "name": "manual_disconnect_recovery",
+      "required": true,
+      "status": "blocked",
+      "reason": "Actual current phone page-close/Wi-Fi-loss and literal USB cable disconnect require owner interaction. Earlier software-close/crash results are separate."
+    },
+    {
+      "name": "legacy_PC_AP_fixtures",
+      "required": false,
+      "status": "blocked",
+      "reason": "Owner prohibits laptop WLAN/profile changes. Never bypass. Not a release requirement under phone-only AP topology."
+    },
+    {
+      "name": "current_source_binary_preservation_audit",
+      "required": true,
+      "status": "passed",
+      "evidence": "artifacts.json, preservation.json; repeat after any further source changes"
+    }
+  ],
+  "safety_deadlines": "Original two-second browser/stream observation and receive limits retained; MCU/host/hold deadlines unchanged. Proposed three-second change was automatically rejected and never applied.",
+  "network_policy": "Laptop stays on its normal Internet connection. ESP32 laptop link is USB; actual AP tests use the owner phone. No bypass/override is provided.",
+  "historical_evidence": "All candidate8 phone failures and candidate9/11 long-run failures remain in data/phase07; current-positive counts are not a phase-completion claim.",
+  "native_handoff": {
+    "candidate": "11ap20",
+    "source": "native5/session.jsonl",
+    "elapsed_s": 735.0223866000015,
+    "USB_connected": true,
+    "control_disabled": true,
+    "AP_active": true,
+    "safe_mode": false,
+    "held_keys": 0,
+    "held_buttons": 0,
+    "radio": {
+      "channel": 1,
+      "bandwidth_enum": 1,
+      "tx_power_quarter_dbm": 78,
+      "station_power_save_enum": 1,
+      "clients": 0,
+      "client_rssi_dbm": null
+    },
+    "stream": {
+      "active": false,
+      "opened": 0,
+      "frames": 0,
+      "rejected": 0,
+      "send_failed": 0,
+      "partial_expired": 0,
+      "closed": 0,
+      "pending_bytes": 0
+    },
+    "approved_isolated_window_open": true,
+    "laptop_WLAN_mutations_performed": false,
+    "topology": "Laptop retains ordinary Internet/USB; only phone joins AP."
+  },
+  "USB_scope": "527 physical USB assertions,100 empty unpaired ticks,20 lifecycle cycles,60s status soak and previous-app regression; no network controller or Windows action execution",
+  "audits": {
+    "preservation": {
+      "source": "preservation.json",
+      "passed": 1775,
+      "protected_files": 1743,
+      "status": "passed"
+    },
+    "credential_fields": {
+      "source": "current11c-evidence-scan.json",
+      "files_checked": 146,
+      "findings": 0,
+      "parse_errors": 0,
+      "status": "passed",
+      "scope": "Known credential field names in Phase07 JSON/JSONL; not a comprehensive secret detector. Values are never printed. Native live log may grow after this scan."
+    }
+  }
+}

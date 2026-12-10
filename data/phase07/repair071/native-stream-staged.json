@@ -1,0 +1,8 @@
+{
+  "role": "Compile actual stream implementation with explicit host-only API stubs, no downloads.",
+  "source_sha256": "e491c27b47470648feac1ea1ca53e322ddb6661fb2fd44cbc6965d8c04f16eeb",
+  "normalization": "Only include directives replaced by explicit stubs; source body unchanged",
+  "returncode": 0,
+  "stdout": "HTTP backpressure blocked Core for 0 simulated ms\nPASS 61 native C++ parser/socket-fault assertions (stubs; not physical RF or handshake crypto)\n",
+  "stderr": ""
+}

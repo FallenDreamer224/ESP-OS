@@ -1,0 +1,172 @@
+{
+  "phase": "0.7",
+  "firmware": "0.7.1",
+  "candidate": "repair071b",
+  "complete": false,
+  "image_sha256": "1cee54a5e754522232bc8c94ab619b7262125a138041fc9858a3eb35fcfa2705",
+  "selected_suites": {
+    "host_including_network_policy": {
+      "passed": 200,
+      "failed": 0,
+      "skipped": 0,
+      "blocked": 0
+    },
+    "controller_JS": {
+      "passed": 23,
+      "failed": 0,
+      "skipped": 0,
+      "blocked": 0
+    },
+    "host_CPP_fault_injection": {
+      "passed": 61,
+      "failed": 0,
+      "skipped": 0,
+      "blocked": 0
+    },
+    "physical_Flash": {
+      "passed": 5,
+      "failed": 0,
+      "skipped": 0,
+      "blocked": 0
+    },
+    "USB_current_regressions": {
+      "passed": 533,
+      "failed": 0,
+      "skipped": 1,
+      "blocked": 0
+    }
+  },
+  "automated_counts": {
+    "passed": 822,
+    "failed": 0,
+    "skipped": 1,
+    "blocked": 0
+  },
+  "provenance": {
+    "host_including_network_policy": "repair071/host-timer-b.xml",
+    "controller_JS": "repair071/controller-window-timers-b.txt",
+    "host_CPP_fault_injection": "repair071/cpp-installedA.json; actual unchanged C++ source, API/socket/crypto stubs",
+    "physical_Flash": "repair071b-verified.json",
+    "USB_current_regressions": "r071usbC/results.json and serial.jsonl; no laptop WLAN mutations or OS input"
+  },
+  "legacy_PC_AP_attempt": {
+    "evidence": "stream11a/results.json",
+    "passed_assertions": 55,
+    "failed_assertions": 1,
+    "unhandled_restore_error": "RuntimeError('Windows WLAN command failed: connect')",
+    "observed_scheduler_seconds": 116.1754632,
+    "controller_error": "Controller reply heartbeat timed out; input stopped",
+    "status": "failed; retained, not relabelled passed",
+    "topology": "Laptop joined ESP32 AP, interrupting the owner-reported Codex Internet connection; this topology is now prohibited."
+  },
+  "mobile_status": "full_grant_passed_remaining_coverage_pending",
+  "mobile_device": "iPhone 12 Pro",
+  "mobile_browser": "Chrome",
+  "native_final_control_disabled": false,
+  "readiness": [
+    {
+      "name": "phone_only_actual_WiFi_stability_and_input",
+      "required": true,
+      "status": "pending",
+      "reason": "Current iPhone Chrome five-minute/100 actual actions and fresh approval after expiry"
+    },
+    {
+      "name": "manual_disconnect_recovery",
+      "required": true,
+      "status": "pending",
+      "reason": "Separate phone-close/WiFi loss/literal USB unplug/reconnect/local STOP and fresh authorization"
+    },
+    {
+      "name": "current_guard_crash_release",
+      "required": true,
+      "status": "passed",
+      "reason": "r071guardA interrupted; fresh visible isolated fixture required",
+      "evidence": "r071guardB/results.json;4 actual checks"
+    },
+    {
+      "name": "current_source_binary_preservation_audit",
+      "required": true,
+      "status": "passed",
+      "reason": "Repeat current 0.7.1 audit",
+      "evidence": "artifacts.json; preservation.json; 1776 assertions,1743 protected files; repeat after further source changes"
+    },
+    {
+      "name": "credential_audit",
+      "required": true,
+      "status": "passed",
+      "reason": "Repeat after current evidence",
+      "evidence": "repair071b-docs-evidence-scan.json; snapshot scan, repeat after new acceptance evidence"
+    },
+    {
+      "name": "final_native_USB_connected_control_OFF",
+      "required": true,
+      "status": "pending",
+      "reason": "After current phone acceptance"
+    },
+    {
+      "name": "legacy_PC_AP_fixtures",
+      "required": false,
+      "status": "blocked",
+      "reason": "Owner prohibits laptop WLAN/profile mutations; no override"
+    }
+  ],
+  "safety_deadlines": "Original two-second browser/stream observation and receive limits retained; MCU/host/hold deadlines unchanged. Proposed three-second change was automatically rejected and never applied.",
+  "network_policy": "Laptop stays on its normal Internet connection. ESP32 laptop link is USB; actual AP tests use the owner phone. No bypass/override is provided.",
+  "historical_evidence": "All candidate8 phone failures and candidate9/11 long-run failures remain in data/phase07; current-positive counts are not a phase-completion claim.",
+  "USB_scope": "533 physical USB assertions,100 empty unpaired ticks,20 lifecycle cycles,60.095s status soak99 samples and focused previous-app regression; no network controller or Windows input",
+  "audits": {
+    "preservation": {
+      "source": "preservation.json",
+      "passed": 1776,
+      "protected_files": 1743,
+      "status": "passed",
+      "physical_verification": "repair071b-closure2.json"
+    },
+    "credential_fields": {
+      "source": "closure071-interim-evidence-scan.json",
+      "files_checked": 189,
+      "findings": 0,
+      "parse_errors": 0,
+      "status": "passed",
+      "scope": "Known credential field names in Phase07 JSON/JSONL; not a comprehensive secret detector. Values are never printed. Native live log may grow after this scan."
+    }
+  },
+  "repair_phase": "0.7.1",
+  "native_final_control_disabled_note": "Final readiness reserved until required physical tests finish; current desktop connected over USB and prepared controlOFF.",
+  "historical_candidate11_handoff": {
+    "candidate": "11ap20",
+    "source": "native5/session.jsonl",
+    "elapsed_s": 735.0223866000015,
+    "USB_connected": true,
+    "control_disabled": true,
+    "AP_active": true,
+    "safe_mode": false,
+    "held_keys": 0,
+    "held_buttons": 0,
+    "radio": {
+      "channel": 1,
+      "bandwidth_enum": 1,
+      "tx_power_quarter_dbm": 78,
+      "station_power_save_enum": 1,
+      "clients": 0,
+      "client_rssi_dbm": null
+    },
+    "stream": {
+      "active": false,
+      "opened": 0,
+      "frames": 0,
+      "rejected": 0,
+      "send_failed": 0,
+      "partial_expired": 0,
+      "closed": 0,
+      "pending_bytes": 0
+    },
+    "approved_isolated_window_open": true,
+    "laptop_WLAN_mutations_performed": false,
+    "topology": "Laptop retains ordinary Internet/USB; only phone joins AP."
+  },
+  "latest_acceptance_extraction": "repair071/accept071b-extracted.json",
+  "owner_browser_close": "confirmed; GUI controller_disconnected; full held-input observation pending",
+  "physical_verification": "repair071b-closure2.json",
+  "acceptance_observer": "repair071/accept071c/host.jsonl; new compact snapshots, current capture pending"
+}

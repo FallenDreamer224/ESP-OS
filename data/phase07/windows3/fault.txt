@@ -1,0 +1,22 @@
+Windows fatal exception: code 0x8001010d
+
+Thread 0x000063e0 (most recent call first):
+  File "C:\Users\yev\Documents\ESP-OS\desktop\remote_agent.py", line 123 in measure
+  File "C:\Users\yev\AppData\Local\Programs\Python\Python313\Lib\threading.py", line 994 in run
+  File "C:\Users\yev\AppData\Local\Programs\Python\Python313\Lib\threading.py", line 1043 in _bootstrap_inner
+  File "C:\Users\yev\AppData\Local\Programs\Python\Python313\Lib\threading.py", line 1014 in _bootstrap
+
+Thread 0x00001e40 (most recent call first):
+  File "C:\Users\yev\AppData\Local\Programs\Python\Python313\Lib\threading.py", line 363 in wait
+  File "C:\Users\yev\AppData\Local\Programs\Python\Python313\Lib\queue.py", line 210 in get
+  File "C:\Users\yev\Documents\ESP-OS\desktop\remote_agent.py", line 87 in run
+  File "C:\Users\yev\AppData\Local\Programs\Python\Python313\Lib\threading.py", line 994 in run
+  File "C:\Users\yev\AppData\Local\Programs\Python\Python313\Lib\threading.py", line 1043 in _bootstrap_inner
+  File "C:\Users\yev\AppData\Local\Programs\Python\Python313\Lib\threading.py", line 1014 in _bootstrap
+
+Current thread 0x00001f48 (most recent call first):
+  File "C:\Users\yev\Documents\Codex\2026-12-06\c-users-yev-documents-esp-os\work\phase07\native_input07.py", line 95 in <module>
+Windows fatal exception: access violation
+
+Thread 0x00001f48 (most recent call first):
+  File "C:\Users\yev\Documents\Codex\2026-12-06\c-users-yev-documents-esp-os\work\phase07\native_input07.py", line 95 in <module>

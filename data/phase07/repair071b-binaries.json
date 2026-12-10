@@ -1,0 +1,7 @@
+{
+  "boot_app0.bin": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0",
+  "core.ino.bin": "1cee54a5e754522232bc8c94ab619b7262125a138041fc9858a3eb35fcfa2705",
+  "core.ino.bootloader.bin": "5ec0756f2ef2b3c921799e02d9df74613eb7a3ae37b4c7f668c13390e41433c1",
+  "core.ino.merged.bin": "fe100f80d93f16163b7f45c4210d5c09f78021bed74d7e40f57b011eee6236be",
+  "core.ino.partitions.bin": "f26d55c34a06f24ed917555cc4608a87f7c2300a6a71e20153d6dd43816e2f18"
+}

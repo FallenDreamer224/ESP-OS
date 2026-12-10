@@ -1,0 +1,1363 @@
+{
+  "tests": [
+    {
+      "name": "actual_pending_fixture",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "fresh_local_fixture_approval",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_text",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "actual_Unicode_text_in_scoped_window",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_key",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_key",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_key",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_key",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_shortcut",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_key",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_click",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_click",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_click",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_double",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_scroll",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_hscroll",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_present",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_present",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_present",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_present",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "real_mouse_and_keyboard_events_observed",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "100_actual_scoped_Windows_movement_actions",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_media",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "actual_mute_state",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_media",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "actual_unmute_state",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_kdown",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "modifier_is_tracked",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "emergency_stop_releases_keys",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "actual_pending_fixture",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "fresh_local_fixture_approval",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_mdown",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "mouse_button_tracked",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "real_USB_close_watchdog_release",
+      "status": "passed",
+      "detail": {
+        "seconds": 1.2012729999987641
+      }
+    },
+    {
+      "name": "USB_reconnect_does_not_authorize",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "actual_pending_fixture",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "fresh_local_fixture_approval",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_text",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unapproved_window_received_no_text",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "target_refusal_revokes",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "actual_pending_fixture",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "fresh_local_fixture_approval",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_launch",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unapproved_application_rejected",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "actual_pending_fixture",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "fresh_local_fixture_approval",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_launch",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "approved_harmless_application_launched",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "final_control_disabled",
+      "status": "passed",
+      "detail": null
+    }
+  ],
+  "role": "Actual ESP32 AP/USB and Windows input, scoped to this explicitly approved fixture window",
+  "timings_ms": [
+    307.10499999986496,
+    216.1882000073092,
+    188.0380999937188,
+    194.92110000282992,
+    230.79100000904873,
+    215.81629999855068,
+    225.93679999408778,
+    200.04729999345727,
+    209.57479999924544,
+    218.9558000100078,
+    261.5490000025602,
+    407.94520000054035,
+    238.99140000867192,
+    282.1925000025658,
+    201.68089999060612,
+    249.42209999426268,
+    203.33589999063406,
+    217.4894000054337,
+    190.83669999963604,
+    213.4626000042772,
+    245.2396000007866,
+    191.02949999796692,
+    204.03069999883883,
+    200.78620000276715,
+    220.0483000051463,
+    276.3217000028817,
+    190.12559999828227,
+    193.28110000060406,
+    191.12920000043232,
+    223.61240000464022,
+    275.35660000285134,
+    200.76339998922776,
+    247.88120000448544,
+    226.0802000091644,
+    205.73060000606347,
+    204.14570000139065,
+    210.50629999081139,
+    214.298000006238,
+    202.98380000167526,
+    231.95139999734238,
+    194.62840000051074,
+    192.4282999971183,
+    217.4286000081338,
+    200.21140000608284,
+    230.91850000491831,
+    211.54209999076556,
+    229.74799999792594,
+    194.32190000952687,
+    191.87129999045283,
+    224.89939999650232,
+    200.83399998839013,
+    239.40109999966808,
+    257.5042999960715,
+    228.6279999971157,
+    276.7203000112204,
+    231.77539999596775,
+    224.72290000587236,
+    206.3207000028342,
+    197.32700000167824,
+    273.2962000009138,
+    238.51480000303127,
+    219.76109998649918,
+    286.70080000301823,
+    251.11810000089463,
+    199.16319999902043,
+    207.56179999443702,
+    191.088799998397,
+    208.31170000019483,
+    302.6203000044916,
+    327.6525999972364,
+    346.0017000033986,
+    234.4234000047436,
+    213.53950000775512,
+    212.17380001326092,
+    191.6034000023501,
+    209.4887999992352,
+    235.9069000085583,
+    248.05840000044554,
+    420.66190000332426,
+    187.9973000031896,
+    216.90200000011828,
+    218.47959999286104,
+    207.09320000605658,
+    189.06350000179373,
+    194.04000000213273,
+    227.95010000118054,
+    545.0628000107827,
+    233.1084000034025,
+    218.71020000253338,
+    241.2153000041144,
+    214.96599999954924,
+    204.06889999867417,
+    192.35650000337046,
+    205.75100000132807,
+    512.6438000006601,
+    185.38179999450222,
+    204.96610000554938,
+    202.21109999693,
+    281.5633999998681,
+    217.91239999583922,
+    218.82689998892602,
+    227.86929999710992,
+    209.12050000333693,
+    271.22109998890664,
+    208.38470000308007,
+    221.75380001135636,
+    222.0654000120703,
+    220.22870001092087,
+    257.7854999981355,
+    202.77119999809656,
+    203.1890999933239,
+    221.58009999839123,
+    195.57470000290778,
+    290.7641999918269,
+    203.93519999925047,
+    190.92570000793785,
+    208.64830000209622,
+    245.3116999968188,
+    252.19480000669137,
+    194.8563999903854,
+    192.83650000579655,
+    199.92100000672508,
+    207.65580001170747,
+    200.88720000057947,
+    146.61739999428391,
+    130.61180000659078,
+    208.55769999616314
+  ],
+  "owner_ap_joined": true,
+  "launched_test_windows": [
+    5900130
+  ],
+  "final_remote": {
+    "enabled": false,
+    "active": false,
+    "pending": 0,
+    "session": 0,
+    "permissions": 63,
+    "host_online": false,
+    "controller_online": false,
+    "queued": 0,
+    "capacity": 8,
+    "queue_bytes": 1752,
+    "accepted": 127,
+    "aggregated": 0,
+    "dropped": 0,
+    "acked": 125,
+    "last_ack": 127,
+    "reason": "local_revocation",
+    "heap": 204708,
+    "minimum": 88404,
+    "largest": 110580,
+    "stack": 3460
+  },
+  "final_hardware": {
+    "firmware": "0.7.0",
+    "protocol": 1,
+    "uptime_ms": 25393131,
+    "boots": 80,
+    "cpu_mhz": 240,
+    "cores": 2,
+    "model": "ESP32-D0WD-V3",
+    "revision": 301,
+    "heap": 256668,
+    "minimum": 88404,
+    "largest": 110580,
+    "heap_total": 331748,
+    "heap_integrity": true,
+    "flash": 4194304,
+    "fs_total": 262144,
+    "fs_used": 147456,
+    "fs_ready": true,
+    "safe_mode": false,
+    "watchdog": true,
+    "reset_reason": 1,
+    "tasks": 10,
+    "loop_stack_highwater": 2672,
+    "wifi": false,
+    "bluetooth": false,
+    "owners": 24,
+    "event_pending": 0,
+    "label": "Phase02Persist",
+    "floor": 65536,
+    "block": 32768
+  },
+  "event_counts": {
+    "key_press": 19,
+    "key_release": 20,
+    "mouse_down": 5,
+    "mouse_up": 6,
+    "wheel": 4
+  },
+  "history": [
+    {
+      "id": 64,
+      "kind": "move",
+      "code": "OK",
+      "host_execution_ms": 11.150899998028763
+    },
+    {
+      "id": 65,
+      "kind": "move",
+      "code": "OK",
+      "host_execution_ms": 11.485900002298877
+    },
+    {
+      "id": 66,
+      "kind": "move",
+      "code": "OK",
+      "host_execution_ms": 11.252099997363985
+    },
+    {
+      "id": 67,
+      "kind": "move",
+      "code": "OK",
+      "host_execution_ms": 11.404000004404224
+    },
+    {
+      "id": 68,
+      "kind": "move",
+      "code": "OK",
+      "host_execution_ms": 11.564200001885183
+    },
+    {
+      "id": 69,
+      "kind": "move",
+      "code": "OK",
+      "host_execution_ms": 11.045700011891313
+    },
+    {
+      "id": 70,
+      "kind": "move",
+      "code": "OK",
+      "host_execution_ms": 11.167900011059828
+    },
+    {
+      "id": 71,
+      "kind": "move",
+      "code": "OK",
+      "host_execution_ms": 11.258300000918098
+    },
+    {
+      "id": 72,
+      "kind": "move",
+      "code": "OK",
+      "host_execution_ms": 12.089199997717515
+    },
+    {
+      "id": 73,
+      "kind": "move",
+      "code": "OK",
+      "host_execution_ms": 11.918999996851198
+    },
+    {
+      "id": 74,
+      "kind": "move",
+      "code": "OK",
+      "host_execution_ms": 11.448100005509332
+    },
+    {
+      "id": 75,
+      "kind": "move",
+      "code": "OK",
+      "host_execution_ms": 11.196699997526594
+    },
+    {
+      "id": 76,
+      "kind": "move",
+      "code": "OK",
+      "host_execution_ms": 11.214500002097338
+    },
+    {
+      "id": 77,
+      "kind": "move",
+      "code": "OK",
+      "host_execution_ms": 11.01349999953527
+    },
+    {
+      "id": 78,
+      "kind": "move",
+      "code": "OK",
+      "host_execution_ms": 11.406899997382425
+    },
+    {
+      "id": 79,
+      "kind": "move",
+      "code": "OK",
+      "host_execution_ms": 10.867299992241897
+    },
+    {
+      "id": 80,
+      "kind": "move",
+      "code": "OK",
+      "host_execution_ms": 11.213399993721396
+    },
+    {
+      "id": 81,
+      "kind": "move",
+      "code": "OK",
+      "host_execution_ms": 11.444100004155189
+    },
+    {
+      "id": 82,
+      "kind": "move",
+      "code": "OK",
+      "host_execution_ms": 11.73220000055153
+    },
+    {
+      "id": 83,
+      "kind": "move",
+      "code": "OK",
+      "host_execution_ms": 10.97640000807587
+    },
+    {
+      "id": 84,
+      "kind": "move",
+      "code": "OK",
+      "host_execution_ms": 11.600300000282004
+    },
+    {
+      "id": 85,
+      "kind": "move",
+      "code": "OK",
+      "host_execution_ms": 11.54609999503009
+    },
+    {
+      "id": 86,
+      "kind": "move",
+      "code": "OK",
+      "host_execution_ms": 11.304800005746074
+    },
+    {
+      "id": 87,
+      "kind": "move",
+      "code": "OK",
+      "host_execution_ms": 11.147700002766214
+    },
+    {
+      "id": 88,
+      "kind": "move",
+      "code": "OK",
+      "host_execution_ms": 11.254400000325404
+    },
+    {
+      "id": 89,
+      "kind": "move",
+      "code": "OK",
+      "host_execution_ms": 11.277599987806752
+    },
+    {
+      "id": 90,
+      "kind": "move",
+      "code": "OK",
+      "host_execution_ms": 11.230200005229563
+    },
+    {
+      "id": 91,
+      "kind": "move",
+      "code": "OK",
+      "host_execution_ms": 11.41799999459181
+    },
+    {
+      "id": 92,
+      "kind": "move",
+      "code": "OK",
+      "host_execution_ms": 11.190100005478598
+    },
+    {
+      "id": 93,
+      "kind": "move",
+      "code": "OK",
+      "host_execution_ms": 11.138499990920536
+    },
+    {
+      "id": 94,
+      "kind": "move",
+      "code": "OK",
+      "host_execution_ms": 11.12250000005588
+    },
+    {
+      "id": 95,
+      "kind": "move",
+      "code": "OK",
+      "host_execution_ms": 11.327200001687743
+    },
+    {
+      "id": 96,
+      "kind": "move",
+      "code": "OK",
+      "host_execution_ms": 11.099399998784065
+    },
+    {
+      "id": 97,
+      "kind": "move",
+      "code": "OK",
+      "host_execution_ms": 11.23050000751391
+    },
+    {
+      "id": 98,
+      "kind": "move",
+      "code": "OK",
+      "host_execution_ms": 10.951000003842637
+    },
+    {
+      "id": 99,
+      "kind": "move",
+      "code": "OK",
+      "host_execution_ms": 11.381999996956438
+    },
+    {
+      "id": 100,
+      "kind": "move",
+      "code": "OK",
+      "host_execution_ms": 11.033999995561317
+    },
+    {
+      "id": 101,
+      "kind": "move",
+      "code": "OK",
+      "host_execution_ms": 11.206000010133721
+    },
+    {
+      "id": 102,
+      "kind": "move",
+      "code": "OK",
+      "host_execution_ms": 11.326300009386614
+    },
+    {
+      "id": 103,
+      "kind": "move",
+      "code": "OK",
+      "host_execution_ms": 11.72759999462869
+    },
+    {
+      "id": 104,
+      "kind": "move",
+      "code": "OK",
+      "host_execution_ms": 11.174700004630722
+    },
+    {
+      "id": 105,
+      "kind": "move",
+      "code": "OK",
+      "host_execution_ms": 11.799200001405552
+    },
+    {
+      "id": 106,
+      "kind": "move",
+      "code": "OK",
+      "host_execution_ms": 11.04250000207685
+    },
+    {
+      "id": 107,
+      "kind": "move",
+      "code": "OK",
+      "host_execution_ms": 11.90919999498874
+    },
+    {
+      "id": 108,
+      "kind": "move",
+      "code": "OK",
+      "host_execution_ms": 11.126600002171472
+    },
+    {
+      "id": 109,
+      "kind": "move",
+      "code": "OK",
+      "host_execution_ms": 10.819999995874241
+    },
+    {
+      "id": 110,
+      "kind": "move",
+      "code": "OK",
+      "host_execution_ms": 10.928599993349053
+    },
+    {
+      "id": 111,
+      "kind": "move",
+      "code": "OK",
+      "host_execution_ms": 11.066700011724606
+    },
+    {
+      "id": 112,
+      "kind": "move",
+      "code": "OK",
+      "host_execution_ms": 11.725600008503534
+    },
+    {
+      "id": 113,
+      "kind": "move",
+      "code": "OK",
+      "host_execution_ms": 11.43199999933131
+    },
+    {
+      "id": 114,
+      "kind": "move",
+      "code": "OK",
+      "host_execution_ms": 11.41129998723045
+    },
+    {
+      "id": 115,
+      "kind": "move",
+      "code": "OK",
+      "host_execution_ms": 11.378399998648092
+    },
+    {
+      "id": 116,
+      "kind": "move",
+      "code": "OK",
+      "host_execution_ms": 11.102999997092411
+    },
+    {
+      "id": 117,
+      "kind": "move",
+      "code": "OK",
+      "host_execution_ms": 11.60899999376852
+    },
+    {
+      "id": 118,
+      "kind": "move",
+      "code": "OK",
+      "host_execution_ms": 57.86970000190195
+    },
+    {
+      "id": 119,
+      "kind": "move",
+      "code": "OK",
+      "host_execution_ms": 10.878799992497079
+    },
+    {
+      "id": 120,
+      "kind": "move",
+      "code": "OK",
+      "host_execution_ms": 11.0283999965759
+    },
+    {
+      "id": 121,
+      "kind": "media",
+      "code": "OK",
+      "host_execution_ms": 4.345800000010058
+    },
+    {
+      "id": 122,
+      "kind": "media",
+      "code": "OK",
+      "host_execution_ms": 6.437099989852868
+    },
+    {
+      "id": 123,
+      "kind": "kdown",
+      "code": "OK",
+      "host_execution_ms": 12.570299993967637
+    },
+    {
+      "id": 124,
+      "kind": "mdown",
+      "code": "OK",
+      "host_execution_ms": 29.451199996401556
+    },
+    {
+      "id": 125,
+      "kind": "text",
+      "code": "E_TARGET",
+      "host_execution_ms": 0.12589999823831022
+    },
+    {
+      "id": 126,
+      "kind": "launch",
+      "code": "E_PERMISSION",
+      "host_execution_ms": 0.06839999696239829
+    },
+    {
+      "id": 127,
+      "kind": "launch",
+      "code": "OK",
+      "host_execution_ms": 12.488799999118783
+    }
+  ],
+  "host_samples": [
+    377,
+    17519,
+    6802,
+    911,
+    81427,
+    92,
+    0,
+    0,
+    4096,
+    20,
+    169,
+    135
+  ],
+  "median_action_end_to_end_ms": 214.96599999954924,
+  "original_network_restored": true,
+  "temporary_profile_removed": true
+}

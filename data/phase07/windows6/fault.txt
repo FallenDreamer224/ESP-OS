@@ -1,0 +1,29 @@
+Windows fatal exception: code 0x8001010d
+
+Thread 0x00006fb4 (most recent call first):
+  File "C:\Users\yev\AppData\Local\Programs\Python\Python313\Lib\subprocess.py", line 1615 in _readerthread
+  File "C:\Users\yev\AppData\Local\Programs\Python\Python313\Lib\threading.py", line 994 in run
+  File "C:\Users\yev\AppData\Local\Programs\Python\Python313\Lib\threading.py", line 1043 in _bootstrap_inner
+  File "C:\Users\yev\AppData\Local\Programs\Python\Python313\Lib\threading.py", line 1014 in _bootstrap
+
+Thread 0x00006060 (most recent call first):
+  File "C:\Users\yev\AppData\Local\Programs\Python\Python313\Lib\threading.py", line 1094 in join
+  File "C:\Users\yev\AppData\Local\Programs\Python\Python313\Lib\subprocess.py", line 1644 in _communicate
+  File "C:\Users\yev\AppData\Local\Programs\Python\Python313\Lib\subprocess.py", line 1222 in communicate
+  File "C:\Users\yev\AppData\Local\Programs\Python\Python313\Lib\subprocess.py", line 556 in run
+  File "C:\Users\yev\AppData\Local\Programs\Python\Python313\Lib\subprocess.py", line 472 in check_output
+  File "C:\Users\yev\Documents\ESP-OS\desktop\remote_agent.py", line 118 in measure
+  File "C:\Users\yev\AppData\Local\Programs\Python\Python313\Lib\threading.py", line 994 in run
+  File "C:\Users\yev\AppData\Local\Programs\Python\Python313\Lib\threading.py", line 1043 in _bootstrap_inner
+  File "C:\Users\yev\AppData\Local\Programs\Python\Python313\Lib\threading.py", line 1014 in _bootstrap
+
+Thread 0x000069dc (most recent call first):
+  File "C:\Users\yev\AppData\Local\Programs\Python\Python313\Lib\threading.py", line 363 in wait
+  File "C:\Users\yev\AppData\Local\Programs\Python\Python313\Lib\queue.py", line 210 in get
+  File "C:\Users\yev\Documents\ESP-OS\desktop\remote_agent.py", line 90 in run
+  File "C:\Users\yev\AppData\Local\Programs\Python\Python313\Lib\threading.py", line 994 in run
+  File "C:\Users\yev\AppData\Local\Programs\Python\Python313\Lib\threading.py", line 1043 in _bootstrap_inner
+  File "C:\Users\yev\AppData\Local\Programs\Python\Python313\Lib\threading.py", line 1014 in _bootstrap
+
+Current thread 0x00004aa8 (most recent call first):
+  File "C:\Users\yev\Documents\Codex\2026-12-06\c-users-yev-documents-esp-os\work\phase07\native_input07.py", line 106 in <module>

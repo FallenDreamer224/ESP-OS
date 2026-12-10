@@ -1,0 +1,14 @@
+[
+  {
+    "name": "nvs",
+    "offset": "0x9000",
+    "bytes": 20480,
+    "sha256": "53f8467f7d424122e25e265721bf2c1a3ae519701085061ee5c06047a299e686"
+  },
+  {
+    "name": "littlefs",
+    "offset": "0x3b0000",
+    "bytes": 262144,
+    "sha256": "c730cacd4948907014b1ad5147968bc88884a7cae87740b0d526c7f9fdaba2d4"
+  }
+]

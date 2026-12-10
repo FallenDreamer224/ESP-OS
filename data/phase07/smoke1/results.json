@@ -1,0 +1,166 @@
+{
+  "tests": [
+    {
+      "name": "STATUS_OK",
+      "status": "passed"
+    },
+    {
+      "name": "START_OK",
+      "status": "passed"
+    },
+    {
+      "name": "START_OK",
+      "status": "passed"
+    },
+    {
+      "name": "RP_STATUS_OK",
+      "status": "passed"
+    },
+    {
+      "name": "disabled_by_default",
+      "status": "passed"
+    },
+    {
+      "name": "NETKEY_OK",
+      "status": "passed"
+    },
+    {
+      "name": "actual_controller_HTML",
+      "status": "passed"
+    },
+    {
+      "name": "browser_security_headers",
+      "status": "passed"
+    },
+    {
+      "name": "cross_origin_denied",
+      "status": "passed"
+    },
+    {
+      "name": "RP_ENABLE_OK",
+      "status": "passed"
+    },
+    {
+      "name": "pair_request",
+      "status": "passed"
+    },
+    {
+      "name": "RP_ALLOW_OK",
+      "status": "passed"
+    },
+    {
+      "name": "local_approval_claim",
+      "status": "passed"
+    },
+    {
+      "name": "HTTP_action_queued",
+      "status": "passed"
+    },
+    {
+      "name": "RP_POLL_OK",
+      "status": "passed"
+    },
+    {
+      "name": "USB_action_delivery",
+      "status": "passed"
+    },
+    {
+      "name": "RP_ACK_OK",
+      "status": "passed"
+    },
+    {
+      "name": "end_to_end_fixture_ACK",
+      "status": "passed"
+    },
+    {
+      "name": "RP_REVOKE_OK",
+      "status": "passed"
+    },
+    {
+      "name": "revoked_token_denied",
+      "status": "passed"
+    },
+    {
+      "name": "STOP_OK",
+      "status": "passed"
+    },
+    {
+      "name": "STOP_OK",
+      "status": "passed"
+    },
+    {
+      "name": "STATUS_OK",
+      "status": "passed"
+    },
+    {
+      "name": "healthy_after_cleanup",
+      "status": "passed"
+    }
+  ],
+  "role": "Actual ESP32 USB and AP HTTP; actions acknowledged by deterministic fixture, no Windows input",
+  "initial": {
+    "firmware": "0.7.0",
+    "protocol": 1,
+    "uptime_ms": 1634,
+    "boots": 79,
+    "cpu_mhz": 240,
+    "cores": 2,
+    "model": "ESP32-D0WD-V3",
+    "revision": 301,
+    "heap": 280876,
+    "minimum": 251116,
+    "largest": 110580,
+    "heap_total": 331748,
+    "heap_integrity": true,
+    "flash": 4194304,
+    "fs_total": 262144,
+    "fs_used": 139264,
+    "fs_ready": true,
+    "safe_mode": false,
+    "watchdog": true,
+    "reset_reason": 1,
+    "tasks": 7,
+    "loop_stack_highwater": 4796,
+    "wifi": false,
+    "bluetooth": false,
+    "owners": 24,
+    "event_pending": 0,
+    "label": "Phase02Persist",
+    "floor": 65536,
+    "block": 32768
+  },
+  "owner_ap_joined": true,
+  "original_network_restored": true,
+  "temporary_profile_removed": true,
+  "final": {
+    "firmware": "0.7.0",
+    "protocol": 1,
+    "uptime_ms": 14374,
+    "boots": 79,
+    "cpu_mhz": 240,
+    "cores": 2,
+    "model": "ESP32-D0WD-V3",
+    "revision": 301,
+    "heap": 259100,
+    "minimum": 162348,
+    "largest": 110580,
+    "heap_total": 331748,
+    "heap_integrity": true,
+    "flash": 4194304,
+    "fs_total": 262144,
+    "fs_used": 139264,
+    "fs_ready": true,
+    "safe_mode": false,
+    "watchdog": true,
+    "reset_reason": 1,
+    "tasks": 10,
+    "loop_stack_highwater": 4796,
+    "wifi": false,
+    "bluetooth": false,
+    "owners": 24,
+    "event_pending": 0,
+    "label": "Phase02Persist",
+    "floor": 65536,
+    "block": 32768
+  }
+}

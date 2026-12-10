@@ -1,0 +1,59 @@
+{
+  "scope": "Separate Python process with HostAgent executor and psutil/NVIDIA/audio monitoring; control disabled, no desktop UI/USB/guardian; not active-input or peak usage",
+  "seconds": 10.070426599995699,
+  "samples": [
+    {
+      "cpu_percent": 0.0,
+      "rss_bytes": 39182336,
+      "enabled": false
+    },
+    {
+      "cpu_percent": 1.6,
+      "rss_bytes": 39182336,
+      "enabled": false
+    },
+    {
+      "cpu_percent": 0.0,
+      "rss_bytes": 39182336,
+      "enabled": false
+    },
+    {
+      "cpu_percent": 7.8,
+      "rss_bytes": 39182336,
+      "enabled": false
+    },
+    {
+      "cpu_percent": 1.6,
+      "rss_bytes": 39202816,
+      "enabled": false
+    },
+    {
+      "cpu_percent": 0.0,
+      "rss_bytes": 39182336,
+      "enabled": false
+    },
+    {
+      "cpu_percent": 1.6,
+      "rss_bytes": 39186432,
+      "enabled": false
+    },
+    {
+      "cpu_percent": 1.6,
+      "rss_bytes": 39186432,
+      "enabled": false
+    },
+    {
+      "cpu_percent": 0.0,
+      "rss_bytes": 39186432,
+      "enabled": false
+    },
+    {
+      "cpu_percent": 1.6,
+      "rss_bytes": 39194624,
+      "enabled": false
+    }
+  ],
+  "CPU_median_percent": 1.6,
+  "RSS_median_bytes": 39184384.0,
+  "Windows_elevated": false
+}

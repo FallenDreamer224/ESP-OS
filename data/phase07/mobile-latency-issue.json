@@ -1,0 +1,572 @@
+{
+  "role": "Actual iPhone 12 Pro and native Windows input over physical ESP32 candidate 5",
+  "user_observation": "It works but is too slow; pairing stops while the iPhone is awake on the controller page, Wi-Fi remains connected",
+  "sessions": [
+    {
+      "session": 3261773296,
+      "duration_observed_s": 2.000413400004618,
+      "first_s": 1010.0116913999955,
+      "last_s": 1012.0121048000001,
+      "unique_host_results": [],
+      "last_device": {
+        "enabled": true,
+        "active": true,
+        "pending": 0,
+        "session": 3261773296,
+        "permissions": 35,
+        "host_online": true,
+        "controller_online": true,
+        "queued": 0,
+        "capacity": 8,
+        "queue_bytes": 1752,
+        "accepted": 0,
+        "aggregated": 0,
+        "dropped": 0,
+        "acked": 0,
+        "last_ack": 0,
+        "reason": "approved",
+        "heap": 204952,
+        "minimum": 148148,
+        "largest": 110580,
+        "stack": 3452
+      },
+      "termination": "E_TARGET"
+    },
+    {
+      "session": 1519956096,
+      "duration_observed_s": 41.99971239999286,
+      "first_s": 1036.012407999995,
+      "last_s": 1078.012120399988,
+      "unique_host_results": [
+        {
+          "id": 1,
+          "kind": "move",
+          "code": "E_TARGET",
+          "host_execution_ms": 0.16070000128820539
+        },
+        {
+          "id": 2,
+          "kind": "move",
+          "code": "OK",
+          "host_execution_ms": 10.7955999992555
+        },
+        {
+          "id": 3,
+          "kind": "move",
+          "code": "OK",
+          "host_execution_ms": 10.665699999663047
+        },
+        {
+          "id": 4,
+          "kind": "move",
+          "code": "OK",
+          "host_execution_ms": 11.172799990163185
+        },
+        {
+          "id": 5,
+          "kind": "move",
+          "code": "OK",
+          "host_execution_ms": 10.903699992923066
+        },
+        {
+          "id": 6,
+          "kind": "move",
+          "code": "OK",
+          "host_execution_ms": 10.918699990725145
+        },
+        {
+          "id": 7,
+          "kind": "move",
+          "code": "OK",
+          "host_execution_ms": 10.986699999193661
+        },
+        {
+          "id": 8,
+          "kind": "move",
+          "code": "OK",
+          "host_execution_ms": 11.086300000897609
+        },
+        {
+          "id": 9,
+          "kind": "move",
+          "code": "OK",
+          "host_execution_ms": 10.797099996125326
+        },
+        {
+          "id": 10,
+          "kind": "move",
+          "code": "OK",
+          "host_execution_ms": 11.250299998209812
+        },
+        {
+          "id": 11,
+          "kind": "move",
+          "code": "OK",
+          "host_execution_ms": 10.739199991803616
+        },
+        {
+          "id": 12,
+          "kind": "move",
+          "code": "OK",
+          "host_execution_ms": 11.479199994937517
+        },
+        {
+          "id": 13,
+          "kind": "move",
+          "code": "OK",
+          "host_execution_ms": 10.95559999521356
+        },
+        {
+          "id": 14,
+          "kind": "move",
+          "code": "OK",
+          "host_execution_ms": 10.869499994441867
+        },
+        {
+          "id": 15,
+          "kind": "move",
+          "code": "OK",
+          "host_execution_ms": 10.792300003231503
+        },
+        {
+          "id": 16,
+          "kind": "move",
+          "code": "OK",
+          "host_execution_ms": 11.264399989158846
+        },
+        {
+          "id": 17,
+          "kind": "move",
+          "code": "OK",
+          "host_execution_ms": 10.86530000611674
+        },
+        {
+          "id": 18,
+          "kind": "move",
+          "code": "OK",
+          "host_execution_ms": 10.964100001729093
+        },
+        {
+          "id": 19,
+          "kind": "move",
+          "code": "OK",
+          "host_execution_ms": 10.618899992550723
+        },
+        {
+          "id": 20,
+          "kind": "move",
+          "code": "OK",
+          "host_execution_ms": 11.03940000757575
+        },
+        {
+          "id": 21,
+          "kind": "move",
+          "code": "OK",
+          "host_execution_ms": 10.691000003134832
+        },
+        {
+          "id": 22,
+          "kind": "move",
+          "code": "OK",
+          "host_execution_ms": 10.789499996462837
+        },
+        {
+          "id": 23,
+          "kind": "move",
+          "code": "OK",
+          "host_execution_ms": 11.232899996684864
+        },
+        {
+          "id": 24,
+          "kind": "move",
+          "code": "OK",
+          "host_execution_ms": 10.925700000370853
+        },
+        {
+          "id": 25,
+          "kind": "move",
+          "code": "OK",
+          "host_execution_ms": 10.92689999495633
+        },
+        {
+          "id": 26,
+          "kind": "move",
+          "code": "OK",
+          "host_execution_ms": 11.160599999129772
+        },
+        {
+          "id": 27,
+          "kind": "move",
+          "code": "OK",
+          "host_execution_ms": 10.969299997668713
+        },
+        {
+          "id": 28,
+          "kind": "move",
+          "code": "OK",
+          "host_execution_ms": 10.596299995086156
+        },
+        {
+          "id": 29,
+          "kind": "move",
+          "code": "OK",
+          "host_execution_ms": 11.01189998735208
+        },
+        {
+          "id": 30,
+          "kind": "move",
+          "code": "OK",
+          "host_execution_ms": 11.021199999959208
+        },
+        {
+          "id": 31,
+          "kind": "move",
+          "code": "OK",
+          "host_execution_ms": 10.993000003509223
+        },
+        {
+          "id": 32,
+          "kind": "move",
+          "code": "OK",
+          "host_execution_ms": 10.83140000991989
+        },
+        {
+          "id": 33,
+          "kind": "move",
+          "code": "OK",
+          "host_execution_ms": 11.013900002581067
+        },
+        {
+          "id": 34,
+          "kind": "move",
+          "code": "OK",
+          "host_execution_ms": 11.249999995925464
+        },
+        {
+          "id": 35,
+          "kind": "move",
+          "code": "OK",
+          "host_execution_ms": 10.609400007524528
+        },
+        {
+          "id": 36,
+          "kind": "move",
+          "code": "OK",
+          "host_execution_ms": 10.642699999152683
+        },
+        {
+          "id": 37,
+          "kind": "move",
+          "code": "OK",
+          "host_execution_ms": 11.011599999619648
+        },
+        {
+          "id": 38,
+          "kind": "move",
+          "code": "OK",
+          "host_execution_ms": 10.678599996026605
+        },
+        {
+          "id": 39,
+          "kind": "move",
+          "code": "OK",
+          "host_execution_ms": 11.076900002080947
+        },
+        {
+          "id": 40,
+          "kind": "move",
+          "code": "OK",
+          "host_execution_ms": 10.878100001718849
+        },
+        {
+          "id": 41,
+          "kind": "move",
+          "code": "OK",
+          "host_execution_ms": 11.056999996071681
+        },
+        {
+          "id": 42,
+          "kind": "move",
+          "code": "OK",
+          "host_execution_ms": 11.120499999378808
+        },
+        {
+          "id": 43,
+          "kind": "move",
+          "code": "OK",
+          "host_execution_ms": 11.185700001078658
+        },
+        {
+          "id": 44,
+          "kind": "move",
+          "code": "OK",
+          "host_execution_ms": 10.579699999652803
+        },
+        {
+          "id": 45,
+          "kind": "move",
+          "code": "OK",
+          "host_execution_ms": 10.79119999485556
+        },
+        {
+          "id": 46,
+          "kind": "move",
+          "code": "OK",
+          "host_execution_ms": 11.34079998882953
+        },
+        {
+          "id": 47,
+          "kind": "move",
+          "code": "OK",
+          "host_execution_ms": 10.874700004933402
+        },
+        {
+          "id": 48,
+          "kind": "move",
+          "code": "OK",
+          "host_execution_ms": 11.283599989837967
+        },
+        {
+          "id": 49,
+          "kind": "move",
+          "code": "OK",
+          "host_execution_ms": 10.69409999763593
+        },
+        {
+          "id": 50,
+          "kind": "move",
+          "code": "OK",
+          "host_execution_ms": 10.941799991996959
+        },
+        {
+          "id": 51,
+          "kind": "move",
+          "code": "OK",
+          "host_execution_ms": 10.868000012123957
+        },
+        {
+          "id": 52,
+          "kind": "move",
+          "code": "OK",
+          "host_execution_ms": 10.689999995520338
+        },
+        {
+          "id": 53,
+          "kind": "move",
+          "code": "OK",
+          "host_execution_ms": 11.013200011802837
+        },
+        {
+          "id": 54,
+          "kind": "move",
+          "code": "OK",
+          "host_execution_ms": 11.316400006762706
+        },
+        {
+          "id": 55,
+          "kind": "move",
+          "code": "OK",
+          "host_execution_ms": 10.86889998987317
+        },
+        {
+          "id": 56,
+          "kind": "move",
+          "code": "OK",
+          "host_execution_ms": 10.719700003392063
+        },
+        {
+          "id": 57,
+          "kind": "move",
+          "code": "OK",
+          "host_execution_ms": 10.604299997794442
+        },
+        {
+          "id": 58,
+          "kind": "move",
+          "code": "OK",
+          "host_execution_ms": 11.17359999625478
+        },
+        {
+          "id": 59,
+          "kind": "move",
+          "code": "OK",
+          "host_execution_ms": 11.395900000934489
+        },
+        {
+          "id": 60,
+          "kind": "move",
+          "code": "OK",
+          "host_execution_ms": 10.884000002988614
+        },
+        {
+          "id": 61,
+          "kind": "move",
+          "code": "OK",
+          "host_execution_ms": 11.076199996750802
+        },
+        {
+          "id": 62,
+          "kind": "move",
+          "code": "OK",
+          "host_execution_ms": 11.133100008009933
+        },
+        {
+          "id": 63,
+          "kind": "move",
+          "code": "OK",
+          "host_execution_ms": 11.05509999615606
+        },
+        {
+          "id": 64,
+          "kind": "move",
+          "code": "OK",
+          "host_execution_ms": 10.855999993509613
+        },
+        {
+          "id": 65,
+          "kind": "move",
+          "code": "OK",
+          "host_execution_ms": 11.031399990315549
+        },
+        {
+          "id": 66,
+          "kind": "move",
+          "code": "OK",
+          "host_execution_ms": 10.669499999494292
+        },
+        {
+          "id": 67,
+          "kind": "move",
+          "code": "OK",
+          "host_execution_ms": 11.205100003280677
+        },
+        {
+          "id": 68,
+          "kind": "move",
+          "code": "OK",
+          "host_execution_ms": 10.702400002628565
+        },
+        {
+          "id": 69,
+          "kind": "move",
+          "code": "OK",
+          "host_execution_ms": 10.815200002980419
+        },
+        {
+          "id": 70,
+          "kind": "move",
+          "code": "OK",
+          "host_execution_ms": 10.747899999842048
+        },
+        {
+          "id": 71,
+          "kind": "move",
+          "code": "OK",
+          "host_execution_ms": 11.028199995053
+        },
+        {
+          "id": 72,
+          "kind": "move",
+          "code": "OK",
+          "host_execution_ms": 10.91929999529384
+        },
+        {
+          "id": 73,
+          "kind": "move",
+          "code": "OK",
+          "host_execution_ms": 10.725399988587014
+        },
+        {
+          "id": 74,
+          "kind": "move",
+          "code": "OK",
+          "host_execution_ms": 11.182099988218397
+        },
+        {
+          "id": 75,
+          "kind": "move",
+          "code": "OK",
+          "host_execution_ms": 11.149900004966184
+        },
+        {
+          "id": 76,
+          "kind": "move",
+          "code": "OK",
+          "host_execution_ms": 10.84160000027623
+        },
+        {
+          "id": 77,
+          "kind": "move",
+          "code": "OK",
+          "host_execution_ms": 10.80379998893477
+        },
+        {
+          "id": 78,
+          "kind": "move",
+          "code": "OK",
+          "host_execution_ms": 10.888999997405335
+        },
+        {
+          "id": 79,
+          "kind": "move",
+          "code": "OK",
+          "host_execution_ms": 11.027300002751872
+        },
+        {
+          "id": 80,
+          "kind": "move",
+          "code": "OK",
+          "host_execution_ms": 10.876000000280328
+        },
+        {
+          "id": 81,
+          "kind": "move",
+          "code": "OK",
+          "host_execution_ms": 11.099900002591312
+        },
+        {
+          "id": 82,
+          "kind": "move",
+          "code": "OK",
+          "host_execution_ms": 11.095199995907024
+        },
+        {
+          "id": 83,
+          "kind": "move",
+          "code": "OK",
+          "host_execution_ms": 11.184599992702715
+        },
+        {
+          "id": 84,
+          "kind": "move",
+          "code": "OK",
+          "host_execution_ms": 10.649399991962127
+        }
+      ],
+      "last_device": {
+        "enabled": true,
+        "active": true,
+        "pending": 0,
+        "session": 1519956096,
+        "permissions": 35,
+        "host_online": true,
+        "controller_online": true,
+        "queued": 0,
+        "capacity": 8,
+        "queue_bytes": 1752,
+        "accepted": 161,
+        "aggregated": 77,
+        "dropped": 0,
+        "acked": 83,
+        "last_ack": 84,
+        "reason": "approved",
+        "heap": 202696,
+        "minimum": 148148,
+        "largest": 110580,
+        "stack": 3452
+      },
+      "termination": "controller_or_grant_expired"
+    }
+  ],
+  "new_fix": "Bounded/coalesced unsent movements, compact ACK-first USB tick, reduced background polling, precise expiry reasons; not yet physically validated"
+}

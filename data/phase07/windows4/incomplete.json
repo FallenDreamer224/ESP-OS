@@ -1,0 +1,5 @@
+{
+  "status": "failed",
+  "tests": [],
+  "reason": "Test process native access violation while coordinating a GUI focus callback; no action execution recorded in this attempt. Fault trace retained privately; replacing temporary cross-thread timer callback and synchronous event-label updates."
+}

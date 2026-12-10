@@ -1,0 +1,25 @@
+{
+  "role": "Actual Windows Shift and visible release-only guard after abrupt fixture host exit",
+  "tests": [
+    {
+      "name": "actual_Shift_held",
+      "status": "passed"
+    },
+    {
+      "name": "abrupt_host_exit",
+      "status": "passed"
+    },
+    {
+      "name": "Shift_released_without_parent_cleanup",
+      "status": "passed"
+    },
+    {
+      "name": "visible_guard_exited",
+      "status": "passed"
+    }
+  ],
+  "held_before_exit": true,
+  "host_exit_code": 73,
+  "release_observed_after_exit_ms": 61.79310000152327,
+  "guard_exited": true
+}

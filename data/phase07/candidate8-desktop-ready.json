@@ -1,0 +1,12 @@
+{
+  "native_evidence": "native3/session.jsonl",
+  "elapsed_s": 210.004277,
+  "USB_connected": true,
+  "AP_active": true,
+  "safe_mode": false,
+  "control_disabled": true,
+  "held_keys": 0,
+  "held_buttons": 0,
+  "approved_sandbox_open": true,
+  "candidate": 8
+}

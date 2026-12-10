@@ -1,0 +1,37 @@
+{
+  "tests": [
+    {
+      "name": "actual_pending_fixture",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "fresh_local_fixture_approval",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_text",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "actual_Unicode_text_in_scoped_window",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_key",
+      "status": "failed",
+      "detail": null
+    }
+  ],
+  "role": "Actual ESP32 AP/USB and Windows input, scoped to this explicitly approved fixture window",
+  "timings_ms": [
+    307.8483999997843
+  ],
+  "owner_ap_joined": true,
+  "original_network_restored": true,
+  "temporary_profile_removed": true,
+  "error": "AssertionError('embedded_accept_key')"
+}

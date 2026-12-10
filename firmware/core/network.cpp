@@ -55,7 +55,11 @@ static BoundedSocket channel;
 bool wifiStart(){
   if(strlen(apPassword)!=32||strlen(settings.key)!=32)return false;
   WiFi.persistent(false);bool ok=WiFi.mode(WIFI_AP)&&WiFi.softAP(apName,apPassword,1,false,1);
-  if(ok){server.begin();server.setNoDelay(true);}return ok;
+  // Control traffic needs little bandwidth. Use one 20 MHz channel rather than
+  // the SDK's measured 40 MHz AP default; credentials/channel/limits are unchanged.
+  if(ok)ok=WiFi.softAPbandwidth(WIFI_BW20);
+  if(!ok){WiFi.softAPdisconnect(true);WiFi.mode(WIFI_OFF);return false;}
+  server.begin();server.setNoDelay(true);return true;
 }
 void wifiStop(){vaultDisconnect(frame);studioDisconnect(frame);client.stop();server.end();frame=Frame{};WiFi.softAPdisconnect(true);WiFi.mode(WIFI_OFF);}
 void networkTick(){

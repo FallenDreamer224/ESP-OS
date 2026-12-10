@@ -1,6 +1,7 @@
 #include "os.h"
 #include "vault.h"
 #include "studio.h"
+#include "remote_pc.h"
 #include "wireless.h"
 #include <esp_mac.h>
 #include <errno.h>
@@ -22,10 +23,10 @@ void dispatch(Print &out,Frame &frame,bool usb,unsigned id,char *cmd,char *a,cha
   if(!strcmp(cmd,"HELLO")) {
     if(strcmp(a,"1")){reply(out,id,"E_VERSION");return;}
     vaultDisconnect(frame);studioDisconnect(frame);frame.session=esp_random();if(!frame.session)frame.session=1;frame.hello=true; uint8_t mac[6];esp_read_mac(mac,ESP_MAC_WIFI_STA);
-    char data[500];snprintf(data,sizeof(data),"{\"device\":\"%02x%02x%02x%02x%02x%02x\",\"firmware\":\"0.6.0\",\"protocol\":1,\"max_request\":192,\"max_response\":4096,\"capabilities\":[\"apps\",\"telemetry\",\"logs\",\"settings\",\"filesystem_check\",\"wifi_auth\",\"safe_mode\",\"filevault\",\"chunk64\",\"net_rotation\",\"biosim\",\"pixelforge\",\"asset1536\",\"neural_lab\",\"nn05\",\"image_ai\"]}",mac[0],mac[1],mac[2],mac[3],mac[4],mac[5]);reply(out,id,"OK",data);return;
+    char data[500];snprintf(data,sizeof(data),"{\"device\":\"%02x%02x%02x%02x%02x%02x\",\"firmware\":\"0.7.1\",\"protocol\":1,\"max_request\":192,\"max_response\":4096,\"capabilities\":[\"apps\",\"telemetry\",\"logs\",\"settings\",\"filesystem_check\",\"wifi_auth\",\"safe_mode\",\"filevault\",\"chunk64\",\"net_rotation\",\"biosim\",\"pixelforge\",\"asset1536\",\"neural_lab\",\"nn05\",\"image_ai\",\"remote_pc\",\"remote_tick\",\"remote_stream\",\"remote_diag\"]}",mac[0],mac[1],mac[2],mac[3],mac[4],mac[5]);reply(out,id,"OK",data);return;
   }
   if(!frame.hello){reply(out,id,"E_HANDSHAKE");return;}
-  if(studioCommand(out,frame,usb,id,cmd,a,b)||vaultCommand(out,frame,usb,id,cmd,a,b)||wirelessCommand(out,usb,id,cmd,a,b))return;
+  if(remoteCommand(out,frame,usb,id,cmd,a,b)||studioCommand(out,frame,usb,id,cmd,a,b)||vaultCommand(out,frame,usb,id,cmd,a,b)||wirelessCommand(out,usb,id,cmd,a,b))return;
   if(!strcmp(cmd,"PING")){reply(out,id,"OK");return;}
   if(!strcmp(cmd,"STATUS")||!strcmp(cmd,"APPS")||!strcmp(cmd,"LOGS")) {
     out.printf("{\"v\":1,\"id\":%u,\"ok\":true,\"code\":\"OK\",\"data\":",id);

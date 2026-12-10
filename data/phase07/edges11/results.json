@@ -1,0 +1,442 @@
+{
+  "build": {
+    "boot_app0.bin": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0",
+    "core.ino.bin": "44d3d71a16fc5aee14a9581ae4fbabbe60bdf32964abbe9484cc7db3c767fdcd",
+    "core.ino.bootloader.bin": "5ec0756f2ef2b3c921799e02d9df74613eb7a3ae37b4c7f668c13390e41433c1",
+    "core.ino.merged.bin": "8c1c4c9b6c037e4a38562c7e8ae47c45c166e05eeeb6f683d4b4e46294dc8055",
+    "core.ino.partitions.bin": "f26d55c34a06f24ed917555cc4608a87f7c2300a6a71e20153d6dd43816e2f18"
+  },
+  "tests": [
+    {
+      "name": "START_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "START_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "NETKEY_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "raw_asset_/",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "raw_asset_/app.js",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "raw_asset_/style.css",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "foreign_host",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "missing_origin",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "null_origin",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "duplicate_length",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "chunked_forbidden",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "large_body",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "negative_length",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "credential_URL_forbidden",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "preflight_not_allowed",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_ENABLE_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_POLL_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_ALLOW_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "compact_tick_negotiated",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "lightweight_heartbeat",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "heartbeat_payload_rejected",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "move_129_rejected",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "move_128_accepted",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "compact_action_identity",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "ACK_and_next_action_same_tick",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "final_compact_ACK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "compact_action_delivered_once",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_E_STATE",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_STATUS_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "no_duplicate_ACK_count",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_POLL_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "compact_state_reduces_USB_payload",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_REVOKE_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_ENABLE_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_POLL_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_ALLOW_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_POLL_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "independent_rate_fixture_no_errors",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "actual_rate_limit",
+      "status": "passed",
+      "detail": [
+        "OK",
+        "OK",
+        "OK",
+        "OK",
+        "OK",
+        "OK",
+        "OK",
+        "OK",
+        "OK",
+        "OK",
+        "OK",
+        "OK",
+        "OK",
+        "OK",
+        "OK",
+        "OK",
+        "OK",
+        "OK",
+        "OK",
+        "OK",
+        "OK",
+        "OK",
+        "OK",
+        "OK",
+        "E_RATE",
+        "E_RATE",
+        "E_RATE",
+        "E_RATE",
+        "E_RATE",
+        "E_RATE",
+        "E_RATE",
+        "E_RATE",
+        "E_RATE"
+      ]
+    },
+    {
+      "name": "RP_POLL_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_REVOKE_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_POLL_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "revocation_discards_actions",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_STATUS_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RESTART_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "STATUS_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "device_restart_leaves_all_radios_off",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "START_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_STATUS_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "device_restart_no_old_authorization",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "STOP_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "STATUS_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "final_heap_and_watchdog",
+      "status": "passed",
+      "detail": null
+    }
+  ],
+  "role": "Actual embedded HTTP security/rate/parser fixtures; no Windows input",
+  "asset_bytes": {
+    "/": {
+      "bytes": 4753,
+      "sha256": "ce219ee9e954462ef901661a3f62ea6d66785108e2b430e2ff7b5f86f8deb836"
+    },
+    "/app.js": {
+      "bytes": 11040,
+      "sha256": "78eb9648ac94cb39f2b31a248dcfbe62df3f187b4618fdb1a5ecc0e3b1130861"
+    },
+    "/style.css": {
+      "bytes": 1635,
+      "sha256": "4e34fe45f6d632c03cb7020d56c3d2ce8bfa83ab2ecce4260912b41cc8e10380"
+    }
+  },
+  "raw_fixture_timeout_seconds": 5,
+  "scan_request_code": 0,
+  "join_wait_seconds": 0.2012784999969881,
+  "post_join_settle_seconds": 8,
+  "owner_ap_joined": true,
+  "last_exchange": {
+    "request": "POST /claim HTTP/1.1",
+    "bytes_received": 513
+  },
+  "compact_state_bytes": 81,
+  "full_state_bytes": 393,
+  "rate_codes": [
+    "OK",
+    "OK",
+    "OK",
+    "OK",
+    "OK",
+    "OK",
+    "OK",
+    "OK",
+    "OK",
+    "OK",
+    "OK",
+    "OK",
+    "OK",
+    "OK",
+    "OK",
+    "OK",
+    "OK",
+    "OK",
+    "OK",
+    "OK",
+    "OK",
+    "OK",
+    "OK",
+    "OK",
+    "E_RATE",
+    "E_RATE",
+    "E_RATE",
+    "E_RATE",
+    "E_RATE",
+    "E_RATE",
+    "E_RATE",
+    "E_RATE",
+    "E_RATE"
+  ],
+  "rate_fixture_errors": [],
+  "rate_test_seconds": 0.5567117000027793,
+  "original_network_restored": true,
+  "restore_wait_seconds": 0.555391799993231,
+  "temporary_profile_removed": true,
+  "final": {
+    "firmware": "0.7.0",
+    "protocol": 1,
+    "uptime_ms": 2380,
+    "boots": 97,
+    "cpu_mhz": 240,
+    "cores": 2,
+    "model": "ESP32-D0WD-V3",
+    "revision": 301,
+    "heap": 280628,
+    "minimum": 250940,
+    "largest": 110580,
+    "heap_total": 331500,
+    "heap_integrity": true,
+    "flash": 4194304,
+    "fs_total": 262144,
+    "fs_used": 147456,
+    "fs_ready": true,
+    "safe_mode": false,
+    "watchdog": true,
+    "reset_reason": 3,
+    "tasks": 7,
+    "loop_stack_highwater": 4796,
+    "wifi": false,
+    "bluetooth": false,
+    "owners": 24,
+    "event_pending": 0,
+    "label": "Phase02Persist",
+    "floor": 65536,
+    "block": 32768
+  }
+}

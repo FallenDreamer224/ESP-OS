@@ -1,0 +1,7 @@
+# Preserved Phase 0.6 recovery components
+
+These four images were copied and SHA-256 checked against data/phase06/artifacts.json before Phase 0.7 installation. sha256.json provides their hashes. Never use a merged image over data-bearing Flash. This is a manual previous-version recovery set, not OTA rollback. Restoration was not executed during Phase 0.7.
+
+Close all serial clients. Detect the actual CH340 port; COM5 was observed but is not fixed. Verify each local SHA against the manifest. Using the existing virtual environment and esptool, explicitly write only the named components to these offsets: core.ino.bootloader.bin ->0x1000; core.ino.partitions.bin ->0x8000; boot_app0.bin ->0xe000; core.ino.bin ->0x10000. Use `python -m esptool --chip esp32 --port <detectedPort> write-flash` followed by those offset/file pairs. Never add erase-flash, a whole-chip image or filesystem/NVS offsets. Existing partitions are compatible; this operation still rewrites the specified boot/application sectors.
+
+If automatic bootloader entry fails, hold BOOT during Connecting and release after writing begins; press EN afterward if required. Recover current validated production using scripts/upload-core.ps1 and its four verified current build components. The original diagnostic/recovery target remains separate. NVS/LittleFS preinstall raw backups contain secrets and stay private/ignored, outside releases.

@@ -1,0 +1,2278 @@
+{
+  "role": "Physical Phase0.7.1 USB-only regressions. Never changes laptop networking or injects OS input.",
+  "build": {
+    "boot_app0.bin": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0",
+    "core.ino.bin": "07493ea59ed08e3e1e419fb54a3eb809d6470ad62f526c7e1b0cc8576fe38aa2",
+    "core.ino.bootloader.bin": "5ec0756f2ef2b3c921799e02d9df74613eb7a3ae37b4c7f668c13390e41433c1",
+    "core.ino.merged.bin": "d6216bd12c2b1b40415fb325c5d351b32c0d848923fcb22438bc050b5b25d219",
+    "core.ino.partitions.bin": "f26d55c34a06f24ed917555cc4608a87f7c2300a6a71e20153d6dd43816e2f18"
+  },
+  "tests": [
+    {
+      "name": "STATUS_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "initial_healthy",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "APPS_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "preserve_existing_creative_runtime",
+      "status": "passed",
+      "detail": []
+    },
+    {
+      "name": "STATUS_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "radio_off_healthy",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "START_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "STATUS_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "AP_only_healthy",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "START_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_STATUS_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "lifecycle_default_OFF_0",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_HTTP_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "stream_default_OFF_0",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "AP_20MHz_0",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "STOP_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "STATUS_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "START_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_STATUS_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "lifecycle_default_OFF_1",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_HTTP_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "stream_default_OFF_1",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "AP_20MHz_1",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "STOP_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "STATUS_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "START_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_STATUS_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "lifecycle_default_OFF_2",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_HTTP_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "stream_default_OFF_2",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "AP_20MHz_2",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "STOP_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "STATUS_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "START_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_STATUS_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "lifecycle_default_OFF_3",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_HTTP_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "stream_default_OFF_3",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "AP_20MHz_3",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "STOP_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "STATUS_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "START_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_STATUS_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "lifecycle_default_OFF_4",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_HTTP_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "stream_default_OFF_4",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "AP_20MHz_4",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "STOP_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "STATUS_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "START_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_STATUS_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "lifecycle_default_OFF_5",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_HTTP_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "stream_default_OFF_5",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "AP_20MHz_5",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "STOP_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "STATUS_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "START_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_STATUS_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "lifecycle_default_OFF_6",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_HTTP_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "stream_default_OFF_6",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "AP_20MHz_6",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "STOP_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "STATUS_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "START_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_STATUS_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "lifecycle_default_OFF_7",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_HTTP_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "stream_default_OFF_7",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "AP_20MHz_7",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "STOP_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "STATUS_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "START_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_STATUS_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "lifecycle_default_OFF_8",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_HTTP_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "stream_default_OFF_8",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "AP_20MHz_8",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "STOP_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "STATUS_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "START_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_STATUS_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "lifecycle_default_OFF_9",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_HTTP_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "stream_default_OFF_9",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "AP_20MHz_9",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "STOP_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "STATUS_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "START_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_STATUS_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "lifecycle_default_OFF_10",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_HTTP_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "stream_default_OFF_10",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "AP_20MHz_10",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "STOP_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "STATUS_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "START_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_STATUS_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "lifecycle_default_OFF_11",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_HTTP_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "stream_default_OFF_11",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "AP_20MHz_11",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "STOP_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "STATUS_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "START_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_STATUS_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "lifecycle_default_OFF_12",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_HTTP_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "stream_default_OFF_12",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "AP_20MHz_12",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "STOP_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "STATUS_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "START_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_STATUS_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "lifecycle_default_OFF_13",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_HTTP_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "stream_default_OFF_13",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "AP_20MHz_13",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "STOP_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "STATUS_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "START_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_STATUS_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "lifecycle_default_OFF_14",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_HTTP_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "stream_default_OFF_14",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "AP_20MHz_14",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "STOP_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "STATUS_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "START_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_STATUS_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "lifecycle_default_OFF_15",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_HTTP_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "stream_default_OFF_15",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "AP_20MHz_15",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "STOP_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "STATUS_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "START_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_STATUS_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "lifecycle_default_OFF_16",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_HTTP_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "stream_default_OFF_16",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "AP_20MHz_16",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "STOP_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "STATUS_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "START_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_STATUS_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "lifecycle_default_OFF_17",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_HTTP_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "stream_default_OFF_17",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "AP_20MHz_17",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "STOP_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "STATUS_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "START_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_STATUS_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "lifecycle_default_OFF_18",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_HTTP_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "stream_default_OFF_18",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "AP_20MHz_18",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "STOP_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "STATUS_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "START_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_STATUS_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "lifecycle_default_OFF_19",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_HTTP_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "stream_default_OFF_19",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "AP_20MHz_19",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "STOP_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "STATUS_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "repeated_lifecycle_cleanup_bounded",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "START_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "STATUS_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "AP_remote_idle_healthy",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_DIAG_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "bounded_numeric_diagnostic_schema",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_DIAG_E_INPUT",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_ENABLE_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "single_use_code_shape",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_E_OWNER",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_ALLOW_E_VALUE",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_E_INPUT",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_E_VALUE",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_E_STATE",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_0",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_1",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_2",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_3",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_4",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_5",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_6",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_7",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_8",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_9",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_10",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_11",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_12",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_13",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_14",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_15",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_16",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_17",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_18",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_19",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_20",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_21",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_22",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_23",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_24",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_25",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_26",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_27",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_28",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_29",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_30",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_31",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_32",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_33",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_34",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_35",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_36",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_37",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_38",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_39",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_40",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_41",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_42",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_43",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_44",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_45",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_46",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_47",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_48",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_49",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_50",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_51",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_52",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_53",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_54",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_55",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_56",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_57",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_58",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_59",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_60",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_61",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_62",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_63",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_64",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_65",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_66",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_67",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_68",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_69",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_70",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_71",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_72",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_73",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_74",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_75",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_76",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_77",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_78",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_79",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_80",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_81",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_82",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_83",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_84",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_85",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_86",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_87",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_88",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_89",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_90",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_91",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_92",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_93",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_94",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_95",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_96",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_97",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_98",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unpaired_tick_no_action_99",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_APP_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_APP_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_APP_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_APP_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_APP_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_APP_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_APP_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_APP_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_APP_E_QUEUE_FULL",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TELEM_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TELEM_E_VALUE",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "host_lease_expires_without_poll",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_ENABLE_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_STATUS_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "HELLO_invalidates_authorization",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_TICK_E_OWNER",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "BioSim_rule_world_on_ESP32",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "BioSim_rule_20_actual_steps",
+      "status": "failed",
+      "detail": null
+    }
+  ],
+  "snapshots": [
+    {
+      "stage": "initial",
+      "firmware": "0.7.1",
+      "protocol": 1,
+      "uptime_ms": 138588,
+      "boots": 112,
+      "cpu_mhz": 240,
+      "cores": 2,
+      "model": "ESP32-D0WD-V3",
+      "revision": 301,
+      "heap": 260408,
+      "minimum": 210872,
+      "largest": 110580,
+      "heap_total": 331180,
+      "heap_integrity": true,
+      "flash": 4194304,
+      "fs_total": 262144,
+      "fs_used": 155648,
+      "fs_ready": true,
+      "safe_mode": false,
+      "watchdog": true,
+      "reset_reason": 1,
+      "tasks": 10,
+      "loop_stack_highwater": 4796,
+      "wifi": false,
+      "bluetooth": false,
+      "owners": 24,
+      "event_pending": 0,
+      "label": "Phase02Persist",
+      "floor": 65536,
+      "block": 32768
+    },
+    {
+      "stage": "radio_off",
+      "firmware": "0.7.1",
+      "protocol": 1,
+      "uptime_ms": 138950,
+      "boots": 112,
+      "cpu_mhz": 240,
+      "cores": 2,
+      "model": "ESP32-D0WD-V3",
+      "revision": 301,
+      "heap": 260408,
+      "minimum": 210872,
+      "largest": 110580,
+      "heap_total": 331180,
+      "heap_integrity": true,
+      "flash": 4194304,
+      "fs_total": 262144,
+      "fs_used": 155648,
+      "fs_ready": true,
+      "safe_mode": false,
+      "watchdog": true,
+      "reset_reason": 1,
+      "tasks": 10,
+      "loop_stack_highwater": 4796,
+      "wifi": false,
+      "bluetooth": false,
+      "owners": 24,
+      "event_pending": 0,
+      "label": "Phase02Persist",
+      "floor": 65536,
+      "block": 32768
+    },
+    {
+      "stage": "AP_only",
+      "firmware": "0.7.1",
+      "protocol": 1,
+      "uptime_ms": 139303,
+      "boots": 112,
+      "cpu_mhz": 240,
+      "cores": 2,
+      "model": "ESP32-D0WD-V3",
+      "revision": 301,
+      "heap": 222960,
+      "minimum": 210872,
+      "largest": 110580,
+      "heap_total": 331180,
+      "heap_integrity": true,
+      "flash": 4194304,
+      "fs_total": 262144,
+      "fs_used": 155648,
+      "fs_ready": true,
+      "safe_mode": false,
+      "watchdog": true,
+      "reset_reason": 1,
+      "tasks": 11,
+      "loop_stack_highwater": 4464,
+      "wifi": true,
+      "bluetooth": false,
+      "owners": 58,
+      "event_pending": 0,
+      "label": "Phase02Persist",
+      "floor": 65536,
+      "block": 32768
+    },
+    {
+      "stage": "AP_remote_idle",
+      "firmware": "0.7.1",
+      "protocol": 1,
+      "uptime_ms": 144025,
+      "boots": 112,
+      "cpu_mhz": 240,
+      "cores": 2,
+      "model": "ESP32-D0WD-V3",
+      "revision": 301,
+      "heap": 211380,
+      "minimum": 210820,
+      "largest": 110580,
+      "heap_total": 331180,
+      "heap_integrity": true,
+      "flash": 4194304,
+      "fs_total": 262144,
+      "fs_used": 155648,
+      "fs_ready": true,
+      "safe_mode": false,
+      "watchdog": true,
+      "reset_reason": 1,
+      "tasks": 12,
+      "loop_stack_highwater": 4464,
+      "wifi": true,
+      "bluetooth": false,
+      "owners": 2106,
+      "event_pending": 0,
+      "label": "Phase02Persist",
+      "floor": 65536,
+      "block": 32768
+    }
+  ],
+  "lifecycle_heap": [
+    222960,
+    222960,
+    222960,
+    222960,
+    222960,
+    222960,
+    222960,
+    222960,
+    222960,
+    222960,
+    222960,
+    222960,
+    222960,
+    222960,
+    222960,
+    222960,
+    222960,
+    222960,
+    222960,
+    222960
+  ],
+  "tick_ms": [
+    23.890899996331427,
+    22.948300000280142,
+    23.76180000283057,
+    22.379199996066745,
+    20.676000000094064,
+    23.948900001414586,
+    22.752699995180592,
+    23.47689999442082,
+    23.401500002364628,
+    23.443199999746867,
+    22.936299996217713,
+    23.951600000145845,
+    23.155300004873425,
+    23.196800000732765,
+    23.673999996390194,
+    23.801100003765896,
+    22.854900002130307,
+    22.736799997801427,
+    23.83440000267001,
+    22.35899999504909,
+    23.64289999968605,
+    23.126799998863135,
+    23.085199994966388,
+    23.67279999452876,
+    23.69399999588495,
+    23.306299997784663,
+    23.380799997539725,
+    23.82620000571478,
+    22.798499994678423,
+    24.00150000175927,
+    22.504400003526825,
+    23.816099994292017,
+    22.962300005019642,
+    23.92120000149589,
+    22.885499995027203,
+    23.941699997521937,
+    23.10120000038296,
+    23.707000000285916,
+    23.41840000008233,
+    23.711199995887,
+    23.23669999896083,
+    22.993000005953945,
+    23.854200000641868,
+    22.256299998844042,
+    23.90400000149384,
+    22.93630000349367,
+    23.220900002343114,
+    23.220200004288927,
+    23.651299998164177,
+    23.458199997548945,
+    23.729400003503542,
+    22.73569999670144,
+    23.504299999331124,
+    23.27530000184197,
+    23.024900001473725,
+    23.650500006624497,
+    22.86929999536369,
+    20.62380000279518,
+    23.532799998065457,
+    23.163099998782855,
+    23.365200002444908,
+    23.47359999839682,
+    23.571700003230944,
+    23.42299999872921,
+    23.605700000189245,
+    23.88539999810746,
+    23.16189999692142,
+    23.261900001671165,
+    23.23389999946812,
+    23.436299998138566,
+    22.807199995440897,
+    23.8584999970044,
+    22.87829999841051,
+    23.503700002038386,
+    22.771600000851322,
+    23.907599999802187,
+    23.003800000878982,
+    23.470799998904113,
+    23.09129999775905,
+    23.24879999650875,
+    23.666799999773502,
+    22.557799995411187,
+    23.796400004357565,
+    21.133399997779634,
+    23.91219999844907,
+    22.594100002606865,
+    23.947499998030253,
+    22.569900000235066,
+    23.54669999476755,
+    23.160999997344334,
+    23.380499995255377,
+    23.55869999882998,
+    23.089599999366328,
+    23.653600001125596,
+    22.627500002272427,
+    23.982699996849988,
+    22.662499999569263,
+    23.934400000143796,
+    22.895299996889662,
+    23.74269999563694
+  ],
+  "laptop_network_operations": 0,
+  "error": "AssertionError('BioSim_rule_20_actual_steps')"
+}

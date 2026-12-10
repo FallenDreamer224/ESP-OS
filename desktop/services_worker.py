@@ -9,7 +9,21 @@ from .protocol import Client,SerialTransport,TcpTransport,ProtocolError,ports
 from .filevault import FileVault,remote_path
 from .studio import Studio,dispatch_studio
 
+class RemoteAwareClient:
+    """Keep the USB lease between serialized transfer requests, never resend a mutation."""
+    def __init__(self,client,agent):self.client=client;self.agent=agent;self.next_remote=0
+    def __getattr__(self,name):return getattr(self.client,name)
+    def request(self,command,timeout=None):
+        if self.agent and self.agent.enabled and command.split()[0] in ['FV_PUT','FV_END','BIO_SAVE','BIO_LOAD','PIX_SAVE','NN_LOAD']:
+            self.agent.disable('Storage mutation — controls released; fresh local enable and approval required')
+            self.agent.service(self.client)
+        if self.agent and not command.startswith('RP_') and time.monotonic()>=self.next_remote:
+            self.agent.service(self.client);self.next_remote=time.monotonic()+.08
+        return self.client.request(command,timeout)
+
 class ServicesWorker(DeviceWorker):
+    firmware_progress=Signal(str)
+    firmware_done=Signal(dict)
     studio_result=Signal(str,object)
     studio_progress=Signal(dict)
     studio_done=Signal(dict)
@@ -19,23 +33,61 @@ class ServicesWorker(DeviceWorker):
     secrets=Signal(dict)
     network=Signal(dict)
     vault_status=Signal(dict)
-    def __init__(self):super().__init__();self.cancel_event=threading.Event();self.generation=0;self.cancel_serial=0
+    def __init__(self):super().__init__();self.cancel_event=threading.Event();self.generation=0;self.cancel_serial=0;self.remote_agent=None;self.remote_http={};self.firmware_busy=False;self.firmware_cancel=threading.Event()
     def submit(self,command):
-        if command[0] in ['connect','connect_tcp','disconnect']:self.generation+=1;self.cancel_event.set()
-        if command[0] in ['vault','studio']:command=(command[0],{**command[1],'generation':self.generation})
+        if self.firmware_busy:
+            self.error.emit("Firmware Hub owns USB; wait for completion");return False
+        if command[0]=="firmware":self.firmware_busy=True;self.firmware_cancel.clear()
+        if command[0] in ['connect','connect_tcp','disconnect']:
+            self.generation+=1;self.cancel_event.set()
+            if self.remote_agent:self.remote_agent.disconnected()
+        if command[0] in ['vault','studio','remote']:command=(command[0],{**command[1],'generation':self.generation})
         if command[0]=='studio':command=('studio',{**command[1],'cancel_serial':self.cancel_serial})
         if command[0]=='request':command=(*command,self.generation)
-        return super().submit(command)
+        accepted=super().submit(command)
+        if not accepted and command[0]=="firmware":self.firmware_busy=False
+        return accepted
     def cancel_current(self):self.cancel_serial+=1;self.cancel_event.set()
     def shutdown(self):self.cancel_event.set();super().shutdown()
     def run(self):
-        client=None;desired=None;retry=0;poll=0;inventory=0;creative=None
+        client=None;desired=None;retry=0;poll=0;inventory=0;details=0;creative=None
         while self.active:
             now=time.monotonic()
             if now>=inventory:self.inventory.emit(ports());inventory=now+2
-            try:command=self.commands.get(timeout=.05)
+            try:command=self.commands.get(timeout=.01 if self.remote_agent and self.remote_agent.enabled else .05)
             except queue.Empty:command=None
             try:
+                if command and command[0]=='firmware':
+                    job=command[1];self.generation+=1;self.cancel_event.set();desired=None
+                    try:
+                        if self.remote_agent:
+                            self.remote_agent.disable('Firmware Hub exclusive USB')
+                            if client:self.remote_agent.service(client)
+                        if client:
+                            if not isinstance(client.transport,SerialTransport):raise RuntimeError('Disconnect network transport before USB firmware work')
+                            apps=client.request('APPS')
+                            if not apps['ok']:raise RuntimeError('Cannot establish application state')
+                            for a in reversed(apps['data']):
+                                if a['state']=='running':
+                                    result=client.request('STOP '+a['id'])
+                                    if not result['ok']:raise RuntimeError('Cannot safely stop '+a['id'])
+                            client.close();client=None
+                        self.connection.emit(False,'Firmware Hub owns USB')
+                        from .firmware_hub import Hub
+                        hub=Hub(self.firmware_progress.emit,self.firmware_cancel)
+                        op=job['operation'];device=job.get('device')
+                        if op=='detect':value=hub.detect();device=value
+                        elif op=='backup':value=hub.backup(device)
+                        elif op=='install':value=hub.install(job['path'],device)
+                        elif op=='restore':value=hub.restore(job['path'],device)
+                        else:raise ValueError('Unknown firmware operation')
+                        hub.run(device['port'],'flash-id',reset=True)
+                        self.firmware_done.emit({'ok':True,'operation':op,'value':value})
+                    except Exception as exc:self.firmware_done.emit({'ok':False,'error':str(exc)})
+                    finally:
+                        self.firmware_busy=False
+                        if client:client.close();client=None
+                    continue
                 if command and command[0] in ['connect','connect_tcp']:
                     if client:client.close();client=None
                     desired=command;retry=0
@@ -53,8 +105,13 @@ class ServicesWorker(DeviceWorker):
                     if desired[0]=='connect_tcp':
                         auth=client.request('AUTH '+desired[2])
                         if not auth['ok']:raise ProtocolError(auth['code'],'Authentication rejected')
-                    hello=client.hello();creative=Studio(client);self.connection.emit(True,f"{label} · {hello['device']} · Core {hello['firmware']}")
+                    hello=client.hello();client=RemoteAwareClient(client,self.remote_agent);creative=Studio(client);self.connection.emit(True,f"{label} · {hello['device']} · Core {hello['firmware']}")
                     self.applications.emit(client.request('APPS')['data']);poll=0
+                if client and command and command[0]=='remote':
+                    job=command[1]
+                    if job['generation']==self.generation and self.remote_agent:
+                        try:self.remote_agent.control(client,job['operation'],job.get('args',{}))
+                        except Exception as exc:self.remote_agent.disable('Remote PC operation rejected');self.error.emit(str(exc))
                 if client and command and command[0]=='request':
                     if len(command)>2 and command[2]!=self.generation:continue
                     text=command[1];r=client.request(text)
@@ -108,16 +165,31 @@ class ServicesWorker(DeviceWorker):
                         self.transfer_done.emit({'job':job['job'],'status':str(exc),'operation':job['operation']});self.error.emit(str(exc))
                         if isinstance(exc,ProtocolError) and exc.code in ['E_TIMEOUT','E_RESTART','E_DISCONNECTED']:raise
                     poll=0
+                if client and self.remote_agent:
+                    try:self.remote_agent.service(client)
+                    except Exception as exc:
+                        self.remote_agent.disable('Remote PC connection or authorization lost');self.error.emit(str(exc))
+                        if isinstance(exc,ProtocolError) and exc.code in ['E_TIMEOUT','E_RESTART','E_DISCONNECTED']:raise
                 if client and now>=poll:
-                    r=client.request('STATUS');self.status.emit(r['data']);self.applications.emit(client.request('APPS')['data']);self.logs.emit(client.request('LOGS')['data'])
-                    if 'filevault' in client.handshake.get('capabilities',[]):
-                        r=client.request('NETINFO');self.network.emit(r['data'])
-                        r=client.request('FV_STATUS')
-                        if r['ok']:self.vault_status.emit(r['data'])
-                    poll=now+1
+                    remote_busy=bool(self.remote_agent and self.remote_agent.enabled)
+                    r=client.request('STATUS');self.status.emit(r['data'])
+                    if not remote_busy or time.monotonic()>=details:
+                        self.applications.emit(client.request('APPS')['data'])
+                        if not remote_busy:self.logs.emit(client.request('LOGS')['data'])
+                        if 'filevault' in client.handshake.get('capabilities',[]):
+                            r=client.request('NETINFO');self.network.emit(r['data'])
+                            if isinstance(client.transport,SerialTransport) and 'remote_pc' in client.handshake.get('capabilities',[]):
+                                diagnostic=client.request('RP_HTTP');self.remote_http=diagnostic['data'] if diagnostic['ok'] else {}
+                            r=client.request('FV_STATUS')
+                            if r['ok']:self.vault_status.emit(r['data'])
+                        details=time.monotonic()+(3 if remote_busy else 1)
+                    poll=time.monotonic()+1
+
             except Exception as exc:
                 if client:
                     try:client.close()
                     except Exception:pass
-                self.generation+=1;self.cancel_event.set();client=None;retry=time.monotonic()+2;self.connection.emit(False,'Reconnecting…' if desired else 'Disconnected');self.error.emit(str(exc))
+                self.generation+=1;self.cancel_event.set();client=None;
+                if self.remote_agent:self.remote_agent.disconnected()
+                retry=time.monotonic()+2;self.connection.emit(False,'Reconnecting…' if desired else 'Disconnected');self.error.emit(str(exc))
         if client:client.close()

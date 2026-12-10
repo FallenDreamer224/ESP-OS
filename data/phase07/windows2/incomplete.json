@@ -1,0 +1,5 @@
+{
+  "status": "failed",
+  "reason": "Native Python process ended before producing test results. Application event reported access violation at 2026-12-08 00:00:39. No input actions recorded in this attempt; prior serial trace preserved.",
+  "tests": []
+}

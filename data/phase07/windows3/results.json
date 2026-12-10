@@ -1,0 +1,895 @@
+{
+  "tests": [
+    {
+      "name": "actual_pending_fixture",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "fresh_local_fixture_approval",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_text",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "actual_Unicode_text_in_scoped_window",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_key",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_key",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_key",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_key",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_shortcut",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_key",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_click",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_click",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_click",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_double",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_scroll",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_hscroll",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_present",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_present",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_present",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_present",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "real_mouse_and_keyboard_events_observed",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_move",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "100_actual_scoped_Windows_movement_actions",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_media",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "actual_mute_state",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_media",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "actual_unmute_state",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_kdown",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "modifier_is_tracked",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "emergency_stop_releases_keys",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "actual_pending_fixture",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "fresh_local_fixture_approval",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_mdown",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "mouse_button_tracked",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "real_USB_close_watchdog_release",
+      "status": "passed",
+      "detail": {
+        "seconds": 1.1641419000006863
+      }
+    },
+    {
+      "name": "USB_reconnect_does_not_authorize",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "actual_pending_fixture",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "fresh_local_fixture_approval",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_text",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unapproved_window_received_no_text",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "target_refusal_revokes",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "actual_pending_fixture",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "fresh_local_fixture_approval",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_launch",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unapproved_application_rejected",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "actual_pending_fixture",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "fresh_local_fixture_approval",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "embedded_accept_launch",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "approved_harmless_application_launched",
+      "status": "failed",
+      "detail": null
+    }
+  ],
+  "role": "Actual ESP32 AP/USB and Windows input, scoped to this explicitly approved fixture window",
+  "timings_ms": [
+    266.74670000647893,
+    208.51939999556635,
+    222.9377999974531,
+    186.74840000312543,
+    187.06920000113314,
+    204.512700001942,
+    204.29909999802476,
+    197.74730000062846,
+    269.098099997791,
+    216.9798000031733,
+    216.96280000469415,
+    222.76910000073258,
+    254.35440000001108,
+    256.88760000048205,
+    190.80020000546938,
+    207.868999998027,
+    186.6102999993018,
+    207.98939999804134,
+    201.45680000132415,
+    191.35860000096727,
+    187.79920000088168,
+    211.40540000487817,
+    248.11760000011418,
+    198.5830000048736,
+    204.59870000195224,
+    187.16459999996005,
+    187.81899999885354,
+    265.4469000044628,
+    185.00550000317162,
+    212.4638999957824,
+    192.9076000014902,
+    211.43039999878965,
+    249.21380000159843,
+    189.0622999999323,
+    198.3023999928264,
+    190.54390000383137,
+    199.98589999886462,
+    262.92169999942416,
+    213.7871000013547,
+    207.79210000182502,
+    202.18149999709567,
+    200.2379999976256,
+    259.8266999993939,
+    210.05479999439558,
+    199.53389999864157,
+    219.37420000176644,
+    193.04259999626083,
+    254.16640000184998,
+    205.47139999689534,
+    195.07719999819528,
+    206.70219999738038,
+    204.98270000098273,
+    243.90239999775076,
+    211.64950000093086,
+    196.51339999836637,
+    215.606800004025,
+    212.39809999678982,
+    240.4653999983566,
+    195.16609999845969,
+    189.54990000202088,
+    194.05969999934314,
+    186.01350000244565,
+    226.18109999893932,
+    202.47209999797633,
+    196.48449999658624,
+    212.4169000016991,
+    197.10469999699853,
+    213.5472999943886,
+    221.68450000026496,
+    195.68140000046697,
+    198.29229999595555,
+    194.50650000362657,
+    204.57200000237208,
+    190.25300000066636,
+    188.1266999989748,
+    207.0047999950475,
+    195.9703999964404,
+    189.07719999697292,
+    251.25600000319537,
+    222.63280000333907,
+    202.25599999685073,
+    206.94080000248505,
+    192.71129999833647,
+    272.8833000001032,
+    197.7982999960659,
+    231.35719999845605,
+    204.7067000021343,
+    188.05860000429675,
+    271.7897999973502,
+    193.1609000021126,
+    213.9446000001044,
+    215.53909999784082,
+    219.95330000208924,
+    259.33100000111153,
+    227.946900005918,
+    187.95330000284594,
+    220.58539999852655,
+    197.22470000124304,
+    267.7045000018552,
+    213.482599996496,
+    199.73200000094948,
+    204.1109999991022,
+    213.44249999674503,
+    247.3634999987553,
+    197.1495000034338,
+    212.9140000033658,
+    220.6891000023461,
+    201.08920000348007,
+    272.06220000516623,
+    200.5931999956374,
+    191.96860000374727,
+    189.96699999843258,
+    190.30609999754233,
+    209.54540000093402,
+    206.85619999858318,
+    206.70899999822723,
+    214.58200000051875,
+    214.52689999568975,
+    233.3098000017344,
+    225.39959999994608,
+    202.62609999917913,
+    187.8008999992744,
+    185.8053000032669,
+    198.33280000602826,
+    110.90350000449689,
+    118.27230000199052,
+    277.0225999993272
+  ],
+  "owner_ap_joined": true,
+  "original_network_restored": true,
+  "temporary_profile_removed": true,
+  "error": "AssertionError('approved_harmless_application_launched')"
+}

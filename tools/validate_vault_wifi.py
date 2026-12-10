@@ -1,4 +1,9 @@
 """Authenticated physical FileVault TCP benchmarks and credential rotation."""
+
+if __name__ == '__main__':
+    from network_policy import block_laptop_wifi_changes
+    block_laptop_wifi_changes()
+
 import hashlib,json,re,subprocess,sys,tempfile,time,socket
 from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]))

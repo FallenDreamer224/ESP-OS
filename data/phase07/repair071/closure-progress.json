@@ -1,0 +1,9 @@
+{
+  "owner_full_grant_confirmation": true,
+  "owner_browser_close_confirmation": "si, se cierra la conexion remota",
+  "browser_close_GUI_observation": "REMOTE CONTROL DISABLED; controller_disconnected; USB CONNECTED Core0.7.1; fresh snapshot after owner response",
+  "instrumented_action_coverage": "73 OK in accept071b; subsequent requested activity not captured after bounded log limit. Do not invent clicks/scroll/count. Fresh compact observer needed.",
+  "guard": "r071guardB/results.json; four actual checks passed",
+  "physical_components": "repair071b-closure2.json; five passed; first closure attempt port busy, retained log; no firmware rebuild/upload",
+  "firmware_unchanged": true
+}

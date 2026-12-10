@@ -1,0 +1,29 @@
+✔ a delayed browser timer cannot admit a reply past the existing two-second deadline (32.5962ms)
+✔ numeric timing correlates exact ACK IDs without subtracting device clocks (1.5799ms)
+✔ later ACK does not fabricate execution for skipped or cancelled identifiers (0.259ms)
+✔ metrics arrays, action waiters and integer report stay bounded (3.0405ms)
+✔ diagnostics never retain action payloads or credentials (0.3111ms)
+✔ release bypasses one slow main reply within the existing two-wait limit (19.2039ms)
+✔ an occupied presence slot keeps release unsent without duplicating it (1.3833ms)
+✔ continuous pointer input has one coalesced unsent movement and stops at release (8.2159ms)
+✔ queued clicks are bounded and never execute after their local deadline (3.4793ms)
+✔ uncertain action failure stops the channel without resending (2.135ms)
+✔ idle controller sends a lightweight heartbeat (0.9721ms)
+✔ an unsent Down followed by Up is cancelled locally (1.037ms)
+✔ release is admitted even when ordinary action slots are full (0.6339ms)
+✔ a slow reply triggers an immediate heartbeat using request-start time (0.5568ms)
+✔ heartbeat travels while an action reply is pending, without resending input (33.8905ms)
+✔ presence waits stay bounded when the reply is delayed (0.8439ms)
+✔ uncertain action timeout closes and never retries (0.4645ms)
+✔ duplicate or out-of-order reply fails closed (0.264ms)
+✔ permissions errors do not duplicate or authorize an action (0.1993ms)
+✔ socket loss rejects outstanding input and never reconnects (0.2445ms)
+✔ missing server replies expire independently of continued sends (2.8126ms)
+ℹ tests 21
+ℹ suites 0
+ℹ pass 21
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 169.4401

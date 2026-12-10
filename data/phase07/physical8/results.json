@@ -1,0 +1,2043 @@
+{
+  "tests": [
+    {
+      "name": "STATUS_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "production07",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "START_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_STATUS_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "default_disabled",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "STOP_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "START_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "STATUS_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "START_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "STATUS_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "NETKEY_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "physical_static_asset_/",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "CSP_and_no_store_/",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "physical_static_asset_/app.js",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "CSP_and_no_store_/app.js",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "physical_static_asset_/style.css",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "CSP_and_no_store_/style.css",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "disabled_before_local_enable",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "foreign_origin_denied",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "existing_TCP_auth_unchanged",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "TCP_cannot_access_host_agent",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_ENABLE_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "pair_pending_requires_local_approval",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "pending_cannot_claim",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_POLL_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "pending_request_visible_over_USB",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_ALLOW_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "approved_controller_claim",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_POLL_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "claim_single_use",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_POLL_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_POLL_E_OWNER",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_POLL_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "wrong_browser_token",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_POLL_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "unsupported_action_denied",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_POLL_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "malformed_delta_denied",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_POLL_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "sequence_replay_denied",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_ENABLE_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "pair_pending_requires_local_approval",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "pending_cannot_claim",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_POLL_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "pending_request_visible_over_USB",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_ALLOW_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "approved_controller_claim",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_POLL_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_POLL_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "fixture_enqueue_0",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_POLL_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "fixture_USB_identity_0",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_ACK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "STATUS_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_POLL_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "fixture_enqueue_1",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_POLL_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "fixture_USB_identity_1",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_ACK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_POLL_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "fixture_enqueue_2",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_POLL_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "fixture_USB_identity_2",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_ACK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_POLL_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "fixture_enqueue_3",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_POLL_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "fixture_USB_identity_3",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_ACK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_POLL_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "fixture_enqueue_4",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_POLL_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "fixture_USB_identity_4",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_ACK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_POLL_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "fixture_enqueue_5",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_POLL_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "fixture_USB_identity_5",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_ACK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_POLL_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "fixture_enqueue_6",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_POLL_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "fixture_USB_identity_6",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_ACK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_POLL_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "fixture_enqueue_7",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_POLL_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "fixture_USB_identity_7",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_ACK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_POLL_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "fixture_enqueue_8",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_POLL_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "fixture_USB_identity_8",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_ACK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_POLL_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "fixture_enqueue_9",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_POLL_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "fixture_USB_identity_9",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_ACK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_POLL_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "fixture_enqueue_10",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_POLL_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "fixture_USB_identity_10",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_ACK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "STATUS_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_POLL_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "fixture_enqueue_11",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_POLL_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "fixture_USB_identity_11",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_ACK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_POLL_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "fixture_enqueue_12",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_POLL_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "fixture_USB_identity_12",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_ACK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_POLL_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "fixture_enqueue_13",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_POLL_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "fixture_USB_identity_13",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_ACK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_POLL_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "fixture_enqueue_14",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_POLL_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "fixture_USB_identity_14",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_ACK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_POLL_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "fixture_enqueue_15",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_POLL_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "fixture_USB_identity_15",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_ACK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_POLL_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "fixture_enqueue_16",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_POLL_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "fixture_USB_identity_16",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_ACK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_POLL_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "fixture_enqueue_17",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_POLL_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "fixture_USB_identity_17",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_ACK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_POLL_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "fixture_enqueue_18",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_POLL_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "fixture_USB_identity_18",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_ACK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_POLL_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "fixture_enqueue_19",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_POLL_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "fixture_USB_identity_19",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_ACK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_POLL_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "fixture_enqueue_20",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_POLL_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "fixture_USB_identity_20",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_ACK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "STATUS_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_POLL_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "fixture_enqueue_21",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_POLL_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "fixture_USB_identity_21",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_ACK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_POLL_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "fixture_enqueue_22",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_POLL_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "fixture_USB_identity_22",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_ACK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_POLL_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "fixture_enqueue_23",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_POLL_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "fixture_USB_identity_23",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_ACK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_POLL_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "fixture_enqueue_24",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_POLL_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "fixture_USB_identity_24",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_ACK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_POLL_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "fixture_enqueue_25",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_POLL_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "fixture_USB_identity_25",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_ACK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_POLL_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "fixture_enqueue_26",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_POLL_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "fixture_USB_identity_26",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_ACK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_POLL_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "fixture_enqueue_27",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_POLL_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "fixture_USB_identity_27",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_ACK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_POLL_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "fixture_enqueue_28",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_POLL_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "fixture_USB_identity_28",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_ACK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_POLL_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "fixture_enqueue_29",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_POLL_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "fixture_USB_identity_29",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_ACK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_POLL_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "fixture_enqueue_30",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_POLL_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "fixture_USB_identity_30",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_ACK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "STATUS_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_POLL_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "fixture_enqueue_31",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_POLL_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "fixture_USB_identity_31",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_ACK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_POLL_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "fixture_enqueue_32",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_POLL_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "fixture_USB_identity_32",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_ACK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_POLL_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "fixture_enqueue_33",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_POLL_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "fixture_USB_identity_33",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_ACK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_POLL_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "fixture_enqueue_34",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_POLL_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "fixture_USB_identity_34",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_ACK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_POLL_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "fixture_enqueue_35",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_POLL_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "fixture_USB_identity_35",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_ACK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_POLL_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "fixture_enqueue_36",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_POLL_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "fixture_USB_identity_36",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_ACK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_POLL_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "fixture_enqueue_37",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_POLL_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "fixture_USB_identity_37",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_ACK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_POLL_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "fixture_enqueue_38",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_POLL_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "fixture_USB_identity_38",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_ACK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_POLL_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "fixture_enqueue_39",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_POLL_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "fixture_USB_identity_39",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_ACK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_POLL_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "fixture_enqueue_40",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_POLL_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "fixture_USB_identity_40",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_ACK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "STATUS_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_POLL_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "fixture_enqueue_41",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_POLL_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "fixture_USB_identity_41",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_ACK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_POLL_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "fixture_enqueue_42",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_POLL_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "fixture_USB_identity_42",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_ACK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_POLL_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "fixture_enqueue_43",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_POLL_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "fixture_USB_identity_43",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_ACK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_POLL_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "fixture_enqueue_44",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_POLL_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "fixture_USB_identity_44",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_ACK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_POLL_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "fixture_enqueue_45",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_POLL_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "fixture_USB_identity_45",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_ACK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_POLL_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "fixture_enqueue_46",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_POLL_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "fixture_USB_identity_46",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_ACK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_POLL_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "fixture_enqueue_47",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_POLL_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "fixture_USB_identity_47",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_ACK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_POLL_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "fixture_enqueue_48",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_POLL_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "fixture_USB_identity_48",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_ACK_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_POLL_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "fixture_enqueue_49",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_POLL_OK",
+      "status": "passed",
+      "detail": null
+    }
+  ],
+  "build": {
+    "boot_app0.bin": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0",
+    "core.ino.bin": "ff541250be78a31f5929490cc5e20e8f0384a35d1f88977a0bd0fc632e04985c",
+    "core.ino.bootloader.bin": "5ec0756f2ef2b3c921799e02d9df74613eb7a3ae37b4c7f668c13390e41433c1",
+    "core.ino.merged.bin": "4807e9f23398fad335b065bed7235090b7f7601a4e7efb122fe55d3cd62de8cf",
+    "core.ino.partitions.bin": "f26d55c34a06f24ed917555cc4608a87f7c2300a6a71e20153d6dd43816e2f18"
+  },
+  "role": "Physical USB/AP HTTP; repeated action execution ACKs are deterministic fixtures, not Windows input",
+  "pairing_ms": [
+    1220.791100000497,
+    1946.825599996373
+  ],
+  "http_ms": [
+    96.71569999773055,
+    92.54889999283478,
+    382.587500003865,
+    617.7022999909241,
+    130.28040000062902,
+    469.3104000034509,
+    143.54209999146406,
+    263.3126999862725,
+    649.9755999975605,
+    124.82710000767838,
+    145.97699999285396,
+    210.60690000012983,
+    369.09759999252856,
+    159.70640000887215,
+    296.84049999923445,
+    1286.7688999976963,
+    239.63260000164155,
+    221.49320000607986,
+    152.16630000213627,
+    136.0502000025008,
+    269.8858000076143,
+    344.60079998825677,
+    261.50150000466965,
+    344.11499999987427,
+    61.62490000133403,
+    130.56209999194834,
+    143.95290000538807,
+    177.1290000033332,
+    343.8365000038175,
+    251.38560000050347,
+    562.4846999999136,
+    142.32140000967775,
+    155.7983999955468,
+    144.9925000051735,
+    137.8163999906974,
+    676.6639999987092,
+    471.8825000018114,
+    432.3158000042895,
+    157.80960000120103,
+    153.82569999201223,
+    248.58210000093095,
+    150.76119999866933,
+    265.97880000190344,
+    45.43009999906644,
+    436.12699999357574,
+    558.9648999884957,
+    978.9031999971485,
+    141.26669999677688,
+    256.4046000043163,
+    135.63639999483712,
+    167.6970000116853,
+    450.1194000040414,
+    552.4210000003222,
+    575.8104000124149,
+    35.63340000982862,
+    554.4015999912517,
+    159.3601999920793,
+    251.9330000068294,
+    139.0689999971073,
+    464.75500000815373,
+    767.4771999882068,
+    353.7016000045696,
+    750.1843999925768,
+    670.2358000038657,
+    135.44520000868943,
+    249.02419999125414,
+    1168.6173000052804
+  ],
+  "delivery_ms": [
+    274.3420999904629,
+    206.1353000026429,
+    190.77449999167584,
+    324.38200000615325,
+    400.6137999967905,
+    315.832499996759,
+    398.15680000174325,
+    116.70450000383426,
+    183.4898999950383,
+    198.13869999779854,
+    230.75149999931455,
+    398.60780000162777,
+    306.8197999964468,
+    616.3142000004882,
+    196.88239999231882,
+    210.58199999970384,
+    198.56150000123307,
+    192.54479999653995,
+    730.6040000112262,
+    527.6610000000801,
+    487.4485999898752,
+    211.37250000901986,
+    208.59670000209007,
+    303.57429999276064,
+    204.77100000425708,
+    320.540600005188,
+    99.54979999747593,
+    492.36989999189973,
+    612.4113999976544,
+    1034.2912000051,
+    195.2694000065094,
+    312.4634999985574,
+    189.40260000817943,
+    222.2602999972878,
+    504.53400000697,
+    606.6919000004418,
+    629.9096000002464,
+    89.5435999991605,
+    609.303600009298,
+    213.92300000297837,
+    307.69770000188146,
+    193.70669999625534,
+    521.2885999935679,
+    822.9132999986177,
+    407.61169999314006,
+    806.0414999927161,
+    724.0921999909915,
+    190.63110000570305,
+    303.34929999662563
+  ],
+  "end_to_end_ms": [
+    289.24199999892153,
+    221.06779999739956,
+    204.79319999867585,
+    339.12070000951644,
+    415.4303999966942,
+    330.52809999207966,
+    413.12769999785814,
+    131.82389999565203,
+    198.33519999519922,
+    212.29189999576192,
+    245.11030000576284,
+    413.88340000412427,
+    321.05549999687355,
+    630.7417000061832,
+    213.65760000480805,
+    224.89310000673868,
+    212.76249999937136,
+    207.11400000436697,
+    745.0234000134515,
+    542.0278999954462,
+    501.92369999422226,
+    226.16080001171213,
+    223.23129999858793,
+    318.07939999271184,
+    219.07810000993777,
+    334.86630000697915,
+    114.0092999994522,
+    506.8485999945551,
+    627.7795000059996,
+    1048.6017000075663,
+    210.02230000158306,
+    326.50209999701474,
+    204.46639999863692,
+    237.48820000037085,
+    519.2626000061864,
+    621.0321999969892,
+    646.9271999958437,
+    103.9840000012191,
+    626.4720000035595,
+    228.0363000027137,
+    322.11190000816714,
+    207.73529999132734,
+    535.542900004657,
+    837.1752999955788,
+    421.7979999957606,
+    822.7631999907317,
+    738.7274999928195,
+    207.8998000069987,
+    317.79879999521654
+  ],
+  "fixture_heartbeat_polls": 24,
+  "fixture_heartbeat_errors": [],
+  "initial": {
+    "firmware": "0.7.0",
+    "protocol": 1,
+    "uptime_ms": 261279,
+    "boots": 95,
+    "cpu_mhz": 240,
+    "cores": 2,
+    "model": "ESP32-D0WD-V3",
+    "revision": 301,
+    "heap": 260184,
+    "minimum": 197532,
+    "largest": 110580,
+    "heap_total": 331508,
+    "heap_integrity": true,
+    "flash": 4194304,
+    "fs_total": 262144,
+    "fs_used": 147456,
+    "fs_ready": true,
+    "safe_mode": false,
+    "watchdog": true,
+    "reset_reason": 1,
+    "tasks": 10,
+    "loop_stack_highwater": 4464,
+    "wifi": false,
+    "bluetooth": false,
+    "owners": 24,
+    "event_pending": 0,
+    "label": "Phase02Persist",
+    "floor": 65536,
+    "block": 32768
+  },
+  "idle_remote": {
+    "enabled": false,
+    "active": false,
+    "pending": 0,
+    "session": 0,
+    "permissions": 0,
+    "host_online": false,
+    "controller_online": false,
+    "queued": 0,
+    "capacity": 8,
+    "queue_bytes": 1752,
+    "accepted": 0,
+    "aggregated": 0,
+    "dropped": 0,
+    "acked": 0,
+    "last_ack": 0,
+    "reason": "disabled",
+    "heap": 248912,
+    "minimum": 197532,
+    "largest": 110580,
+    "stack": 3512,
+    "grant_remaining_ms": 0,
+    "controller_age_ms": 261412,
+    "host_age_ms": 261412
+  },
+  "wifi_only": {
+    "firmware": "0.7.0",
+    "protocol": 1,
+    "uptime_ms": 261684,
+    "boots": 95,
+    "cpu_mhz": 240,
+    "cores": 2,
+    "model": "ESP32-D0WD-V3",
+    "revision": 301,
+    "heap": 222740,
+    "minimum": 197532,
+    "largest": 110580,
+    "heap_total": 331508,
+    "heap_integrity": true,
+    "flash": 4194304,
+    "fs_total": 262144,
+    "fs_used": 147456,
+    "fs_ready": true,
+    "safe_mode": false,
+    "watchdog": true,
+    "reset_reason": 1,
+    "tasks": 11,
+    "loop_stack_highwater": 4464,
+    "wifi": true,
+    "bluetooth": false,
+    "owners": 58,
+    "event_pending": 0,
+    "label": "Phase02Persist",
+    "floor": 65536,
+    "block": 32768
+  },
+  "wifi_remote": {
+    "firmware": "0.7.0",
+    "protocol": 1,
+    "uptime_ms": 261794,
+    "boots": 95,
+    "cpu_mhz": 240,
+    "cores": 2,
+    "model": "ESP32-D0WD-V3",
+    "revision": 301,
+    "heap": 211168,
+    "minimum": 197532,
+    "largest": 110580,
+    "heap_total": 331508,
+    "heap_integrity": true,
+    "flash": 4194304,
+    "fs_total": 262144,
+    "fs_used": 147456,
+    "fs_ready": true,
+    "safe_mode": false,
+    "watchdog": true,
+    "reset_reason": 1,
+    "tasks": 12,
+    "loop_stack_highwater": 4464,
+    "wifi": true,
+    "bluetooth": false,
+    "owners": 2106,
+    "event_pending": 0,
+    "label": "Phase02Persist",
+    "floor": 65536,
+    "block": 32768
+  },
+  "scan_request_code": 0,
+  "join_wait_seconds": 0.6535447999922326,
+  "post_join_settle_seconds": 8,
+  "owner_ap_joined": true,
+  "last_remote": {
+    "enabled": true,
+    "active": true,
+    "pending": 0,
+    "session": 1374026362,
+    "permissions": 63,
+    "host_online": true,
+    "controller_online": true,
+    "queued": 0,
+    "capacity": 8,
+    "queue_bytes": 1752,
+    "accepted": 0,
+    "aggregated": 0,
+    "dropped": 0,
+    "acked": 0,
+    "last_ack": 0,
+    "reason": "approved",
+    "heap": 203832,
+    "minimum": 180140,
+    "largest": 110580,
+    "stack": 3464,
+    "grant_remaining_ms": 297566,
+    "controller_age_ms": 140,
+    "host_age_ms": 23
+  },
+  "samples": [
+    {
+      "firmware": "0.7.0",
+      "protocol": 1,
+      "uptime_ms": 283172,
+      "boots": 95,
+      "cpu_mhz": 240,
+      "cores": 2,
+      "model": "ESP32-D0WD-V3",
+      "revision": 301,
+      "heap": 200548,
+      "minimum": 180140,
+      "largest": 110580,
+      "heap_total": 331508,
+      "heap_integrity": true,
+      "flash": 4194304,
+      "fs_total": 262144,
+      "fs_used": 147456,
+      "fs_ready": true,
+      "safe_mode": false,
+      "watchdog": true,
+      "reset_reason": 1,
+      "tasks": 12,
+      "loop_stack_highwater": 4464,
+      "wifi": true,
+      "bluetooth": false,
+      "owners": 2106,
+      "event_pending": 0,
+      "label": "Phase02Persist",
+      "floor": 65536,
+      "block": 32768
+    },
+    {
+      "firmware": "0.7.0",
+      "protocol": 1,
+      "uptime_ms": 286857,
+      "boots": 95,
+      "cpu_mhz": 240,
+      "cores": 2,
+      "model": "ESP32-D0WD-V3",
+      "revision": 301,
+      "heap": 202196,
+      "minimum": 180140,
+      "largest": 110580,
+      "heap_total": 331508,
+      "heap_integrity": true,
+      "flash": 4194304,
+      "fs_total": 262144,
+      "fs_used": 147456,
+      "fs_ready": true,
+      "safe_mode": false,
+      "watchdog": true,
+      "reset_reason": 1,
+      "tasks": 12,
+      "loop_stack_highwater": 4464,
+      "wifi": true,
+      "bluetooth": false,
+      "owners": 2106,
+      "event_pending": 0,
+      "label": "Phase02Persist",
+      "floor": 65536,
+      "block": 32768
+    },
+    {
+      "firmware": "0.7.0",
+      "protocol": 1,
+      "uptime_ms": 291855,
+      "boots": 95,
+      "cpu_mhz": 240,
+      "cores": 2,
+      "model": "ESP32-D0WD-V3",
+      "revision": 301,
+      "heap": 203832,
+      "minimum": 180140,
+      "largest": 110580,
+      "heap_total": 331508,
+      "heap_integrity": true,
+      "flash": 4194304,
+      "fs_total": 262144,
+      "fs_used": 147456,
+      "fs_ready": true,
+      "safe_mode": false,
+      "watchdog": true,
+      "reset_reason": 1,
+      "tasks": 12,
+      "loop_stack_highwater": 4464,
+      "wifi": true,
+      "bluetooth": false,
+      "owners": 2106,
+      "event_pending": 0,
+      "label": "Phase02Persist",
+      "floor": 65536,
+      "block": 32768
+    },
+    {
+      "firmware": "0.7.0",
+      "protocol": 1,
+      "uptime_ms": 296675,
+      "boots": 95,
+      "cpu_mhz": 240,
+      "cores": 2,
+      "model": "ESP32-D0WD-V3",
+      "revision": 301,
+      "heap": 200548,
+      "minimum": 180140,
+      "largest": 110580,
+      "heap_total": 331508,
+      "heap_integrity": true,
+      "flash": 4194304,
+      "fs_total": 262144,
+      "fs_used": 147456,
+      "fs_ready": true,
+      "safe_mode": false,
+      "watchdog": true,
+      "reset_reason": 1,
+      "tasks": 12,
+      "loop_stack_highwater": 4464,
+      "wifi": true,
+      "bluetooth": false,
+      "owners": 2106,
+      "event_pending": 0,
+      "label": "Phase02Persist",
+      "floor": 65536,
+      "block": 32768
+    },
+    {
+      "firmware": "0.7.0",
+      "protocol": 1,
+      "uptime_ms": 301502,
+      "boots": 95,
+      "cpu_mhz": 240,
+      "cores": 2,
+      "model": "ESP32-D0WD-V3",
+      "revision": 301,
+      "heap": 200548,
+      "minimum": 180140,
+      "largest": 110580,
+      "heap_total": 331508,
+      "heap_integrity": true,
+      "flash": 4194304,
+      "fs_total": 262144,
+      "fs_used": 147456,
+      "fs_ready": true,
+      "safe_mode": false,
+      "watchdog": true,
+      "reset_reason": 1,
+      "tasks": 12,
+      "loop_stack_highwater": 4464,
+      "wifi": true,
+      "bluetooth": false,
+      "owners": 2106,
+      "event_pending": 0,
+      "label": "Phase02Persist",
+      "floor": 65536,
+      "block": 32768
+    }
+  ],
+  "original_network_restored": true,
+  "restore_wait_seconds": 0.5355262999946717,
+  "temporary_profile_removed": true,
+  "error": "TypeError(\"'NoneType' object is not subscriptable\")",
+  "failure_remote": {
+    "enabled": false,
+    "active": false,
+    "pending": 0,
+    "session": 0,
+    "permissions": 63,
+    "host_online": false,
+    "controller_online": false,
+    "queued": 0,
+    "capacity": 8,
+    "queue_bytes": 1752,
+    "accepted": 50,
+    "aggregated": 0,
+    "dropped": 0,
+    "acked": 49,
+    "last_ack": 49,
+    "reason": "queued_action_expired",
+    "heap": 206456,
+    "minimum": 180140,
+    "largest": 110580,
+    "stack": 3464,
+    "grant_remaining_ms": 0,
+    "controller_age_ms": 2195,
+    "host_age_ms": 2285
+  },
+  "failure_http": {
+    "accepted": 5,
+    "idle_expired": 2,
+    "partial_expired": 0,
+    "requests": 100,
+    "rejected": 1,
+    "send_failed": 0,
+    "last_wait_ms": 295,
+    "last_handler_us": 3036,
+    "max_handler_us": 5506,
+    "last_status": 200,
+    "last_endpoint": 8,
+    "sockets": 1,
+    "max_sockets": 3,
+    "socket_limit": 4
+  }
+}

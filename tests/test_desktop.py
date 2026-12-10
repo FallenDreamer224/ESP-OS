@@ -1,11 +1,13 @@
 """Widget contract tests with a labelled test worker; physical UI tested separately."""
 from PySide6.QtCore import QObject,Signal
+import threading
 from desktop.main import Window
 
 class TestWorker(QObject):
     __test__=False
+    firmware_progress=Signal(str);firmware_done=Signal(dict)
     connection=Signal(bool,str);status=Signal(dict);applications=Signal(list);logs=Signal(list);response=Signal(str,dict);error=Signal(str);inventory=Signal(list)
-    def __init__(self):super().__init__();self.commands=[]
+    def __init__(self):super().__init__();self.commands=[];self.firmware_cancel=threading.Event()
     def submit(self,command):self.commands.append(command)
     def start(self):pass
     def shutdown(self):pass

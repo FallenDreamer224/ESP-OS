@@ -1,0 +1,347 @@
+{
+  "tests": [
+    {
+      "name": "STATUS_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "production07",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "START_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_STATUS_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "default_disabled",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "STOP_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "START_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "STATUS_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "START_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "STATUS_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "NETKEY_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "physical_static_asset_/",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "CSP_and_no_store_/",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "physical_static_asset_/app.js",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "CSP_and_no_store_/app.js",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "physical_static_asset_/style.css",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "CSP_and_no_store_/style.css",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "disabled_before_local_enable",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "foreign_origin_denied",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "existing_TCP_auth_unchanged",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "TCP_cannot_access_host_agent",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_ENABLE_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "pair_pending_requires_local_approval",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "pending_cannot_claim",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_POLL_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "pending_request_visible_over_USB",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_ALLOW_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "approved_controller_claim",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "claim_single_use",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_POLL_E_OWNER",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "RP_POLL_OK",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "wrong_browser_token",
+      "status": "failed",
+      "detail": null
+    }
+  ],
+  "build": {
+    "boot_app0.bin": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0",
+    "core.ino.bin": "8c0c8166e5449b1e1a1a47a9ed830fa34f304448f0777b4091300318e71974d5",
+    "core.ino.bootloader.bin": "5ec0756f2ef2b3c921799e02d9df74613eb7a3ae37b4c7f668c13390e41433c1",
+    "core.ino.merged.bin": "6bcde531da8db2e983f1287ea4a628935166035ce0d71527a6c41f875ec15f26",
+    "core.ino.partitions.bin": "f26d55c34a06f24ed917555cc4608a87f7c2300a6a71e20153d6dd43816e2f18"
+  },
+  "role": "Physical USB/AP HTTP; repeated action execution ACKs are deterministic fixtures, not Windows input",
+  "pairing_ms": [
+    1439.0992999979062
+  ],
+  "http_ms": [
+    822.0169999985956,
+    298.2431999989785,
+    494.12600000505336,
+    214.26860000065062,
+    637.785700004315,
+    915.4141000035452,
+    255.54040000133682
+  ],
+  "delivery_ms": [],
+  "end_to_end_ms": [],
+  "initial": {
+    "firmware": "0.7.0",
+    "protocol": 1,
+    "uptime_ms": 593900,
+    "boots": 94,
+    "cpu_mhz": 240,
+    "cores": 2,
+    "model": "ESP32-D0WD-V3",
+    "revision": 301,
+    "heap": 260652,
+    "minimum": 169316,
+    "largest": 110580,
+    "heap_total": 331532,
+    "heap_integrity": true,
+    "flash": 4194304,
+    "fs_total": 262144,
+    "fs_used": 147456,
+    "fs_ready": true,
+    "safe_mode": false,
+    "watchdog": true,
+    "reset_reason": 1,
+    "tasks": 10,
+    "loop_stack_highwater": 4796,
+    "wifi": false,
+    "bluetooth": false,
+    "owners": 24,
+    "event_pending": 0,
+    "label": "Phase02Persist",
+    "floor": 65536,
+    "block": 32768
+  },
+  "idle_remote": {
+    "enabled": false,
+    "active": false,
+    "pending": 0,
+    "session": 0,
+    "permissions": 0,
+    "host_online": false,
+    "controller_online": false,
+    "queued": 0,
+    "capacity": 8,
+    "queue_bytes": 1752,
+    "accepted": 0,
+    "aggregated": 0,
+    "dropped": 0,
+    "acked": 0,
+    "last_ack": 0,
+    "reason": "disabled",
+    "heap": 249380,
+    "minimum": 169316,
+    "largest": 110580,
+    "stack": 3504
+  },
+  "wifi_only": {
+    "firmware": "0.7.0",
+    "protocol": 1,
+    "uptime_ms": 594352,
+    "boots": 94,
+    "cpu_mhz": 240,
+    "cores": 2,
+    "model": "ESP32-D0WD-V3",
+    "revision": 301,
+    "heap": 223204,
+    "minimum": 169316,
+    "largest": 110580,
+    "heap_total": 331532,
+    "heap_integrity": true,
+    "flash": 4194304,
+    "fs_total": 262144,
+    "fs_used": 147456,
+    "fs_ready": true,
+    "safe_mode": false,
+    "watchdog": true,
+    "reset_reason": 1,
+    "tasks": 11,
+    "loop_stack_highwater": 4796,
+    "wifi": true,
+    "bluetooth": false,
+    "owners": 58,
+    "event_pending": 0,
+    "label": "Phase02Persist",
+    "floor": 65536,
+    "block": 32768
+  },
+  "wifi_remote": {
+    "firmware": "0.7.0",
+    "protocol": 1,
+    "uptime_ms": 594516,
+    "boots": 94,
+    "cpu_mhz": 240,
+    "cores": 2,
+    "model": "ESP32-D0WD-V3",
+    "revision": 301,
+    "heap": 211632,
+    "minimum": 169316,
+    "largest": 110580,
+    "heap_total": 331532,
+    "heap_integrity": true,
+    "flash": 4194304,
+    "fs_total": 262144,
+    "fs_used": 147456,
+    "fs_ready": true,
+    "safe_mode": false,
+    "watchdog": true,
+    "reset_reason": 1,
+    "tasks": 12,
+    "loop_stack_highwater": 4796,
+    "wifi": true,
+    "bluetooth": false,
+    "owners": 2106,
+    "event_pending": 0,
+    "label": "Phase02Persist",
+    "floor": 65536,
+    "block": 32768
+  },
+  "scan_request_code": 0,
+  "join_wait_seconds": 3.452232700001332,
+  "post_join_settle_seconds": 8,
+  "owner_ap_joined": true,
+  "original_network_restored": true,
+  "restore_wait_seconds": 0.5306562000041595,
+  "temporary_profile_removed": true,
+  "error": "AssertionError('wrong_browser_token')",
+  "failure_remote": {
+    "enabled": false,
+    "active": false,
+    "pending": 0,
+    "session": 0,
+    "permissions": 63,
+    "host_online": false,
+    "controller_online": false,
+    "queued": 0,
+    "capacity": 8,
+    "queue_bytes": 1752,
+    "accepted": 0,
+    "aggregated": 0,
+    "dropped": 0,
+    "acked": 0,
+    "last_ack": 0,
+    "reason": "host_heartbeat_expired",
+    "heap": 206876,
+    "minimum": 167988,
+    "largest": 110580,
+    "stack": 3452
+  },
+  "failure_http": {
+    "accepted": 8,
+    "idle_expired": 3,
+    "partial_expired": 0,
+    "requests": 55,
+    "rejected": 2,
+    "send_failed": 0,
+    "last_wait_ms": 916,
+    "last_handler_us": 2749,
+    "max_handler_us": 115200,
+    "last_status": 200,
+    "last_endpoint": 8,
+    "sockets": 1,
+    "max_sockets": 3,
+    "socket_limit": 4
+  }
+}

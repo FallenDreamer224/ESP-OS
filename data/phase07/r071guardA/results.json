@@ -1,0 +1,5 @@
+{
+  "role": "Actual Windows Shift and visible release-only guard after abrupt fixture host exit",
+  "tests": [],
+  "error": "JSONDecodeError('Expecting value: line 1 column 1 (char 0)')"
+}

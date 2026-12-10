@@ -1,4 +1,9 @@
 """Physical authenticated Wi-Fi protocol check; restores the saved PC network."""
+
+if __name__ == '__main__':
+    from network_policy import block_laptop_wifi_changes
+    block_laptop_wifi_changes()
+
 import json
 from pathlib import Path
 import re
