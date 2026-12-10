@@ -1,0 +1,9 @@
+{
+  "product": "ESP OS",
+  "version": "1.0.0",
+  "channel": "release candidate",
+  "firmware": "repair071b0.7.1",
+  "validation": "Pending final packaged and Remote PC acceptance",
+  "release": "1.0.0-rc.1",
+  "final_acceptance": false
+}

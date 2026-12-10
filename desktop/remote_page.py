@@ -8,7 +8,8 @@ from PySide6.QtCore import QFileInfo
 from .remote_agent import HostAgent
 from .remote_actions import ActionError
 from .remote_windows import windows,executable
-ROOT=Path(__file__).resolve().parents[1];LOCAL=ROOT/'userdata/remote-pc/apps.json'
+from .runtime import data_root
+ROOT=data_root();LOCAL=ROOT/'userdata/remote-pc/apps.json'
 class Sandbox(QDialog):
  def __init__(self):
   super().__init__();self.setWindowTitle('ESP OS · Approved Remote PC input test window');self.resize(740,500);layout=QVBoxLayout(self);layout.addWidget(QLabel('ISOLATED TEST WINDOW — no private documents. Only this window is approved for test input.'));self.edit=QPlainTextEdit();self.edit.setPlaceholderText('Remote fixture text appears here');layout.addWidget(self.edit);self.counts={};self.edit.installEventFilter(self);self.edit.viewport().installEventFilter(self);self.label=QLabel('No test events yet');layout.addWidget(self.label);self.count_timer=QTimer(self);self.count_timer.timeout.connect(self.render_counts);self.count_timer.start(100)

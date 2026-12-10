@@ -8,7 +8,8 @@ from .comfy_bridge import Comfy,Journal,ComfyError
 from .image_jobs import Coordinator
 from .protocol import ProtocolError
 from .studio_widgets import PixelCanvas
-ROOT=Path(__file__).resolve().parents[1];LOCAL=ROOT/'userdata/image-ai/studio'
+from .runtime import data_root
+ROOT=data_root();LOCAL=ROOT/'userdata/image-ai/studio'
 
 class ImageTask(QThread):
  device_request=Signal(object);result=Signal(object);failed=Signal(str);progress=Signal(dict)

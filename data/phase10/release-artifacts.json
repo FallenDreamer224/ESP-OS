@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "release": "1.0.0-rc.1",
+  "channel": "release candidate",
+  "final_acceptance": false,
+  "source_ref": "v1.0.0-rc.1",
+  "base_commit": "de794aa",
+  "firmware": "repair071b0.7.1",
+  "artifacts": [
+    {
+      "file": "ESP-OS-1.0.0-rc.1-Portable.zip",
+      "size": 92781060,
+      "sha256": "5fdaee9edbb73cd08bc791deef8362980614ed7d6fa1abb570567f0ab4bf6eea"
+    },
+    {
+      "file": "ESP-OS-1.0.0-rc.1-Setup.exe",
+      "size": 62465117,
+      "sha256": "ff3420512d37cc598c9027dd2fcd2eaa71d99c5ad0294f4c33023b56e71fad8f"
+    },
+    {
+      "file": "ESP-OS-1.0.0-rc.1-Source.zip",
+      "size": 1541264,
+      "sha256": "8d4f14f2237c8a221f29a62fb79588a2e870daaac12227a812c23f5d462e60d6"
+    },
+    {
+      "file": "ESP-OS-repair071b-0.7.1-Recovery.zip",
+      "size": 776011,
+      "sha256": "b00d4b0dda0a304118729b12cdfa62bfe3b3a2d97bca7ea2eb1950d0a1a4b235"
+    }
+  ],
+  "executables": [
+    {
+      "file": "ESP OS.exe",
+      "sha256": "0a7902dafb68ad27b0cbe0315bf8150107b6f6dcb6355f7cb9b1dbc92ad28c68"
+    },
+    {
+      "file": "tools/ESP OS Tools.exe",
+      "sha256": "edaf0e0565bba97b9c74e9aca173a68a2cc74dfed514f868fbf9366c7a64bd72"
+    }
+  ],
+  "validation": "Available packaged compact checks passed; physical RemotePC acceptance remains blocked. No final Phase0.7/0.7.1 closure."
+}

@@ -1,0 +1,86 @@
+{
+  "scope": "Actual packaged Firmware Hub five-region private read+esptool verify; hashes of public components derived from freshly read physical bytes. No raw private backup, path, credential or private digest is exported.",
+  "tests": [
+    {
+      "name": "verified_private_app0.bin",
+      "status": "passed",
+      "size": 1900544
+    },
+    {
+      "name": "verified_private_nvs.bin",
+      "status": "passed",
+      "size": 20480
+    },
+    {
+      "name": "verified_private_littlefs.bin",
+      "status": "passed",
+      "size": 262144
+    },
+    {
+      "name": "verified_private_boot.bin",
+      "status": "passed",
+      "size": 32768
+    },
+    {
+      "name": "verified_private_ota.bin",
+      "status": "passed",
+      "size": 8192
+    },
+    {
+      "name": "current_physical_core.ino.bin",
+      "status": "passed"
+    },
+    {
+      "name": "current_physical_core.ino.bootloader.bin",
+      "status": "passed"
+    },
+    {
+      "name": "current_physical_core.ino.partitions.bin",
+      "status": "passed"
+    },
+    {
+      "name": "current_physical_boot_app0.bin",
+      "status": "passed"
+    },
+    {
+      "name": "NVS_user_configuration_credentials_preserved",
+      "status": "passed"
+    }
+  ],
+  "components": [
+    {
+      "name": "core.ino.bin",
+      "offset": 65536,
+      "bytes": 1155904,
+      "sha256": "1cee54a5e754522232bc8c94ab619b7262125a138041fc9858a3eb35fcfa2705"
+    },
+    {
+      "name": "core.ino.bootloader.bin",
+      "offset": 4096,
+      "bytes": 23584,
+      "sha256": "5ec0756f2ef2b3c921799e02d9df74613eb7a3ae37b4c7f668c13390e41433c1"
+    },
+    {
+      "name": "core.ino.partitions.bin",
+      "offset": 32768,
+      "bytes": 3072,
+      "sha256": "f26d55c34a06f24ed917555cc4608a87f7c2300a6a71e20153d6dd43816e2f18"
+    },
+    {
+      "name": "boot_app0.bin",
+      "offset": 57344,
+      "bytes": 8192,
+      "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0"
+    }
+  ],
+  "NVS_comparison": {
+    "before_entries": 27,
+    "after_entries": 27,
+    "changed_entries": 1,
+    "user_entries_equal": true,
+    "boot_metadata_changed": [
+      "boots"
+    ]
+  },
+  "private_backup_bytes": 2224128
+}

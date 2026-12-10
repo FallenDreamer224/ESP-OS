@@ -1,0 +1,26 @@
+{
+  "scope": "Actual final installer update of the owner-completed, inactive, marked per-user installation. No Flash operations. Private hashes never exported.",
+  "tests": [
+    {
+      "name": "final_installer_update_exit_zero",
+      "status": "passed"
+    },
+    {
+      "name": "all_installed_payload_hashes",
+      "status": "passed"
+    },
+    {
+      "name": "private_profiles_and_backups_preserved",
+      "status": "passed"
+    },
+    {
+      "name": "nonempty_unknown_directory_refused",
+      "status": "passed"
+    },
+    {
+      "name": "refusal_preserved_owner_registration",
+      "status": "passed"
+    }
+  ],
+  "preserved_private_files": 14
+}

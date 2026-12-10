@@ -1,0 +1,331 @@
+{
+  "mode": "actual frozen device components",
+  "tests": [
+    {
+      "name": "actual_ESP32_healthy",
+      "status": "passed"
+    },
+    {
+      "name": "no_existing_creative_runtimes",
+      "status": "passed"
+    },
+    {
+      "name": "unused_fixture",
+      "status": "passed"
+    },
+    {
+      "name": "FileVault_upload_download_integrity",
+      "status": "passed"
+    },
+    {
+      "name": "NeuralLab_physical_inference",
+      "status": "passed"
+    },
+    {
+      "name": "BioSim_FileVault_roundtrip",
+      "status": "passed"
+    },
+    {
+      "name": "BioSim_neural_mode",
+      "status": "passed"
+    },
+    {
+      "name": "PixelForge_embedded_generation_and_PNG",
+      "status": "passed"
+    },
+    {
+      "name": "ImageAI_embedded_service",
+      "status": "passed"
+    },
+    {
+      "name": "resource_reserves",
+      "status": "passed"
+    },
+    {
+      "name": "all_existing_files_preserved",
+      "status": "passed"
+    },
+    {
+      "name": "no_remote_fixture_left",
+      "status": "passed"
+    }
+  ],
+  "hello": {
+    "firmware": "0.7.1",
+    "protocol": 1,
+    "max_request": 192,
+    "max_response": 4096,
+    "capabilities": [
+      "apps",
+      "telemetry",
+      "logs",
+      "settings",
+      "filesystem_check",
+      "wifi_auth",
+      "safe_mode",
+      "filevault",
+      "chunk64",
+      "net_rotation",
+      "biosim",
+      "pixelforge",
+      "asset1536",
+      "neural_lab",
+      "nn05",
+      "image_ai",
+      "remote_pc",
+      "remote_tick",
+      "remote_stream",
+      "remote_diag"
+    ]
+  },
+  "initial": {
+    "firmware": "0.7.1",
+    "protocol": 1,
+    "uptime_ms": 4145508,
+    "boots": 126,
+    "cpu_mhz": 240,
+    "cores": 2,
+    "model": "ESP32-D0WD-V3",
+    "revision": 301,
+    "heap": 280308,
+    "minimum": 250620,
+    "largest": 110580,
+    "heap_total": 331180,
+    "heap_integrity": true,
+    "flash": 4194304,
+    "fs_total": 262144,
+    "fs_used": 155648,
+    "fs_ready": true,
+    "safe_mode": false,
+    "watchdog": true,
+    "reset_reason": 1,
+    "tasks": 7,
+    "loop_stack_highwater": 4796,
+    "wifi": false,
+    "bluetooth": false,
+    "owners": 24,
+    "event_pending": 0,
+    "label": "Phase02Persist",
+    "floor": 65536,
+    "block": 32768
+  },
+  "preserved_files": 16,
+  "inference": {
+    "origin": "ESP32",
+    "model": {
+      "version": 1,
+      "name": "ReleaseFixture",
+      "topology": [
+        2,
+        2
+      ],
+      "activations": [
+        "linear"
+      ],
+      "parameters": 6,
+      "macs": 4,
+      "mode": "FP32"
+    },
+    "inputs": [
+      0.25,
+      0.75
+    ],
+    "output": [
+      0.25,
+      0.75
+    ],
+    "trace": [
+      [
+        0.25,
+        0.75
+      ]
+    ],
+    "reference_trace": [
+      [
+        0.25,
+        0.75
+      ]
+    ],
+    "raw_max_difference": 0.0,
+    "exact": true,
+    "comparison_passed": true,
+    "status": {
+      "loaded": true,
+      "name": "ReleaseFixture",
+      "format": 1,
+      "mode": 0,
+      "inputs": 2,
+      "outputs": 2,
+      "layers": 1,
+      "parameters": 6,
+      "model_bytes": 140,
+      "arena_bytes": 172,
+      "crc": 1773188995,
+      "busy": false,
+      "ready": true,
+      "cancelled": false,
+      "error": "OK",
+      "job": 1,
+      "requested": 3,
+      "completed": 3,
+      "total_inferences": 3,
+      "input_offset": 2,
+      "last_us": 7,
+      "median_us": 7,
+      "worst_us": 115,
+      "total_us": 129,
+      "input_clipped": 0,
+      "argmax": 1,
+      "heap": 274904,
+      "minimum": 250620,
+      "largest": 110580,
+      "stack": 3356,
+      "core": 0
+    },
+    "seconds": 0.11315160000231117,
+    "transfer_seconds": 0.025550000005750917,
+    "requested_inferences": 3
+  },
+  "neural_bio": {
+    "width": 16,
+    "capacity": 32,
+    "population": 8,
+    "tick": 2,
+    "births": 0,
+    "deaths": 0,
+    "mutations": 0,
+    "extinctions": 0,
+    "generation": 0,
+    "energy_sum": 1653,
+    "age_sum": 16,
+    "resources": 2044,
+    "running": false,
+    "pending": 0,
+    "rate": 20,
+    "seed": 1,
+    "environment": 0,
+    "mutation_permille": 60,
+    "regeneration": 8,
+    "initial_food": 8,
+    "hazards": 4,
+    "initial_population": 8,
+    "tps_milli": 0,
+    "tick_us": 54,
+    "median_us": 154,
+    "worst_us": 154,
+    "execution_us": 208,
+    "arena_bytes": 3104,
+    "heap": 266756,
+    "largest": 110580,
+    "stack": 3412,
+    "core": 0,
+    "epoch": 5,
+    "crc": 2802395303,
+    "metabolism": [
+      2,
+      1,
+      3,
+      2
+    ],
+    "genomes": [
+      1,
+      2,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "neural": true,
+    "policy_evaluations": 8,
+    "gene_mutations": 0,
+    "genome_bytes": 56,
+    "policy_architecture": "8-4-4 Q5 INT8"
+  },
+  "image_ai_status": {
+    "epoch": 3607931471,
+    "online": false,
+    "capacity": 4,
+    "queue_bytes": 756,
+    "heap": 254272,
+    "minimum": 250620,
+    "largest": 110580,
+    "stack": 3460,
+    "jobs": []
+  },
+  "comfy": {
+    "status": "blocked",
+    "reason": "ConnectionError: backend request failed; no automatic resend"
+  },
+  "coexistence": {
+    "firmware": "0.7.1",
+    "protocol": 1,
+    "uptime_ms": 4154452,
+    "boots": 126,
+    "cpu_mhz": 240,
+    "cores": 2,
+    "model": "ESP32-D0WD-V3",
+    "revision": 301,
+    "heap": 254272,
+    "minimum": 250620,
+    "largest": 110580,
+    "heap_total": 331180,
+    "heap_integrity": true,
+    "flash": 4194304,
+    "fs_total": 262144,
+    "fs_used": 167936,
+    "fs_ready": true,
+    "safe_mode": false,
+    "watchdog": true,
+    "reset_reason": 1,
+    "tasks": 11,
+    "loop_stack_highwater": 2364,
+    "wifi": false,
+    "bluetooth": false,
+    "owners": 2008,
+    "event_pending": 0,
+    "label": "Phase02Persist",
+    "floor": 65536,
+    "block": 32768
+  },
+  "final": {
+    "firmware": "0.7.1",
+    "protocol": 1,
+    "uptime_ms": 4158558,
+    "boots": 126,
+    "cpu_mhz": 240,
+    "cores": 2,
+    "model": "ESP32-D0WD-V3",
+    "revision": 301,
+    "heap": 279984,
+    "minimum": 247264,
+    "largest": 110580,
+    "heap_total": 331180,
+    "heap_integrity": true,
+    "flash": 4194304,
+    "fs_total": 262144,
+    "fs_used": 155648,
+    "fs_ready": true,
+    "safe_mode": false,
+    "watchdog": true,
+    "reset_reason": 1,
+    "tasks": 7,
+    "loop_stack_highwater": 2364,
+    "wifi": false,
+    "bluetooth": false,
+    "owners": 24,
+    "event_pending": 0,
+    "label": "Phase02Persist",
+    "floor": 65536,
+    "block": 32768
+  }
+}

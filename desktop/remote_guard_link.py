@@ -2,11 +2,12 @@
 import os,subprocess,threading,time
 from pathlib import Path
 from .remote_actions import ActionError
-ROOT=Path(__file__).resolve().parents[1]
+from .runtime import asset_root,helper_command
+ROOT=asset_root()
 class ReleaseGuard:
  def __init__(self):self.process=None;self.ready=threading.Event();self.ack=threading.Event();self.expected=0;self.channel={'expected':0,'ack':self.ack};self.write_lock=threading.Lock();self.stop_event=threading.Event();self.started=0
  def start(self):
-  self.stop();self.ready=threading.Event();self.ack=threading.Event();self.stop_event=threading.Event();self.started=time.monotonic();self.channel={'expected':0,'ack':self.ack};channel=self.channel;self.process=subprocess.Popen([str(ROOT/'.venv/Scripts/python.exe'),'-m','desktop.remote_guardian',str(os.getpid())],cwd=ROOT,stdin=subprocess.PIPE,stdout=subprocess.PIPE,stderr=subprocess.DEVNULL,text=True,bufsize=1,creationflags=subprocess.CREATE_NO_WINDOW);process=self.process;stop=self.stop_event;ready=self.ready
+  self.stop();self.ready=threading.Event();self.ack=threading.Event();self.stop_event=threading.Event();self.started=time.monotonic();self.channel={'expected':0,'ack':self.ack};channel=self.channel;self.process=subprocess.Popen(helper_command('guard',[os.getpid()]),cwd=ROOT,stdin=subprocess.PIPE,stdout=subprocess.PIPE,stderr=subprocess.DEVNULL,text=True,bufsize=1,creationflags=subprocess.CREATE_NO_WINDOW);process=self.process;stop=self.stop_event;ready=self.ready
   def read():
    try:
     for line in process.stdout:

@@ -38,12 +38,18 @@ Native USB library/metadata/preview/local consent, verified private backup, app0
 
 ## Phase 0.9 — Integration and UI, compact validation complete
 
-Shared dark shell and eight-app navigation; complete host System Center, managed task/resource details, offline/error states, Quick start/examples, scrolling and Qt150% widget checks. Measured idle process CPU7.68→5.47% and USB requests4.00→1.83/s in matched12s runs; sampled RAM increased7.47MiB. Actual FileVault/creative/neural integration preserved16 files; software USB recovery and Remote PCOFF passed. Firmware/reserves/security and0.8 recovery protections retained; no destructive Flash tests repeated. Read PHASE_0.9_REPORT.md. No Phase1.0 packaging has begun.
+Shared dark shell and eight-app navigation; complete host System Center, managed task/resource details, offline/error states, Quick start/examples, scrolling and Qt150% widget checks. Measured idle process CPU7.68→5.47% and USB requests4.00→1.83/s in matched12s runs; sampled RAM increased7.47MiB. Actual FileVault/creative/neural integration preserved16 files; software USB recovery and Remote PCOFF passed. Firmware/reserves/security and0.8 recovery protections retained; no destructive Flash tests repeated. Read PHASE_0.9_REPORT.md. Phase1.0 packaging was subsequently authorized; see the candidate section below.
 
-## Phase 1.0 — Acceptance debt and hardening, not started
+## Phase 1.0 — Windows release candidate, acceptance debt remains
 
 - Reconcile existing owner-confirmed Remote PC acceptance records before retesting passed work. Instrumented evidence currently supports the five-minute grant/intentional expiry and73 successful actions; >=100/category coverage and separate phone-close/WiFi-loss/literal USB unplug-reconnect/local STOP/release/fresh-consent gates remain incompletely recorded. Carry these explicitly to1.0; preserve fail-closed Phase0.7 release requirements.
 - Expand Firmware Hub external-image/device and power-loss-stage coverage only with reviewed layouts, verified private backups and explicit controlled scenarios. Current original4MB layout and ROM recovery remain the baseline; the second slot is not OTA/rollback.
 - Broaden finite endurance/resource/browser coverage and final packaging only with actual evidence. Keep laptop ordinary Internet/USB; only owner phone joins the ESP32 AP. Preserve all prior apps/data, no paid services/additional modules.
 
-Each future phase needs explicit owner scope. No Phase1.0 implementation has begun.
+Each future phase needs explicit owner scope. No new feature phase is authorized by this candidate delivery.
+
+## Phase 1.0 candidate delivery — 2026-12-10
+
+Desktop1.0.0-rc.1 preserves embedded repair071b0.7.1. Standalone one-folder executables, fixed bundled esptool/independent guardian, per-user installer/uninstaller, portable ZIP, public approved recovery package, dependency notices/source and manifests are prepared. Actual packaged component/GUI/installer/guardian checks and fresh private backup/component/NVS verification passed; see PHASE_1.0_REPORT.md for counts, measurements and retained failed setup attempts. No firmware rebuild/upload or destructive recovery repetition.
+
+Phase0.7/0.7.1 remain OPEN. Existing actual five-minute grant/73-action evidence and earlier crash/recovery results remain valid. The current packaged observer recorded no new phone grant/actions despite owner confirmations; the owner then became unavailable. >=100/category, separately instrumented browser/Wi-Fi/literal USB/STOP/release/fresh-consent acceptance remains blocked, not passed. The unchanged release gate rejects final promotion. Ship only an explicit release candidate; no final v1.0.0 tag or Phase0.7 closure. Current ComfyUI discovery works but exposes no models; diffusion and current-backend per-prompt interruption are not certified. Preserve all outstanding gates for final acceptance.

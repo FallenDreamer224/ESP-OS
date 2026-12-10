@@ -1,0 +1,36 @@
+{
+  "role": "Actual source-environment pytest outputs, not hardware tests",
+  "runs": [
+    {
+      "selection": [
+        "test_shell09",
+        "test_desktop",
+        "test_firmware_hub",
+        "test_remote071",
+        "test_remote071_diagnostics",
+        "test_phase07_release_gate"
+      ],
+      "passed": 38,
+      "failed": 0,
+      "seconds": 13.25
+    },
+    {
+      "selection": [
+        "test_release_runtime"
+      ],
+      "passed": 3,
+      "failed": 0,
+      "seconds": 0.12
+    },
+    {
+      "selection": [
+        "test_release_runtime",
+        "test_phase07_release_gate"
+      ],
+      "passed": 9,
+      "failed": 0,
+      "seconds": 0.13,
+      "overlap": "Final recheck; included in prior unique41, not9 additional unique tests"
+    }
+  ]
+}

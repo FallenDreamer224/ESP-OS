@@ -8,7 +8,8 @@ from PySide6.QtWidgets import (QWidget,QVBoxLayout,QHBoxLayout,QFormLayout,QGrid
 from .studio import PixelConfig,CATEGORIES,SIZES,PALETTE_NAMES,indexed_image,export_image,export_sheet
 from .studio_widgets import PixelCanvas,image_from_indices
 
-FAVORITES=Path(__file__).resolve().parents[1]/'userdata/pixelforge/favorites'
+from .runtime import data_root
+FAVORITES=data_root()/'userdata/pixelforge/favorites'
 
 class PixelForgePage(QWidget):
     def __init__(self,worker,request,online):

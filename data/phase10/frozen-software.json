@@ -1,0 +1,33 @@
+{
+  "mode": "frozen software checks",
+  "frozen": true,
+  "version": "1.0.0",
+  "tests": [
+    {
+      "name": "standalone_frozen",
+      "status": "passed"
+    },
+    {
+      "name": "external_writable_data",
+      "status": "passed"
+    },
+    {
+      "name": "approved_recovery_library",
+      "status": "passed"
+    },
+    {
+      "name": "window_icon",
+      "status": "passed"
+    },
+    {
+      "name": "frozen_guard_ready_and_zero_mask_ACK",
+      "status": "passed"
+    },
+    {
+      "name": "frozen_esptool",
+      "status": "passed"
+    }
+  ],
+  "guard_ready_seconds": 0.16434400000434835,
+  "esptool": "esptool v5.7.0\n5.7.0"
+}

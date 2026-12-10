@@ -1,0 +1,90 @@
+{
+  "version": "1.0.0",
+  "frozen": true,
+  "role": "Actual packaged GUI/USB; phone actions are not synthesized",
+  "tests": [
+    {
+      "name": "USB_connected",
+      "status": "passed"
+    },
+    {
+      "name": "RemotePC_OFF",
+      "status": "passed"
+    },
+    {
+      "name": "route_0",
+      "status": "passed"
+    },
+    {
+      "name": "route_10",
+      "status": "passed"
+    },
+    {
+      "name": "route_7",
+      "status": "passed"
+    },
+    {
+      "name": "route_8",
+      "status": "passed"
+    },
+    {
+      "name": "route_6",
+      "status": "passed"
+    },
+    {
+      "name": "route_9",
+      "status": "passed"
+    },
+    {
+      "name": "route_11",
+      "status": "passed"
+    },
+    {
+      "name": "route_12",
+      "status": "passed"
+    },
+    {
+      "name": "route_13",
+      "status": "passed"
+    },
+    {
+      "name": "actual_System_Center",
+      "status": "passed"
+    },
+    {
+      "name": "Firmware_Hub_actual_detect",
+      "status": "passed"
+    },
+    {
+      "name": "firmware_detect_and_USB_reconnect",
+      "status": "passed"
+    },
+    {
+      "name": "final_control_OFF",
+      "status": "passed"
+    }
+  ],
+  "construct_s": 1.2147065000026487,
+  "USB_ready_s": 1.707482700003311,
+  "firmware_result": {
+    "ok": true,
+    "operation": "detect",
+    "value": {
+      "chip": "esp32",
+      "flash_bytes": 4194304,
+      "flash_encryption": false,
+      "port": "COM5",
+      "revision": 301,
+      "secure_boot": false
+    }
+  },
+  "firmware_exclusive_observed": true,
+  "final": {},
+  "duration_s": 15.709745499989367,
+  "qt_max_sample_gap_ms": 503.23600000410806,
+  "qt_max_20ms_heartbeat_gap_ms": 74.79670000611804,
+  "ring_overwrites": 0,
+  "bytes_written": 46927,
+  "final_online": true,
+  "final_control_OFF": true
+}

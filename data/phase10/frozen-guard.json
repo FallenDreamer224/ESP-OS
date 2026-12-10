@@ -1,0 +1,14 @@
+{
+  "parent_exit_code": 73,
+  "observer_Shift_held": true,
+  "Shift_released": true,
+  "guardian_exited": true,
+  "combined_release_exit_observed_ms": 41.978200009907596,
+  "parent_record": {
+    "frozen": true,
+    "Shift_physically_held_before_parent_exit": true,
+    "guard_ready": true,
+    "parent_exit_code": 73
+  },
+  "status": "passed"
+}

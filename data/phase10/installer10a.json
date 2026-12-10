@@ -1,0 +1,14 @@
+{
+  "role": "Actual per-user silent installation/uninstallation; never invokes Flash tools.",
+  "tests": [
+    {
+      "name": "actual_installer_exit_zero",
+      "status": "passed"
+    },
+    {
+      "name": "Unicode_space_install_files",
+      "status": "failed"
+    }
+  ],
+  "setup_exit": 0
+}

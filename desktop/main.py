@@ -1,14 +1,15 @@
 from .image_ai_page import ImageAIPage
 from .remote_page import RemotePage
 from .firmware_hub_page import FirmwareHubPage
+from .runtime import VERSION,channel,asset_root,initialize
 from .shell_ui import STYLE,QUICK_START,install_shell,navigate_shell,update_system,confirm_restart,examples,set_text
 """Native PySide6 ESP OS management foundation. Live hardware only; no mock feed."""
 from collections import deque
 import json
 import sys
 from PySide6.QtCore import Qt,QTimer
-from PySide6.QtGui import QColor,QPainter,QPen,QPainterPath
-from PySide6.QtWidgets import (QApplication,QMainWindow,QWidget,QVBoxLayout,QHBoxLayout,QGridLayout,QLabel,QPushButton,QComboBox,QListWidget,QStackedWidget,QFrame,QTableWidget,QTableWidgetItem,QHeaderView,QPlainTextEdit,QLineEdit,QSpinBox,QFormLayout,QFileDialog,QTextBrowser)
+from PySide6.QtGui import QColor,QPainter,QPen,QPainterPath,QIcon
+from PySide6.QtWidgets import (QApplication,QMainWindow,QWidget,QVBoxLayout,QHBoxLayout,QGridLayout,QLabel,QPushButton,QComboBox,QListWidget,QStackedWidget,QFrame,QTableWidget,QTableWidgetItem,QHeaderView,QPlainTextEdit,QLineEdit,QSpinBox,QFormLayout,QFileDialog,QTextBrowser,QMessageBox)
 from .services_worker import ServicesWorker as DeviceWorker
 from .vault_page import VaultPage
 from .wireless_page import WirelessPage
@@ -37,15 +38,15 @@ class Chart(QWidget):
 
 class Window(QMainWindow):
     def __init__(self,worker=None):
-        super().__init__();self.setWindowTitle('ESP OS · System Center');self.resize(1240,850);self.setMinimumSize(1040,720)
+        super().__init__();self.setWindowTitle('ESP OS '+VERSION);self.setWindowIcon(QIcon(str(asset_root()/'assets/esp_os.ico')));self.resize(1240,850);self.setMinimumSize(1040,720)
         self.online=False;self.current_status={};self.app_data=[];self.frames=0
         self.worker=worker or DeviceWorker()
         self.setStyleSheet(STYLE)
         shell=QWidget();self.setCentralWidget(shell);layout=QHBoxLayout(shell);layout.setContentsMargins(0,0,0,0);layout.setSpacing(0)
-        side=QWidget();side.setFixedWidth(208);sl=QVBoxLayout(side);brand=QLabel('◈  ESP OS');brand.setObjectName('brand');sl.addWidget(brand);sl.addWidget(QLabel('DESKTOP 0.9 / LOCAL FIRST'))
+        side=QWidget();side.setFixedWidth(208);sl=QVBoxLayout(side);brand=QLabel('◈  ESP OS');brand.setObjectName('brand');sl.addWidget(brand);sl.addWidget(QLabel('DESKTOP '+VERSION+' / LOCAL FIRST'))
         self.nav=QListWidget();names=['System Center','Applications','System logs','Serial terminal','Settings','Diagnostics','Neural Lab','BioSim','PixelForge','Image AI','FileVault','Remote PC','Firmware Hub','Quick start','Wireless services'];self.nav.addItems(names);sl.addWidget(self.nav);sl.addWidget(QLabel('FreeRTOS foundation\nUSB recovery available'));layout.addWidget(side)
         body=QWidget();bl=QVBoxLayout(body);bl.setContentsMargins(20,16,20,16);bl.setSpacing(16);layout.addWidget(body)
-        header=QHBoxLayout();self.heading=QLabel('System overview');self.heading.setObjectName('title');header.addWidget(self.heading);header.addStretch();self.link=QLabel('●  DISCONNECTED');header.addWidget(self.link);bl.addLayout(header)
+        header=QHBoxLayout();self.heading=QLabel('System overview');self.heading.setObjectName('title');header.addWidget(self.heading);header.addStretch();about=QPushButton('About');about.clicked.connect(self.about);header.addWidget(about);self.link=QLabel('●  DISCONNECTED');header.addWidget(self.link);bl.addLayout(header)
         connect=QHBoxLayout();self.port=QComboBox();self.port.setMinimumWidth(155);self.port.addItem('Auto-detect',None);connect.addWidget(self.port)
         self.connect_button=QPushButton('Connect device');self.connect_button.setObjectName('primary');self.connect_button.clicked.connect(lambda:self.worker.submit(('connect',self.port.currentData())));connect.addWidget(self.connect_button)
         self.disconnect_button=QPushButton('Disconnect');self.disconnect_button.clicked.connect(lambda:self.worker.submit(('disconnect',)));connect.addWidget(self.disconnect_button);connect.addStretch();self.device=QLabel('CH340 USB · 115200 baud');self.device.setObjectName('muted');connect.addWidget(self.device);bl.addLayout(connect)
@@ -77,6 +78,8 @@ class Window(QMainWindow):
         if hasattr(self.worker,'transfer_progress'):self.worker.transfer_progress.connect(lambda d:self.notice.setText(f"{d['direction']} {d['path']} · {d['done']:,}/{d['total']:,} bytes · {d['bytes_per_second']/1024:.2f} KiB/s"))
         if hasattr(self.worker,'transfer_done'):self.worker.transfer_done.connect(lambda d:self.notice.setText(d['status']))
         self.heartbeat=QTimer(self);self.heartbeat.timeout.connect(self.heartbeat_tick);self.heartbeat.start(20);self.connection(False,'Disconnected');self.worker.start()
+    def about(self):
+        QMessageBox.about(self,'About ESP OS',f"ESP OS {VERSION}\nChannel: {channel()}\nEmbedded firmware: {self.current_status.get('firmware','not connected')}\nNative Windows management and ESP32 applications.\nComfyUI is an optional existing local backend.\nSee bundled release docs for licenses, security and validation limits.")
     def heartbeat_tick(self):self.frames+=1
     def navigate(self,row):
         navigate_shell(self,row)
@@ -163,5 +166,5 @@ class Window(QMainWindow):
         event.accept()
 
 def main():
-    app=QApplication(sys.argv);app.setStyle('Fusion');window=Window();window.show();sys.exit(app.exec())
+    initialize();app=QApplication(sys.argv);app.setApplicationName('ESP OS');app.setApplicationVersion(VERSION);app.setStyle('Fusion');window=Window();window.show();sys.exit(app.exec())
 if __name__=='__main__':main()

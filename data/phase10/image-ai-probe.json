@@ -1,0 +1,11 @@
+{
+  "role": "Native compiled Image AI explicit UI probe, observed result",
+  "status": "passed",
+  "comfy_version": "0.47.5",
+  "checkpoints_available": 0,
+  "samplers_available": 45,
+  "schedulers_available": 9,
+  "discovery_seconds": 0.021305399990524165,
+  "diffusion_status": "blocked: current owner-started instance exposes no model checkpoints; no model download or automatic backend start",
+  "running_cancel_status": "disabled: current backend source has not been verified for per-prompt interruption"
+}

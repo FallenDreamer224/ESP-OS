@@ -1,3 +1,4 @@
+from .runtime import asset_root
 """Shared desktop shell and real-device System Center. No device mutations here."""
 from pathlib import Path
 import json
@@ -43,7 +44,7 @@ def set_text(widget,value):
  if widget.text()!=value:widget.setText(value)
 def set_style(widget,value):
  if widget.styleSheet()!=value:widget.setStyleSheet(value)
-def examples():QDesktopServices.openUrl(QUrl.fromLocalFile(str(Path(__file__).resolve().parents[1]/'examples')))
+def examples():QDesktopServices.openUrl(QUrl.fromLocalFile(str(asset_root()/'examples')))
 
 def install_shell(w,layout):
  w.resize(1240,850);w.setMinimumSize(980,680);w.nav.setMinimumWidth(185)

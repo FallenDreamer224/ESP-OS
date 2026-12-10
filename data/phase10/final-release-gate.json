@@ -1,0 +1,6 @@
+{
+  "status": "blocked_as_required",
+  "reason": "Phase 0.7 is incomplete; retain the validation report without a release",
+  "gate_unchanged": true,
+  "candidate_authorized": true
+}

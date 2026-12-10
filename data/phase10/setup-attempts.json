@@ -1,0 +1,17 @@
+[
+  {
+    "name": "alternative_Documents_profile_self10a",
+    "status": "failed",
+    "observed": "Frozen startup WinError2/3 creating the requested new custom data directory; error dialog observed. No Flash activity."
+  },
+  {
+    "name": "alternative_Documents_profile_self10b",
+    "status": "failed",
+    "observed": "Precreating the custom directory did not yield a report within25s; process ended by timeout. Intended LocalAppData profile subsequently passed."
+  },
+  {
+    "name": "installer10a",
+    "status": "failed",
+    "observed": "First launch attempted while compiler still held installer output (WinError32). Retry installed default directory because quoted /D argument was not recognized. See retained installer10a.json; corrected native command line passed installer10b."
+  }
+]

@@ -9,7 +9,8 @@ from .neural_model import Model,create_model,MODES,ACTIVATIONS
 from .neural_training import dataset,import_dataset,split_data,train,metrics
 from .studio_widgets import HistoryPlot,PixelCanvas,image_from_indices
 
-LOCAL=Path(__file__).resolve().parents[1]/'userdata/neural/models'
+from .runtime import data_root
+LOCAL=data_root()/'userdata/neural/models'
 
 class NetworkDiagram(QWidget):
     def __init__(self):super().__init__();self.topology=[2,8,2];self.setMinimumHeight(150)

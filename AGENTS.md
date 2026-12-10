@@ -153,3 +153,11 @@ The owner explicitly authorizes Firmware Hub development despite remaining Phase
 - STATUS retains1s completion-based target, details3s, logs on-demand/view; do not weaken active Remote PC/guard deadlines. Presentation caching must still update active/visible authorization banners.
 - Label unavailable utilization/task CPU/full Flash usage; app arena/budget/stack fields have distinct meanings. Preserve65536/32768B reserves and user data.
 - No Phase1.0 packaging until explicitly requested; carry Phase0.7 acceptance debt without fabricated passes. Do not rerun destructive0.8 recovery for cosmetic-only changes.
+
+## Phase 1.0 desktop packaging
+
+- Desktop1.0.0 is separate from unchanged repair071b0.7.1. No firmware rebuild for desktop versioning. Normal startup and installer/uninstaller never open Flash workflows.
+- Frozen public assets live beside ESP OS.exe; mutable profiles/private backups default to LocalAppData/ESP OS outside install. Preserve source-project data paths and never automatically export owner content into packages.
+- Keep the separate console tools/ESP OS Tools.exe for fixed esptool and UP-only guardian dispatch; windowed GUI stdout/stdin cannot replace private console pipes. Preserve original guard/action/contact/hold deadlines.
+- Package only explicit public allowlists; exclude credentials/NVS/LittleFS backups, approvals/journals, model checkpoints/datasets and user paths. Include applicable dependency licenses/source. Uninstall deletes owned files/empty directories only and preserves profile data.
+- Final release still requires the unchanged Phase0.7 release gate. The owner authorized a labelled1.0.0-rc.1 candidate while physical phone coverage is blocked; never infer final acceptance from owner confirmation without the required instrumented records. No external push.

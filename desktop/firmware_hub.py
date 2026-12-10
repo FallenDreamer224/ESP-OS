@@ -3,7 +3,8 @@ from pathlib import Path
 import hashlib,json,os,re,shutil,subprocess,sys,threading,time,uuid,queue,collections
 from tools.hardware_diagnostic import detect_port
 
-ROOT=Path(__file__).resolve().parents[1]
+from .runtime import data_root,helper_command
+ROOT=data_root()
 SLOT=0x1d0000
 LAYOUT='esp-os-4m-v1'
 def sha(p):return hashlib.sha256(Path(p).read_bytes()).hexdigest()
@@ -45,8 +46,8 @@ class Hub:
  def __init__(self,progress=lambda line:None,cancel=None):
   self.progress=progress;self.cancel=cancel or threading.Event();self.home=ROOT/'userdata/firmware-hub';self.home.mkdir(parents=True,exist_ok=True)
  def run(self,port,*args,reset=False):
-  command=[sys.executable,'-m','esptool','--chip','esp32','--port',port,'--baud','460800','--after','hard-reset' if reset else 'no-reset',*map(str,args)]
-  process=subprocess.Popen(command,stdout=subprocess.PIPE,stderr=subprocess.STDOUT,text=True,creationflags=getattr(subprocess,'CREATE_NO_WINDOW',0))
+  command=helper_command('esptool',['--chip','esp32','--port',port,'--baud','460800','--after','hard-reset' if reset else 'no-reset',*map(str,args)])
+  process=subprocess.Popen(command,stdout=subprocess.PIPE,stderr=subprocess.STDOUT,text=True,encoding='utf-8',errors='replace',env={**os.environ,'PYTHONIOENCODING':'utf-8'},creationflags=getattr(subprocess,'CREATE_NO_WINDOW',0))
   lines=queue.Queue(maxsize=128);output_lines=collections.deque(maxlen=512)
   def drain():
    try:

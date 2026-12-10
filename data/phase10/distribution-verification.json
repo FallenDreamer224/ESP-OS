@@ -1,0 +1,4114 @@
+{
+  "tests": [
+    {
+      "name": "portable_ZIP_integrity",
+      "status": "passed"
+    },
+    {
+      "name": "portable_payload_manifest_present",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/_asyncio.pyd",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/_bz2.pyd",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/_cffi_backend.cp313-win_amd64.pyd",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/_ctypes.pyd",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/_decimal.pyd",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/_elementtree.pyd",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/_hashlib.pyd",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/_lzma.pyd",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/_multiprocessing.pyd",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/_overlapped.pyd",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/_queue.pyd",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/_socket.pyd",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/_ssl.pyd",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/_uuid.pyd",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/_wmi.pyd",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/api-ms-win-core-console-l1-1-0.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/api-ms-win-core-datetime-l1-1-0.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/api-ms-win-core-debug-l1-1-0.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/api-ms-win-core-errorhandling-l1-1-0.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/api-ms-win-core-fibers-l1-1-0.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/api-ms-win-core-fibers-l1-1-1.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/api-ms-win-core-file-l1-1-0.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/api-ms-win-core-file-l1-2-0.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/api-ms-win-core-file-l2-1-0.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/api-ms-win-core-handle-l1-1-0.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/api-ms-win-core-heap-l1-1-0.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/api-ms-win-core-interlocked-l1-1-0.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/api-ms-win-core-kernel32-legacy-l1-1-1.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/api-ms-win-core-libraryloader-l1-1-0.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/api-ms-win-core-localization-l1-2-0.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/api-ms-win-core-memory-l1-1-0.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/api-ms-win-core-namedpipe-l1-1-0.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/api-ms-win-core-processenvironment-l1-1-0.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/api-ms-win-core-processthreads-l1-1-0.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/api-ms-win-core-processthreads-l1-1-1.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/api-ms-win-core-profile-l1-1-0.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/api-ms-win-core-rtlsupport-l1-1-0.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/api-ms-win-core-string-l1-1-0.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/api-ms-win-core-synch-l1-1-0.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/api-ms-win-core-synch-l1-2-0.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/api-ms-win-core-sysinfo-l1-1-0.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/api-ms-win-core-sysinfo-l1-2-0.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/api-ms-win-core-timezone-l1-1-0.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/api-ms-win-core-util-l1-1-0.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/api-ms-win-crt-conio-l1-1-0.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/api-ms-win-crt-convert-l1-1-0.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/api-ms-win-crt-environment-l1-1-0.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/api-ms-win-crt-filesystem-l1-1-0.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/api-ms-win-crt-heap-l1-1-0.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/api-ms-win-crt-locale-l1-1-0.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/api-ms-win-crt-math-l1-1-0.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/api-ms-win-crt-private-l1-1-0.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/api-ms-win-crt-process-l1-1-0.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/api-ms-win-crt-runtime-l1-1-0.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/api-ms-win-crt-stdio-l1-1-0.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/api-ms-win-crt-string-l1-1-0.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/api-ms-win-crt-time-l1-1-0.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/api-ms-win-crt-utility-l1-1-0.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/base_library.zip",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/certifi/cacert.pem",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/certifi/py.typed",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/charset_normalizer/cd.cp313-win_amd64.pyd",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/charset_normalizer/md.cp313-win_amd64.pyd",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/click-8.5.1.dist-info/INSTALLER",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/click-8.5.1.dist-info/licenses/LICENSE.txt",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/click-8.5.1.dist-info/METADATA",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/click-8.5.1.dist-info/RECORD",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/click-8.5.1.dist-info/WHEEL",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/cryptography/hazmat/bindings/_rust.pyd",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/cryptography-51.0.1.dist-info/INSTALLER",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/cryptography-51.0.1.dist-info/licenses/LICENSE",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/cryptography-51.0.1.dist-info/licenses/LICENSE.APACHE",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/cryptography-51.0.1.dist-info/licenses/LICENSE.BSD",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/cryptography-51.0.1.dist-info/METADATA",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/cryptography-51.0.1.dist-info/RECORD",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/cryptography-51.0.1.dist-info/sboms/cryptography-rust.cyclonedx.json",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/cryptography-51.0.1.dist-info/sboms/sbom.json",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/cryptography-51.0.1.dist-info/WHEEL",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/esptool/targets/stub_flasher/1/esp32.json",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/esptool/targets/stub_flasher/1/esp32c2.json",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/esptool/targets/stub_flasher/1/esp32c3.json",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/esptool/targets/stub_flasher/1/esp32c5.json",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/esptool/targets/stub_flasher/1/esp32c6.json",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/esptool/targets/stub_flasher/1/esp32h2.json",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/esptool/targets/stub_flasher/1/esp32p4-rev1.json",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/esptool/targets/stub_flasher/1/esp32s2.json",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/esptool/targets/stub_flasher/1/esp32s3.json",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/esptool/targets/stub_flasher/1/esp8266.json",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/esptool/targets/stub_flasher/1/README.md",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/esptool/targets/stub_flasher/2/esp32.json",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/esptool/targets/stub_flasher/2/esp32c2.json",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/esptool/targets/stub_flasher/2/esp32c3.json",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/esptool/targets/stub_flasher/2/esp32c5.json",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/esptool/targets/stub_flasher/2/esp32c6.json",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/esptool/targets/stub_flasher/2/esp32c61.json",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/esptool/targets/stub_flasher/2/esp32h2.json",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/esptool/targets/stub_flasher/2/esp32h21.json",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/esptool/targets/stub_flasher/2/esp32h4.json",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/esptool/targets/stub_flasher/2/esp32p4-rev1.json",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/esptool/targets/stub_flasher/2/esp32p4.json",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/esptool/targets/stub_flasher/2/esp32s2.json",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/esptool/targets/stub_flasher/2/esp32s3.json",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/esptool/targets/stub_flasher/2/esp32s31.json",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/esptool/targets/stub_flasher/2/esp8266.json",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/esptool/targets/stub_flasher/2/LICENSE-APACHE",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/esptool/targets/stub_flasher/2/LICENSE-MIT",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/esptool/targets/stub_flasher/2/README.md",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/esptool-5.7.0.dist-info/entry_points.txt",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/esptool-5.7.0.dist-info/INSTALLER",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/esptool-5.7.0.dist-info/licenses/LICENSE",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/esptool-5.7.0.dist-info/METADATA",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/esptool-5.7.0.dist-info/RECORD",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/esptool-5.7.0.dist-info/REQUESTED",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/esptool-5.7.0.dist-info/top_level.txt",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/esptool-5.7.0.dist-info/WHEEL",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/libcrypto-3.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/libffi-8.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/libssl-3.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/numpy/_core/_multiarray_tests.cp313-win_amd64.pyd",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/numpy/_core/_multiarray_umath.cp313-win_amd64.pyd",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/numpy/fft/_pocketfft_umath.cp313-win_amd64.pyd",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/numpy/linalg/_umath_linalg.cp313-win_amd64.pyd",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/numpy/random/_bounded_integers.cp313-win_amd64.pyd",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/numpy/random/_common.cp313-win_amd64.pyd",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/numpy/random/_generator.cp313-win_amd64.pyd",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/numpy/random/_mt19937.cp313-win_amd64.pyd",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/numpy/random/_pcg64.cp313-win_amd64.pyd",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/numpy/random/_philox.cp313-win_amd64.pyd",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/numpy/random/_sfc64.cp313-win_amd64.pyd",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/numpy/random/bit_generator.cp313-win_amd64.pyd",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/numpy/random/mtrand.cp313-win_amd64.pyd",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/numpy-2.5.5.dist-info/DELVEWHEEL",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/numpy-2.5.5.dist-info/entry_points.txt",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/numpy-2.5.5.dist-info/INSTALLER",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/numpy-2.5.5.dist-info/licenses/LICENSE.txt",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/numpy-2.5.5.dist-info/licenses/numpy/_core/include/numpy/libdivide/LICENSE.txt",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/numpy-2.5.5.dist-info/licenses/numpy/_core/src/common/pythoncapi-compat/COPYING",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/numpy-2.5.5.dist-info/licenses/numpy/_core/src/highway/LICENSE",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/numpy-2.5.5.dist-info/licenses/numpy/_core/src/multiarray/dragon4_LICENSE.txt",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/numpy-2.5.5.dist-info/licenses/numpy/_core/src/npysort/x86-simd-sort/LICENSE.md",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/numpy-2.5.5.dist-info/licenses/numpy/_core/src/umath/svml/LICENSE",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/numpy-2.5.5.dist-info/licenses/numpy/fft/pocketfft/LICENSE.md",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/numpy-2.5.5.dist-info/licenses/numpy/linalg/lapack_lite/LICENSE.txt",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/numpy-2.5.5.dist-info/licenses/numpy/ma/LICENSE",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/numpy-2.5.5.dist-info/licenses/numpy/random/LICENSE.md",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/numpy-2.5.5.dist-info/licenses/numpy/random/src/distributions/LICENSE.md",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/numpy-2.5.5.dist-info/licenses/numpy/random/src/mt19937/LICENSE.md",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/numpy-2.5.5.dist-info/licenses/numpy/random/src/pcg64/LICENSE.md",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/numpy-2.5.5.dist-info/licenses/numpy/random/src/philox/LICENSE.md",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/numpy-2.5.5.dist-info/licenses/numpy/random/src/sfc64/LICENSE.md",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/numpy-2.5.5.dist-info/licenses/numpy/random/src/splitmix64/LICENSE.md",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/numpy-2.5.5.dist-info/METADATA",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/numpy-2.5.5.dist-info/RECORD",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/numpy-2.5.5.dist-info/REQUESTED",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/numpy-2.5.5.dist-info/WHEEL",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/numpy.libs/libscipy_openblas64_-4e39871015dc1470c682dc512497ee22.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/numpy.libs/msvcp140-a4c2229bdc2a2a630acdc095b4d86008.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PIL/_avif.cp313-win_amd64.pyd",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PIL/_imaging.cp313-win_amd64.pyd",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PIL/_imagingcms.cp313-win_amd64.pyd",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PIL/_imagingft.cp313-win_amd64.pyd",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PIL/_imagingtk.cp313-win_amd64.pyd",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PIL/_webp.cp313-win_amd64.pyd",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/psutil/_psutil_windows.pyd",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/pyexpat.pyd",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/MSVCP140.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/MSVCP140_1.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/MSVCP140_2.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/opengl32sw.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/plugins/generic/qtuiotouchplugin.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/plugins/iconengines/qsvgicon.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/plugins/imageformats/qgif.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/plugins/imageformats/qicns.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/plugins/imageformats/qico.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/plugins/imageformats/qjpeg.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/plugins/imageformats/qpdf.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/plugins/imageformats/qsvg.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/plugins/imageformats/qtga.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/plugins/imageformats/qtiff.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/plugins/imageformats/qwbmp.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/plugins/imageformats/qwebp.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/plugins/networkinformation/qnetworklistmanager.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/plugins/platforminputcontexts/qtvirtualkeyboardplugin.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/plugins/platforms/qdirect2d.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/plugins/platforms/qminimal.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/plugins/platforms/qoffscreen.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/plugins/platforms/qwindows.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/plugins/styles/qmodernwindowsstyle.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/plugins/tls/qcertonlybackend.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/plugins/tls/qopensslbackend.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/plugins/tls/qschannelbackend.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/pyside6.abi3.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/Qt6Core.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/Qt6Gui.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/Qt6Network.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/Qt6OpenGL.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/Qt6Pdf.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/Qt6Qml.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/Qt6QmlMeta.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/Qt6QmlModels.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/Qt6QmlWorkerScript.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/Qt6Quick.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/Qt6Svg.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/Qt6VirtualKeyboard.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/Qt6Widgets.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/QtCore.pyd",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/QtGui.pyd",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/QtNetwork.pyd",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/QtWidgets.pyd",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/translations/qt_ar.qm",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/translations/qt_bg.qm",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/translations/qt_ca.qm",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/translations/qt_cs.qm",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/translations/qt_da.qm",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/translations/qt_de.qm",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/translations/qt_en.qm",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/translations/qt_es.qm",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/translations/qt_fa.qm",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/translations/qt_fi.qm",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/translations/qt_fr.qm",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/translations/qt_gd.qm",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/translations/qt_gl.qm",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/translations/qt_he.qm",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/translations/qt_help_ar.qm",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/translations/qt_help_bg.qm",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/translations/qt_help_ca.qm",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/translations/qt_help_cs.qm",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/translations/qt_help_da.qm",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/translations/qt_help_de.qm",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/translations/qt_help_en.qm",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/translations/qt_help_es.qm",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/translations/qt_help_fr.qm",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/translations/qt_help_gl.qm",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/translations/qt_help_hr.qm",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/translations/qt_help_hu.qm",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/translations/qt_help_it.qm",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/translations/qt_help_ja.qm",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/translations/qt_help_ka.qm",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/translations/qt_help_kk.qm",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/translations/qt_help_ko.qm",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/translations/qt_help_nl.qm",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/translations/qt_help_nn.qm",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/translations/qt_help_pl.qm",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/translations/qt_help_pt_BR.qm",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/translations/qt_help_ru.qm",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/translations/qt_help_sk.qm",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/translations/qt_help_sl.qm",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/translations/qt_help_sv.qm",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/translations/qt_help_tr.qm",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/translations/qt_help_uk.qm",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/translations/qt_help_zh_CN.qm",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/translations/qt_help_zh_TW.qm",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/translations/qt_hr.qm",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/translations/qt_hu.qm",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/translations/qt_it.qm",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/translations/qt_ja.qm",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/translations/qt_ka.qm",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/translations/qt_kk.qm",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/translations/qt_ko.qm",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/translations/qt_lg.qm",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/translations/qt_lt.qm",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/translations/qt_lv.qm",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/translations/qt_nl.qm",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/translations/qt_nn.qm",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/translations/qt_pl.qm",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/translations/qt_pt_BR.qm",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/translations/qt_pt_PT.qm",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/translations/qt_ru.qm",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/translations/qt_sk.qm",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/translations/qt_sl.qm",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/translations/qt_sv.qm",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/translations/qt_tr.qm",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/translations/qt_uk.qm",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/translations/qt_zh_CN.qm",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/translations/qt_zh_TW.qm",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/translations/qtbase_ar.qm",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/translations/qtbase_bg.qm",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/translations/qtbase_ca.qm",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/translations/qtbase_cs.qm",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/translations/qtbase_da.qm",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/translations/qtbase_de.qm",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/translations/qtbase_en.qm",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/translations/qtbase_es.qm",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/translations/qtbase_fa.qm",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/translations/qtbase_fi.qm",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/translations/qtbase_fr.qm",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/translations/qtbase_gd.qm",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/translations/qtbase_he.qm",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/translations/qtbase_hr.qm",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/translations/qtbase_hu.qm",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/translations/qtbase_it.qm",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/translations/qtbase_ja.qm",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/translations/qtbase_ka.qm",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/translations/qtbase_kk.qm",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/translations/qtbase_ko.qm",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/translations/qtbase_lg.qm",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/translations/qtbase_lv.qm",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/translations/qtbase_nl.qm",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/translations/qtbase_nn.qm",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/translations/qtbase_pl.qm",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/translations/qtbase_pt_BR.qm",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/translations/qtbase_ru.qm",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/translations/qtbase_sk.qm",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/translations/qtbase_sv.qm",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/translations/qtbase_tr.qm",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/translations/qtbase_uk.qm",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/translations/qtbase_zh_CN.qm",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/translations/qtbase_zh_TW.qm",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/VCRUNTIME140.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/PySide6/VCRUNTIME140_1.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/python3.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/python313.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/select.pyd",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/setuptools/_vendor/jaraco/text/Lorem ipsum.txt",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/shiboken6/MSVCP140.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/shiboken6/Shiboken.pyd",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/shiboken6/shiboken6.abi3.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/shiboken6/VCRUNTIME140.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/shiboken6/VCRUNTIME140_1.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/ucrtbase.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/unicodedata.pyd",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/VCRUNTIME140.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/VCRUNTIME140_1.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/websockets/speedups.cp313-win_amd64.pyd",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/websockets-17.4.dist-info/entry_points.txt",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/websockets-17.4.dist-info/INSTALLER",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/websockets-17.4.dist-info/licenses/LICENSE",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/websockets-17.4.dist-info/METADATA",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/websockets-17.4.dist-info/RECORD",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/websockets-17.4.dist-info/top_level.txt",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/websockets-17.4.dist-info/WHEEL",
+      "status": "passed"
+    },
+    {
+      "name": "portable__internal/yaml/_yaml.cp313-win_amd64.pyd",
+      "status": "passed"
+    },
+    {
+      "name": "portable_assets/esp_os.ico",
+      "status": "passed"
+    },
+    {
+      "name": "portable_assets/esp_os.png",
+      "status": "passed"
+    },
+    {
+      "name": "portable_assets/release.json",
+      "status": "passed"
+    },
+    {
+      "name": "portable_CHANGELOG.md",
+      "status": "passed"
+    },
+    {
+      "name": "portable_docs/FIRMWARE_HUB.md",
+      "status": "passed"
+    },
+    {
+      "name": "portable_docs/PHASE_0.8_REPORT.md",
+      "status": "passed"
+    },
+    {
+      "name": "portable_docs/PHASE_1.0_REPORT.md",
+      "status": "passed"
+    },
+    {
+      "name": "portable_docs/PROTOCOL.md",
+      "status": "passed"
+    },
+    {
+      "name": "portable_docs/REMOTE_PC.md",
+      "status": "passed"
+    },
+    {
+      "name": "portable_docs/REMOTE_PC_SECURITY.md",
+      "status": "passed"
+    },
+    {
+      "name": "portable_docs/RESOURCE_BUDGET.md",
+      "status": "passed"
+    },
+    {
+      "name": "portable_docs/ROADMAP.md",
+      "status": "passed"
+    },
+    {
+      "name": "portable_ESP OS.exe",
+      "status": "passed"
+    },
+    {
+      "name": "portable_examples/biosim/README.md",
+      "status": "passed"
+    },
+    {
+      "name": "portable_examples/neural/README.md",
+      "status": "passed"
+    },
+    {
+      "name": "portable_examples/neural-biosim/README.md",
+      "status": "passed"
+    },
+    {
+      "name": "portable_examples/pixelforge/README.md",
+      "status": "passed"
+    },
+    {
+      "name": "portable_licenses/certifi/certifi-2026.11.20.dist-info/licenses/LICENSE",
+      "status": "passed"
+    },
+    {
+      "name": "portable_licenses/cffi/cffi-2.1.1.dist-info/licenses/LICENSE",
+      "status": "passed"
+    },
+    {
+      "name": "portable_licenses/charset-normalizer/charset_normalizer-3.5.3.dist-info/licenses/LICENSE",
+      "status": "passed"
+    },
+    {
+      "name": "portable_licenses/click/click-8.5.1.dist-info/licenses/LICENSE.txt",
+      "status": "passed"
+    },
+    {
+      "name": "portable_licenses/colorama/colorama-0.4.6.dist-info/licenses/LICENSE.txt",
+      "status": "passed"
+    },
+    {
+      "name": "portable_licenses/cryptography/cryptography-51.0.1.dist-info/licenses/LICENSE",
+      "status": "passed"
+    },
+    {
+      "name": "portable_licenses/cryptography/cryptography-51.0.1.dist-info/licenses/LICENSE.APACHE",
+      "status": "passed"
+    },
+    {
+      "name": "portable_licenses/cryptography/cryptography-51.0.1.dist-info/licenses/LICENSE.BSD",
+      "status": "passed"
+    },
+    {
+      "name": "portable_licenses/esptool/esptool/targets/stub_flasher/2/LICENSE-APACHE",
+      "status": "passed"
+    },
+    {
+      "name": "portable_licenses/esptool/esptool/targets/stub_flasher/2/LICENSE-MIT",
+      "status": "passed"
+    },
+    {
+      "name": "portable_licenses/esptool/esptool-5.7.0.dist-info/licenses/LICENSE",
+      "status": "passed"
+    },
+    {
+      "name": "portable_licenses/idna/idna-3.21.dist-info/licenses/LICENSE.md",
+      "status": "passed"
+    },
+    {
+      "name": "portable_licenses/markdown-it-py/markdown_it_py-4.3.0.dist-info/licenses/LICENSE",
+      "status": "passed"
+    },
+    {
+      "name": "portable_licenses/markdown-it-py/markdown_it_py-4.3.0.dist-info/licenses/LICENSE.markdown-it",
+      "status": "passed"
+    },
+    {
+      "name": "portable_licenses/mdurl/mdurl-0.1.2.dist-info/LICENSE",
+      "status": "passed"
+    },
+    {
+      "name": "portable_licenses/NSIS-COPYING.txt",
+      "status": "passed"
+    },
+    {
+      "name": "portable_licenses/numpy/numpy/_core/include/numpy/random/LICENSE.txt",
+      "status": "passed"
+    },
+    {
+      "name": "portable_licenses/numpy/numpy/ma/LICENSE",
+      "status": "passed"
+    },
+    {
+      "name": "portable_licenses/numpy/numpy/random/LICENSE.md",
+      "status": "passed"
+    },
+    {
+      "name": "portable_licenses/numpy/numpy-2.5.5.dist-info/licenses/LICENSE.txt",
+      "status": "passed"
+    },
+    {
+      "name": "portable_licenses/numpy/numpy-2.5.5.dist-info/licenses/numpy/_core/include/numpy/libdivide/LICENSE.txt",
+      "status": "passed"
+    },
+    {
+      "name": "portable_licenses/numpy/numpy-2.5.5.dist-info/licenses/numpy/_core/src/common/pythoncapi-compat/COPYING",
+      "status": "passed"
+    },
+    {
+      "name": "portable_licenses/numpy/numpy-2.5.5.dist-info/licenses/numpy/_core/src/highway/LICENSE",
+      "status": "passed"
+    },
+    {
+      "name": "portable_licenses/numpy/numpy-2.5.5.dist-info/licenses/numpy/_core/src/multiarray/dragon4_LICENSE.txt",
+      "status": "passed"
+    },
+    {
+      "name": "portable_licenses/numpy/numpy-2.5.5.dist-info/licenses/numpy/_core/src/npysort/x86-simd-sort/LICENSE.md",
+      "status": "passed"
+    },
+    {
+      "name": "portable_licenses/numpy/numpy-2.5.5.dist-info/licenses/numpy/_core/src/umath/svml/LICENSE",
+      "status": "passed"
+    },
+    {
+      "name": "portable_licenses/numpy/numpy-2.5.5.dist-info/licenses/numpy/fft/pocketfft/LICENSE.md",
+      "status": "passed"
+    },
+    {
+      "name": "portable_licenses/numpy/numpy-2.5.5.dist-info/licenses/numpy/linalg/lapack_lite/LICENSE.txt",
+      "status": "passed"
+    },
+    {
+      "name": "portable_licenses/numpy/numpy-2.5.5.dist-info/licenses/numpy/ma/LICENSE",
+      "status": "passed"
+    },
+    {
+      "name": "portable_licenses/numpy/numpy-2.5.5.dist-info/licenses/numpy/random/LICENSE.md",
+      "status": "passed"
+    },
+    {
+      "name": "portable_licenses/numpy/numpy-2.5.5.dist-info/licenses/numpy/random/src/distributions/LICENSE.md",
+      "status": "passed"
+    },
+    {
+      "name": "portable_licenses/numpy/numpy-2.5.5.dist-info/licenses/numpy/random/src/mt19937/LICENSE.md",
+      "status": "passed"
+    },
+    {
+      "name": "portable_licenses/numpy/numpy-2.5.5.dist-info/licenses/numpy/random/src/pcg64/LICENSE.md",
+      "status": "passed"
+    },
+    {
+      "name": "portable_licenses/numpy/numpy-2.5.5.dist-info/licenses/numpy/random/src/philox/LICENSE.md",
+      "status": "passed"
+    },
+    {
+      "name": "portable_licenses/numpy/numpy-2.5.5.dist-info/licenses/numpy/random/src/sfc64/LICENSE.md",
+      "status": "passed"
+    },
+    {
+      "name": "portable_licenses/numpy/numpy-2.5.5.dist-info/licenses/numpy/random/src/splitmix64/LICENSE.md",
+      "status": "passed"
+    },
+    {
+      "name": "portable_licenses/Pillow/pillow-13.0.0.dist-info/licenses/LICENSE",
+      "status": "passed"
+    },
+    {
+      "name": "portable_licenses/psutil/psutil-7.2.2.dist-info/LICENSE",
+      "status": "passed"
+    },
+    {
+      "name": "portable_licenses/PyAutoGUI/pyautogui-0.9.54.dist-info/licenses/AUTHORS.txt",
+      "status": "passed"
+    },
+    {
+      "name": "portable_licenses/PyAutoGUI/pyautogui-0.9.54.dist-info/licenses/LICENSE.txt",
+      "status": "passed"
+    },
+    {
+      "name": "portable_licenses/pycparser/pycparser-3.12.dist-info/licenses/LICENSE",
+      "status": "passed"
+    },
+    {
+      "name": "portable_licenses/Pygments/pygments-2.21.0.dist-info/licenses/AUTHORS",
+      "status": "passed"
+    },
+    {
+      "name": "portable_licenses/Pygments/pygments-2.21.0.dist-info/licenses/LICENSE",
+      "status": "passed"
+    },
+    {
+      "name": "portable_licenses/PyMsgBox/pymsgbox-2.0.1.dist-info/licenses/AUTHORS.txt",
+      "status": "passed"
+    },
+    {
+      "name": "portable_licenses/PyMsgBox/pymsgbox-2.0.1.dist-info/licenses/LICENSE.txt",
+      "status": "passed"
+    },
+    {
+      "name": "portable_licenses/pyperclip/pyperclip-1.11.0.dist-info/licenses/AUTHORS.txt",
+      "status": "passed"
+    },
+    {
+      "name": "portable_licenses/pyperclip/pyperclip-1.11.0.dist-info/licenses/LICENSE.txt",
+      "status": "passed"
+    },
+    {
+      "name": "portable_licenses/PyRect/pyrect-0.2.0.dist-info/licenses/AUTHORS.txt",
+      "status": "passed"
+    },
+    {
+      "name": "portable_licenses/PyRect/pyrect-0.2.0.dist-info/licenses/LICENSE.txt",
+      "status": "passed"
+    },
+    {
+      "name": "portable_licenses/PyScreeze/pyscreeze-1.0.1.dist-info/licenses/AUTHORS.txt",
+      "status": "passed"
+    },
+    {
+      "name": "portable_licenses/PyScreeze/pyscreeze-1.0.1.dist-info/licenses/LICENSE.txt",
+      "status": "passed"
+    },
+    {
+      "name": "portable_licenses/PySide6/pyside6-6.12.1.dist-info/licenses/LicenseRef-Qt-Commercial.txt",
+      "status": "passed"
+    },
+    {
+      "name": "portable_licenses/PySide6_Addons/pyside6_addons-6.12.1.dist-info/licenses/LicenseRef-Qt-Commercial.txt",
+      "status": "passed"
+    },
+    {
+      "name": "portable_licenses/PySide6_Essentials/pyside6_essentials-6.12.1.dist-info/licenses/LicenseRef-Qt-Commercial.txt",
+      "status": "passed"
+    },
+    {
+      "name": "portable_licenses/Python-LICENSE.txt",
+      "status": "passed"
+    },
+    {
+      "name": "portable_licenses/pytweening/pytweening-1.2.0.dist-info/licenses/AUTHORS.txt",
+      "status": "passed"
+    },
+    {
+      "name": "portable_licenses/pytweening/pytweening-1.2.0.dist-info/licenses/LICENSE.txt",
+      "status": "passed"
+    },
+    {
+      "name": "portable_licenses/Qt-LGPL/GPL-3.0.txt",
+      "status": "passed"
+    },
+    {
+      "name": "portable_licenses/Qt-LGPL/LGPL-3.0.txt",
+      "status": "passed"
+    },
+    {
+      "name": "portable_licenses/Qt-LGPL/NOTICE.txt",
+      "status": "passed"
+    },
+    {
+      "name": "portable_licenses/Qt-LGPL/Qt-GPL-exception.txt",
+      "status": "passed"
+    },
+    {
+      "name": "portable_licenses/Qt-LGPL/sources.json",
+      "status": "passed"
+    },
+    {
+      "name": "portable_licenses/reedsolo/reedsolo-1.7.0.dist-info/LICENSE",
+      "status": "passed"
+    },
+    {
+      "name": "portable_licenses/requests/requests-2.34.2.dist-info/licenses/LICENSE",
+      "status": "passed"
+    },
+    {
+      "name": "portable_licenses/requests/requests-2.34.2.dist-info/licenses/NOTICE",
+      "status": "passed"
+    },
+    {
+      "name": "portable_licenses/rich/rich-15.0.0.dist-info/licenses/LICENSE",
+      "status": "passed"
+    },
+    {
+      "name": "portable_licenses/rich-click/rich_click-1.9.9.dist-info/licenses/LICENSE",
+      "status": "passed"
+    },
+    {
+      "name": "portable_licenses/shiboken6/shiboken6-6.12.1.dist-info/licenses/LicenseRef-Qt-Commercial.txt",
+      "status": "passed"
+    },
+    {
+      "name": "portable_licenses/urllib3/urllib3-2.8.0.dist-info/licenses/LICENSE.txt",
+      "status": "passed"
+    },
+    {
+      "name": "portable_QUICK_START.md",
+      "status": "passed"
+    },
+    {
+      "name": "portable_README.md",
+      "status": "passed"
+    },
+    {
+      "name": "portable_recovery/phase08/boot_app0.bin",
+      "status": "passed"
+    },
+    {
+      "name": "portable_recovery/phase08/core.ino.bin",
+      "status": "passed"
+    },
+    {
+      "name": "portable_recovery/phase08/core.ino.bootloader.bin",
+      "status": "passed"
+    },
+    {
+      "name": "portable_recovery/phase08/core.ino.partitions.bin",
+      "status": "passed"
+    },
+    {
+      "name": "portable_recovery/phase08/manifest.json",
+      "status": "passed"
+    },
+    {
+      "name": "portable_third-party-source/esptool/__init__.py",
+      "status": "passed"
+    },
+    {
+      "name": "portable_third-party-source/esptool/__main__.py",
+      "status": "passed"
+    },
+    {
+      "name": "portable_third-party-source/esptool/bin_image.py",
+      "status": "passed"
+    },
+    {
+      "name": "portable_third-party-source/esptool/cli_util.py",
+      "status": "passed"
+    },
+    {
+      "name": "portable_third-party-source/esptool/cmds.py",
+      "status": "passed"
+    },
+    {
+      "name": "portable_third-party-source/esptool/config.py",
+      "status": "passed"
+    },
+    {
+      "name": "portable_third-party-source/esptool/loader.py",
+      "status": "passed"
+    },
+    {
+      "name": "portable_third-party-source/esptool/logger.py",
+      "status": "passed"
+    },
+    {
+      "name": "portable_third-party-source/esptool/reset.py",
+      "status": "passed"
+    },
+    {
+      "name": "portable_third-party-source/esptool/targets/__init__.py",
+      "status": "passed"
+    },
+    {
+      "name": "portable_third-party-source/esptool/targets/esp32.py",
+      "status": "passed"
+    },
+    {
+      "name": "portable_third-party-source/esptool/targets/esp32c2.py",
+      "status": "passed"
+    },
+    {
+      "name": "portable_third-party-source/esptool/targets/esp32c3.py",
+      "status": "passed"
+    },
+    {
+      "name": "portable_third-party-source/esptool/targets/esp32c5.py",
+      "status": "passed"
+    },
+    {
+      "name": "portable_third-party-source/esptool/targets/esp32c6.py",
+      "status": "passed"
+    },
+    {
+      "name": "portable_third-party-source/esptool/targets/esp32c61.py",
+      "status": "passed"
+    },
+    {
+      "name": "portable_third-party-source/esptool/targets/esp32e22.py",
+      "status": "passed"
+    },
+    {
+      "name": "portable_third-party-source/esptool/targets/esp32h2.py",
+      "status": "passed"
+    },
+    {
+      "name": "portable_third-party-source/esptool/targets/esp32h21.py",
+      "status": "passed"
+    },
+    {
+      "name": "portable_third-party-source/esptool/targets/esp32h4.py",
+      "status": "passed"
+    },
+    {
+      "name": "portable_third-party-source/esptool/targets/esp32p4.py",
+      "status": "passed"
+    },
+    {
+      "name": "portable_third-party-source/esptool/targets/esp32s2.py",
+      "status": "passed"
+    },
+    {
+      "name": "portable_third-party-source/esptool/targets/esp32s3.py",
+      "status": "passed"
+    },
+    {
+      "name": "portable_third-party-source/esptool/targets/esp32s31.py",
+      "status": "passed"
+    },
+    {
+      "name": "portable_third-party-source/esptool/targets/esp8266.py",
+      "status": "passed"
+    },
+    {
+      "name": "portable_third-party-source/esptool/targets/stub_flasher/1/esp32.json",
+      "status": "passed"
+    },
+    {
+      "name": "portable_third-party-source/esptool/targets/stub_flasher/1/esp32c2.json",
+      "status": "passed"
+    },
+    {
+      "name": "portable_third-party-source/esptool/targets/stub_flasher/1/esp32c3.json",
+      "status": "passed"
+    },
+    {
+      "name": "portable_third-party-source/esptool/targets/stub_flasher/1/esp32c5.json",
+      "status": "passed"
+    },
+    {
+      "name": "portable_third-party-source/esptool/targets/stub_flasher/1/esp32c6.json",
+      "status": "passed"
+    },
+    {
+      "name": "portable_third-party-source/esptool/targets/stub_flasher/1/esp32h2.json",
+      "status": "passed"
+    },
+    {
+      "name": "portable_third-party-source/esptool/targets/stub_flasher/1/esp32p4-rev1.json",
+      "status": "passed"
+    },
+    {
+      "name": "portable_third-party-source/esptool/targets/stub_flasher/1/esp32s2.json",
+      "status": "passed"
+    },
+    {
+      "name": "portable_third-party-source/esptool/targets/stub_flasher/1/esp32s3.json",
+      "status": "passed"
+    },
+    {
+      "name": "portable_third-party-source/esptool/targets/stub_flasher/1/esp8266.json",
+      "status": "passed"
+    },
+    {
+      "name": "portable_third-party-source/esptool/targets/stub_flasher/1/README.md",
+      "status": "passed"
+    },
+    {
+      "name": "portable_third-party-source/esptool/targets/stub_flasher/2/esp32.json",
+      "status": "passed"
+    },
+    {
+      "name": "portable_third-party-source/esptool/targets/stub_flasher/2/esp32c2.json",
+      "status": "passed"
+    },
+    {
+      "name": "portable_third-party-source/esptool/targets/stub_flasher/2/esp32c3.json",
+      "status": "passed"
+    },
+    {
+      "name": "portable_third-party-source/esptool/targets/stub_flasher/2/esp32c5.json",
+      "status": "passed"
+    },
+    {
+      "name": "portable_third-party-source/esptool/targets/stub_flasher/2/esp32c6.json",
+      "status": "passed"
+    },
+    {
+      "name": "portable_third-party-source/esptool/targets/stub_flasher/2/esp32c61.json",
+      "status": "passed"
+    },
+    {
+      "name": "portable_third-party-source/esptool/targets/stub_flasher/2/esp32h2.json",
+      "status": "passed"
+    },
+    {
+      "name": "portable_third-party-source/esptool/targets/stub_flasher/2/esp32h21.json",
+      "status": "passed"
+    },
+    {
+      "name": "portable_third-party-source/esptool/targets/stub_flasher/2/esp32h4.json",
+      "status": "passed"
+    },
+    {
+      "name": "portable_third-party-source/esptool/targets/stub_flasher/2/esp32p4-rev1.json",
+      "status": "passed"
+    },
+    {
+      "name": "portable_third-party-source/esptool/targets/stub_flasher/2/esp32p4.json",
+      "status": "passed"
+    },
+    {
+      "name": "portable_third-party-source/esptool/targets/stub_flasher/2/esp32s2.json",
+      "status": "passed"
+    },
+    {
+      "name": "portable_third-party-source/esptool/targets/stub_flasher/2/esp32s3.json",
+      "status": "passed"
+    },
+    {
+      "name": "portable_third-party-source/esptool/targets/stub_flasher/2/esp32s31.json",
+      "status": "passed"
+    },
+    {
+      "name": "portable_third-party-source/esptool/targets/stub_flasher/2/esp8266.json",
+      "status": "passed"
+    },
+    {
+      "name": "portable_third-party-source/esptool/targets/stub_flasher/2/README.md",
+      "status": "passed"
+    },
+    {
+      "name": "portable_third-party-source/esptool/uf2_writer.py",
+      "status": "passed"
+    },
+    {
+      "name": "portable_third-party-source/esptool/util.py",
+      "status": "passed"
+    },
+    {
+      "name": "portable_THIRD_PARTY_NOTICES.json",
+      "status": "passed"
+    },
+    {
+      "name": "portable_tools/_internal/_asyncio.pyd",
+      "status": "passed"
+    },
+    {
+      "name": "portable_tools/_internal/_bz2.pyd",
+      "status": "passed"
+    },
+    {
+      "name": "portable_tools/_internal/_ctypes.pyd",
+      "status": "passed"
+    },
+    {
+      "name": "portable_tools/_internal/_decimal.pyd",
+      "status": "passed"
+    },
+    {
+      "name": "portable_tools/_internal/_hashlib.pyd",
+      "status": "passed"
+    },
+    {
+      "name": "portable_tools/_internal/_lzma.pyd",
+      "status": "passed"
+    },
+    {
+      "name": "portable_tools/_internal/_multiprocessing.pyd",
+      "status": "passed"
+    },
+    {
+      "name": "portable_tools/_internal/_overlapped.pyd",
+      "status": "passed"
+    },
+    {
+      "name": "portable_tools/_internal/_queue.pyd",
+      "status": "passed"
+    },
+    {
+      "name": "portable_tools/_internal/_socket.pyd",
+      "status": "passed"
+    },
+    {
+      "name": "portable_tools/_internal/_ssl.pyd",
+      "status": "passed"
+    },
+    {
+      "name": "portable_tools/_internal/_uuid.pyd",
+      "status": "passed"
+    },
+    {
+      "name": "portable_tools/_internal/_wmi.pyd",
+      "status": "passed"
+    },
+    {
+      "name": "portable_tools/_internal/api-ms-win-core-console-l1-1-0.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable_tools/_internal/api-ms-win-core-datetime-l1-1-0.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable_tools/_internal/api-ms-win-core-debug-l1-1-0.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable_tools/_internal/api-ms-win-core-errorhandling-l1-1-0.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable_tools/_internal/api-ms-win-core-fibers-l1-1-0.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable_tools/_internal/api-ms-win-core-fibers-l1-1-1.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable_tools/_internal/api-ms-win-core-file-l1-1-0.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable_tools/_internal/api-ms-win-core-file-l1-2-0.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable_tools/_internal/api-ms-win-core-file-l2-1-0.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable_tools/_internal/api-ms-win-core-handle-l1-1-0.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable_tools/_internal/api-ms-win-core-heap-l1-1-0.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable_tools/_internal/api-ms-win-core-interlocked-l1-1-0.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable_tools/_internal/api-ms-win-core-kernel32-legacy-l1-1-1.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable_tools/_internal/api-ms-win-core-libraryloader-l1-1-0.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable_tools/_internal/api-ms-win-core-localization-l1-2-0.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable_tools/_internal/api-ms-win-core-memory-l1-1-0.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable_tools/_internal/api-ms-win-core-namedpipe-l1-1-0.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable_tools/_internal/api-ms-win-core-processenvironment-l1-1-0.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable_tools/_internal/api-ms-win-core-processthreads-l1-1-0.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable_tools/_internal/api-ms-win-core-processthreads-l1-1-1.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable_tools/_internal/api-ms-win-core-profile-l1-1-0.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable_tools/_internal/api-ms-win-core-rtlsupport-l1-1-0.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable_tools/_internal/api-ms-win-core-string-l1-1-0.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable_tools/_internal/api-ms-win-core-synch-l1-1-0.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable_tools/_internal/api-ms-win-core-synch-l1-2-0.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable_tools/_internal/api-ms-win-core-sysinfo-l1-1-0.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable_tools/_internal/api-ms-win-core-sysinfo-l1-2-0.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable_tools/_internal/api-ms-win-core-timezone-l1-1-0.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable_tools/_internal/api-ms-win-core-util-l1-1-0.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable_tools/_internal/api-ms-win-crt-conio-l1-1-0.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable_tools/_internal/api-ms-win-crt-convert-l1-1-0.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable_tools/_internal/api-ms-win-crt-environment-l1-1-0.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable_tools/_internal/api-ms-win-crt-filesystem-l1-1-0.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable_tools/_internal/api-ms-win-crt-heap-l1-1-0.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable_tools/_internal/api-ms-win-crt-locale-l1-1-0.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable_tools/_internal/api-ms-win-crt-math-l1-1-0.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable_tools/_internal/api-ms-win-crt-process-l1-1-0.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable_tools/_internal/api-ms-win-crt-runtime-l1-1-0.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable_tools/_internal/api-ms-win-crt-stdio-l1-1-0.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable_tools/_internal/api-ms-win-crt-string-l1-1-0.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable_tools/_internal/api-ms-win-crt-time-l1-1-0.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable_tools/_internal/api-ms-win-crt-utility-l1-1-0.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable_tools/_internal/base_library.zip",
+      "status": "passed"
+    },
+    {
+      "name": "portable_tools/_internal/click-8.5.1.dist-info/INSTALLER",
+      "status": "passed"
+    },
+    {
+      "name": "portable_tools/_internal/click-8.5.1.dist-info/licenses/LICENSE.txt",
+      "status": "passed"
+    },
+    {
+      "name": "portable_tools/_internal/click-8.5.1.dist-info/METADATA",
+      "status": "passed"
+    },
+    {
+      "name": "portable_tools/_internal/click-8.5.1.dist-info/RECORD",
+      "status": "passed"
+    },
+    {
+      "name": "portable_tools/_internal/click-8.5.1.dist-info/WHEEL",
+      "status": "passed"
+    },
+    {
+      "name": "portable_tools/_internal/esptool/targets/stub_flasher/1/esp32.json",
+      "status": "passed"
+    },
+    {
+      "name": "portable_tools/_internal/esptool/targets/stub_flasher/1/esp32c2.json",
+      "status": "passed"
+    },
+    {
+      "name": "portable_tools/_internal/esptool/targets/stub_flasher/1/esp32c3.json",
+      "status": "passed"
+    },
+    {
+      "name": "portable_tools/_internal/esptool/targets/stub_flasher/1/esp32c5.json",
+      "status": "passed"
+    },
+    {
+      "name": "portable_tools/_internal/esptool/targets/stub_flasher/1/esp32c6.json",
+      "status": "passed"
+    },
+    {
+      "name": "portable_tools/_internal/esptool/targets/stub_flasher/1/esp32h2.json",
+      "status": "passed"
+    },
+    {
+      "name": "portable_tools/_internal/esptool/targets/stub_flasher/1/esp32p4-rev1.json",
+      "status": "passed"
+    },
+    {
+      "name": "portable_tools/_internal/esptool/targets/stub_flasher/1/esp32s2.json",
+      "status": "passed"
+    },
+    {
+      "name": "portable_tools/_internal/esptool/targets/stub_flasher/1/esp32s3.json",
+      "status": "passed"
+    },
+    {
+      "name": "portable_tools/_internal/esptool/targets/stub_flasher/1/esp8266.json",
+      "status": "passed"
+    },
+    {
+      "name": "portable_tools/_internal/esptool/targets/stub_flasher/1/README.md",
+      "status": "passed"
+    },
+    {
+      "name": "portable_tools/_internal/esptool/targets/stub_flasher/2/esp32.json",
+      "status": "passed"
+    },
+    {
+      "name": "portable_tools/_internal/esptool/targets/stub_flasher/2/esp32c2.json",
+      "status": "passed"
+    },
+    {
+      "name": "portable_tools/_internal/esptool/targets/stub_flasher/2/esp32c3.json",
+      "status": "passed"
+    },
+    {
+      "name": "portable_tools/_internal/esptool/targets/stub_flasher/2/esp32c5.json",
+      "status": "passed"
+    },
+    {
+      "name": "portable_tools/_internal/esptool/targets/stub_flasher/2/esp32c6.json",
+      "status": "passed"
+    },
+    {
+      "name": "portable_tools/_internal/esptool/targets/stub_flasher/2/esp32c61.json",
+      "status": "passed"
+    },
+    {
+      "name": "portable_tools/_internal/esptool/targets/stub_flasher/2/esp32h2.json",
+      "status": "passed"
+    },
+    {
+      "name": "portable_tools/_internal/esptool/targets/stub_flasher/2/esp32h21.json",
+      "status": "passed"
+    },
+    {
+      "name": "portable_tools/_internal/esptool/targets/stub_flasher/2/esp32h4.json",
+      "status": "passed"
+    },
+    {
+      "name": "portable_tools/_internal/esptool/targets/stub_flasher/2/esp32p4-rev1.json",
+      "status": "passed"
+    },
+    {
+      "name": "portable_tools/_internal/esptool/targets/stub_flasher/2/esp32p4.json",
+      "status": "passed"
+    },
+    {
+      "name": "portable_tools/_internal/esptool/targets/stub_flasher/2/esp32s2.json",
+      "status": "passed"
+    },
+    {
+      "name": "portable_tools/_internal/esptool/targets/stub_flasher/2/esp32s3.json",
+      "status": "passed"
+    },
+    {
+      "name": "portable_tools/_internal/esptool/targets/stub_flasher/2/esp32s31.json",
+      "status": "passed"
+    },
+    {
+      "name": "portable_tools/_internal/esptool/targets/stub_flasher/2/esp8266.json",
+      "status": "passed"
+    },
+    {
+      "name": "portable_tools/_internal/esptool/targets/stub_flasher/2/LICENSE-APACHE",
+      "status": "passed"
+    },
+    {
+      "name": "portable_tools/_internal/esptool/targets/stub_flasher/2/LICENSE-MIT",
+      "status": "passed"
+    },
+    {
+      "name": "portable_tools/_internal/esptool/targets/stub_flasher/2/README.md",
+      "status": "passed"
+    },
+    {
+      "name": "portable_tools/_internal/esptool-5.7.0.dist-info/entry_points.txt",
+      "status": "passed"
+    },
+    {
+      "name": "portable_tools/_internal/esptool-5.7.0.dist-info/INSTALLER",
+      "status": "passed"
+    },
+    {
+      "name": "portable_tools/_internal/esptool-5.7.0.dist-info/licenses/LICENSE",
+      "status": "passed"
+    },
+    {
+      "name": "portable_tools/_internal/esptool-5.7.0.dist-info/METADATA",
+      "status": "passed"
+    },
+    {
+      "name": "portable_tools/_internal/esptool-5.7.0.dist-info/RECORD",
+      "status": "passed"
+    },
+    {
+      "name": "portable_tools/_internal/esptool-5.7.0.dist-info/REQUESTED",
+      "status": "passed"
+    },
+    {
+      "name": "portable_tools/_internal/esptool-5.7.0.dist-info/top_level.txt",
+      "status": "passed"
+    },
+    {
+      "name": "portable_tools/_internal/esptool-5.7.0.dist-info/WHEEL",
+      "status": "passed"
+    },
+    {
+      "name": "portable_tools/_internal/libcrypto-3.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable_tools/_internal/libffi-8.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable_tools/_internal/libssl-3.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable_tools/_internal/pyexpat.pyd",
+      "status": "passed"
+    },
+    {
+      "name": "portable_tools/_internal/python313.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable_tools/_internal/select.pyd",
+      "status": "passed"
+    },
+    {
+      "name": "portable_tools/_internal/ucrtbase.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable_tools/_internal/unicodedata.pyd",
+      "status": "passed"
+    },
+    {
+      "name": "portable_tools/_internal/VCRUNTIME140.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable_tools/_internal/VCRUNTIME140_1.dll",
+      "status": "passed"
+    },
+    {
+      "name": "portable_tools/_internal/websockets/speedups.cp313-win_amd64.pyd",
+      "status": "passed"
+    },
+    {
+      "name": "portable_tools/_internal/websockets-17.4.dist-info/entry_points.txt",
+      "status": "passed"
+    },
+    {
+      "name": "portable_tools/_internal/websockets-17.4.dist-info/INSTALLER",
+      "status": "passed"
+    },
+    {
+      "name": "portable_tools/_internal/websockets-17.4.dist-info/licenses/LICENSE",
+      "status": "passed"
+    },
+    {
+      "name": "portable_tools/_internal/websockets-17.4.dist-info/METADATA",
+      "status": "passed"
+    },
+    {
+      "name": "portable_tools/_internal/websockets-17.4.dist-info/RECORD",
+      "status": "passed"
+    },
+    {
+      "name": "portable_tools/_internal/websockets-17.4.dist-info/top_level.txt",
+      "status": "passed"
+    },
+    {
+      "name": "portable_tools/_internal/websockets-17.4.dist-info/WHEEL",
+      "status": "passed"
+    },
+    {
+      "name": "portable_tools/ESP OS Tools.exe",
+      "status": "passed"
+    },
+    {
+      "name": "delivered_matches_actual_tested_ESP OS.exe",
+      "status": "passed"
+    },
+    {
+      "name": "delivered_matches_actual_tested_tools/ESP OS Tools.exe",
+      "status": "passed"
+    },
+    {
+      "name": "ESP-OS-1.0.0-rc.1-Source.zip_integrity",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "ESP-OS-repair071b-0.7.1-Recovery.zip_integrity",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "safe_source_recovery_path",
+      "status": "passed"
+    },
+    {
+      "name": "no_owner_path",
+      "status": "passed"
+    },
+    {
+      "name": "installer_MZ",
+      "status": "passed"
+    },
+    {
+      "name": "NSIS_final_no_warnings",
+      "status": "passed"
+    }
+  ],
+  "passed": 1027,
+  "failed": 0
+}

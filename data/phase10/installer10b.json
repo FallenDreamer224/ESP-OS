@@ -1,0 +1,56 @@
+{
+  "role": "Actual per-user silent installation/uninstallation; never invokes Flash tools.",
+  "tests": [
+    {
+      "name": "actual_installer_exit_zero",
+      "status": "passed"
+    },
+    {
+      "name": "actual_installed_files",
+      "status": "passed"
+    },
+    {
+      "name": "HKCU_per_user_location",
+      "status": "passed"
+    },
+    {
+      "name": "quoted_uninstall_command",
+      "status": "passed"
+    },
+    {
+      "name": "Start_Menu_shortcuts",
+      "status": "passed"
+    },
+    {
+      "name": "installed_executable",
+      "status": "passed"
+    },
+    {
+      "name": "actual_uninstaller_exit_zero",
+      "status": "passed"
+    },
+    {
+      "name": "uninstall_removed_owned_app",
+      "status": "passed"
+    },
+    {
+      "name": "uninstall_preserved_unknown_install_file",
+      "status": "passed"
+    },
+    {
+      "name": "uninstall_preserved_user_data",
+      "status": "passed"
+    },
+    {
+      "name": "uninstall_removed_owned_shortcuts",
+      "status": "passed"
+    },
+    {
+      "name": "uninstall_removed_own_registry",
+      "status": "passed"
+    }
+  ],
+  "setup_exit": 0,
+  "uninstall_exit": 0,
+  "status": "passed"
+}
