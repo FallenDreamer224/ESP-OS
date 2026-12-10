@@ -1,0 +1,13 @@
+{
+  "role": "Actual native Windows UI observations after replacing the diagnostic harness with the normal desktop",
+  "status": "passed",
+  "desktop": "1.1.0-dev / desktop.main",
+  "USB_connected": true,
+  "core": "1.1.0-dev",
+  "RemotePC_banner": "REMOTE CONTROL DISABLED",
+  "pairing": "none",
+  "AP": "off",
+  "left_page": "PixelForge / Advanced Generator",
+  "network_settings_changed": false,
+  "scope": "Native displayed connection/auth flags, not a substitute for missing Phase0.7 acceptance or a second serial client"
+}

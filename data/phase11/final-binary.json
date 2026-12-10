@@ -1,0 +1,260 @@
+{
+  "role": "Focused final-binary checks after format guard/catalog curation only.",
+  "binaries": {
+    "boot_app0.bin": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0",
+    "core.ino.bin": "d1d288ca7325c5a9e1a1f6a0ae6a87a4b2097db91aacf1f6b76a75134540b73c",
+    "core.ino.bootloader.bin": "5ec0756f2ef2b3c921799e02d9df74613eb7a3ae37b4c7f668c13390e41433c1",
+    "core.ino.merged.bin": "954f01d8eacc60fea2b141b36d92cb742170188cb7b6884eb8352aa004bd5c83",
+    "core.ino.partitions.bin": "f26d55c34a06f24ed917555cc4608a87f7c2300a6a71e20153d6dd43816e2f18"
+  },
+  "tests": [
+    {
+      "name": "retained_gallery_exact_warrior",
+      "status": "passed"
+    },
+    {
+      "name": "retained_gallery_exact_elf-mage",
+      "status": "passed"
+    },
+    {
+      "name": "retained_gallery_exact_robot",
+      "status": "passed"
+    },
+    {
+      "name": "retained_gallery_exact_sword",
+      "status": "passed"
+    },
+    {
+      "name": "retained_gallery_exact_shield",
+      "status": "passed"
+    },
+    {
+      "name": "retained_gallery_exact_medieval-house",
+      "status": "passed"
+    },
+    {
+      "name": "retained_gallery_exact_sci-fi-facility",
+      "status": "passed"
+    },
+    {
+      "name": "retained_gallery_exact_tree",
+      "status": "passed"
+    },
+    {
+      "name": "retained_gallery_exact_rock",
+      "status": "passed"
+    },
+    {
+      "name": "retained_gallery_exact_isometric-house",
+      "status": "passed"
+    },
+    {
+      "name": "retained_gallery_exact_stone",
+      "status": "passed"
+    },
+    {
+      "name": "retained_gallery_exact_wood",
+      "status": "passed"
+    },
+    {
+      "name": "retained_gallery_exact_metal",
+      "status": "passed"
+    },
+    {
+      "name": "retained_gallery_exact_water",
+      "status": "passed"
+    },
+    {
+      "name": "retained_gallery_exact_potion",
+      "status": "passed"
+    },
+    {
+      "name": "legacy_status_refuses_advanced_palette",
+      "status": "passed"
+    },
+    {
+      "name": "legacy_view_refuses_advanced_frame",
+      "status": "passed"
+    },
+    {
+      "name": "legacy_save_refuses_advanced_format",
+      "status": "passed"
+    },
+    {
+      "name": "still_healthy_after_format_rejection",
+      "status": "passed"
+    },
+    {
+      "name": "unfinished_subtype_rejected_(0, 8)",
+      "status": "passed"
+    },
+    {
+      "name": "unfinished_subtype_rejected_(2, 3)",
+      "status": "passed"
+    },
+    {
+      "name": "final_legacy_0",
+      "status": "passed"
+    },
+    {
+      "name": "final_legacy_1",
+      "status": "passed"
+    },
+    {
+      "name": "final_legacy_2",
+      "status": "passed"
+    },
+    {
+      "name": "final_legacy_3",
+      "status": "passed"
+    },
+    {
+      "name": "final_legacy_4",
+      "status": "passed"
+    },
+    {
+      "name": "final_legacy_5",
+      "status": "passed"
+    },
+    {
+      "name": "final_legacy_6",
+      "status": "passed"
+    },
+    {
+      "name": "final_legacy_7",
+      "status": "passed"
+    },
+    {
+      "name": "final_legacy_8",
+      "status": "passed"
+    },
+    {
+      "name": "final_legacy_9",
+      "status": "passed"
+    },
+    {
+      "name": "final_legacy_10",
+      "status": "passed"
+    },
+    {
+      "name": "final_legacy_11",
+      "status": "passed"
+    },
+    {
+      "name": "final_legacy_12",
+      "status": "passed"
+    },
+    {
+      "name": "final_legacy_13",
+      "status": "passed"
+    },
+    {
+      "name": "final_legacy_14",
+      "status": "passed"
+    },
+    {
+      "name": "final_legacy_15",
+      "status": "passed"
+    },
+    {
+      "name": "final_legacy_16",
+      "status": "passed"
+    },
+    {
+      "name": "final_legacy_17",
+      "status": "passed"
+    },
+    {
+      "name": "final_legacy_18",
+      "status": "passed"
+    },
+    {
+      "name": "final_legacy_19",
+      "status": "passed"
+    },
+    {
+      "name": "final_legacy_20",
+      "status": "passed"
+    },
+    {
+      "name": "final_legacy_21",
+      "status": "passed"
+    },
+    {
+      "name": "final_legacy_22",
+      "status": "passed"
+    },
+    {
+      "name": "final_legacy_23",
+      "status": "passed"
+    },
+    {
+      "name": "final_legacy_24",
+      "status": "passed"
+    },
+    {
+      "name": "final_legacy_25",
+      "status": "passed"
+    },
+    {
+      "name": "final_legacy_26",
+      "status": "passed"
+    },
+    {
+      "name": "final_legacy_27",
+      "status": "passed"
+    },
+    {
+      "name": "final_legacy_28",
+      "status": "passed"
+    },
+    {
+      "name": "final_legacy_29",
+      "status": "passed"
+    },
+    {
+      "name": "final_legacy_30",
+      "status": "passed"
+    },
+    {
+      "name": "final_legacy_31",
+      "status": "passed"
+    },
+    {
+      "name": "final_legacy_32",
+      "status": "passed"
+    }
+  ],
+  "final": {
+    "firmware": "1.1.0-dev",
+    "protocol": 1,
+    "uptime_ms": 35860,
+    "boots": 138,
+    "cpu_mhz": 240,
+    "cores": 2,
+    "model": "ESP32-D0WD-V3",
+    "revision": 301,
+    "heap": 279844,
+    "minimum": 250156,
+    "largest": 110580,
+    "heap_total": 330716,
+    "heap_integrity": true,
+    "flash": 4194304,
+    "fs_total": 262144,
+    "fs_used": 155648,
+    "fs_ready": true,
+    "safe_mode": false,
+    "watchdog": true,
+    "reset_reason": 1,
+    "tasks": 7,
+    "loop_stack_highwater": 2588,
+    "wifi": false,
+    "bluetooth": false,
+    "owners": 24,
+    "event_pending": 0,
+    "label": "Phase02Persist",
+    "floor": 65536,
+    "block": 32768
+  },
+  "earlier_full_suite": "validation-technical.json; unchanged retained renderer output confirmed here"
+}

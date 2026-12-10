@@ -1,3 +1,7 @@
+# ESP OS — PixelForge1.1 development
+
+The separate feature/pixelforge-1.1 branch adds the advanced static studio. Run START_ESP_OS.bat for the new tab; existing1.0.0-rc.1 installed/portable packages remain unchanged recovery/distribution baselines. Read [PHASE_1.1_REPORT](docs/PHASE_1.1_REPORT.md) and [PixelForge](docs/PIXELFORGE.md) for real ESP32 galleries, supported subset, measured limits and deferred editing/animation/extreme sizes. No0.7acceptance closure or final1.0release is implied.
+
 # ESP OS — Desktop 1.0.0 release candidate
 
 ESP OS combines an ESP32 FreeRTOS environment with a native Windows desktop. Only an ESP32 DevKit V1, USB data cable and Windows computer are required. The approved embedded image remains repair071b0.7.1; no firmware rebuild is needed for the desktop version.

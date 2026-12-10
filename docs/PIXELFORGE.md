@@ -1,3 +1,15 @@
+# PixelForge1.1 — advanced static studio
+
+Use START_ESP_OS.bat on the feature/pixelforge-1.1 branch. Advanced Generator requires the pixelforge11 capability; Legacy33 remains compatible with the preserved1.0 image. All procedural pixels are computed by ESP32. Windows assembles verified global-coordinate crops, previews and exports.
+
+The fused semantic/material/light/detail pipeline uses one indexed output crop ≤128×128 and no full-size scratch/normal/material buffer. Native128-entry material ramps,21distinct materials, four qualities, category-dependent11styles, bounded16..128native/64×32diamond/256global-crop assembly, static semantic recipes, separate applicable seeds, custom light/accent/background/outline, presets/history/favorites, verified FileVault PNG, PNG/atlas/palette/JSON exports are implemented. Only meaningful controls are shown for the selected category. Godot/IsoForge outputs are documented region/origin descriptors, not tested native importers. Existing PNG/PX04/custom16-color paths remain intact.
+
+PIX_ADV takes31unsigned fields split into16/15values across the existing80/129-byte argument bounds, within192-byte frames. Exact field order is AdvancedConfig in desktop/advanced.py and Config in firmware/core/pixel_advanced.h. Width/height/global crop coordinates, recipe/style/quality, three seeds, detail/material/light flags/colors are CRC-correlated. PIX_ASTATUS reports revision/CRC/progress/timings/heap/block/stack; PIX_AVIEW returns the existing immutable session-owned bounded base64 view,128colors and rectangular dimensions. PIX_CANCEL revision preserves stale-request rejection. Legacy status/view/save reject advanced state; they never truncate its palette into PX04. No authentication or timeout limit was weakened.
+
+New images use PF11-v1 metadata with raw pixel CRC/SHA, palette SHA and dimension/palette-aware image identity. Rendering is deterministic for the same engine/version/parameters. Do not assume earlier dev iterations reproduce after renderer changes. Static atlas durations/direction labels do not mean animation is implemented. See PHASE_1.1_REPORT.md for actual examples, tests, measurements, supported subset and deferred scope.
+
+## Preserved legacy reference
+
 # PixelForge 0.4
 
 PixelForge is an ESP32 procedural indexed-color engine, not Stable Diffusion or a trained generative model. Its algorithms and pixel buffers execute on the physical ESP32. The desktop supplies parameters, decodes verified indices, displays/compares them, and encodes PNGs/sprite sheets. No host artwork generator supplies the connected device view.

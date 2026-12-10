@@ -4,7 +4,7 @@ import hashlib,json,secrets,time
 from pathlib import Path
 from PySide6.QtCore import Qt
 from PySide6.QtGui import QColor,QIcon,QPixmap
-from PySide6.QtWidgets import (QWidget,QVBoxLayout,QHBoxLayout,QFormLayout,QGridLayout,QComboBox,QSpinBox,QLineEdit,QLabel,QPushButton,QCheckBox,QScrollArea,QSplitter,QListWidget,QListWidgetItem,QFileDialog,QColorDialog,QMessageBox,QInputDialog,QProgressBar)
+from PySide6.QtWidgets import (QWidget,QVBoxLayout,QHBoxLayout,QFormLayout,QGridLayout,QComboBox,QSpinBox,QLineEdit,QLabel,QPushButton,QCheckBox,QScrollArea,QSplitter,QListWidget,QListWidgetItem,QFileDialog,QColorDialog,QMessageBox,QInputDialog,QProgressBar,QTabWidget)
 from .studio import PixelConfig,CATEGORIES,SIZES,PALETTE_NAMES,indexed_image,export_image,export_sheet
 from .studio_widgets import PixelCanvas,image_from_indices
 
@@ -15,7 +15,8 @@ class PixelForgePage(QWidget):
     def __init__(self,worker,request,online):
         super().__init__();self.worker=worker;self.request=request;self.online=online;self.sequence=0;self.pending=None;self.current=None;self.expected=None;self.custom=False;self.jobs={}
         self.palette_colors=[QColor.fromHsv(i*360//16,130,80+i*11) for i in range(16)]
-        root=QHBoxLayout(self);root.setContentsMargins(0,0,0,0);split=QSplitter();root.addWidget(split)
+        tabs=QTabWidget();outer=QVBoxLayout(self);outer.addWidget(tabs);legacy=QWidget();tabs.addTab(legacy,'Legacy · 33 algorithms');from .advanced_page import AdvancedPage;self.advanced_page=AdvancedPage(worker,request,online);tabs.addTab(self.advanced_page,'Advanced Generator');tabs.setCurrentIndex(1)
+        root=QHBoxLayout(legacy);root.setContentsMargins(0,0,0,0);split=QSplitter();root.addWidget(split)
         controls=QWidget();form=QFormLayout(controls);self.category=QComboBox();self.category.addItems(CATEGORIES);form.addRow('Generation algorithm',self.category)
         self.width=QComboBox();self.width.addItems([str(v) for v in SIZES]);self.width.setCurrentText('32');form.addRow('Resolution',self.width)
         self.seed=QLineEdit('1');form.addRow('Numerical seed',self.seed);random=QPushButton('Random seed');random.clicked.connect(lambda:self.seed.setText(str(secrets.randbits(32))));form.addRow(random)
@@ -147,6 +148,7 @@ class PixelForgePage(QWidget):
             meta=json.loads((FAVORITES/(name+'.json')).read_text(encoding='utf-8'));PixelConfig(**meta['parameters']).wire();self.expected=meta['sha256'];self.job('pixel_generate',{'config':meta['parameters'],'custom_palette':meta['device_status']['palette']})
         except Exception as exc:self.info.setText(str(exc))
     def set_online(self,online):
+        self.advanced_page.set_online(online)
         self.generate_button.setEnabled(online)
         self.progress.setValue(0)
         self.progress.setFormat('Idle · connected' if online else 'Offline · no active generation')

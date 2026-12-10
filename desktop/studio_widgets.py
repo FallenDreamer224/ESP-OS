@@ -12,10 +12,10 @@ class PixelCanvas(QGraphicsView):
         super().__init__();self.setScene(QGraphicsScene(self));self.setDragMode(QGraphicsView.ScrollHandDrag)
         self.setTransformationAnchor(QGraphicsView.AnchorUnderMouse);self.setResizeAnchor(QGraphicsView.AnchorViewCenter)
         self.setBackgroundBrush(QColor('#182231'));self.setMinimumSize(240,240)
-        self.width_pixels=0;self.grid=False;self.selected=None;self.paints=0;self.paint_window=time.monotonic();self.redraw_rate=0;self.last_press=None
+        self.width_pixels=0;self.height_pixels=0;self.grid=False;self.selected=None;self.paints=0;self.paint_window=time.monotonic();self.redraw_rate=0;self.last_press=None
         self.scene().addText('Waiting for device pixels').setDefaultTextColor(QColor('#9eafc5'))
     def set_image(self,image):
-        changed=image.width()!=self.width_pixels;self.width_pixels=image.width();self.scene().clear()
+        changed=image.width()!=self.width_pixels;self.width_pixels=image.width();self.height_pixels=image.height();self.scene().clear()
         self.scene().addPixmap(QPixmap.fromImage(image));self.setSceneRect(0,0,image.width(),image.height())
         if changed:self.set_zoom(max(1,min(12,int(min(self.viewport().width(),self.viewport().height())/image.width()))))
         self.viewport().update()
@@ -28,7 +28,7 @@ class PixelCanvas(QGraphicsView):
     def mouseReleaseEvent(self,event):
         if self.last_press is not None and (event.position()-self.last_press).manhattanLength()<4:
             point=self.mapToScene(event.position().toPoint());x,y=math.floor(point.x()),math.floor(point.y())
-            if 0<=x<self.width_pixels and 0<=y<self.width_pixels:self.cell_selected.emit(x,y)
+            if 0<=x<self.width_pixels and 0<=y<self.height_pixels:self.cell_selected.emit(x,y)
         super().mouseReleaseEvent(event)
     def drawBackground(self,painter,rect):
         painter.fillRect(rect,QColor('#1d2a3b'))
@@ -41,7 +41,8 @@ class PixelCanvas(QGraphicsView):
     def drawForeground(self,painter,rect):
         if self.grid and self.transform().m11()>=6:
             pen=QPen(QColor(100,130,150,100));pen.setCosmetic(True);painter.setPen(pen)
-            for v in range(self.width_pixels+1):painter.drawLine(v,0,v,self.width_pixels);painter.drawLine(0,v,self.width_pixels,v)
+            for v in range(self.width_pixels+1):painter.drawLine(v,0,v,self.height_pixels)
+            for v in range(self.height_pixels+1):painter.drawLine(0,v,self.width_pixels,v)
         if self.selected:
             pen=QPen(QColor('#fff3a0'));pen.setCosmetic(True);painter.setPen(pen);painter.drawRect(*self.selected,1,1)
     def paintEvent(self,event):

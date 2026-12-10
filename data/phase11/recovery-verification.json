@@ -1,0 +1,71 @@
+{
+  "components": [
+    {
+      "name": "core.ino.bin",
+      "status": "passed",
+      "sha256": "de24de66093f0d4b492372eb1c661fefac48ae42fa31fccbe79db0e25cbae7a5",
+      "size": 1169312
+    },
+    {
+      "name": "core.ino.bootloader.bin",
+      "status": "passed",
+      "sha256": "5ec0756f2ef2b3c921799e02d9df74613eb7a3ae37b4c7f668c13390e41433c1",
+      "size": 23584
+    },
+    {
+      "name": "core.ino.partitions.bin",
+      "status": "passed",
+      "sha256": "f26d55c34a06f24ed917555cc4608a87f7c2300a6a71e20153d6dd43816e2f18",
+      "size": 3072
+    },
+    {
+      "name": "boot_app0.bin",
+      "status": "passed",
+      "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0",
+      "size": 8192
+    }
+  ],
+  "NVS": {
+    "before_entries": 27,
+    "after_entries": 27,
+    "changed_entries": 1,
+    "user_entries_equal": true,
+    "boot_metadata_changed": [
+      "boots"
+    ]
+  },
+  "healthy": {
+    "firmware": "1.1.0-dev",
+    "protocol": 1,
+    "uptime_ms": 600,
+    "boots": 137,
+    "cpu_mhz": 240,
+    "cores": 2,
+    "model": "ESP32-D0WD-V3",
+    "revision": 301,
+    "heap": 279844,
+    "minimum": 250156,
+    "largest": 110580,
+    "heap_total": 330716,
+    "heap_integrity": true,
+    "flash": 4194304,
+    "fs_total": 262144,
+    "fs_used": 155648,
+    "fs_ready": true,
+    "safe_mode": false,
+    "watchdog": true,
+    "reset_reason": 1,
+    "tasks": 7,
+    "loop_stack_highwater": 4516,
+    "wifi": false,
+    "bluetooth": false,
+    "owners": 24,
+    "event_pending": 0,
+    "label": "Phase02Persist",
+    "floor": 65536,
+    "block": 32768
+  },
+  "partition_preserved": true,
+  "source_baseline_recovery": "v1.0.0-rc.1 / recovery/phase08 untouched",
+  "USB_ROM_recovery": "existing baseline recovery mechanism retained; no new destructive recovery repetition"
+}

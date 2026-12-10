@@ -1,3 +1,7 @@
+# PixelForge1.1 development budget
+
+Advanced output≤16384B + separate immutable transfer≤16384B; scratch0B; palette384B/31×32-bit config124B in shared static state. Existing4096B task stack/admission and65536B/32768B reserves unchanged. Linked1169168B, static57080B(+464); original4MiB partitions retained. Physically tested16..128native,64×32diamond,256²via4crops;512/1024disabled. Actual timings, stack3116B low-water in native samples, sampled memory and cleanup are in PHASE_1.1_REPORT.md/performance.json. Legacy2-buffer allocations remain.
+
 # Resource budget — Desktop 0.9 / retained MCU 0.7.1
 
 ## Phase 0.9 measured host integration

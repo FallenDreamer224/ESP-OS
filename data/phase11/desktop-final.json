@@ -1,0 +1,182 @@
+{
+  "role": "Real native Qt/USB navigation and advanced generation. No mocked pixels.",
+  "tests": [
+    {
+      "name": "actual_USB_connection",
+      "status": "passed"
+    },
+    {
+      "name": "new_firmware",
+      "status": "passed"
+    },
+    {
+      "name": "advanced_capability_enabled",
+      "status": "passed"
+    },
+    {
+      "name": "actual_ESP32_frame",
+      "status": "passed"
+    },
+    {
+      "name": "preview_native_rectangular_support",
+      "status": "passed"
+    },
+    {
+      "name": "app_route_0",
+      "status": "passed"
+    },
+    {
+      "name": "app_route_10",
+      "status": "passed"
+    },
+    {
+      "name": "app_route_7",
+      "status": "passed"
+    },
+    {
+      "name": "app_route_8",
+      "status": "passed"
+    },
+    {
+      "name": "app_route_6",
+      "status": "passed"
+    },
+    {
+      "name": "app_route_9",
+      "status": "passed"
+    },
+    {
+      "name": "app_route_11",
+      "status": "passed"
+    },
+    {
+      "name": "app_route_12",
+      "status": "passed"
+    },
+    {
+      "name": "RemotePC_default_OFF",
+      "status": "passed"
+    }
+  ],
+  "frame": {
+    "assembly_seconds": 3.060000017285347e-05,
+    "composition": "Windows copies verified ESP32 global-coordinate crops; no host procedural pixels",
+    "crc32": 3218040790,
+    "crop_status": [
+      {
+        "arena_bytes": 4096,
+        "busy": false,
+        "cancelled": false,
+        "core": 1,
+        "crc": 3218040790,
+        "generation_us": 168126,
+        "heap": 270604,
+        "heap_before": 270348,
+        "heap_min": 270248,
+        "largest": 110580,
+        "parameter_crc": 1121587543,
+        "progress": 100,
+        "ready": true,
+        "revision": 1,
+        "stack": 3116,
+        "work_us": 76611,
+        "worst_row_us": 1954
+      }
+    ],
+    "device_status": {
+      "arena_bytes": 4096,
+      "busy": false,
+      "cancelled": false,
+      "core": 1,
+      "crc": 3218040790,
+      "generation_us": 168126,
+      "heap": 270604,
+      "heap_before": 270348,
+      "heap_min": 270248,
+      "largest": 110580,
+      "parameter_crc": 1121587543,
+      "progress": 100,
+      "ready": true,
+      "revision": 1,
+      "stack": 3116,
+      "work_us": 76611,
+      "worst_row_us": 1954
+    },
+    "firmware": "1.1.0-dev",
+    "format": "esp-os-pixelforge-advanced",
+    "image_sha256": "5b6b2797bcb9740a52a2a7f0e23e4afff27900f086db3564dccc13271c753cff",
+    "origin": "ESP32",
+    "palette_sha256": "0539aeb276fad968aa95ddafc02f8841673c47e9d03fbe97a610dfd34a521f77",
+    "parameters": {
+      "accent": 8807864,
+      "ambient": 40,
+      "background": 1581620,
+      "bh": 64,
+      "bw": 64,
+      "decor": 1,
+      "density": 65,
+      "detail": 75,
+      "dither": 0,
+      "edge": 1054503,
+      "height": 64,
+      "intensity": 75,
+      "kind": 2,
+      "light": 7,
+      "lightColor": 16770749,
+      "material": 0,
+      "materialSeed": 1,
+      "outline": 1,
+      "quality": 3,
+      "semantic": 50,
+      "shadow": 70,
+      "structure": 1,
+      "style": 2,
+      "subtype": 0,
+      "symmetry": 1,
+      "texture": 65,
+      "transparent": 1,
+      "weather": 20,
+      "width": 64,
+      "x": 0,
+      "y": 0
+    },
+    "renderer": "PF11-v1",
+    "sha256": "a6d56ff8bbde0aee5703615944cec5457b6a7af8e7c4147332addca72467e96c",
+    "transfer_seconds": 0.5308476999925915,
+    "version": 1
+  },
+  "status": {
+    "block": 32768,
+    "bluetooth": false,
+    "boots": 139,
+    "cores": 2,
+    "cpu_mhz": 240,
+    "event_pending": 0,
+    "firmware": "1.1.0-dev",
+    "flash": 4194304,
+    "floor": 65536,
+    "fs_ready": true,
+    "fs_total": 262144,
+    "fs_used": 155648,
+    "heap": 270604,
+    "heap_integrity": true,
+    "heap_total": 330716,
+    "label": "Phase02Persist",
+    "largest": 110580,
+    "loop_stack_highwater": 3008,
+    "minimum": 250156,
+    "model": "ESP32-D0WD-V3",
+    "owners": 280,
+    "protocol": 1,
+    "reset_reason": 1,
+    "revision": 301,
+    "safe_mode": false,
+    "tasks": 8,
+    "uptime_ms": 137080,
+    "watchdog": true,
+    "wifi": false
+  },
+  "qt_max_gap_ms": 45.56030000094324,
+  "USB_connected": true,
+  "RemotePC_OFF": true
+}

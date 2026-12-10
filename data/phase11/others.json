@@ -1,0 +1,143 @@
+{
+  "tests": [
+    {
+      "name": "no_preexisting_creative_runtime",
+      "status": "passed"
+    },
+    {
+      "name": "healthy_actual_ESP32",
+      "status": "passed"
+    },
+    {
+      "name": "fixture_directory_unused",
+      "status": "passed"
+    },
+    {
+      "name": "BioSim_FileVault_roundtrip",
+      "status": "passed"
+    },
+    {
+      "name": "PixelForge_FileVault_save",
+      "status": "passed"
+    },
+    {
+      "name": "NeuralLab_FileVault_deploy_and_infer",
+      "status": "passed"
+    },
+    {
+      "name": "ImageAI_embedded_synthetic_coordination",
+      "status": "passed"
+    },
+    {
+      "name": "memory_reserves_intact",
+      "status": "passed"
+    },
+    {
+      "name": "existing_user_files_preserved",
+      "status": "passed"
+    },
+    {
+      "name": "no_fixture_left",
+      "status": "passed"
+    },
+    {
+      "name": "RemotePC_default_OFF",
+      "status": "passed"
+    }
+  ],
+  "role": "Targeted physical integration: owned FileVault fixtures, no firmware writes.",
+  "initial": {
+    "firmware": "1.1.0-dev",
+    "protocol": 1,
+    "uptime_ms": 417093,
+    "boots": 136,
+    "cpu_mhz": 240,
+    "cores": 2,
+    "model": "ESP32-D0WD-V3",
+    "revision": 301,
+    "heap": 279520,
+    "minimum": 220688,
+    "largest": 110580,
+    "heap_total": 330716,
+    "heap_integrity": true,
+    "flash": 4194304,
+    "fs_total": 262144,
+    "fs_used": 155648,
+    "fs_ready": true,
+    "safe_mode": false,
+    "watchdog": true,
+    "reset_reason": 1,
+    "tasks": 7,
+    "loop_stack_highwater": 2748,
+    "wifi": false,
+    "bluetooth": false,
+    "owners": 24,
+    "event_pending": 0,
+    "label": "Phase02Persist",
+    "floor": 65536,
+    "block": 32768
+  },
+  "coexistence": {
+    "firmware": "1.1.0-dev",
+    "protocol": 1,
+    "uptime_ms": 425187,
+    "boots": 136,
+    "cpu_mhz": 240,
+    "cores": 2,
+    "model": "ESP32-D0WD-V3",
+    "revision": 301,
+    "heap": 255416,
+    "minimum": 220688,
+    "largest": 110580,
+    "heap_total": 330716,
+    "heap_integrity": true,
+    "flash": 4194304,
+    "fs_total": 262144,
+    "fs_used": 167936,
+    "fs_ready": true,
+    "safe_mode": false,
+    "watchdog": true,
+    "reset_reason": 1,
+    "tasks": 11,
+    "loop_stack_highwater": 1216,
+    "wifi": false,
+    "bluetooth": false,
+    "owners": 2008,
+    "event_pending": 0,
+    "label": "Phase02Persist",
+    "floor": 65536,
+    "block": 32768
+  },
+  "preserved_files": 16,
+  "final": {
+    "firmware": "1.1.0-dev",
+    "protocol": 1,
+    "uptime_ms": 430046,
+    "boots": 136,
+    "cpu_mhz": 240,
+    "cores": 2,
+    "model": "ESP32-D0WD-V3",
+    "revision": 301,
+    "heap": 260168,
+    "minimum": 210544,
+    "largest": 110580,
+    "heap_total": 330716,
+    "heap_integrity": true,
+    "flash": 4194304,
+    "fs_total": 262144,
+    "fs_used": 155648,
+    "fs_ready": true,
+    "safe_mode": false,
+    "watchdog": true,
+    "reset_reason": 1,
+    "tasks": 10,
+    "loop_stack_highwater": 1216,
+    "wifi": false,
+    "bluetooth": false,
+    "owners": 24,
+    "event_pending": 0,
+    "label": "Phase02Persist",
+    "floor": 65536,
+    "block": 32768
+  }
+}

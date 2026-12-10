@@ -1,0 +1,66 @@
+{
+  "phase": "1.1 focused static milestone",
+  "status": "validated development checkpoint; deferred scope explicit",
+  "branch": "feature/pixelforge-1.1",
+  "baseline": "v1.0.0-rc.1 preserved",
+  "host_tests_passed": 65,
+  "broad_physical_checks_passed": 83,
+  "final_binary_checks_passed": 54,
+  "other_app_smoke_passed": 11,
+  "native_GUI_checks_passed": 14,
+  "preservation_audit_passed": 2483,
+  "credential_files": 151,
+  "credential_findings": [],
+  "peak_Qt_20ms_probe_gap_ms": 45.56030000094324,
+  "GUI_resource": {
+    "heap": 270604,
+    "minimum": 250156,
+    "largest": 110580
+  },
+  "firmware_components": [
+    {
+      "name": "core.ino.bin",
+      "status": "passed",
+      "sha256": "d1d288ca7325c5a9e1a1f6a0ae6a87a4b2097db91aacf1f6b76a75134540b73c",
+      "size": 1169328
+    },
+    {
+      "name": "core.ino.bootloader.bin",
+      "status": "passed",
+      "sha256": "5ec0756f2ef2b3c921799e02d9df74613eb7a3ae37b4c7f668c13390e41433c1",
+      "size": 23584
+    },
+    {
+      "name": "core.ino.partitions.bin",
+      "status": "passed",
+      "sha256": "f26d55c34a06f24ed917555cc4608a87f7c2300a6a71e20153d6dd43816e2f18",
+      "size": 3072
+    },
+    {
+      "name": "boot_app0.bin",
+      "status": "passed",
+      "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0",
+      "size": 8192
+    }
+  ],
+  "selected_final_failures": 0,
+  "blocked": [
+    "New actual TCP transfer under owner laptop-network topology restriction"
+  ],
+  "deferred": [
+    "Skeleton/tower presets",
+    "Full requested asset library",
+    "Manual editor",
+    "Animation/directional sprites",
+    "512/1024generation",
+    "Autotile transitions",
+    "Arbitrary advanced palettes",
+    "Engine-native importer validation"
+  ],
+  "prior_failures_retained": [
+    "PIX_ADV initial single-token E_INPUT: split across original80/129limits",
+    "Early visual gallery needed refinement",
+    "Validation setup label collided with an existing gallery folder; fresh label used"
+  ],
+  "safety": "No eFuse/encryption/secure-boot/layout/format/whole-chip erase changes; app-only uploads/private verified backup. RemotePC deadlines unchanged and authorizationOFF. No Phase0.7 acceptance closure or final release."
+}

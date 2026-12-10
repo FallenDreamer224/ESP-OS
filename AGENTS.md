@@ -161,3 +161,10 @@ The owner explicitly authorizes Firmware Hub development despite remaining Phase
 - Keep the separate console tools/ESP OS Tools.exe for fixed esptool and UP-only guardian dispatch; windowed GUI stdout/stdin cannot replace private console pipes. Preserve original guard/action/contact/hold deadlines.
 - Package only explicit public allowlists; exclude credentials/NVS/LittleFS backups, approvals/journals, model checkpoints/datasets and user paths. Include applicable dependency licenses/source. Uninstall deletes owned files/empty directories only and preserves profile data.
 - Final release still requires the unchanged Phase0.7 release gate. The owner authorized a labelled1.0.0-rc.1 candidate while physical phone coverage is blocked; never infer final acceptance from owner confirmation without the required instrumented records. No external push.
+
+## PixelForge1.1 development
+
+- Preserve v1.0.0-rc.1/recovery-phase08/distribution as baseline; develop on separate branch. Advanced rendering stays meaningful ESP32 work; label Windows crop assembly/export separately.
+- PIX_ADV31fields fit existing80/129-byte tokens/192-byte frames. Keep legacy status/view/PX04 separated from128-color rectangular output, and preserve all33golden outputs.
+- One output crop≤16384B, no per-pixel allocation, original task/radio/heap reserves. Only physically tested native/crop limits are exposed; no512/1024/animation/editor/native-import claims. Keep fresh data/phase11 evidence and actual image galleries; never replace them with host/AI art.
+- Final app-only writes need verified private backup/protected components; no partition/eFuse/format/erase changes. Do not reopen0.7acceptance or promote a final release from this checkpoint.

@@ -1,4 +1,5 @@
 #include "studio.h"
+#include "pixel_advanced.h"
 #include "vault.h"
 #include <esp_timer.h>
 
@@ -25,8 +26,8 @@ const uint32_t palettes[6][16]={
  {0x151d26,0x263136,0x3b4840,0x5c684b,0x8b9866,0xbec98c,0xe5e6b6,0xfff5d6,0x4e3934,0x785446,0xa77b58,0xd2a878,0x36536b,0x56859b,0x8bb8c0,0xe4f0de}
 };
 struct State {
-  App *app=nullptr;Parameters p;uint8_t palette[48]{},*pixels=nullptr,*scratch=nullptr;
-  bool busy=false,ready=false,cancelled=false;
+  App *app=nullptr;Parameters p;uint8_t palette[384]{},*pixels=nullptr,*scratch=nullptr;
+  bool busy=false,ready=false,cancelled=false,advanced=false; advanced::Config advancedConfig;
   unsigned row=0,phase=0,iteration=0,iterations=0,completed=0,total=0;
   uint32_t crc=0,revision=0,heapBefore=0,minHeap=0,worstRow=0;
   uint64_t start=0,duration=0,work=0;
@@ -171,6 +172,13 @@ void pixelWork(App &app) {
   if(xSemaphoreTake(mutex,pdMS_TO_TICKS(2))!=pdTRUE)return;
   if(!state.busy){xSemaphoreGive(mutex);return;}
   auto start=esp_timer_get_time();unsigned w=state.p.width,y=state.row,n=w*w;
+  if(state.advanced){
+    auto &p=state.advancedConfig;
+    for(unsigned x=0;x<p.bw;x++)state.pixels[y*p.bw+x]=advanced::pixel(p,x+p.x,y+p.y);
+    state.completed++;state.row++;
+    if(state.row==p.bh){state.busy=false;state.ready=true;state.duration=esp_timer_get_time()-state.start;state.crc=studioCRC(state.pixels,p.bw*p.bh);}
+    auto elapsed=uint32_t(esp_timer_get_time()-start);state.work+=elapsed;state.worstRow=max(state.worstRow,elapsed);state.minHeap=min(state.minHeap,uint32_t(ESP.getFreeHeap()));app.ticks=state.completed;xSemaphoreGive(mutex);return;
+  }
   if(state.phase==0) {
     for(unsigned x=0;x<w;x++)state.pixels[y*w+x]=generate(x,y);
   }else if(state.phase==1) {
@@ -210,8 +218,31 @@ bool pixelCommand(Print &out,Frame &frame,bool usb,unsigned id,const char *cmd,c
   };
   if(!strcmp(cmd,"PIX_CORE")){uint32_t core;if(*b||!studioNumbers(a,&core,1)||core>1)return done("E_VALUE");if(state.app)return done("E_STATE");preferredCore=core;return done("OK");}
   if(!state.app)return done("E_SERVICE");Guard guard;if(!guard.held)return done("E_BUSY");
-  if(safeMode&&strcmp(cmd,"PIX_STATUS")&&strcmp(cmd,"PIX_CANCEL"))return done("E_SAFE_MODE");
-  if(!strcmp(cmd,"PIX_STATUS")){if(*a||*b)return done("E_INPUT");status(out,id,guard);return true;}
+  if(safeMode&&strcmp(cmd,"PIX_STATUS")&&strcmp(cmd,"PIX_ASTATUS")&&strcmp(cmd,"PIX_CANCEL"))return done("E_SAFE_MODE");
+  if(!strcmp(cmd,"PIX_ADV")) {
+    if(state.busy||viewBusy("pixel"))return done("E_BUSY");
+    advanced::Config p;uint32_t values[31];static_assert(sizeof(p)==sizeof(values),"Wire layout");
+    if(!studioNumbers(a,values,16)||!studioNumbers(b,values+16,15))return done("E_INPUT");memcpy(&p,values,sizeof(p));
+    if(!advanced::valid(p))return done("E_VALUE");
+    unsigned n=p.bw*p.bh;uint32_t before=ESP.getFreeHeap();auto memory=studioAllocate(n);if(!memory)return done("E_RESOURCE");
+    auto app=state.app;auto old=app->arena;state=State{};state.app=app;state.advanced=true;state.advancedConfig=p;
+    state.p.width=p.bw;state.p.colors=128;state.p.transparent=p.transparent;state.p.seed=p.structure;
+    advanced::palette(p,state.palette);state.pixels=static_cast<uint8_t *>(memory);state.total=p.bh;
+    state.busy=true;state.start=esp_timer_get_time();state.revision=++revisions;app->arena=memory;app->ownedBytes=n;free(old);state.heapBefore=before;state.minHeap=ESP.getFreeHeap();
+    char response[48];snprintf(response,sizeof(response),"{\"revision\":%u}",state.revision);guard.release();reply(out,id,"OK",response);return true;
+  }
+  if(!strcmp(cmd,"PIX_ASTATUS")){
+    if(*a||*b)return done("E_INPUT");if(!state.advanced)return done("E_STATE");
+    State s=state;guard.release();char data[900];
+    snprintf(data,sizeof(data),"{\"busy\":%s,\"ready\":%s,\"cancelled\":%s,\"progress\":%u,\"revision\":%u,\"crc\":%u,\"parameter_crc\":%u,\"generation_us\":%llu,\"work_us\":%llu,\"worst_row_us\":%u,\"arena_bytes\":%u,\"heap_before\":%u,\"heap_min\":%u,\"heap\":%u,\"largest\":%u,\"stack\":%u,\"core\":%u}",s.busy?"true":"false",s.ready?"true":"false",s.cancelled?"true":"false",s.completed*100/s.total,s.revision,s.crc,studioCRC(&s.advancedConfig,sizeof(s.advancedConfig)),s.duration,s.work,s.worstRow,s.app->ownedBytes,s.heapBefore,s.minHeap,ESP.getFreeHeap(),ESP.getMaxAllocHeap(),s.app->highwater.load(),s.app->observedCore.load());reply(out,id,"OK",data);return true;
+  }
+  if(!strcmp(cmd,"PIX_AVIEW")){
+    if(*a||*b)return done("E_INPUT");if(!state.advanced||!state.ready)return done("E_STATE");if(viewBusy())return done("E_BUSY");
+    auto &p=state.advancedConfig;auto data=viewCreate(frame,usb,p.bw*p.bh,"pixel");if(!data)return done("E_RESOURCE");memcpy(data,state.pixels,p.bw*p.bh);
+    char rgb[769];for(unsigned i=0;i<384;i++)snprintf(rgb+i*2,3,"%02x",state.palette[i]);
+    char metadata[1000];snprintf(metadata,sizeof(metadata),"\"width\":%u,\"height\":%u,\"colors\":128,\"revision\":%u,\"palette\":\"%s\"",p.bw,p.bh,state.revision,rgb);guard.release();viewReply(out,id,metadata);return true;
+  }
+  if(!strcmp(cmd,"PIX_STATUS")){if(state.advanced)return done("E_STATE");if(*a||*b)return done("E_INPUT");status(out,id,guard);return true;}
   if(!strcmp(cmd,"PIX_CANCEL")){
     uint32_t revision;if(*b||(*a&&!studioNumbers(a,&revision,1)))return done("E_INPUT");
     if(*a&&revision!=state.revision)return done("E_TRANSFER");
@@ -232,12 +263,14 @@ bool pixelCommand(Print &out,Frame &frame,bool usb,unsigned id,const char *cmd,c
     char response[48];snprintf(response,sizeof(response),"{\"revision\":%u}",state.revision);guard.release();reply(out,id,"OK",response);return true;
   }
   if(!strcmp(cmd,"PIX_VIEW")) {
+    if(state.advanced)return done("E_STATE");
     if(*a||*b)return done("E_INPUT");if(!state.ready)return done("E_STATE");if(viewBusy())return done("E_BUSY");
     unsigned n=state.p.width*state.p.width;auto data=viewCreate(frame,usb,n,"pixel");if(!data)return done("E_RESOURCE");memcpy(data,state.pixels,n);
     char rgb[97];for(unsigned i=0;i<state.p.colors*3;i++)snprintf(rgb+i*2,3,"%02x",state.palette[i]);
     char metadata[280];snprintf(metadata,sizeof(metadata),"\"width\":%u,\"colors\":%u,\"transparent\":%s,\"revision\":%u,\"palette\":\"%s\"",state.p.width,state.p.colors,state.p.transparent?"true":"false",state.revision,rgb);guard.release();viewReply(out,id,metadata);return true;
   }
   if(!strcmp(cmd,"PIX_SAVE")) {
+    if(state.advanced)return done("E_STATE"); // Advanced PNG uses verified FileVault upload, never PX04 reinterpretation.
     if(*b&&strcmp(b,"CONFIRM"))return done("E_INPUT");if(!state.ready)return done("E_STATE");
     ImageHeader h;h.parameters=state.p;memcpy(h.palette,state.palette,sizeof(h.palette));h.bytes=sizeof(h)+state.p.width*state.p.width;
     h.crc=studioCRC(&h,sizeof(h));h.crc=studioCRC(state.pixels,state.p.width*state.p.width,h.crc);

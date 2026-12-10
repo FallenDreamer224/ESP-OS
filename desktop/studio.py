@@ -183,6 +183,9 @@ def export_sheet(frames,destination,columns=8):
     sheet.save(destination,format='PNG');Path(destination).with_suffix('.json').write_text(json.dumps({'format':'esp-os-sprite-sheet','tile':tile,'images':metadata},indent=2),encoding='utf-8')
 
 def dispatch_studio(studio,operation,args,emit_item=None):
+    if operation.startswith('advanced_'):
+        from .advanced import dispatch
+        return dispatch(studio,operation,args)
     if operation=='image_call':return studio.client.request(args['command'])
     if operation.startswith('neural_'):
         from .neural_client import dispatch_neural

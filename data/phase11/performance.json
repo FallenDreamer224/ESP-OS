@@ -1,0 +1,74 @@
+{
+  "table": "| Native dimensions | Generation ms | Transfer ms | Algorithm work ms | Arena B | Sampled free minimum B | Stack low-water B |\n|---|---:|---:|---:|---:|---:|---:|\n|16\u00d716|29.595|58.791|5.830|256|274312|3116|\n|24\u00d724|47.645|93.649|11.629|576|273960|3116|\n|32\u00d732|65.710|144.920|21.074|1024|273448|3116|\n|48\u00d748|112.442|309.322|45.850|2304|272040|3116|\n|64\u00d764|167.930|532.171|81.136|4096|270248|3116|\n|96\u00d796|315.163|1168.577|184.605|9216|264872|3116|\n|128\u00d7128|499.194|2082.417|329.466|16384|257192|3116|\n",
+  "global256": {
+    "generation_us": 1815849,
+    "transfer_seconds": 8.38468939998711,
+    "assembly_seconds": 0.0002489000034984201,
+    "crop_count": 4,
+    "max_device_arena": 16384
+  },
+  "cleanup": [
+    279520,
+    279520,
+    279520,
+    279520,
+    279520,
+    279520,
+    279520,
+    279520
+  ],
+  "cancel_observed_seconds": 0.045154299994464964,
+  "firmware_image": {
+    "name": "core.ino.bin",
+    "status": "passed",
+    "sha256": "d1d288ca7325c5a9e1a1f6a0ae6a87a4b2097db91aacf1f6b76a75134540b73c",
+    "size": 1169328
+  },
+  "linked_bytes": 1169168,
+  "static_bytes": 57080,
+  "prior_static_bytes": 56616,
+  "prior_image_bytes": 1155904,
+  "sampled_max_free_heap": 274668,
+  "sampled_min_free_heap": 250564,
+  "smallest_observed_largest_block": 110580,
+  "coexistence": {
+    "firmware": "1.1.0-dev",
+    "protocol": 1,
+    "uptime_ms": 291203,
+    "boots": 136,
+    "cpu_mhz": 240,
+    "cores": 2,
+    "model": "ESP32-D0WD-V3",
+    "revision": 301,
+    "heap": 250920,
+    "minimum": 220688,
+    "largest": 110580,
+    "heap_total": 330716,
+    "heap_integrity": true,
+    "flash": 4194304,
+    "fs_total": 262144,
+    "fs_used": 155648,
+    "fs_ready": true,
+    "safe_mode": false,
+    "watchdog": true,
+    "reset_reason": 1,
+    "tasks": 9,
+    "loop_stack_highwater": 2748,
+    "wifi": false,
+    "bluetooth": false,
+    "owners": 472,
+    "event_pending": 0,
+    "label": "Phase02Persist",
+    "floor": 65536,
+    "block": 32768
+  },
+  "NVS": {
+    "before_entries": 27,
+    "after_entries": 27,
+    "changed_entries": 1,
+    "user_entries_equal": true,
+    "boot_metadata_changed": [
+      "boots"
+    ]
+  }
+}
