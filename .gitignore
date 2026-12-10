@@ -14,3 +14,6 @@ recovery/phase07-candidate*/
 
 # Active bounded validation capture; frozen public snapshot is committed.
 data/phase08/final08.jsonl
+
+# Active bounded Phase09 capture; ready09-snapshot.jsonl is the frozen evidence.
+data/phase09/ready09.jsonl

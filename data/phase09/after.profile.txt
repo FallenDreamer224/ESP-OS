@@ -1,0 +1,26 @@
+         283903 function calls (279696 primitive calls) in 11.973 seconds
+
+   Ordered by: cumulative time
+   List reduced from 317 to 18 due to restriction <18>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+        7    0.000    0.000    4.590    0.656 subprocess.py:423(check_output)
+        7    0.000    0.000    4.550    0.650 subprocess.py:512(run)
+        7    0.000    0.000    4.529    0.647 subprocess.py:1178(communicate)
+        7    0.000    0.000    4.496    0.642 subprocess.py:1619(_communicate)
+        7    0.000    0.000    4.495    0.642 threading.py:1058(join)
+        7    0.001    0.000    3.855    0.551 {method 'join' of '_thread._ThreadHandle' objects}
+        7    0.000    0.000    3.854    0.551 threading.py:1000(_bootstrap)
+        7    0.003    0.000    3.854    0.551 threading.py:1027(_bootstrap_inner)
+       22    0.000    0.000    2.487    0.113 services_worker.py:16(request)
+       22    0.000    0.000    2.487    0.113 probe.py:11(request)
+       22    0.001    0.000    2.468    0.112 protocol.py:47(request)
+  659/222    5.712    0.009    2.220    0.010 {built-in method time.sleep}
+   592/63    0.011    0.000    2.147    0.034 queue.py:177(get)
+   647/67    0.030    0.000    2.141    0.032 threading.py:327(wait)
+    14437    1.200    0.000    1.246    0.000 serialwin32.py:262(read)
+       38    0.000    0.000    0.354    0.009 protocol.py:27(read)
+       38    0.006    0.000    0.354    0.009 serialutil.py:654(read_until)
+ 2991/330    4.746    0.002    0.183    0.001 {method 'acquire' of '_thread.lock' objects}
+
+

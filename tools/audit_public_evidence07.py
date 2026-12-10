@@ -5,7 +5,7 @@ ROOT=Path(__file__).resolve().parents[1]
 SECRET={'password','token','pairing_code','host_key','owner_key','authorization','nonce','credential'}
 
 def main():
-    parser=argparse.ArgumentParser(description=__doc__);parser.add_argument('--label',required=True);parser.add_argument('--phase',choices=['07','08'],default='07');a=parser.parse_args()
+    parser=argparse.ArgumentParser(description=__doc__);parser.add_argument('--label',required=True);parser.add_argument('--phase',choices=['07','08','09'],default='07');a=parser.parse_args()
     if not a.label.isascii() or not a.label.replace('-','').isalnum():raise ValueError('Fresh short label required')
     folder=ROOT/('data/phase'+a.phase);output=folder/(a.label+'-evidence-scan.json')
     if output.exists():raise RuntimeError('Preserve previous scan evidence')

@@ -1,6 +1,11 @@
-# Resource budget — Phase 0.7.1
+# Resource budget — Desktop 0.9 / retained MCU 0.7.1
 
-## Current repair071b
+## Phase 0.9 measured host integration
+
+No MCU firmware/arena/reserve change. Actual integration cleanup free260648B, minimum210692B, largest110580B; current final idle state is in data/phase09/final-readiness.json. Matched12s idle profiling: process CPU7.68→5.47%, USB4.00→1.83requests/s. Sampled desktop RSS max193679360→201510912B (+7.47MiB). Qt idle callbacks max≈21.6ms; navigation peak255.1ms. Finite instrumented measurements, not peak/endurance/isolated-agent claims. No measured startup improvement; see PHASE_0.9_REPORT.md and data/phase09/performance.json. CPU utilization on the ESP32 remains unavailable and is labelled.
+
+
+## Retained Phase0.7.1 repair071b baseline
 
 Installed **repair071b**, firmware0.7.1/Protocol1, SHA-256:
 

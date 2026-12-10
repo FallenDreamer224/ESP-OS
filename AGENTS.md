@@ -146,3 +146,10 @@ The owner explicitly authorizes Firmware Hub development despite remaining Phase
 - Firmware Hub is a desktop USB/ROM tool; no network endpoint, startup flashing, imported script execution, arbitrary layout migration, erase-chip, autoformat or security/eFuse changes. Keep repair071b0.7.1 and the existing partition map.
 - Require exact component metadata/hashes and explicit local preview/consent. Normal install writes app0 only after verified private snapshots and unchanged protected-component checks. Restore is explicit, same-device and backed up first; cancellation during writes is deferred through verification, not atomic rollback.
 - Preserve actual failed attempts. NVS user entries must match; only typed boots/booting in esp-os-core may differ across boot transitions. Never relabel missing credentials/file comparisons as preserved data.
+
+## Phase 0.9 desktop integration
+
+- Keep existing page identities/worker ownership; shell_ui.py provides shared navigation/theme/System Center. Host-only Firmware Hub/System Center open desktop pages, not MCU START commands.
+- STATUS retains1s completion-based target, details3s, logs on-demand/view; do not weaken active Remote PC/guard deadlines. Presentation caching must still update active/visible authorization banners.
+- Label unavailable utilization/task CPU/full Flash usage; app arena/budget/stack fields have distinct meanings. Preserve65536/32768B reserves and user data.
+- No Phase1.0 packaging until explicitly requested; carry Phase0.7 acceptance debt without fabricated passes. Do not rerun destructive0.8 recovery for cosmetic-only changes.

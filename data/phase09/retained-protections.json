@@ -1,0 +1,205 @@
+{
+  "scope": "Read-only comparison against Phase08 checkpoint; Phase08 physical Flash recovery evidence retained, not repeated",
+  "tests": [
+    {
+      "name": "unchanged_desktop/remote_agent.py",
+      "status": "passed"
+    },
+    {
+      "name": "unchanged_desktop/remote_guardian.py",
+      "status": "passed"
+    },
+    {
+      "name": "unchanged_desktop/remote_guard_link.py",
+      "status": "passed"
+    },
+    {
+      "name": "unchanged_desktop/remote_actions.py",
+      "status": "passed"
+    },
+    {
+      "name": "unchanged_desktop/remote_windows.py",
+      "status": "passed"
+    },
+    {
+      "name": "unchanged_desktop/remote_wire.py",
+      "status": "passed"
+    },
+    {
+      "name": "unchanged_desktop/firmware_hub.py",
+      "status": "passed"
+    },
+    {
+      "name": "unchanged_desktop/firmware_hub_page.py",
+      "status": "passed"
+    },
+    {
+      "name": "unchanged_tools/network_policy.py",
+      "status": "passed"
+    },
+    {
+      "name": "unchanged_tools/phase07_release_gate.py",
+      "status": "passed"
+    },
+    {
+      "name": "unchanged_START_ESP_OS.bat",
+      "status": "passed"
+    },
+    {
+      "name": "unchanged_configs/hardware.conf",
+      "status": "passed"
+    },
+    {
+      "name": "unchanged_requirements-lock.txt",
+      "status": "passed"
+    },
+    {
+      "name": "unchanged_firmware/core/applications.cpp",
+      "status": "passed"
+    },
+    {
+      "name": "unchanged_firmware/core/biosim.cpp",
+      "status": "passed"
+    },
+    {
+      "name": "unchanged_firmware/core/core.ino",
+      "status": "passed"
+    },
+    {
+      "name": "unchanged_firmware/core/image_ai.cpp",
+      "status": "passed"
+    },
+    {
+      "name": "unchanged_firmware/core/image_ai.h",
+      "status": "passed"
+    },
+    {
+      "name": "unchanged_firmware/core/network.cpp",
+      "status": "passed"
+    },
+    {
+      "name": "unchanged_firmware/core/neural.cpp",
+      "status": "passed"
+    },
+    {
+      "name": "unchanged_firmware/core/neural.h",
+      "status": "passed"
+    },
+    {
+      "name": "unchanged_firmware/core/os.h",
+      "status": "passed"
+    },
+    {
+      "name": "unchanged_firmware/core/partitions.csv",
+      "status": "passed"
+    },
+    {
+      "name": "unchanged_firmware/core/pixelforge.cpp",
+      "status": "passed"
+    },
+    {
+      "name": "unchanged_firmware/core/protocol.cpp",
+      "status": "passed"
+    },
+    {
+      "name": "unchanged_firmware/core/remote_assets.h",
+      "status": "passed"
+    },
+    {
+      "name": "unchanged_firmware/core/remote_diagnostics.h",
+      "status": "passed"
+    },
+    {
+      "name": "unchanged_firmware/core/remote_http.cpp",
+      "status": "passed"
+    },
+    {
+      "name": "unchanged_firmware/core/remote_pc.cpp",
+      "status": "passed"
+    },
+    {
+      "name": "unchanged_firmware/core/remote_pc.h",
+      "status": "passed"
+    },
+    {
+      "name": "unchanged_firmware/core/remote_stream.cpp",
+      "status": "passed"
+    },
+    {
+      "name": "unchanged_firmware/core/remote_stream.h",
+      "status": "passed"
+    },
+    {
+      "name": "unchanged_firmware/core/remote_web/controller.css",
+      "status": "passed"
+    },
+    {
+      "name": "unchanged_firmware/core/remote_web/controller.html",
+      "status": "passed"
+    },
+    {
+      "name": "unchanged_firmware/core/remote_web/controller.js",
+      "status": "passed"
+    },
+    {
+      "name": "unchanged_firmware/core/studio.cpp",
+      "status": "passed"
+    },
+    {
+      "name": "unchanged_firmware/core/studio.h",
+      "status": "passed"
+    },
+    {
+      "name": "unchanged_firmware/core/system.cpp",
+      "status": "passed"
+    },
+    {
+      "name": "unchanged_firmware/core/vault.cpp",
+      "status": "passed"
+    },
+    {
+      "name": "unchanged_firmware/core/vault.h",
+      "status": "passed"
+    },
+    {
+      "name": "unchanged_firmware/core/wireless.cpp",
+      "status": "passed"
+    },
+    {
+      "name": "unchanged_firmware/core/wireless.h",
+      "status": "passed"
+    },
+    {
+      "name": "unchanged_recovery/phase08/boot_app0.bin",
+      "status": "passed"
+    },
+    {
+      "name": "unchanged_recovery/phase08/core.ino.bin",
+      "status": "passed"
+    },
+    {
+      "name": "unchanged_recovery/phase08/core.ino.bootloader.bin",
+      "status": "passed"
+    },
+    {
+      "name": "unchanged_recovery/phase08/core.ino.partitions.bin",
+      "status": "passed"
+    },
+    {
+      "name": "unchanged_recovery/phase08/manifest.json",
+      "status": "passed"
+    },
+    {
+      "name": "worker_submit_ownership_unchanged",
+      "status": "passed"
+    },
+    {
+      "name": "firmware_transaction_branch_unchanged",
+      "status": "passed"
+    },
+    {
+      "name": "phase07_incomplete_release_still_rejected",
+      "status": "passed"
+    }
+  ]
+}

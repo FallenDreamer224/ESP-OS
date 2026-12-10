@@ -1,6 +1,12 @@
-# ESP OS — Firmware Hub 0.8
+# ESP OS — Desktop 0.9
 
 ESP OS is a modular ESP32 environment on FreeRTOS with a native Windows PySide6 application. BioSim runs artificial life, inheritance, mutation and resource competition on the ESP32. PixelForge runs 33 deterministic indexed pixel-art algorithms on the ESP32. Windows visualizes and exports their results. FileVault stores small files in internal Flash and supports verified USB/authenticated local TCP transfers. Only the ESP32, a USB data cable and a computer are required.
+
+## System Center and desktop 0.9
+
+Run START_ESP_OS.bat → Auto-detect → Connect device. System Center groups Overview, Applications, Hardware/tasks, Logs, Settings, Diagnostics, USB terminal and Wireless. The sidebar opens all eight existing apps; Quick start explains processing locations and examples. Tables distinguish Windows tools from ESP32 tasks, and unavailable CPU/Flash usage metrics are labelled. No startup flashing or restored remote consent.
+
+The shared dark shell supports scrollable layouts and Qt DPI-aware point fonts. Detail polling and unchanged UI refreshes were reduced after actual USB profiling. See [PHASE_0.9_REPORT.md](docs/PHASE_0.9_REPORT.md) for measured CPU/request reduction, RAM tradeoff, tests and limitations. Phase0.7 acceptance debt remains for1.0; packaging has not begun.
 
 ## Firmware Hub
 
@@ -91,7 +97,7 @@ The original partition CSV and Flash data offsets are unchanged. No migration, a
 
 Preserved component images/checksums are in recovery/phase01–06. Never rerun filesystem initialization on this data-bearing device. USB ROM upload is the recovery route; no OTA updater, independent recovery app or rollback guarantee is implemented. Firmware Hub installation is available through the native USB page; see FIRMWARE_HUB.md.
 
-The desktop retains dashboard, lifecycle controls, resource graphs, logs, terminal, NVS settings and diagnostics. Pulse/Counter/Contained Failure/Admission Rejection remain framework demonstrations. All eight planned app identities remain registered: FileVault, BioSim, PixelForge, Neural Lab, Image AI and Remote PC work; Firmware Hub and System Center remain explicitly unavailable as standalone apps. Bluetooth stays in the separate diagnostic target. No PSRAM or native-code isolation is assumed.
+The desktop retains dashboard, lifecycle controls, resource graphs, logs, terminal, NVS settings and diagnostics. Pulse/Counter/Contained Failure/Admission Rejection remain framework demonstrations. All eight app identities remain registered. FileVault, BioSim, PixelForge, Neural Lab, Image AI and Remote PC use the device; Firmware Hub and System Center are native desktop tools and allocate no extra MCU worker. Bluetooth stays in the separate diagnostic target. No PSRAM or native-code isolation is assumed.
 
 Read AGENTS.md, [CORE_ARCHITECTURE.md](docs/CORE_ARCHITECTURE.md), [PROTOCOL.md](docs/PROTOCOL.md), [RESOURCE_BUDGET.md](docs/RESOURCE_BUDGET.md) and [ROADMAP.md](docs/ROADMAP.md) before changes.
 
@@ -126,4 +132,4 @@ Firmware0.7.1 repair071b is installed and all four components are physically ver
 
 ## Phase 0.8 Firmware Hub
 
-Native Firmware Hub is implemented in desktop/firmware_hub.py and firmware_hub_page.py with serialized ServicesWorker ownership. No network firmware command or embedded resource allocation was added; repair071b/Protocol1 and partition map remain unchanged. Read docs/FIRMWARE_HUB.md (or FIRMWARE_HUB.md from docs) and PHASE_0.8_REPORT.md for the current IN PROGRESS physical acceptance status. Owner authorizes this phase despite outstanding Remote PC coverage tracked for Phase1.0; existing Phase0.7 release gates remain enforced.
+Native Firmware Hub is implemented in desktop/firmware_hub.py and firmware_hub_page.py with serialized ServicesWorker ownership. No network firmware command or embedded resource allocation was added; repair071b/Protocol1 and partition map remain unchanged. Read docs/FIRMWARE_HUB.md (or FIRMWARE_HUB.md from docs) and PHASE_0.8_REPORT.md for the completed compact physical acceptance and its limitations. Owner authorizes this phase despite outstanding Remote PC coverage tracked for Phase1.0; existing Phase0.7 release gates remain enforced.

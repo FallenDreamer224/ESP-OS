@@ -2,7 +2,7 @@
 
 ## Current status — December10,2026
 
-Phase0.8 Firmware Hub compact hardware acceptance is complete. Owner explicitly authorized proceeding despite incomplete instrumented Phase0.7 coverage. Earlier prohibitions on starting0.8 are superseded by that instruction; Phase0.7/0.7.1 remain formally OPEN and their release safeguards remain enforced. No Phase0.7 success package or closing commit is fabricated.
+Phase0.9 desktop integration/polish and Phase0.8 Firmware Hub compact hardware acceptance are complete. Owner explicitly authorized proceeding despite incomplete instrumented Phase0.7 coverage. Earlier prohibitions on starting0.8 are superseded by that instruction; Phase0.7/0.7.1 remain formally OPEN and their release safeguards remain enforced. No Phase0.7 success package or closing commit is fabricated.
 
 ## Phase 0.1 — Physical baseline, preserved
 
@@ -35,6 +35,10 @@ Implemented separately paired AP browser -> ESP32 -> trusted USB -> visible nati
 ## Phase 0.8 — Firmware Hub, validated compact scope
 
 Native USB library/metadata/preview/local consent, verified private backup, app0-only install, same-device ROM restore, exclusive worker ownership, progress/history/diagnostics. Physical native install, manual BOOT/EN ROM entry, actual interrupted app0 write and restore, semantic NVS/16-file preservation, all4 component hashes and compact existing-app smoke are recorded. Public approved recovery components/manifest are in recovery/phase08. MCU remains repair071b0.7.1; no rebuild, partition migration, format, whole-chip erase, network flashing, eFuse/encryption change, OTA or rollback claim. Read PHASE_0.8_REPORT.md and FIRMWARE_HUB.md for failed attempts and coverage limits.
+
+## Phase 0.9 — Integration and UI, compact validation complete
+
+Shared dark shell and eight-app navigation; complete host System Center, managed task/resource details, offline/error states, Quick start/examples, scrolling and Qt150% widget checks. Measured idle process CPU7.68→5.47% and USB requests4.00→1.83/s in matched12s runs; sampled RAM increased7.47MiB. Actual FileVault/creative/neural integration preserved16 files; software USB recovery and Remote PCOFF passed. Firmware/reserves/security and0.8 recovery protections retained; no destructive Flash tests repeated. Read PHASE_0.9_REPORT.md. No Phase1.0 packaging has begun.
 
 ## Phase 1.0 — Acceptance debt and hardening, not started
 

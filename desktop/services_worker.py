@@ -173,16 +173,16 @@ class ServicesWorker(DeviceWorker):
                 if client and now>=poll:
                     remote_busy=bool(self.remote_agent and self.remote_agent.enabled)
                     r=client.request('STATUS');self.status.emit(r['data'])
-                    if not remote_busy or time.monotonic()>=details:
+                    if time.monotonic()>=details:
                         self.applications.emit(client.request('APPS')['data'])
-                        if not remote_busy:self.logs.emit(client.request('LOGS')['data'])
+                        if not remote_busy and getattr(self,'want_logs',False):self.logs.emit(client.request('LOGS')['data'])
                         if 'filevault' in client.handshake.get('capabilities',[]):
                             r=client.request('NETINFO');self.network.emit(r['data'])
                             if isinstance(client.transport,SerialTransport) and 'remote_pc' in client.handshake.get('capabilities',[]):
                                 diagnostic=client.request('RP_HTTP');self.remote_http=diagnostic['data'] if diagnostic['ok'] else {}
                             r=client.request('FV_STATUS')
                             if r['ok']:self.vault_status.emit(r['data'])
-                        details=time.monotonic()+(3 if remote_busy else 1)
+                        details=time.monotonic()+3
                     poll=time.monotonic()+1
 
             except Exception as exc:

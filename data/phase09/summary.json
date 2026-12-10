@@ -1,0 +1,45 @@
+{
+  "phase": "0.9",
+  "complete": true,
+  "scope": "Desktop integration/polish and compact host/actual USB regression; no Phase1.0 packaging",
+  "firmware": "repair071b0.7.1, unchanged",
+  "host_suites": {
+    "host.xml": 32,
+    "host-polish.xml": 4,
+    "host-scale.xml": 2
+  },
+  "host_note": "Suites overlap; do not add them as unique scenarios",
+  "physical_integration_passed": 11,
+  "native_widget_flow_passed": 16,
+  "resource_admission_passed": 2,
+  "protection_comparisons_passed": 50,
+  "preservation_passed": 1776,
+  "protected_baseline_files": 1743,
+  "preserved_user_files": 16,
+  "RemotePC_OFF": true,
+  "USB_connected": true,
+  "CPU_relative_reduction_percent": 28.80344621697909,
+  "serial_relative_reduction_percent": 54.1601553520034,
+  "sampled_RSS_increase_MiB": 7.46875,
+  "Phase07_acceptance": "Still incomplete; retained for Phase1.0 with original release guard unchanged",
+  "limits": [
+    "Single12s profiling sample per variant; no isolated GPU/agent/peak claim",
+    "ImageAI coordination is an embedded synthetic backend fixture; diffusion was not rerun",
+    "Native navigation is programmatic owned-widget flow; final visual inspection performed separately",
+    "Software serial reconnect is not a literal USB unplug/phone disconnect test",
+    "Qt150% widget checks passed; exhaustive native mixed-DPI visual tests not executed",
+    "CPU utilization/per-task CPU and full Flash usage unavailable in existing firmware; labeled explicitly"
+  ],
+  "nonpassing_setup_attempts": [
+    "Initial profile launch lacked private-directory write permission; no measurement taken until authorized retry",
+    "Interrupted copy/test setup left target absent; Python copy and fresh tests passed",
+    "Initial binary comparison mistakenly normalized text line endings on binary bytes; exact-byte correction passed, no firmware altered"
+  ],
+  "credential_audit": {
+    "source": "phase09-final-evidence-scan.json",
+    "files_checked": 18,
+    "findings": 0,
+    "parse_errors": 0,
+    "scope": "Known-field snapshot of Phase09 JSON/JSONL selected by --phase09; not a universal secret detector"
+  }
+}

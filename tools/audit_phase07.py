@@ -6,7 +6,7 @@ from generate_remote_assets import generate
 BASE='0e9bcc5adfe0ac929adbf99b4d0955008026e7d5'
 def sha(data):return hashlib.sha256(data).hexdigest()
 def main():
- parser=argparse.ArgumentParser(description=__doc__);parser.add_argument('--verification',default='flash-verification');parser.add_argument('--phase',choices=['07','08'],default='07');args=parser.parse_args()
+ parser=argparse.ArgumentParser(description=__doc__);parser.add_argument('--verification',default='flash-verification');parser.add_argument('--phase',choices=['07','08','09'],default='07');args=parser.parse_args()
  if not args.verification.isascii() or not args.verification.replace('-','').isalnum():raise ValueError('Invalid verification label')
  d=ROOT/('data/phase'+args.phase);generate(True);checks=[]
  def check(name,ok,detail=None):
