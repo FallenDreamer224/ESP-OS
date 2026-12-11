@@ -1,3 +1,21 @@
+# Current development status — 2026-12-11
+
+PixelForge Studio2.0-dev delivers a validated development subset, preserving a03443a/1.1 and1.0.0-rc.1. Read PHASE_2.0_REPORT.md and PIXELFORGE_STUDIO_JOURNAL.md. This explicitly authorized operation supersedes older notes requiring a new feature prompt; it does not close Phase0.7/0.7.1 or bypass their release gates.
+
+| Internal milestone | Current scope |
+|---|---|
+|1.2 geometry/art | Bounded shared2.5D engine, nine fixed recipes, actual visual iteration; broader asset catalog deferred |
+|1.3 materials/grammars |21families retained, selected structured relief/layering/light improved; fixed built-in grammars; general imports deferred |
+|1.4 characters/animation | Static modular Knight/Robot with actual quarter turns; rigs/poses/animation deferred |
+|1.5 worlds/tiles/scenes | Existing legacy systems preserved; new world/scene/autotile systems deferred |
+|1.6 transport/resolution | Negotiated measured RLE; native128crop/256assembly retained; higher/resume/cache deferred |
+|1.7 editing/layers | Useful native host editor/palette/project subset implemented; complete workstation breadth deferred |
+|1.8 evolution/text | Reviewed offline rules and host-planned deterministic evolution with ESP32 rendering; learned/LLM operations deferred |
+|1.9 nodes/VM | Deferred; no placeholder tabs or executable imports |
+|2.0 integration | Selected subset physically validated, documented, recovery prepared and locally checkpointed; full roadmap/final release/frozen distribution remain open |
+
+Older phase records below remain preserved.
+
 # ESP OS roadmap
 
 ## Current status — December10,2026

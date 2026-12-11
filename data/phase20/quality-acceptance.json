@@ -1,0 +1,102 @@
+{
+  "role": "Actual source image identities checked across qualities; developer visual review recorded separately",
+  "tests": [
+    {
+      "recipe": [
+        7,
+        0
+      ],
+      "seed": 1,
+      "Standard_Detailed_Ultra_distinct": true
+    },
+    {
+      "recipe": [
+        7,
+        0
+      ],
+      "seed": 17,
+      "Standard_Detailed_Ultra_distinct": true
+    },
+    {
+      "recipe": [
+        7,
+        0
+      ],
+      "seed": 903,
+      "Standard_Detailed_Ultra_distinct": true
+    },
+    {
+      "recipe": [
+        7,
+        1
+      ],
+      "seed": 1,
+      "Standard_Detailed_Ultra_distinct": true
+    },
+    {
+      "recipe": [
+        7,
+        1
+      ],
+      "seed": 17,
+      "Standard_Detailed_Ultra_distinct": true
+    },
+    {
+      "recipe": [
+        7,
+        1
+      ],
+      "seed": 903,
+      "Standard_Detailed_Ultra_distinct": true
+    },
+    {
+      "recipe": [
+        9,
+        0
+      ],
+      "seed": 1,
+      "Standard_Detailed_Ultra_distinct": true
+    },
+    {
+      "recipe": [
+        9,
+        0
+      ],
+      "seed": 17,
+      "Standard_Detailed_Ultra_distinct": true
+    },
+    {
+      "recipe": [
+        9,
+        0
+      ],
+      "seed": 903,
+      "Standard_Detailed_Ultra_distinct": true
+    },
+    {
+      "recipe": [
+        8,
+        2
+      ],
+      "seed": 1,
+      "Standard_Detailed_Ultra_distinct": true
+    },
+    {
+      "recipe": [
+        8,
+        2
+      ],
+      "seed": 17,
+      "Standard_Detailed_Ultra_distinct": true
+    },
+    {
+      "recipe": [
+        8,
+        2
+      ],
+      "seed": 903,
+      "Standard_Detailed_Ultra_distinct": true
+    }
+  ],
+  "gallery": "gallery-final.json"
+}

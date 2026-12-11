@@ -1,3 +1,11 @@
+# Studio 2.0 integration
+
+Existing managed PixelForge worker remains authoritative for procedural pixels. `pixel_geometry` adds bounded fixed semantic recipes and per-sample projected/depth visibility; `pixel_surface` adds selected new-kind-only relief/layering. PF11 rendering remains separate. No new MCU task, partition, normal/depth framebuffer or arbitrary native execution.
+
+`PIX_CVIEW` reuses session-owned immutable views, selects bounded RLE8-v1 only when smaller, and preserves raw compatibility. `desktop/advanced.py` validates before allocation, checks encoded/decoded CRCs and assembles global crops. New `pixel_document`, `pixel_editor_page`, `pixel_descriptors`, `pixel_design_page`, `pixel_quality` and `pixel_transfer` modules separate Windows editing/planning/diagnostics from generation. Existing ServicesWorker owns serial exclusively; Firmware Hub/Remote PC safeguards remain.
+
+See [the report](PHASE_2.0_REPORT.md) and linked module guides. Earlier architecture notes below are historical where version/status wording differs.
+
 # Phase 0.5 architecture additions
 
 Neural Lab uses Neural=512, a managed 4,096-byte-stack worker, static mutex and one preallocated model/input/dual-activation/trace arena. studio.cpp dispatches its lifecycle and authenticated neural commands, and cancels session-owned work on HELLO/disconnect. The existing floor/block/task and extra radio reserves also apply to Neural admission. Models are validated before an atomic in-RAM candidate swap; no arbitrary executable graph is loaded. BIOSIM rule behavior remains unchanged; optional neural genes append 56 bytes per bounded organism slot, using fixed policy scratch in the Bio worker, not Neural Lab's live arena.

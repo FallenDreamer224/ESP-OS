@@ -1,4 +1,6 @@
 #include "pixel_advanced.h"
+#include "pixel_geometry.h"
+#include "pixel_surface.h"
 #include <algorithm>
 #include <cstdlib>
 namespace os { namespace advanced {
@@ -29,6 +31,7 @@ struct Painter {
  }
 };
 Surface scene(const Config &p,int X,int Y){
+ if(p.kind>=7){auto hit=pfstudio::surface(p,X,Y);return {hit.mat,hit.z,hit.nx,hit.ny,hit.region};}
  int u=X*128/int(p.width),v=Y*128/int(p.height);if(X<0||Y<0||X>=int(p.width)||Y>=int(p.height))return {};
  if(p.style==0){u=u/3*3;v=v/3*3;}
  int d=detail(p),variation=int(hash(p.structure)%7)-3;Painter q{u,v,{}};
@@ -143,13 +146,14 @@ int texture(const Config &p,int m,int x,int y,int &glint){
  return a*int(p.texture)/65;
 }
 }
-bool valid(const Config &p){static const unsigned subtypes[]={8,5,3,3,1,1,3};return p.width>=16&&p.width<=256&&p.height>=16&&p.height<=256&&p.bw>=8&&p.bw<=128&&p.bh>=8&&p.bh<=128&&p.x<=p.width&&p.y<=p.height&&p.x+p.bw<=p.width&&p.y+p.bh<=p.height&&p.kind<=6&&p.subtype<subtypes[p.kind]&&p.style<11&&p.quality<4&&p.detail<=100&&p.texture<=100&&p.weather<=100&&p.outline<=2&&p.shadow<=100&&p.light<8&&p.intensity<=100&&p.ambient<=100&&p.material<21&&p.density<=100&&p.symmetry<=1&&p.dither<=1&&p.transparent<=1&&p.background<=0xffffff&&p.edge<=0xffffff&&p.accent<=0xffffff&&p.semantic<=100&&p.lightColor<=0xffffff;}
+bool valid(const Config &p){static const unsigned subtypes[]={8,5,3,3,1,1,3};return p.width>=16&&p.width<=256&&p.height>=16&&p.height<=256&&p.bw>=8&&p.bw<=128&&p.bh>=8&&p.bh<=128&&p.x<=p.width&&p.y<=p.height&&p.x+p.bw<=p.width&&p.y+p.bh<=p.height&&((p.kind<=6&&p.subtype<subtypes[p.kind])||pfstudio::validRecipe(p.kind,p.subtype))&&p.style<11&&p.quality<4&&p.detail<=100&&p.texture<=100&&p.weather<=100&&p.outline<=2&&p.shadow<=100&&p.light<8&&p.intensity<=100&&p.ambient<=100&&p.material<21&&p.density<=100&&p.symmetry<=1&&p.dither<=1&&p.transparent<=1&&p.background<=0xffffff&&p.edge<=0xffffff&&p.accent<=0xffffff&&p.semantic<=100&&p.lightColor<=0xffffff;}
 void palette(const Config &p,uint8_t *rgb){
  for(int i=0;i<128;i++)for(int k=0;k<3;k++)rgb[i*3+k]=0;
  for(int k=0;k<3;k++){rgb[k]=(p.background>>(16-k*8))&255;rgb[3+k]=(p.edge>>(16-k*8))&255;}
  for(int m=0;m<21;m++)for(int s=0;s<5;s++)for(int k=0;k<3;k++){
   int base=(bases[m]>>(16-k*8))&255;if(m==Fabric)base=(p.accent>>(16-k*8))&255;
-  int value=base*(40+s*28)/100+(s<2?(k==2?8:0):(k==0?6:0));
+  static const int studioTones[]={38,58,80,106,130};
+  int value=base*(p.kind>=7?studioTones[s]:40+s*28)/100+(s<2?(k==2?8:0):(k==0?6:0));
   if(p.style==6)value=value*75/100+(k==2?9:0);
   if(p.style==9)value=value*85/100+(m==Glass||m==Crystal?(k==0?25:15):0);
   if(p.style==10&&m==Leaves)value=value*(k==1?110:95)/100;
@@ -169,14 +173,31 @@ uint8_t pixel(const Config &p,int x,int y){
  if(p.outline==2&&!tile&&(at(x-2,y).mat<0||at(x+2,y).mat<0||at(x,y-2).mat<0||at(x,y+2).mat<0))return 1;
  static const int dx[]={0,90,128,90,0,-90,-128,-90},dy[]={-128,-90,0,90,128,90,0,-90};
  int nx=c.nx+(l.z-r.z)*3,ny=c.ny+(t.z-b.z)*3;
+ if(p.kind>=7){nx=c.nx+clamp(l.z-r.z,-3,3)*2;ny=c.ny+clamp(t.z-b.z,-3,3)*2;}
  if(tile||p.kind==5){int g=0;auto relief=[&](int xx,int yy){xx=(xx+W-1)%(W-1);yy=(yy+H-1)%(H-1);return texture(p,c.mat,xx,yy,g);};nx+=(relief(x-1,y)-relief(x+1,y))*35;ny+=(relief(x,y-1)-relief(x,y+1))*35;}
  int lit=-(nx*dx[p.light]+ny*dy[p.light])/128;
- int shade=1+int(p.ambient)/35+lit*int(p.intensity)/9000;
+ if(p.kind>=7)lit=-lit; // Geometry carries screen-space outward normals.
+ int shade=1+int(p.ambient)/35+lit*int(p.intensity)/(p.kind>=7?4500:9000);
  int occlusion=(l.mat>=0&&l.z>c.z+3)+(r.mat>=0&&r.z>c.z+3)+(t.mat>=0&&t.z>c.z+3)+(b.mat>=0&&b.z>c.z+3);
  shade-=occlusion*int(p.shadow)/75;
  if(p.style==6)shade-=1;
  if(p.style==1)shade=shade<2?1:3;
- int glint=0;shade+=texture(p,c.mat,x,y,glint);
+ if(p.kind>=7){
+  c.mat=pfsurface::layer(p,c.mat,x,y,edge);
+  if(p.quality>=2&&p.shadow){
+   // One bounded contact-shadow probe, never unbounded ray marching.
+   Surface obstruction=at(x+dx[p.light]*3/128,y+dy[p.light]*3/128);
+   if(obstruction.mat>=0&&obstruction.region!=c.region&&obstruction.z>c.z+2)shade-=int(p.shadow)/50;
+  }
+  if(p.quality==3&&edge&&lit>35)shade++; // Selective lit rim, not uniform white edging.
+ }
+ int glint=0;int tex=texture(p,c.mat,x,y,glint);
+ if(p.kind>=7){
+  if(c.mat==Stone||c.mat==Brick||c.mat==Wood||c.mat==Metal||c.mat==Fabric)tex=pfsurface::relief(p,c.mat,x,y);
+  // Specular marks require a surface facing the key. Avoid broad white patches.
+  glint=lit>25?std::min(glint,1):0;
+ }
+ shade+=tex;
  if(p.quality>=2)shade+=glint*int(p.intensity)/90;
  if(p.quality>=2&&p.weather&&(c.mat==Stone||c.mat==Brick||c.mat==Wood||c.mat==Metal||c.mat==Rust||c.mat==Fabric||c.mat==Leather)){uint32_t h=rnd(p,x/3,y/3,519);if(h%100<p.weather/5&&(x+3*y)%11<3)shade--;if(edge&&p.weather>40)shade++;}
  if(c.mat==Lava||p.style==9&&c.mat==Crystal)shade=std::max(shade,3);

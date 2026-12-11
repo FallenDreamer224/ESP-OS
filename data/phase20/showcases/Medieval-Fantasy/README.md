@@ -1,0 +1,1 @@
+Actual ESP32 source assets. New PF20 images use candidate3; preserved PF11 examples retain their original firmware metadata. These are coordinated example collections, not generated worlds or engine-native projects. Source palettes are recorded individually; no claim of one identical palette across all renderer families.

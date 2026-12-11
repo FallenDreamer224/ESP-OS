@@ -1,0 +1,16 @@
+{
+  "role": "Retained initial installation and verification discrepancy",
+  "application_write": "passed",
+  "application_digest_verify": "passed",
+  "initial_raw_NVS_comparison": "failed: digest differed from snapshot before an intervening application boot",
+  "cause_confirmed_by_read_only_comparison": {
+    "before_entries": 27,
+    "after_entries": 27,
+    "changed_entries": 1,
+    "user_entries_equal": true,
+    "boot_metadata_changed": [
+      "boots"
+    ]
+  },
+  "resolution": "All four component hashes, semantic NVS, exact LittleFS and healthy boot verified separately in verify-candidate1.json. No data restoration/reflash was performed to resolve this check. Reproducible install script now takes a fresh verified private snapshot inside every install transaction."
+}

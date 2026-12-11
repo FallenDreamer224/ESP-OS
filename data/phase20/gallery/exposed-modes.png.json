@@ -1,0 +1,231 @@
+{
+  "format": "esp-os-contact-sheet-v1",
+  "processing": "Windows presentation assembly of supplied ESP32 source images; no host procedural artwork",
+  "nearest_neighbor_scale": 3,
+  "entries": [
+    {
+      "source_image_sha256": "c2b26b576174ce6228fb6fb3067de8d3700d2aad3c37138306ad31f5530298d1",
+      "label": "top-7-0",
+      "native_dimensions": [
+        64,
+        64
+      ],
+      "presentation_rect": [
+        8,
+        28,
+        192,
+        192
+      ]
+    },
+    {
+      "source_image_sha256": "9a1433b0226e7b89534bd5dd0b20f8f8d8464580bc267df4789ded4a9834771f",
+      "label": "top-7-1",
+      "native_dimensions": [
+        64,
+        64
+      ],
+      "presentation_rect": [
+        216,
+        28,
+        192,
+        192
+      ]
+    },
+    {
+      "source_image_sha256": "cb1c28cb013086d762c3cf52dfe8e0e712e1dabce7827d420e3597487d8c44d5",
+      "label": "top-7-2",
+      "native_dimensions": [
+        64,
+        64
+      ],
+      "presentation_rect": [
+        424,
+        28,
+        192,
+        192
+      ]
+    },
+    {
+      "source_image_sha256": "bbea34c40d6fbbde9ea27e7fb5b65fcbabecdd51366a06079ed5a76adec5f5ba",
+      "label": "top-8-0",
+      "native_dimensions": [
+        64,
+        64
+      ],
+      "presentation_rect": [
+        632,
+        28,
+        192,
+        192
+      ]
+    },
+    {
+      "source_image_sha256": "e07bb97bca90d007c0951f17107a55b6e9b795a46b90e7daa5306dc512cb5a1c",
+      "label": "top-8-1",
+      "native_dimensions": [
+        64,
+        64
+      ],
+      "presentation_rect": [
+        8,
+        264,
+        192,
+        192
+      ]
+    },
+    {
+      "source_image_sha256": "4c7ab3aa216a56410543de94609eb135062cfeb65a64cfea0976b5e3a1acc507",
+      "label": "top-8-2",
+      "native_dimensions": [
+        64,
+        64
+      ],
+      "presentation_rect": [
+        216,
+        264,
+        192,
+        192
+      ]
+    },
+    {
+      "source_image_sha256": "99003822a80bdfafec599a7231c6e81acd5a8f9daa0860416293cdbf46958e65",
+      "label": "top-8-3",
+      "native_dimensions": [
+        64,
+        64
+      ],
+      "presentation_rect": [
+        424,
+        264,
+        192,
+        192
+      ]
+    },
+    {
+      "source_image_sha256": "081b7ef394a39f963aa5e56b79dc3d7f25e74ad37cee658e2d47bc0e867ef402",
+      "label": "retro-7-0",
+      "native_dimensions": [
+        64,
+        64
+      ],
+      "presentation_rect": [
+        632,
+        264,
+        192,
+        192
+      ]
+    },
+    {
+      "source_image_sha256": "c93a74813eb0e847c135f85551ea088fbd8c7a09c06ecc1732122978bbac0658",
+      "label": "retro-7-1",
+      "native_dimensions": [
+        64,
+        64
+      ],
+      "presentation_rect": [
+        8,
+        500,
+        192,
+        192
+      ]
+    },
+    {
+      "source_image_sha256": "009ad638129816ad9f889eb78394ee99cb88c42bfe49d70ca329237da9e36fe5",
+      "label": "retro-7-2",
+      "native_dimensions": [
+        64,
+        64
+      ],
+      "presentation_rect": [
+        216,
+        500,
+        192,
+        192
+      ]
+    },
+    {
+      "source_image_sha256": "c273fff39e4913f5e573ac2786fe869bfaa67fffb96836a2598fab1aa49139ab",
+      "label": "retro-8-0",
+      "native_dimensions": [
+        64,
+        64
+      ],
+      "presentation_rect": [
+        424,
+        500,
+        192,
+        192
+      ]
+    },
+    {
+      "source_image_sha256": "d5136b603a90327f74da2095ce79b96657c2b266ac6a04aec20454d4b062275d",
+      "label": "retro-8-1",
+      "native_dimensions": [
+        64,
+        64
+      ],
+      "presentation_rect": [
+        632,
+        500,
+        192,
+        192
+      ]
+    },
+    {
+      "source_image_sha256": "35e9d76998024300051c78f548447781afd6210fd3866f1e732571bcab052aaf",
+      "label": "retro-8-2",
+      "native_dimensions": [
+        64,
+        64
+      ],
+      "presentation_rect": [
+        8,
+        736,
+        192,
+        192
+      ]
+    },
+    {
+      "source_image_sha256": "ada56a8ff2d0e63d3742f39ffdb667afc70418233616d7ac69022cad2bce8e6d",
+      "label": "retro-8-3",
+      "native_dimensions": [
+        64,
+        64
+      ],
+      "presentation_rect": [
+        216,
+        736,
+        192,
+        192
+      ]
+    },
+    {
+      "source_image_sha256": "0907ffe5b1bb2d8a052cbb5e1f026bcf74298f690c0bc019656182b53a800678",
+      "label": "retro-9-0",
+      "native_dimensions": [
+        64,
+        64
+      ],
+      "presentation_rect": [
+        424,
+        736,
+        192,
+        192
+      ]
+    },
+    {
+      "source_image_sha256": "2d0858383ec386da1f45b50e8ed4e8b9a53f00ad8e972ce36b449c62e0774255",
+      "label": "retro-9-1",
+      "native_dimensions": [
+        64,
+        64
+      ],
+      "presentation_rect": [
+        632,
+        736,
+        192,
+        192
+      ]
+    }
+  ]
+}

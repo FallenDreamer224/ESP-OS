@@ -5,7 +5,7 @@ import json,secrets,re
 from PySide6.QtCore import Qt
 from PySide6.QtGui import QImage,QIcon,QPixmap
 from PySide6.QtWidgets import QWidget,QHBoxLayout,QVBoxLayout,QFormLayout,QScrollArea,QComboBox,QSpinBox,QLineEdit,QPushButton,QCheckBox,QLabel,QListWidget,QListWidgetItem,QFileDialog,QInputDialog,QMessageBox
-from .advanced import AdvancedConfig,KINDS,SUBTYPES,MATERIALS,STYLES,QUALITY,image,export
+from .advanced import AdvancedConfig,KINDS,SUBTYPES,MATERIALS,STYLES,QUALITY,image,export,reproduction_matches
 from .studio_widgets import PixelCanvas
 from .runtime import data_root
 
@@ -22,12 +22,15 @@ class AdvancedPage(QWidget):
   for name,label,maximum in [('detail','Structured detail',100),('texture','Texture intensity',100),('weather','Weathering',100),('outline','Outline thickness',2),('shadow','Contact/AO shadow',100),('intensity','Key light intensity',100),('ambient','Ambient light',100),('density','Leaf/fruit detail density',100),('semantic','Body proportions',100)]:
    w=QSpinBox();w.setRange(0,maximum);self.controls[name]=w;f.addRow(label,w)
   combo('light','Light direction',['North','NE','East','SE','South','SW','West','NW']);self.material=combo('material','Surface material',MATERIALS)
+  self.orientation=QComboBox();self.orientation.addItems(['0° · front corner','90° · right corner','180° · rear corner','270° · left corner']);f.addRow('Object orientation',self.orientation)
+  self.orientation.currentIndexChanged.connect(lambda index:self.controls['semantic'].setValue(index*25) if self.kind.currentIndex()>=7 else None)
+  self.controls['semantic'].valueChanged.connect(lambda value:self.orientation.setCurrentIndex(min(3,value//25)) if self.kind.currentIndex()>=7 else None)
   self.light_preset=QComboBox();self.light_preset.addItems(['Warm key','Cool moonlight','Flat retro','Emissive accent']);f.addRow('Lighting preset',self.light_preset);self.light_preset.currentIndexChanged.connect(self.lighting)
   for name,label in [('background','Background RGB'),('edge','Outline RGB'),('accent','Fabric/accent RGB'),('lightColor','Light RGB')]:w=QLineEdit();w.setMaxLength(6);self.controls[name]=w;f.addRow(label,w)
   for name,label in [('symmetry','Character bilateral symmetry'),('dither','Selective dithering'),('transparent','Transparent background')]:w=QCheckBox(label);self.controls[name]=w;f.addRow(w)
-  self.controls['style'].setToolTip('Top-down/isometric projections apply to buildings; characters/equipment remain front-view. Other styles alter material scale, tone clusters, contours and highlights where applicable.')
+  self.controls['style'].setToolTip('Top-down applies to architecture/props. PF11 characters/equipment remain front-view; new modular figures use a fixed three-quarter camera. Object orientation rotates actual Studio20 geometry. Styles alter relevant material/outline/light rules.')
   self.kind.currentIndexChanged.connect(self.category_changed)
-  self.subtype.currentIndexChanged.connect(self.relevance);self.material.currentIndexChanged.connect(self.relevance);self.controls['style'].currentIndexChanged.connect(self.relevance);self.controls['transparent'].toggled.connect(self.relevance)
+  self.subtype.currentIndexChanged.connect(self.recipe_defaults);self.subtype.currentIndexChanged.connect(self.relevance);self.material.currentIndexChanged.connect(self.relevance);self.controls['style'].currentIndexChanged.connect(self.relevance);self.controls['transparent'].toggled.connect(self.relevance)
   for label,action in [('Reset to defaults',self.defaults),('Generate on ESP32',self.generate),('Related batch (4 decorative variations)',lambda:self.generate(True)),('Cancel generation/transfer',getattr(worker,'cancel_current',lambda:None)),('Stop and release device memory',lambda:(getattr(worker,'cancel_current',lambda:None)(),request('STOP pixelforge'))),('Save reproduction preset',self.save_preset),('Load reproduction preset',self.load_preset),('Favorite selected',self.favorite),('Load favorite',self.load_favorite),('Reproduce selected',self.reproduce)]:
    b=QPushButton(label);b.clicked.connect(action);f.addRow(b)
   self.remote_path=QLineEdit('/pixelforge-advanced.png');f.addRow('FileVault PNG path',self.remote_path);b=QPushButton('Verify reproduction and save PNG to FileVault');b.clicked.connect(self.save_device);f.addRow(b)
@@ -39,16 +42,20 @@ class AdvancedPage(QWidget):
   right=QVBoxLayout();outer.addLayout(right,1);self.stats=QLabel('Native ESP32 indexed128-color rendering · Windows assembly/export only');self.stats.setWordWrap(True);right.addWidget(self.stats)
   views=QHBoxLayout();self.canvas=PixelCanvas();self.compare=PixelCanvas();views.addWidget(self.canvas);views.addWidget(self.compare);right.addLayout(views,1)
   self.history=QListWidget();self.history.setSelectionMode(QListWidget.ExtendedSelection);self.history.setMaximumHeight(150);self.history.itemSelectionChanged.connect(self.selection);right.addWidget(self.history)
-  self.notice=QLabel('Select two history rows to compare. No host-generated art, animation or manual editor is substituted. Native crops ≤128×128;256 images assemble global-coordinate crops. Other sizes are unavailable.');self.notice.setWordWrap(True);right.addWidget(self.notice)
+  self.notice=QLabel('Select two history rows to compare verified ESP32 outputs. Pixel Editor applies separately labelled Windows edits. Native crops ≤128×128;256 images assemble global-coordinate crops. Studio20 adds depth-correct 2.5D assets; editing is explicitly host processing.');self.notice.setWordWrap(True);right.addWidget(self.notice)
   self.supported=False
   if hasattr(worker,'studio_result'):worker.studio_result.connect(self.result);worker.studio_done.connect(self.done);worker.studio_progress.connect(self.progress)
-  if hasattr(worker,'status'):worker.status.connect(lambda d:setattr(self,'supported',d.get('firmware','').startswith('1.1.')))
+  if hasattr(worker,'status'):worker.status.connect(lambda d:setattr(self,'supported',d.get('firmware','').startswith(('1.1.','2.0.'))))
   self.defaults()
  def category_changed(self):
   k=self.kind.currentIndex();self.subtype.clear();self.subtype.addItems(SUBTYPES[k])
-  for n,show in [('material',k in [4,5]),('semantic',k==0),('density',k==3),('symmetry',k==0)]:self.form.setRowVisible(self.controls[n],show)
+  for n,show in [('material',k in [4,5,7,8]),('semantic',k in [0,7,8,9]),('density',k==3),('symmetry',k==0)]:self.form.setRowVisible(self.controls[n],show)
   if k==5:self.controls['width'].setCurrentText('64');self.controls['height'].setCurrentText('32')
+  if k>=7:self.controls['semantic'].setValue(0);self.recipe_defaults()
   self.relevance()
+ def recipe_defaults(self,*args):
+  k=self.kind.currentIndex();sub=self.subtype.currentIndex()
+  if k in [7,8]:self.material.setCurrentIndex(3 if k==7 and sub==1 or k==8 and sub==3 else 2 if k==8 else 0)
  def defaults(self):
   p=asdict(AdvancedConfig())
   for k,w in self.controls.items():
@@ -96,9 +103,9 @@ class AdvancedPage(QWidget):
   if data['job'] not in self.pending or not self.online():return
   if op=='advanced_generate':
    expected=self.pending[data['job']][1].get('expected_image_sha256')
-   if expected and expected!=data['value']['metadata']['image_sha256']:self.reproduction_failed.add(data['job']);return
+   if expected and not reproduction_matches(data['value'],expected,self.pending[data['job']][1].get('legacy_image_identity',False)):self.reproduction_failed.add(data['job']);return
    self.add(data['value'])
-  elif op=='advanced_batch':
+  elif op in ['advanced_batch','advanced_collection']:
    for frame in data['value']:self.add(frame)
   elif op=='advanced_save':self.notice.setText('Verified ESP32 reproduction uploaded to FileVault')
  def done(self,data):
@@ -164,7 +171,7 @@ class AdvancedPage(QWidget):
   try:
    p=Path(path)
    if p.stat().st_size>16384:raise ValueError('Favorite metadata too large')
-   metadata=json.loads(p.read_text());config=AdvancedConfig(**metadata['parameters']);config.wire();self.apply_config(config);self.job('advanced_generate',{'config':asdict(config),'expected_image_sha256':metadata['image_sha256']})
+   metadata=json.loads(p.read_text());config=AdvancedConfig(**metadata['parameters']);config.wire();self.apply_config(config);self.job('advanced_generate',{'config':asdict(config),'expected_image_sha256':metadata['image_sha256'],'legacy_image_identity':metadata.get('format')=='esp-os-pixelforge-advanced' and metadata.get('version')==1 and metadata.get('renderer')=='PF11-v1' and 'asset_descriptor' not in metadata})
   except Exception as e:self.notice.setText(str(e))
 
  def set_online(self,online):
@@ -173,4 +180,9 @@ class AdvancedPage(QWidget):
 
  def relevance(self,*args):
   k=self.kind.currentIndex();sub=self.subtype.currentIndex();m=self.material.currentIndex();modern=self.controls['style'].currentIndex()==3
-  for key,on in [('structure',k==0 and sub not in [6,7]),('semantic',k==0 and sub not in [6,7]),('symmetry',k==0 and sub!=7),('density',k==3 and sub<2),('outline',k!=4 and not modern),('edge',k!=4 and not modern),('background',not self.controls['transparent'].isChecked()),('accent',k in [0,1,6] or k in [4,5] and m==7)]:self.form.setRowVisible(self.controls[key],on)
+  self.form.labelForField(self.controls['semantic']).setText('Quarter turn: 0 / 25 / 50 / 75' if k>=7 else 'Body proportions')
+  self.form.setRowVisible(self.controls['material'],k in [4,5,8] or k==7 and sub<2)
+  self.form.setRowVisible(self.orientation,k>=7)
+  for index in [5,7,8]:
+   item=self.controls['style'].model().item(index);item.setEnabled(k<7);item.setToolTip('Preserved PF11 style; no separate rendering variant in Studio20 fixed geometry. Choose another supported style.' if k>=7 else '')
+  for key,on in [('structure',k>=7 or k==0 and sub not in [6,7]),('semantic',k==0 and sub not in [6,7]),('symmetry',k==0 and sub!=7),('density',k==3 and sub<2 or k==8 and sub==3),('outline',k!=4 and not modern),('edge',k!=4 and not modern),('background',not self.controls['transparent'].isChecked()),('accent',k in [0,1,6,9] or k==8 and sub==2 or k in [4,5,7,8] and m==7)]:self.form.setRowVisible(self.controls[key],on)

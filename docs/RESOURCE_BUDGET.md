@@ -1,3 +1,9 @@
+# Studio 2.0 selected budget
+
+Image1,185,616B/linked1,185,464B in the unchanged1,900,544B slot. Static57,080B, no increase from1.1. New geometry has no persistent heap/state or per-pixel allocation: crop≤16384B, immutable encoded/raw view≤16384B, existing4096B worker stack, measured spare1596B. Original65536B free/32768B contiguous and radio/task allowances remain. Selected global minimum220688B; largest110580B; six cleanup samples279520B exactly. See [PHASE_2.0_REPORT](PHASE_2.0_REPORT.md) for sample context and finite bounds. Windows editor has separate1024²/12layer/64MiBcombined-history/32MiBproject limits; it is not ESP32 memory.
+
+Earlier measured budgets follow unchanged.
+
 # PixelForge1.1 development budget
 
 Advanced output≤16384B + separate immutable transfer≤16384B; scratch0B; palette384B/31×32-bit config124B in shared static state. Existing4096B task stack/admission and65536B/32768B reserves unchanged. Linked1169168B, static57080B(+464); original4MiB partitions retained. Physically tested16..128native,64×32diamond,256²via4crops;512/1024disabled. Actual timings, stack3116B low-water in native samples, sampled memory and cleanup are in PHASE_1.1_REPORT.md/performance.json. Legacy2-buffer allocations remain.

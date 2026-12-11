@@ -168,3 +168,13 @@ The owner explicitly authorizes Firmware Hub development despite remaining Phase
 - PIX_ADV31fields fit existing80/129-byte tokens/192-byte frames. Keep legacy status/view/PX04 separated from128-color rectangular output, and preserve all33golden outputs.
 - One output crop≤16384B, no per-pixel allocation, original task/radio/heap reserves. Only physically tested native/crop limits are exposed; no512/1024/animation/editor/native-import claims. Keep fresh data/phase11 evidence and actual image galleries; never replace them with host/AI art.
 - Final app-only writes need verified private backup/protected components; no partition/eFuse/format/erase changes. Do not reopen0.7acceptance or promote a final release from this checkpoint.
+
+
+## PixelForge Studio 2.0 checkpoint
+
+- Preserve a03443a/recovery-phase11 and v1.0.0-rc.1. Studio20 is a development subset; read PHASE_2.0_REPORT/PIXELFORGE_LIMITATIONS and the compact journal before expanding it. Do not certify deferred rigs/worlds/nodes/VM or unrelated0.7 gates.
+- Keep PF11 kinds0–6 and33goldens exact. New fixed geometry kinds7–9 use bounded analytic/rasterized components, no per-pixel allocation or full depth buffers. Only measured≤128crops/≤256assembly are exposed.
+- PIX_CVIEW is explicit negotiated RLE8-v1 with raw fallback, encoded and decoded CRCs and unchanged session/transport/deadlines. Never weaken authentication/reserves for throughput.
+- Schema2 assets include renderer version; normalize crop coordinates from whole-asset identity. Historical PF11 pixel+palette favorites need exact recognized legacy content checks; do not accept arbitrary mismatches.
+- Windows edits/planning/palettes must keep ESP32 source bytes immutable and host/hybrid provenance explicit. Validate before allocation. Enforce combined undo/redo budget, project/canvas/layer limits and unsaved-close cancellation. Imported content remains inert.
+- Preserve failed candidate galleries, finite measurement scope and exact tested hashes. New evidence uses fresh data/phase20 labels; no raw backups/credentials in Git/packages. App-only updates need fresh within-transaction verified snapshots and protected-component checks. Preserve laptop networking and leave USB/RemotePCOFF at handoff.

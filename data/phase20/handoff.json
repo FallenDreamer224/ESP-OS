@@ -1,0 +1,25 @@
+{
+  "role": "Actual native Windows observation of normal desktop.main, not the automated harness",
+  "date_client": "2026-12-11",
+  "desktop": "2.0.0-dev",
+  "USB_connected": true,
+  "port_observed": "COM5",
+  "core": "2.0.0-dev",
+  "RemotePC_banner_observed": "REMOTE CONTROL DISABLED",
+  "pairing_observed": "No usable pairing code; pending request none; AP off",
+  "authorization_enable_or_pair_actions_performed": false,
+  "left_page": "PixelForge / Advanced Generator",
+  "selected_recipe": "2.5D Architecture / Timber cottage / Ultra /64x64",
+  "generation_button_activated_through_native_UI": true,
+  "completion_observed": "Complete with actual rendered device pixels",
+  "displayed_rounded_metrics": {
+    "generation_ms": 1083.61,
+    "transfer_seconds": 0.249,
+    "Windows_assembly_ms": 0.03,
+    "sampled_heap_minimum_bytes": 270248,
+    "crop_output_bytes": 4096,
+    "worker_stack_lowwater_bytes": 1596
+  },
+  "network_settings_changed": false,
+  "notes": "Normal desktop remains open. No profiling timer/test harness remains. These rounded displayed measurements are separate from full-precision instrumented records and do not replace unrelated Phase0.7 acceptance."
+}

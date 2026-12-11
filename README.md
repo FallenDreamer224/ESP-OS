@@ -1,3 +1,9 @@
+# ESP OS — PixelForge Studio 2.0 development
+
+Validated development subset on `feature/pixelforge-studio-2.0`: actual ESP32 2.5D recipes, improved structured materials, negotiated compressed transfers and native editor/palette/design workspaces. Use `START_ESP_OS.bat`; installed1.0RC packages remain preserved. Read [the report](docs/PHASE_2.0_REPORT.md), [Studio guide](docs/PIXELFORGE_STUDIO_GUIDE.md), [limits](docs/PIXELFORGE_LIMITATIONS.md) and [real comparisons](data/phase20/gallery/before-after.png). Recovery components are in recovery/phase20. The complete internal2.0 roadmap and unrelated Phase0.7 acceptance remain open.
+
+The sections below retain earlier checkpoint/release information.
+
 # ESP OS — PixelForge1.1 development
 
 The separate feature/pixelforge-1.1 branch adds the advanced static studio. Run START_ESP_OS.bat for the new tab; existing1.0.0-rc.1 installed/portable packages remain unchanged recovery/distribution baselines. Read [PHASE_1.1_REPORT](docs/PHASE_1.1_REPORT.md) and [PixelForge](docs/PIXELFORGE.md) for real ESP32 galleries, supported subset, measured limits and deferred editing/animation/extreme sizes. No0.7acceptance closure or final1.0release is implied.

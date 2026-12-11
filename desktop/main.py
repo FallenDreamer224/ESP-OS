@@ -159,6 +159,7 @@ class Window(QMainWindow):
     def closeEvent(self,event):
         if self.firmware_page.busy:event.ignore();self.notice.setText("Wait for firmware verification; do not interrupt a write");return
         self.remote_page.agent.disable("Desktop close requested")
+        if self.pixel_page.editor_page.dirty and QMessageBox.question(self,'Unsaved PixelForge project','Close ESP OS and discard unsaved manual edits? Save the project first to keep them.',QMessageBox.Yes|QMessageBox.No,QMessageBox.No)!=QMessageBox.Yes:event.ignore();return
         if not self.image_page.shutdown():event.ignore();return
         if not self.neural_page.shutdown():event.ignore();self.notice.setText("Waiting for local training worker to stop");return
         self.remote_page.shutdown();self.worker.shutdown()

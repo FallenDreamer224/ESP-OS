@@ -16,6 +16,16 @@ class PixelForgePage(QWidget):
         super().__init__();self.worker=worker;self.request=request;self.online=online;self.sequence=0;self.pending=None;self.current=None;self.expected=None;self.custom=False;self.jobs={}
         self.palette_colors=[QColor.fromHsv(i*360//16,130,80+i*11) for i in range(16)]
         tabs=QTabWidget();outer=QVBoxLayout(self);outer.addWidget(tabs);legacy=QWidget();tabs.addTab(legacy,'Legacy · 33 algorithms');from .advanced_page import AdvancedPage;self.advanced_page=AdvancedPage(worker,request,online);tabs.addTab(self.advanced_page,'Advanced Generator');tabs.setCurrentIndex(1)
+        self.tabs=tabs
+        from .pixel_editor_page import PixelEditorPage
+        self.editor_page=PixelEditorPage();tabs.addTab(self.editor_page,'Pixel Editor / Palette')
+        from .pixel_design_page import PixelDesignPage
+        self.design_page=PixelDesignPage();tabs.addTab(self.design_page,'Design Lab')
+        self.design_page.apply_config.connect(self.apply_design)
+        self.design_page.source_requested.connect(self.seed_design)
+        self.design_page.render_configs.connect(self.render_designs)
+        edit=QPushButton('Edit selected ESP32 image in Pixel Editor');self.advanced_page.form.addRow(edit)
+        edit.clicked.connect(self.edit_advanced)
         root=QHBoxLayout(legacy);root.setContentsMargins(0,0,0,0);split=QSplitter();root.addWidget(split)
         controls=QWidget();form=QFormLayout(controls);self.category=QComboBox();self.category.addItems(CATEGORIES);form.addRow('Generation algorithm',self.category)
         self.width=QComboBox();self.width.addItems([str(v) for v in SIZES]);self.width.setCurrentText('32');form.addRow('Resolution',self.width)
@@ -51,6 +61,24 @@ class PixelForgePage(QWidget):
         self.info=QLabel('No device-generated image yet');self.info.setWordWrap(True);layout.addWidget(self.info);split.addWidget(body);split.setStretchFactor(1,1)
         if hasattr(worker,'studio_result'):
             worker.studio_result.connect(self.result);worker.studio_progress.connect(self.update_progress);worker.studio_done.connect(self.done)
+    def apply_design(self,config):
+        from .advanced import AdvancedConfig
+        try:
+            candidate=AdvancedConfig(**config);candidate.wire();self.advanced_page.apply_config(candidate);self.tabs.setCurrentWidget(self.advanced_page)
+        except (ValueError,TypeError) as error:self.design_page.notice.setText(str(error))
+
+    def seed_design(self):
+        try:self.design_page.seed_from_config(self.advanced_page.config())
+        except (ValueError,TypeError) as error:self.design_page.notice.setText(str(error))
+
+    def render_designs(self,configs):
+        self.tabs.setCurrentWidget(self.advanced_page);self.advanced_page.job('advanced_collection',{'configs':configs})
+
+    def edit_advanced(self):
+        frame=self.advanced_page.current
+        if frame is None:self.advanced_page.notice.setText('Generate or select an ESP32 image first');return
+        if self.editor_page.set_frame(frame):self.tabs.setCurrentWidget(self.editor_page)
+
     @staticmethod
     def spin(low,high,value):
         widget=QSpinBox();widget.setRange(low,high);widget.setValue(value);return widget

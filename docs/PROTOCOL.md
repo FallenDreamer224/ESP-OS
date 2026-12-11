@@ -1,3 +1,13 @@
+# Studio 2.0 compatible extension
+
+HELLO1 adds `pixelforge20` and `pixel_rle8`, retaining `pixelforge11`. Original192-byte requests,80/129-byte argument buffers,4096-byte responses,1536-byte view chunks, authentication, sessions and deadlines remain.
+
+`PIX_ADV` still sends31uint32 fields in16+15tokens; kinds7/8/9 select the3architecture/4prop/2modular-figure recipes. Semantic bins0–24/25–49/50–74/75–100 rotate actual models0/90/180/270°. Style4 means top view for architecture/props, not figures. Bounds and material/palette capacities remain unchanged. `PIX_ASTATUS`/`PIX_AVIEW` retain their raw contracts; legacy status/view/save refuse advanced frames.
+
+New opt-in `PIX_CVIEW` takes no args and requires a ready advanced frame and no active view. Metadata adds `encoding` (`raw8` or `rle8-v1`), `decoded_size`, `decoded_crc`, `encoding_us`; normal id/size/crc/chunk/kind/dimensions/revision/palette remain. RLE consists of byte pairs `(run1..255,index0..127)`. Firmware counts first, uses RLE only if encoded_size<raw_size, otherwise raw. Both representations≤16384B. ASSET_READ/END/CANCEL check encoded bytes exactly as before. Host bounds decoded output to the requested crop, rejects malformed/zero/oversized runs, unknown encodings, invalid indices and decoded CRC mismatch. No compression fallback after uncertain mutation or silent replay.
+
+Old clients keep using PIX_AVIEW. This adds no firmware-install or PC-control network endpoint. See [the report](PHASE_2.0_REPORT.md) for actual raw/RLE results and [geometry](PIXELFORGE_GEOMETRY.md) for recipe details. Historical protocol sections follow.
+
 # Protocol 1 — Core and application extensions
 
 Core commands and framing below remain supported. The production firmware version is 0.5.0. HELLO additionally advertises filevault, chunk64 and net_rotation. The parser's token buffers were redesigned within the unchanged 192-byte frame: up to 80 bytes in arg1 and 129 in arg2, subject to the total frame limit and strict command validation. Request IDs remain positive uint32 values; the host wraps only between completed requests. Responses remain capped at 4096 bytes.

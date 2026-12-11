@@ -1,0 +1,511 @@
+{
+  "format": "esp-os-contact-sheet-v1",
+  "processing": "Windows presentation assembly of supplied ESP32 source images; no host procedural artwork",
+  "nearest_neighbor_scale": 3,
+  "entries": [
+    {
+      "source_image_sha256": "932502b89762e35726568a5f48b38e111e559fbd67527f0cbd99266bcb945231",
+      "label": "view-7-0-0",
+      "native_dimensions": [
+        64,
+        64
+      ],
+      "presentation_rect": [
+        8,
+        28,
+        192,
+        192
+      ]
+    },
+    {
+      "source_image_sha256": "7cdc419931d142a4dac723a27b174e116b2595168f4be5d9886eab40646c0d75",
+      "label": "view-7-0-25",
+      "native_dimensions": [
+        64,
+        64
+      ],
+      "presentation_rect": [
+        216,
+        28,
+        192,
+        192
+      ]
+    },
+    {
+      "source_image_sha256": "3ea7bb838c8a9e546ec68f2fe50d83cdf52a8b9c2b6e424b355cb29f4d1a8cc0",
+      "label": "view-7-0-50",
+      "native_dimensions": [
+        64,
+        64
+      ],
+      "presentation_rect": [
+        424,
+        28,
+        192,
+        192
+      ]
+    },
+    {
+      "source_image_sha256": "eb9a0d0cb5ab2399d9dee0a3d10cce2d36674c80cef17ebb5bb3cb9563b38bde",
+      "label": "view-7-0-75",
+      "native_dimensions": [
+        64,
+        64
+      ],
+      "presentation_rect": [
+        632,
+        28,
+        192,
+        192
+      ]
+    },
+    {
+      "source_image_sha256": "f051c013b8aeea53812581ad76559109c16747698490da84850df528402d5b56",
+      "label": "view-7-1-0",
+      "native_dimensions": [
+        64,
+        64
+      ],
+      "presentation_rect": [
+        8,
+        264,
+        192,
+        192
+      ]
+    },
+    {
+      "source_image_sha256": "6947f4c24c55b64d8271f61e6e8a7f640e41235109968a11daeae960e73714d0",
+      "label": "view-7-1-25",
+      "native_dimensions": [
+        64,
+        64
+      ],
+      "presentation_rect": [
+        216,
+        264,
+        192,
+        192
+      ]
+    },
+    {
+      "source_image_sha256": "f4d1ad70136bae83662a6cd948ca1f0f8c7efe10fb09b4a31eafa3c1f94e31c0",
+      "label": "view-7-1-50",
+      "native_dimensions": [
+        64,
+        64
+      ],
+      "presentation_rect": [
+        424,
+        264,
+        192,
+        192
+      ]
+    },
+    {
+      "source_image_sha256": "741b49010729fa0b167d4774e35d3c960f5d1fa432b17edb2b1cc7e55a8e4951",
+      "label": "view-7-1-75",
+      "native_dimensions": [
+        64,
+        64
+      ],
+      "presentation_rect": [
+        632,
+        264,
+        192,
+        192
+      ]
+    },
+    {
+      "source_image_sha256": "91bb239d4962e779fe8844e003b7d378c1abf7452b74993953dd78212a7ec24c",
+      "label": "view-7-2-0",
+      "native_dimensions": [
+        64,
+        64
+      ],
+      "presentation_rect": [
+        8,
+        500,
+        192,
+        192
+      ]
+    },
+    {
+      "source_image_sha256": "06502c98d12f0ecb1ae4e6f6124efd39819acf6bb27cd7d02507def694ab7898",
+      "label": "view-7-2-25",
+      "native_dimensions": [
+        64,
+        64
+      ],
+      "presentation_rect": [
+        216,
+        500,
+        192,
+        192
+      ]
+    },
+    {
+      "source_image_sha256": "f6a51ab572796068fae7623dff7f162d4608d8c54b88447cc1ac2079264d9ea7",
+      "label": "view-7-2-50",
+      "native_dimensions": [
+        64,
+        64
+      ],
+      "presentation_rect": [
+        424,
+        500,
+        192,
+        192
+      ]
+    },
+    {
+      "source_image_sha256": "835b81d2e668c1e9ae8ca322f79997eb29fe0a63653a89ee5ea5f9b945bd9ede",
+      "label": "view-7-2-75",
+      "native_dimensions": [
+        64,
+        64
+      ],
+      "presentation_rect": [
+        632,
+        500,
+        192,
+        192
+      ]
+    },
+    {
+      "source_image_sha256": "3d4b94bc03370004dc3410a4c46cd9c79341a7a103b8b3419d4328556f15e0c3",
+      "label": "view-8-0-0",
+      "native_dimensions": [
+        64,
+        64
+      ],
+      "presentation_rect": [
+        8,
+        736,
+        192,
+        192
+      ]
+    },
+    {
+      "source_image_sha256": "65c98da6b1d06cbda86874bd316cbc140c933774e98617b3bdfb026cc8fbc7f3",
+      "label": "view-8-0-25",
+      "native_dimensions": [
+        64,
+        64
+      ],
+      "presentation_rect": [
+        216,
+        736,
+        192,
+        192
+      ]
+    },
+    {
+      "source_image_sha256": "66e4179a230b2d31418e335e9938bf313c5202be7964c55b6181c0fb102619e0",
+      "label": "view-8-0-50",
+      "native_dimensions": [
+        64,
+        64
+      ],
+      "presentation_rect": [
+        424,
+        736,
+        192,
+        192
+      ]
+    },
+    {
+      "source_image_sha256": "512c563bd3c52c4bb3ec1a2e9cf1dbb54dd235460a3d563e138347470fa2ed3d",
+      "label": "view-8-0-75",
+      "native_dimensions": [
+        64,
+        64
+      ],
+      "presentation_rect": [
+        632,
+        736,
+        192,
+        192
+      ]
+    },
+    {
+      "source_image_sha256": "89945ef15ecb215710dfa8f4c24a07b9c462d11f010b5d7f810e9b7443b0d9d9",
+      "label": "view-8-1-0",
+      "native_dimensions": [
+        64,
+        64
+      ],
+      "presentation_rect": [
+        8,
+        972,
+        192,
+        192
+      ]
+    },
+    {
+      "source_image_sha256": "aacf96b5baa2aa837d44ef25a790e38ff64d10f15a080403019c7406e118d9e2",
+      "label": "view-8-1-25",
+      "native_dimensions": [
+        64,
+        64
+      ],
+      "presentation_rect": [
+        216,
+        972,
+        192,
+        192
+      ]
+    },
+    {
+      "source_image_sha256": "5a44e81d08cb31cf9f99359ec2fcb16547855977e6e1ba6d6de3d37e0e6d4376",
+      "label": "view-8-1-50",
+      "native_dimensions": [
+        64,
+        64
+      ],
+      "presentation_rect": [
+        424,
+        972,
+        192,
+        192
+      ]
+    },
+    {
+      "source_image_sha256": "23b2cedc98542a64b1b947d1c37c427a80b5b53587f9b82cda3bc896642b158d",
+      "label": "view-8-1-75",
+      "native_dimensions": [
+        64,
+        64
+      ],
+      "presentation_rect": [
+        632,
+        972,
+        192,
+        192
+      ]
+    },
+    {
+      "source_image_sha256": "232d4d39a08e2a4c566b868257cc10a90b029c8a8f73f53db59a96a4a7f9537b",
+      "label": "view-8-2-0",
+      "native_dimensions": [
+        64,
+        64
+      ],
+      "presentation_rect": [
+        8,
+        1208,
+        192,
+        192
+      ]
+    },
+    {
+      "source_image_sha256": "22dc1d1efe33969ac069dcbbe02a31339ad70084dd45e8b5a1daf671811d0a5a",
+      "label": "view-8-2-25",
+      "native_dimensions": [
+        64,
+        64
+      ],
+      "presentation_rect": [
+        216,
+        1208,
+        192,
+        192
+      ]
+    },
+    {
+      "source_image_sha256": "665e342823bb8c4b61917fdea0a5d64bd417a87b736d42e474abfc88fbe4db51",
+      "label": "view-8-2-50",
+      "native_dimensions": [
+        64,
+        64
+      ],
+      "presentation_rect": [
+        424,
+        1208,
+        192,
+        192
+      ]
+    },
+    {
+      "source_image_sha256": "2b9a332f9eac8b36c4090170ab4014a694de5c2d34a5931c7fbf3eb1dfe66304",
+      "label": "view-8-2-75",
+      "native_dimensions": [
+        64,
+        64
+      ],
+      "presentation_rect": [
+        632,
+        1208,
+        192,
+        192
+      ]
+    },
+    {
+      "source_image_sha256": "ce09fe8519f567d67072506f043a6bd14f09dee15cc22632b6cec06f5bfe6fdb",
+      "label": "view-8-3-0",
+      "native_dimensions": [
+        64,
+        64
+      ],
+      "presentation_rect": [
+        8,
+        1444,
+        192,
+        192
+      ]
+    },
+    {
+      "source_image_sha256": "07a01e5f19a3496305cb63e17fcdf6d11d39ff94fde287f7e26a93d15f0103c8",
+      "label": "view-8-3-25",
+      "native_dimensions": [
+        64,
+        64
+      ],
+      "presentation_rect": [
+        216,
+        1444,
+        192,
+        192
+      ]
+    },
+    {
+      "source_image_sha256": "673a77c4a0edf320a48c7018319076fe345dc090ec7e97968a002732131956c2",
+      "label": "view-8-3-50",
+      "native_dimensions": [
+        64,
+        64
+      ],
+      "presentation_rect": [
+        424,
+        1444,
+        192,
+        192
+      ]
+    },
+    {
+      "source_image_sha256": "97acba0d67a3cad4c78a16cd8ccc47d57a4b2cb221ee53aa5aabc3475d54b486",
+      "label": "view-8-3-75",
+      "native_dimensions": [
+        64,
+        64
+      ],
+      "presentation_rect": [
+        632,
+        1444,
+        192,
+        192
+      ]
+    },
+    {
+      "source_image_sha256": "dab95deb421932ae842c29fa276e6d52ff6f14bf65a8037252c07695fe38d738",
+      "label": "view-9-0-0",
+      "native_dimensions": [
+        64,
+        64
+      ],
+      "presentation_rect": [
+        8,
+        1680,
+        192,
+        192
+      ]
+    },
+    {
+      "source_image_sha256": "2ad7bea215dbc045d017d5dde7d48e97b98c205429efb33ba8d9196b9da3893a",
+      "label": "view-9-0-25",
+      "native_dimensions": [
+        64,
+        64
+      ],
+      "presentation_rect": [
+        216,
+        1680,
+        192,
+        192
+      ]
+    },
+    {
+      "source_image_sha256": "3c82ca7ea5fec0ddc366c22fb94ba6e1b8fe89e8e3407aa96e34d3c9555f3da7",
+      "label": "view-9-0-50",
+      "native_dimensions": [
+        64,
+        64
+      ],
+      "presentation_rect": [
+        424,
+        1680,
+        192,
+        192
+      ]
+    },
+    {
+      "source_image_sha256": "7c3d954253f1e82caf71e1ff79e602540c8c64eb0282797718ccd6e4b4f23c2b",
+      "label": "view-9-0-75",
+      "native_dimensions": [
+        64,
+        64
+      ],
+      "presentation_rect": [
+        632,
+        1680,
+        192,
+        192
+      ]
+    },
+    {
+      "source_image_sha256": "c63d03672ee0371858495c15b3aac4c5bd46a0c56172b7a320fb695eeae854c7",
+      "label": "view-9-1-0",
+      "native_dimensions": [
+        64,
+        64
+      ],
+      "presentation_rect": [
+        8,
+        1916,
+        192,
+        192
+      ]
+    },
+    {
+      "source_image_sha256": "3ed696339d6f6917f18b31ad95a24796f6cda3494dc8e9695d4f2f5dec4c4938",
+      "label": "view-9-1-25",
+      "native_dimensions": [
+        64,
+        64
+      ],
+      "presentation_rect": [
+        216,
+        1916,
+        192,
+        192
+      ]
+    },
+    {
+      "source_image_sha256": "fcba34daf1c1791d856c340f38252e154a99e50300c30237d747136979407d72",
+      "label": "view-9-1-50",
+      "native_dimensions": [
+        64,
+        64
+      ],
+      "presentation_rect": [
+        424,
+        1916,
+        192,
+        192
+      ]
+    },
+    {
+      "source_image_sha256": "40b33b831f2c5d687ce8f7849c7c4361d7f9acbb3c29ab66784c6560f96907fc",
+      "label": "view-9-1-75",
+      "native_dimensions": [
+        64,
+        64
+      ],
+      "presentation_rect": [
+        632,
+        1916,
+        192,
+        192
+      ]
+    }
+  ]
+}

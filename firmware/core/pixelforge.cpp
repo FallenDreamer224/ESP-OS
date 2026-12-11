@@ -236,6 +236,20 @@ bool pixelCommand(Print &out,Frame &frame,bool usb,unsigned id,const char *cmd,c
     State s=state;guard.release();char data[900];
     snprintf(data,sizeof(data),"{\"busy\":%s,\"ready\":%s,\"cancelled\":%s,\"progress\":%u,\"revision\":%u,\"crc\":%u,\"parameter_crc\":%u,\"generation_us\":%llu,\"work_us\":%llu,\"worst_row_us\":%u,\"arena_bytes\":%u,\"heap_before\":%u,\"heap_min\":%u,\"heap\":%u,\"largest\":%u,\"stack\":%u,\"core\":%u}",s.busy?"true":"false",s.ready?"true":"false",s.cancelled?"true":"false",s.completed*100/s.total,s.revision,s.crc,studioCRC(&s.advancedConfig,sizeof(s.advancedConfig)),s.duration,s.work,s.worstRow,s.app->ownedBytes,s.heapBefore,s.minHeap,ESP.getFreeHeap(),ESP.getMaxAllocHeap(),s.app->highwater.load(),s.app->observedCore.load());reply(out,id,"OK",data);return true;
   }
+  // Explicit opt-in representation; old PIX_AVIEW/ASSET contracts remain unchanged.
+  if(!strcmp(cmd,"PIX_CVIEW")){
+    if(*a||*b)return done("E_INPUT");if(!state.advanced||!state.ready)return done("E_STATE");if(viewBusy())return done("E_BUSY");
+    auto started=esp_timer_get_time();auto &p=state.advancedConfig;unsigned n=p.bw*p.bh,encoded=0;
+    // Two passes, bounded by one16KiB crop. Worst-case RLE is never allocated.
+    for(unsigned i=0;i<n;){unsigned run=1;while(run<255&&i+run<n&&state.pixels[i+run]==state.pixels[i])run++;i+=run;encoded+=2;}
+    bool packed=encoded<n;unsigned bytes=packed?encoded:n;
+    auto data=viewCreate(frame,usb,bytes,"pixel");if(!data)return done("E_RESOURCE");
+    if(packed){unsigned at=0;for(unsigned i=0;i<n;){unsigned run=1;while(run<255&&i+run<n&&state.pixels[i+run]==state.pixels[i])run++;data[at++]=run;data[at++]=state.pixels[i];i+=run;}}
+    else memcpy(data,state.pixels,n);
+    unsigned encodingUs=esp_timer_get_time()-started;char rgb[769];for(unsigned i=0;i<384;i++)snprintf(rgb+i*2,3,"%02x",state.palette[i]);
+    char metadata[1200];snprintf(metadata,sizeof(metadata),"\"width\":%u,\"height\":%u,\"colors\":128,\"revision\":%u,\"palette\":\"%s\",\"encoding\":\"%s\",\"decoded_size\":%u,\"decoded_crc\":%u,\"encoding_us\":%u",p.bw,p.bh,state.revision,rgb,packed?"rle8-v1":"raw8",n,state.crc,encodingUs);
+    guard.release();viewReply(out,id,metadata);return true;
+  }
   if(!strcmp(cmd,"PIX_AVIEW")){
     if(*a||*b)return done("E_INPUT");if(!state.advanced||!state.ready)return done("E_STATE");if(viewBusy())return done("E_BUSY");
     auto &p=state.advancedConfig;auto data=viewCreate(frame,usb,p.bw*p.bh,"pixel");if(!data)return done("E_RESOURCE");memcpy(data,state.pixels,p.bw*p.bh);

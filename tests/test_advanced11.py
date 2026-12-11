@@ -9,7 +9,7 @@ def test_packet_tokens_fit_legacy_parser():
   a,b=p.wire().split();assert len(a)<=80 and len(b)<=129 and len('4294967295 PIX_ADV '+p.wire())<=192
   assert p.crc()==zlib.crc32(struct.pack('<31I',*asdict(p).values()))
 
-@pytest.mark.parametrize('change',[{'x':0xffffffff},{'width':1024},{'bw':129},{'height':0},{'kind':7},{'material':21},{'quality':4},{'detail':101},{'outline':3},{'seed':1},{'transparent':2}])
+@pytest.mark.parametrize('change',[{'x':0xffffffff},{'width':1024},{'bw':129},{'height':0},{'kind':30},{'material':21},{'quality':4},{'detail':101},{'outline':3},{'seed':1},{'transparent':2}])
 def test_invalid_controls_rejected(change):
  with pytest.raises((ValueError,TypeError)):replace(AdvancedConfig(),**change).wire()
 

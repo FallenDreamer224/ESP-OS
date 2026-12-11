@@ -1,0 +1,395 @@
+{
+  "role": "Focused physical Studio20 acceptance. Never uses simulated rendering results.",
+  "hello": {
+    "device": "b4bfe9e7f68c",
+    "firmware": "2.0.0-dev",
+    "protocol": 1,
+    "max_request": 192,
+    "max_response": 4096,
+    "capabilities": [
+      "apps",
+      "telemetry",
+      "logs",
+      "settings",
+      "filesystem_check",
+      "wifi_auth",
+      "safe_mode",
+      "filevault",
+      "chunk64",
+      "net_rotation",
+      "biosim",
+      "pixelforge",
+      "asset1536",
+      "neural_lab",
+      "nn05",
+      "image_ai",
+      "remote_pc",
+      "remote_tick",
+      "remote_stream",
+      "remote_diag",
+      "pixelforge11",
+      "pixelforge20",
+      "pixel_rle8"
+    ]
+  },
+  "tests": [
+    {
+      "name": "healthy_actual_boot",
+      "status": "passed"
+    },
+    {
+      "name": "original_reserves",
+      "status": "passed"
+    },
+    {
+      "name": "legacy_golden_0",
+      "status": "passed"
+    },
+    {
+      "name": "legacy_golden_1",
+      "status": "passed"
+    },
+    {
+      "name": "legacy_golden_2",
+      "status": "passed"
+    },
+    {
+      "name": "legacy_golden_3",
+      "status": "passed"
+    },
+    {
+      "name": "legacy_golden_4",
+      "status": "passed"
+    },
+    {
+      "name": "legacy_golden_5",
+      "status": "passed"
+    },
+    {
+      "name": "legacy_golden_6",
+      "status": "passed"
+    },
+    {
+      "name": "legacy_golden_7",
+      "status": "passed"
+    },
+    {
+      "name": "legacy_golden_8",
+      "status": "passed"
+    },
+    {
+      "name": "legacy_golden_9",
+      "status": "passed"
+    },
+    {
+      "name": "legacy_golden_10",
+      "status": "passed"
+    },
+    {
+      "name": "legacy_golden_11",
+      "status": "passed"
+    },
+    {
+      "name": "legacy_golden_12",
+      "status": "passed"
+    },
+    {
+      "name": "legacy_golden_13",
+      "status": "passed"
+    },
+    {
+      "name": "legacy_golden_14",
+      "status": "passed"
+    },
+    {
+      "name": "legacy_golden_15",
+      "status": "passed"
+    },
+    {
+      "name": "legacy_golden_16",
+      "status": "passed"
+    },
+    {
+      "name": "legacy_golden_17",
+      "status": "passed"
+    },
+    {
+      "name": "legacy_golden_18",
+      "status": "passed"
+    },
+    {
+      "name": "legacy_golden_19",
+      "status": "passed"
+    },
+    {
+      "name": "legacy_golden_20",
+      "status": "passed"
+    },
+    {
+      "name": "legacy_golden_21",
+      "status": "passed"
+    },
+    {
+      "name": "legacy_golden_22",
+      "status": "passed"
+    },
+    {
+      "name": "legacy_golden_23",
+      "status": "passed"
+    },
+    {
+      "name": "legacy_golden_24",
+      "status": "passed"
+    },
+    {
+      "name": "legacy_golden_25",
+      "status": "passed"
+    },
+    {
+      "name": "legacy_golden_26",
+      "status": "passed"
+    },
+    {
+      "name": "legacy_golden_27",
+      "status": "passed"
+    },
+    {
+      "name": "legacy_golden_28",
+      "status": "passed"
+    },
+    {
+      "name": "legacy_golden_29",
+      "status": "passed"
+    },
+    {
+      "name": "legacy_golden_30",
+      "status": "passed"
+    },
+    {
+      "name": "legacy_golden_31",
+      "status": "passed"
+    },
+    {
+      "name": "legacy_golden_32",
+      "status": "passed"
+    },
+    {
+      "name": "PF11_exact_warrior",
+      "status": "failed"
+    }
+  ],
+  "samples": [
+    {
+      "label": null,
+      "wall_seconds": 0.562602899997728,
+      "format": "esp-os-pixelforge-advanced",
+      "version": 1,
+      "origin": "ESP32",
+      "asset_descriptor": {
+        "format": "esp-os-pixel-asset",
+        "schema": 2,
+        "renderer": "PF11-v1",
+        "identity": "3dd0c3bb2715f471c611112e51c772bbcf38038f5e08b791c1497c38c4bcc429",
+        "title": "Procedural asset",
+        "parameters": {
+          "accent": 8807864,
+          "ambient": 40,
+          "background": 1581620,
+          "bh": 64,
+          "bw": 64,
+          "decor": 17,
+          "density": 65,
+          "detail": 75,
+          "dither": 0,
+          "edge": 1054503,
+          "height": 64,
+          "intensity": 75,
+          "kind": 0,
+          "light": 7,
+          "lightColor": 16770749,
+          "material": 0,
+          "materialSeed": 17,
+          "outline": 1,
+          "quality": 3,
+          "semantic": 50,
+          "shadow": 70,
+          "structure": 17,
+          "style": 2,
+          "subtype": 0,
+          "symmetry": 1,
+          "texture": 65,
+          "transparent": 1,
+          "weather": 20,
+          "width": 64,
+          "x": 0,
+          "y": 0
+        },
+        "generation": 0,
+        "parents": [],
+        "planning_location": "Windows",
+        "rendering_location": "ESP32 when explicitly generated"
+      },
+      "renderer": "PF11-v1",
+      "firmware": "2.0.0-dev",
+      "parameters": {
+        "width": 64,
+        "height": 64,
+        "x": 0,
+        "y": 0,
+        "bw": 64,
+        "bh": 64,
+        "kind": 0,
+        "subtype": 0,
+        "style": 2,
+        "quality": 3,
+        "structure": 17,
+        "materialSeed": 17,
+        "decor": 17,
+        "detail": 75,
+        "texture": 65,
+        "weather": 20,
+        "outline": 1,
+        "shadow": 70,
+        "light": 7,
+        "intensity": 75,
+        "ambient": 40,
+        "material": 0,
+        "density": 65,
+        "symmetry": 1,
+        "dither": 0,
+        "transparent": 1,
+        "background": 1581620,
+        "edge": 1054503,
+        "accent": 8807864,
+        "semantic": 50,
+        "lightColor": 16770749
+      },
+      "device_status": {
+        "busy": false,
+        "ready": true,
+        "cancelled": false,
+        "progress": 100,
+        "revision": 97,
+        "crc": 2843607574,
+        "parameter_crc": 2576759526,
+        "generation_us": 185553,
+        "work_us": 87944,
+        "worst_row_us": 2662,
+        "arena_bytes": 4096,
+        "heap_before": 272652,
+        "heap_min": 270248,
+        "heap": 270604,
+        "largest": 110580,
+        "stack": 3116,
+        "core": 1
+      },
+      "transfer_seconds": 0.20075059999362566,
+      "assembly_seconds": 2.9400020139291883e-05,
+      "transfer_bytes": 1522,
+      "raw_bytes": 4096,
+      "encoding": "rle8-v1",
+      "encoding_us": 817,
+      "decode_seconds": 0.0022552000009454787,
+      "image_sha256": "586d535da682b341883da6741136be8c3bf0779066d3753509008a4d831cf31e",
+      "palette_sha256": "0539aeb276fad968aa95ddafc02f8841673c47e9d03fbe97a610dfd34a521f77",
+      "sha256": "dac614296729adeff47cb37ad5d9f47b78c3a87b616aa31473a5fa1101bdadb9",
+      "crc32": 2843607574,
+      "crop_status": [
+        {
+          "busy": false,
+          "ready": true,
+          "cancelled": false,
+          "progress": 100,
+          "revision": 97,
+          "crc": 2843607574,
+          "parameter_crc": 2576759526,
+          "generation_us": 185553,
+          "work_us": 87944,
+          "worst_row_us": 2662,
+          "arena_bytes": 4096,
+          "heap_before": 272652,
+          "heap_min": 270248,
+          "heap": 270604,
+          "largest": 110580,
+          "stack": 3116,
+          "core": 1
+        }
+      ],
+      "encodings": [
+        "rle8-v1"
+      ],
+      "composition": "Windows copies verified ESP32 global-coordinate crops; no host procedural pixels"
+    }
+  ],
+  "benchmarks": [],
+  "tested_components": {
+    "boot_app0.bin": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0",
+    "core.ino.bin": "a7168e269ab7da211b23c05b1649f004336a039af5a78a76eceb1246b9a573c0",
+    "core.ino.bootloader.bin": "5ec0756f2ef2b3c921799e02d9df74613eb7a3ae37b4c7f668c13390e41433c1",
+    "core.ino.merged.bin": "0580c06f7d7308647fe7301fa072907fe75ccb0e439bee76c079dcb1abe48a91",
+    "core.ino.partitions.bin": "f26d55c34a06f24ed917555cc4608a87f7c2300a6a71e20153d6dd43816e2f18"
+  },
+  "initial": {
+    "firmware": "2.0.0-dev",
+    "protocol": 1,
+    "uptime_ms": 138351,
+    "boots": 144,
+    "cpu_mhz": 240,
+    "cores": 2,
+    "model": "ESP32-D0WD-V3",
+    "revision": 301,
+    "heap": 279844,
+    "minimum": 250156,
+    "largest": 110580,
+    "heap_total": 330716,
+    "heap_integrity": true,
+    "flash": 4194304,
+    "fs_total": 262144,
+    "fs_used": 155648,
+    "fs_ready": true,
+    "safe_mode": false,
+    "watchdog": true,
+    "reset_reason": 1,
+    "tasks": 7,
+    "loop_stack_highwater": 2556,
+    "wifi": false,
+    "bluetooth": false,
+    "owners": 24,
+    "event_pending": 0,
+    "label": "Phase02Persist",
+    "floor": 65536,
+    "block": 32768
+  },
+  "error": "PF11_exact_warrior",
+  "final": {
+    "firmware": "2.0.0-dev",
+    "protocol": 1,
+    "uptime_ms": 152393,
+    "boots": 144,
+    "cpu_mhz": 240,
+    "cores": 2,
+    "model": "ESP32-D0WD-V3",
+    "revision": 301,
+    "heap": 279844,
+    "minimum": 250156,
+    "largest": 110580,
+    "heap_total": 330716,
+    "heap_integrity": true,
+    "flash": 4194304,
+    "fs_total": 262144,
+    "fs_used": 155648,
+    "fs_ready": true,
+    "safe_mode": false,
+    "watchdog": true,
+    "reset_reason": 1,
+    "tasks": 7,
+    "loop_stack_highwater": 2556,
+    "wifi": false,
+    "bluetooth": false,
+    "owners": 24,
+    "event_pending": 0,
+    "label": "Phase02Persist",
+    "floor": 65536,
+    "block": 32768
+  }
+}

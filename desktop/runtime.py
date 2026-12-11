@@ -2,7 +2,7 @@
 from pathlib import Path
 import os,sys,json,shutil
 
-VERSION='1.1.0-dev'
+VERSION='2.0.0-dev'
 def frozen():return bool(getattr(sys,'frozen',False))
 def asset_root():return Path(sys.executable).resolve().parent if frozen() else Path(__file__).resolve().parents[1]
 def data_root():

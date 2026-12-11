@@ -1,3 +1,9 @@
+# PixelForge Studio 2.0 — current development contract
+
+The ESP32 now supports nine additional depth-correct fixed recipes (kinds7–9) and new-only structured surface/light improvements. Native crop≤128², assembled≤256², indexed128advanced palette; all33legacy and PF11 outputs stay compatible. New raw/RLE views are explicitly selected by capability. Windows editor/layers/palette, strict schema2 assets, reviewed offline prompts and selected-design evolution remain labelled host/hybrid operations.
+
+Start with [Studio guide](PIXELFORGE_STUDIO_GUIDE.md), [geometry](PIXELFORGE_GEOMETRY.md), [materials](PIXELFORGE_MATERIALS.md), [rendering](PIXELFORGE_RENDERING.md), [exports](PIXELFORGE_EXPORT.md), [limits](PIXELFORGE_LIMITATIONS.md) and [actual validation](PHASE_2.0_REPORT.md). Older contracts below are preserved.
+
 # PixelForge1.1 — advanced static studio
 
 Use START_ESP_OS.bat on the feature/pixelforge-1.1 branch. Advanced Generator requires the pixelforge11 capability; Legacy33 remains compatible with the preserved1.0 image. All procedural pixels are computed by ESP32. Windows assembles verified global-coordinate crops, previews and exports.
